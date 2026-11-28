@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 08:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:30:10 GMT</lastBuildDate>
     
+    <item>
+      <title>Convergence Point: Morteza Niami and the Future Nobody Owns</title>
+      <link>https://modalpathethics.com/convergence-point-morteza-niami-and-the-future-nobody-owns/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <description>We are putting together a team.</description>
+    </item>
+
     <item>
       <title>Unethical Agents: Hmm!!!</title>
       <link>https://modalpathethics.com/unethical-agents-hmm/</link>
@@ -396,14 +404,6 @@
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-internet-was-approved-unanimously.html</guid>
       <pubDate>Sat, 31 Oct 2026 11:06:00 GMT</pubDate>
       <description>We Have Fallen in Love With Our Own Honesty</description>
-    </item>
-
-    <item>
-      <title>Modal Path Ethics Apologizes to David Gross</title>
-      <link>https://modalpathethics.com/modal-path-ethics-apologizes-to-david-gross/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/modal-path-ethics-apologizes-to-david-gross.html</guid>
-      <pubDate>Sat, 31 Oct 2026 11:00:00 GMT</pubDate>
-      <description>The clock remains confiscated.</description>
     </item>
   </channel>
 </rss>

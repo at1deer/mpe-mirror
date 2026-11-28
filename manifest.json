@@ -1,13 +1,33 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-11-28T08:21:02.240Z",
+  "generated_at": "2026-11-28T20:30:10.565Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 474,
+  "article_count": 475,
   "articles": [
+    {
+      "title": "Convergence Point: Morteza Niami and the Future Nobody Owns",
+      "slug": "convergence-point-morteza-niami-and-the-future-nobody-owns",
+      "published_at": "2026-11-28T06:00:00.000-06:00",
+      "updated_at": "2026-11-28T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/convergence-point-morteza-niami-and-the-future-nobody-owns/",
+      "excerpt": "We are putting together a team.",
+      "tags": [
+        "Convergence Point",
+        "Engagement"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.md",
+      "mirror_html_path": "/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html",
+      "sha256_plaintext": "ad5eeecacae623fece0bd628c6f22606501d444f2509691c52ade6c6b143d4a3"
+    },
     {
       "title": "Unethical Agents: Hmm!!!",
       "slug": "unethical-agents-hmm",

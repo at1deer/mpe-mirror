@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-11-28T08:21:02.240Z
+Mirror generated: 2026-11-28T20:30:10.565Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 474
+Published article count: 475
 
+- 2026-11-28 — [Convergence Point: Morteza Niami and the Future Nobody Owns](/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.md) ([HTML](/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html)) · [canonical](https://modalpathethics.com/convergence-point-morteza-niami-and-the-future-nobody-owns/)
 - 2026-11-27 — [Unethical Agents: Hmm!!!](/articles/unethical-agents-hmm.md) ([HTML](/articles/unethical-agents-hmm.html)) · [canonical](https://modalpathethics.com/unethical-agents-hmm/)
 - 2026-11-27 — [Applied Case: The Sun is Rising](/articles/applied-case-the-sun-is-rising.md) ([HTML](/articles/applied-case-the-sun-is-rising.html)) · [canonical](https://modalpathethics.com/applied-case-the-sun-is-rising/)
 - 2026-11-26 — [Applied Case: The Frontier Game](/articles/the-frontier-game.md) ([HTML](/articles/the-frontier-game.html)) · [canonical](https://modalpathethics.com/the-frontier-game/)
