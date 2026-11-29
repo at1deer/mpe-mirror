@@ -4,7 +4,7 @@ slug: "applied-case-the-brother-of-jesus-christ"
 canonical_url: "https://modalpathethics.com/applied-case-the-brother-of-jesus-christ/"
 mirror_url: "https://mirror.modalpathethics.com/articles/applied-case-the-brother-of-jesus-christ.md"
 published_at: "2026-07-21T05:30:37.000-05:00"
-updated_at: "2026-08-10T07:27:34.000-05:00"
+updated_at: "2026-11-29T02:39:38.000-06:00"
 tags:
   - "Applied Case"
   - "Modal Path Ethics"
@@ -12,9 +12,9 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-11-29T07:53:30.765Z"
+mirror_generated_at: "2026-11-29T20:50:05.441Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "cc3df3aff5f748d07cee459a95a9643934deb5e1f98c6e4150544662c302b2d7"
+sha256_plaintext: "7e504542f47f65d7b9e0e7fac17fd33df3f07d99a3610b952214f02707fffa6e"
 ---
 # **I. The Brother Applies for Office**
 
@@ -62,7 +62,7 @@ Hong kept returning.
 
 The later legend compresses this into a useful little mechanism: failed exam, strange dream, gigantic civil war. It is the sort of history that can fit on a card beside an illustration of a man looking surprised by Heaven.
 
-That compression is false in **every** load-bearing way.
+That compression is false in every load-bearing way.
 
 The examination failures did not contain the Taiping Heavenly Kingdom in miniature. 
 
@@ -86,6 +86,8 @@ The later kingdom would insist that the arrangement had never possessed jurisdic
 
 Before Heaven overruled the examination, the examination had to rule first.
 
+* * *
+
 # **II. The State with One Narrow Door**
 
 The **Qing examination system** was one of the most successful political instruments ever built.
@@ -98,7 +100,7 @@ This system connected education to government across centuries. It selected offi
 
 It gave the state a recurring way to recruit men formed by a common curriculum. 
 
-It taught local elites to seek recognition through **study** instead of organizing every frustrated ambition through armed lineage competition. 
+It taught local elites to seek recognition through study instead of organizing every frustrated ambition through armed lineage competition. 
 
 It helped produce a gentry class that staffed schools, mediated disputes, managed charities, interpreted law, maintained ritual, and carried imperial culture into towns and villages far from the capital.
 
@@ -106,7 +108,7 @@ The examination was a very powerful governance machine disguised as a test.
 
 Its most powerful output was not the small number of men who entered high office.
 
-Its most powerful output was **hope**.
+Its was **hope**.
 
 A farmer could imagine a son becoming a scholar. A village could invest in one promising child. A teacher could tell students that the classics were not only inherited monuments; they were a route. A family without recent official ancestors could still believe that ability might alter its position. 
 
@@ -143,7 +145,7 @@ This is how an instrument acquires moral weather. It does not need to threaten e
 
 This is not a cynical exposure of fake meritocracy. The mobility **was** real. 
 
-Its limits were **also** real. Access required schooling, time, books, support, and the ability to survive repeated attempts. Quotas narrowed success. Local wealth and family networks altered the practical field. Literary mastery did not guarantee office. 
+Its limits were also real. Access required schooling, time, books, support, and the ability to survive repeated attempts. Quotas narrowed success. Local wealth and family networks altered the practical field. Literary mastery did not guarantee office. 
 
 A man could spend the productive years of his life preparing to become publicly useful and remain administratively nonexistent at the end.
 
@@ -183,7 +185,7 @@ The gate had not removed his capacities. It had denied them the route for which 
 
 This is one of the most dangerous institutional conditions in any society:
 
-_A system produces people for a narrow future, then lacks a wider field in which their formed capacities can continue._
+> _A system produces people for a narrow future, then lacks a wider field in which their formed capacities can continue._
 
 The failure is larger than disappointment. 
 
@@ -227,7 +229,7 @@ He would attack the imperial title. 
 
 He would place the Qing dynasty outside legitimate civilization. 
 
-He would build another school, another canon, another civil service, another set of examinations, another hierarchy of readers, another state capable of **determining which minds belonged**.
+He would build another school, another canon, another civil service, another set of examinations, another hierarchy of readers, another state capable of determining which minds belonged.
 
 The examination system would return inside the revolution that tried to destroy it.
 
@@ -236,6 +238,8 @@ This is one reason the simple little story of “rejection and rebellion” is i
 Hong did not escape the instrument by opposing it.
 
 He carried its shape into Heaven.
+
+* * *
 
 # **III. Good Words Outside the Gate**
 
@@ -348,6 +352,8 @@ The tract was a door.
 
 Hong had not walked through it yet.
 
+* * *
+
 # **IV. Guest People**
 
 Hong belonged to a **Hakka** family.
@@ -373,7 +379,9 @@ They were not one political bloc. They were not permanently landless, uniformly 
 
 Hong's family carried both marginality **and** local standing.
 
-They lived in a Hakka village in Hua County. His father was a farmer and held a respected place in village affairs. The family could not purchase Hong an effortless route into elite life. It **could** support enough education for him to become a serious candidate and later a teacher. 
+They lived in a Hakka village in Hua County. His father was a farmer and held a respected place in village affairs.
+
+The family could not purchase Hong an effortless route into elite life. It **could** support enough education for him to become a serious candidate and later a teacher. 
 
 The community's investment in him suggests expectation rather than complete exclusion.
 
@@ -435,7 +443,7 @@ He taught its curriculum.
 
 He wanted recognition from the state whose ruling people would later become demons in his theology.
 
-This is not hypocrisy. It is a transition.
+This is not hypocrisy.
 
 The person who eventually declared the Qing order illegitimate had first asked it to certify him **repeatedly**.
 
@@ -444,6 +452,8 @@ The field changed when another authority became available.
 Before that authority arrived, Hong was an ambitious subject of the empire.
 
 He was also a guest who had been told the empire's door stood open.
+
+* * *
 
 # **V. The Empire After Opium**
 
@@ -531,6 +541,8 @@ The empire had been humiliated.
 **Hong still asked it for a degree.**
 
 He had not yet moved the examination to Heaven.
+
+* * *
 
 # **VI. The Vision**
 
@@ -653,6 +665,8 @@ The vision remained waiting for an interpreter.
 
 The book remained waiting, too.
 
+* * *
+
 # **VII. The Book Returns**
 
 In 1843, Hong failed again.
@@ -682,7 +696,7 @@ The heavenly commission could be understood as a mission inside sacred history.
 
 Hong did not simply learn Christian doctrine.
 
-**He discovered himself inside it.**
+He discovered himself inside it.
 
 This is a very different operation.
 
@@ -731,15 +745,17 @@ He made Christianity the instrument through which China could be judged.
 
 Liang had written toward conversion and moral reform. Hong took the text into a broader constitutional question: 
 
-\> Who possesses authority over the Chinese world?
+**\> Who possesses authority over the Chinese world?**
 
 The answer had not yet become “the Taiping Heavenly Kingdom.”
 
-It **had** already left the examination compound.
+It had already left the examination compound.
 
 The tract was no longer beside the gate.
 
 It had become a throne inside the reader.
+
+* * *
 
 # **VIII. Jesus Acquires a Cool Brother**
 
@@ -799,7 +815,7 @@ This is where I have to touch back to the earlier covert Modal Path Ethics audit
 
 A historical repair teaching had crossed language, empire, printing, conversion, and missionary effort. In southern China, one reader placed himself inside its sacred family. 
 
-Jesus now became an elder brother in a Chinese heavenly household and later a constitutional figure inside a revolutionary state he had not authored.
+Jesus of Nazareth now became an elder brother in a Chinese heavenly household and later a constitutional figure inside a revolutionary state he had not authored.
 
 No consent is available from the origin-locus.
 
@@ -809,7 +825,7 @@ This does not make Jesus responsible for the Taiping Civil War. It does not make
 
 It establishes a narrower and more demanding relation:
 
-_Sacred teachings always enter history through interpreters, and interpretation becomes auditable when it acquires causal force._
+> _Sacred teachings always enter history through interpreters, and interpretation becomes auditable when it acquires causal force._
 
 Hong's interpretation initially opened a future for Hong.
 
@@ -826,6 +842,8 @@ And the brother with a congregation, common resources, divine possession, enemie
 For now, Jesus has acquired a new brother.
 
 The Qing dynasty has acquired a theological rival it does not yet know exists.
+
+* * *
 
 # **IX. The Examination Moves to Heaven**
 
@@ -884,13 +902,9 @@ The Taiping Heavenly Kingdom did not yet exist.
 
 Feng Yunshan had not yet built the durable congregation in Guangxi. Yang Xiuqing had not yet spoken with the voice of the Heavenly Father. The common treasury had not yet joined care to mobilization. Long hair had not yet turned the body into public treason. Nanjing had not yet become Tianjing. The universal family had not yet acquired palaces, subordinate kings, executions, examinations, and an heir.
 
-A village teacher had reread a book.
+A village teacher had reread a book. A failed candidate had reread his illness.
 
-A failed candidate had reread his illness.
-
-A Chinese Christian text had entered a biography it could not control.
-
-A sacred family had appeared above the Qing state.
+A Chinese Christian text had entered a biography it could not control. A sacred family had appeared above the Qing state.
 
 Hong Xiuquan had not yet overthrown the imperial examination.
 
@@ -901,6 +915,8 @@ He had declared it an appeal court with no jurisdiction over this case.
 The examination had moved to Heaven.
 
 Hong already knew the result.
+
+* * *
 
 # **X. Feng Builds What Hong Saw**
 
@@ -961,6 +977,8 @@ Hong had found the meaning.
 Feng built the people who could carry it.
 
 This is how the brother acquired a congregation.
+
+* * *
 
 # **XI. One Heavenly Family**
 
@@ -1047,6 +1065,8 @@ The family had begun gathering the living.
 
 It would soon decide what to do with the gods already living among them.
 
+* * *
+
 # **XII. The Idol Falls**
 
 The idol did not fall as an abstract proposition.
@@ -1071,11 +1091,11 @@ Break the image and the descriptions have to meet.
 
 The God Worshipper says:
 
-_This object cannot protect itself because the god behind it is false._
+> _This object cannot protect itself because the god behind it is false._
 
 The temple community says:
 
-_You have just attacked a sacred relation that does not belong to you._
+> _You have just attacked a sacred relation that does not belong to you._
 
 The broken object becomes evidence in both worlds.
 
@@ -1124,6 +1144,8 @@ If nothing happened, the idol was powerless.
 If opponents retaliated, the demons had revealed their servants.
 
 The image-breaking instrument did more than reject one god. It began teaching the movement how to classify resistance.
+
+* * *
 
 # **XIII. The Demon Category**
 
@@ -1205,6 +1227,8 @@ The state would come later.
 
 First, Heaven found a voice inside the congregation.
 
+* * *
+
 # **XIV. The Father Speaks Through Yang**
 
 God began speaking through a charcoal worker.
@@ -1264,7 +1288,7 @@ A dispute could receive a ruling with sacred force. Discipline no longer depende
 
 This is the correction failure. A claimed descent of God can correct the leader. 
 
-What corrects the descent?
+> What corrects the descent?
 
 The congregation could evaluate consistency, character, prior service, effects, ritual signs, and the founder's recognition. Once the claim entered the authorized sacred structure, each of those instruments became subordinate to the voice it was supposed to test.
 
@@ -1298,6 +1322,8 @@ Jesus could also descend through Xiao.
 The movement had acquired a constitution written in descending voices.
 
 God now had office hours.
+
+* * *
 
 # **XV. The Common Treasury**
 
@@ -1355,6 +1381,8 @@ It also made the believer portable.
 
 That portability would become decisive when repression closed the villages around them.
 
+* * *
+
 # **XVI. Repression Makes the Congregation Military**
 
 The Qing state did not discover a harmless reading group and panic because religion had occurred.
@@ -1394,7 +1422,7 @@ The state could have created other paths.
 
 It could have distinguished worship from violence, local dispute from sedition, iconoclasm from rebellion, and armed self-protection from an organized attempt to overthrow the dynasty. It could have corrected abusive officials and reduced the social pressures that made an alternative family so valuable. It could have allowed religious difference enough room to become ordinary.
 
-The movement could **also** have created other paths.
+The movement could also have created other paths.
 
 It could have limited image-breaking, separated corrupt conduct from demon ontology, protected dissent within the congregation, and refused the idea that persecution confirmed every sacred claim. It could have built defense as a temporary instrument rather than letting defense teach the community what it fundamentally was.
 
@@ -1424,6 +1452,8 @@ Repression did not invent the army.
 It closed the congregation's nonmilitary paths.
 
 The movement did the rest.
+
+* * *
 
 # **XVII. Jintian**
 
@@ -1491,6 +1521,8 @@ The kingdom had not yet found a capital.
 
 It **had** already found a body everyone could recognize.
 
+* * *
+
 # **XVIII. Long Hair**
 
 The rebellion grew from the head.
@@ -1535,7 +1567,9 @@ It also destroys refuge inside ambiguity.
 -   It told the Taiping who had crossed into the family.
 -   It told the wearer that every future now passed through the kingdom's survival.
 
-The movement marched north with its political theology growing from every head.
+The movement marched north with its political theology growing from every scalp.
+
+* * *
 
 # **XIX. The March**
 
@@ -1647,6 +1681,8 @@ Several cities stood in the way.
 
 They did not enter Heaven gently.
 
+* * *
+
 # **XX. The Cities Do Not Enter Heaven Gently**
 
 A **city** is not an empty container waiting for the correct kingdom.
@@ -1713,6 +1749,8 @@ The movement answered with a capital.
 
 It also answered with a massacre.
 
+* * *
+
 # **XXI. Nanjing**
 
 Nanjing had been an imperial capital before the Qing dynasty existed.
@@ -1723,7 +1761,7 @@ The Taiping captured it in March 1853 after their rapid movement down the Yangtz
 
 They renamed it Tianjing.
 
-**The Heavenly Capital**.
+> **The Heavenly Capital**.
 
 This name did not describe what the city had become.
 
@@ -1783,6 +1821,8 @@ No inhabitant possessed an appeal outside that structure.
 Nanjing did not become Heaven. It became the place where Heaven acquired walls.
 
 The walls contained a palace.
+
+* * *
 
 # **XXII. Heaven Receives a Cool Palace**
 
@@ -1845,6 +1885,8 @@ The kingdom had found somewhere to stop.
 
 So it immediately sent an army north.
 
+* * *
+
 # **XXIII. The Northern Expedition**
 
 Beijing remained occupied by the Qing emperor.
@@ -1906,6 +1948,8 @@ Nanjing had been captured.
 The answer had to become total.
 
 The army walked into the difference between a title and a supply line.
+
+* * *
 
 # **XXIV. The State of Great Peace Becomes Permanent War**
 
@@ -1979,6 +2023,8 @@ The congregation under pressure became an army. The army captured a capital and 
 The State of Great Peace had arrived.
 
 It immediately required a permanent war.
+
+* * *
 
 # **XXV. The Land Is Given Back**
 
@@ -2077,6 +2123,8 @@ The land is given back.
 
 The Heavenly Father keeps hold of the deed.
 
+* * *
+
 # **XXVI. Twenty-Five Families and One Officer**
 
 Heaven becomes practical at twenty-five families.
@@ -2139,17 +2187,16 @@ The instrument that could rescue someone from an isolated household could also m
 
 This is the Heavenly social machine in its cleanest form:
 
-_Local enough to know the wound._ 
-
-_Universal enough to own the answer._
+-   _Local enough to know the wound._ 
+-   _Universal enough to own the answer._
 
 The twenty-five-family unit also converted civilians into a standing reserve of production and war. Farming, craft labor, worship, recordkeeping, and military obligation belonged inside one planned rhythm. Men could perform skilled work during agricultural and military off-seasons. 
 
 Households raised specified animals, planted prescribed crops, produced textiles, stored grain, and supported a system in which no part of the year needed to remain morally idle.
 
-This **can** look impressively integrated.
+This can look impressively integrated.
 
-It is also a society designed by someone who believes ordinary life should always be on duty.
+This is also a society designed by someone who believes ordinary life should always be on duty.
 
 -   The farm supports the army.
 -   The army protects the farm.
@@ -2172,6 +2219,8 @@ The twenty-five-family design contains few such separations.
 The group officer stands close enough to the field to recognize contraction.
 
 He also stands in nearly every path out of it.
+
+* * *
 
 # **XXVII. The Treasury Enters Every House**
 
@@ -2274,6 +2323,8 @@ A repair instrument becomes sovereign when it makes itself the only route throug
 The Sacred Treasury entered every house carrying enough.
 
 It also took the door with it.
+
+* * *
 
 # **XXVIII. The Women's Kingdom**
 
@@ -2379,6 +2430,8 @@ The field did not ask them whether their story should be called **liberation** o
 
 It made both reachable through the same gate.
 
+* * *
+
 # **XXIX. The Palace Keeps Its Exceptions**
 
 -   The Heavenly Kingdom prohibited concubinage for ordinary people.
@@ -2474,6 +2527,8 @@ Hong Xiuquan could be a man requiring labor from many women **and** the Heavenly
 
 The contradiction lived inside the palace because the palace had been built to keep contradiction from becoming judgment.
 
+* * *
+
 # **XXX. The Examination Returns**
 
 Hong failed the Qing examination four times.
@@ -2549,7 +2604,9 @@ Hong Xiuquan moved the examination to Heaven.
 
 The administrative detail sharpens the point:
 
-Hong printed the answer key.
+> Hong printed the answer key.
+
+* * *
 
 # **XXXI. Great Peace Becomes a Total Environment**
 
@@ -2563,7 +2620,7 @@ The Heavenly Kingdom also condemned gambling, prostitution, slavery, sexual expl
 
 The list contains real harms.
 
-It **also** contains ordinary life under sacred occupation.
+It also contains ordinary life under sacred occupation.
 
 The kingdom reached directly into time as well as conduct. Calendrical reform, prescribed worship, festival regulation, and the destruction or replacement of old ritual schedules changed when a community gathered and what the gathering meant. 
 
@@ -2691,6 +2748,8 @@ It had no instrument capable of safely regulating God when God spoke through a r
 
 Heaven had organized everyone, but it had not organized itself.
 
+* * *
+
 # **XXXII. The Father Can Punish the King**
 
 The Heavenly Father had acquired a disciplinary office.
@@ -2711,7 +2770,7 @@ A founder with an unreviewable revelation can convert preference into doctrine b
 
 Accounts of the Taiping court describe Yang, speaking as the Heavenly Father, reprimanding Hong and at times ordering punishment against him.
 
-That scene deserves to remain strange **without being treated as a joke**.
+That scene deserves to remain strange without being treated as a joke.
 
 The ruler of a vast sacred kingdom could kneel before a former charcoal worker because the social instrument around both men recognized the speaker as God. 
 
@@ -2785,6 +2844,8 @@ It had no safe procedure for the day God and the Heavenly King wanted different 
 That day had been coming since the Father first entered Yang’s body.
 
 Tianjing gave it a palace address.
+
+* * *
 
 # **XXXIII. Ten Thousand Years**
 
@@ -2875,6 +2936,8 @@ The big numbers looked ceremonial until people began dying inside them.
 
 Ten thousand years had just become too small for two men.
 
+* * *
+
 # **XXXIV. The Heavenly King Sends for the North King**
 
 So Hong answered a constitutional crisis by summoning an execution instrument.
@@ -2960,6 +3023,8 @@ The North King came home.
 
 He brought the accumulated answer of the state with him.
 
+* * *
+
 # **XXXV. The East King’s Palace**
 
 The East King was killed inside the capital he had helped build.
@@ -3027,6 +3092,8 @@ So it used annihilation.
 The first palace fell quickly.
 
 The correction did not stop at the gate.
+
+* * *
 
 # **XXXVI. Heaven Corrects Twenty Thousand People**
 
@@ -3109,6 +3176,8 @@ It had promised moral discipline.
 
 Now, killing was discipline applied to the state’s uncertainty about itself.
 
+* * *
+
 # **XXXVII. Shi Dakai Returns to Heaven**
 
 Shi Dakai returned to a capital that had started killing its own history.
@@ -3181,6 +3250,8 @@ Shi Dakai’s return therefore did not repair the constitution. It exposed the c
 
 A leader could correct Heaven by standing outside the walls with enough soldiers to make Heaven afraid.
 
+* * *
+
 # **XXXVIII. The North King Receives Judgment**
 
 Wei Changhui had entered Tianjing as Hong’s answer to Yang Xiuqing.
@@ -3251,6 +3322,8 @@ The Heavenly King stood alone at the top of a kingdom built by plural leaders.
 
 Heaven had judged everyone except the survivor.
 
+* * *
+
 # **XXXIX. The Wing King Just Fucking Leaves**
 
 Shi Dakai returned after Wei’s death and became the most credible surviving leader beneath Hong.
@@ -3312,6 +3385,8 @@ This is just a terrible combination.
 -   The field can no longer reliably carry them.
 
 Generals outside the capital gain operational autonomy because survival requires local judgment. But the palace distrusts them because local judgment looks like rival sovereignty. Orders become negotiation without admitting they are negotiation. Sacred titles multiply to preserve formal hierarchy. Military realities continue beneath the titles on their own maps.
+
+* * *
 
 # **XL. Heaven Loses Its Witnesses**
 
@@ -3391,6 +3466,8 @@ Reality became harder for Heaven to hear.
 
 Then a cousin arrived carrying newspapers.
 
+* * *
+
 # **XLI. The Cousin Finds the Heavenly Capital**
 
 Hong Rengan had spent years outside the kingdom that shared his family name.
@@ -3456,6 +3533,8 @@ The instrument can improve every peripheral function while protecting the claim 
 Hong Rengan had found the Heavenly Capital.
 
 The Heavenly Capital had found an outside it could keep in the family.
+
+* * *
 
 # **XLII. Correction Arrives Inside the Answer**
 
@@ -3571,6 +3650,8 @@ It still had not acquired a way to be wrong.
 
 The civil war outside the walls was ready to collect the difference.
 
+* * *
+
 # **XLIII. The Kingdom Learns to Fight Without Its Founders**
 
 The Heavenly Kingdom survived the destruction of its founding government.
@@ -3645,6 +3726,8 @@ Both men were reading real structure.
 But that structure had already been claimed by another sacred instrument.
 
 Its name was **treaty**.
+
+* * *
 
 # **XLIV. Shanghai**
 
@@ -3723,6 +3806,8 @@ The Qing had signed. The Heavenly Kingdom had not.
 Shanghai therefore became a gate whose key had already been issued to the dynasty the Taiping were trying to destroy.
 
 The eastern campaign reached the edge of the city. The gate did not open.
+
+* * *
 
 # **XLV. The Foreigners Choose the Treaty Field**
 
@@ -3818,6 +3903,8 @@ The Heavenly Kingdom reached Shanghai as a possible Christian ally. It was recei
 
 The treaty had become more sacred than the brotherhood.
 
+* * *
+
 # **XLVI. The Ever-Victorious Army**
 
 The **Ever-Victorious Army** began by losing.
@@ -3883,7 +3970,9 @@ They convert a contingent relation into a natural capacity. Success begins to lo
 
 The adjectives entered combat before the soldiers did.
 
-Reality remained less devotional, however.
+Reality remained less devotional.
+
+* * *
 
 # **XLVII. Zeng Guofan Builds a State to Destroy a State**
 
@@ -3966,6 +4055,8 @@ The first city required by that strategy was Anqing.
 Anqing had once helped the Heavenly Kingdom reach Nanjing.
 
 Now it would show Zeng how to make a city disappear without moving it.
+
+* * *
 
 # **XLVIII. Anqing**
 
@@ -4056,6 +4147,8 @@ Anqing had done more than fall. It had removed the middle of the river.
 Tianjing could still look east toward Shanghai and the rich delta.
 
 The west had begun to close.
+
+* * *
 
 # **XLIX. The Civilian Field**
 
@@ -4153,6 +4246,8 @@ The person who hears that a city has surrendered and begins to believe surrender
 
 Suzhou would correct that belief.
 
+* * *
+
 # **L. The Surrender That Could Not Survive**
 
 **Surrender** is a future instrument.
@@ -4244,6 +4339,8 @@ Behind them stood a sacred capital. Ahead of them stood Anqing and Suzhou.
 
 The exits were learning how to close.
 
+* * *
+
 # **LI. The Ring Around Tianjing**
 
 The final siege began long before the final wall was breached.
@@ -4321,6 +4418,8 @@ The Heavenly Kingdom had reached the final examination.
 
 The paper was edible.
 
+* * *
+
 # **LII. Heaven Calls the Weeds Manna**
 
 Hong Xiuquan named famine food through scripture.
@@ -4365,7 +4464,7 @@ Scripture supplied a name that helped bodies approach an uncertain resource whil
 
 The name may have helped some people eat.
 
-It **_also_** helped the answer survive starvation.
+It also helped the answer survive starvation.
 
 A sacred instrument expands contact when it returns the agent to the field with more care. Here, the biblical image should have opened investigation: gather the plants, identify them, test them, organize distribution, compare health, and let the result change policy.
 
@@ -4393,7 +4492,9 @@ The moral fact is available without one.
 
 The Heavenly King died inside a capital whose hunger his answer could name and could not repair.
 
-# **LIII. The Heavenly King Dies**
+* * *
+
+# **LIII. The Brother of Jesus Christ Dies**
 
 Hong Xiuquan died on June 1, 1864.
 
@@ -4459,6 +4560,8 @@ It had prepared one in advance.
 
 Hong’s son would inherit Heaven.
 
+* * *
+
 # **LIV. The Child Inherits Heaven**
 
 Hong Tianguifu inherited a universe at fourteen.
@@ -4522,6 +4625,8 @@ It reveals the hierarchy that remained after the social program, treasury, women
 At the final gate, Heaven still knew which body had to leave first.
 
 The wall opened before the decision could become orderly.
+
+* * *
 
 # **LV. Nanjing, Then Ashes**
 
@@ -4647,6 +4752,8 @@ The kingdom was gone.
 
 But the examination was not over.
 
+* * *
+
 # **LVI. The Son Applies for Office**
 
 The next applicant was Hong Xiuquan’s son.
@@ -4747,6 +4854,8 @@ His father had once sat outside Qing authority and discovered a sacred office no
 The examiners did not fail him this time.
 
 They killed the candidate before he could enter.
+
+* * *
 
 # **LVII. The War Keeps Moving**
 
@@ -4850,6 +4959,8 @@ Tianjing was gone.
 
 Its missing people kept arriving everywhere else.
 
+* * *
+
 # **LVIII. The Examination Hall Reopens**
 
 The Nanjing examination hall survived the Heavenly Kingdom.
@@ -4952,6 +5063,8 @@ The old canon and the sacred canon both demanded minds become legible through pr
 -   The other returned the candidate to Hong’s Heaven.
 
 Neither gave the field a safe way to correct the examiner.
+
+* * *
 
 # **LIX. The Brother Survives His Kingdom**
 
@@ -5068,6 +5181,8 @@ Secular instruments often reproduce the **exact** same sovereignty while pretend
 
 The Taiping case closes the religion track’s easiest exit. No one gets to place the whole failure inside **belief** and walk away carrying an unexamined institution.
 
+* * *
+
 # **The Audit.**
 
 The whole path can now be examined.
@@ -5181,6 +5296,8 @@ A serious audit therefore cannot begin at the massacre and pretend the congregat
 The same generated structure carried both through different transitions.
 
 The moral evidence is **the whole path**.
+
+* * *
 
 # **The Ruling.**
 

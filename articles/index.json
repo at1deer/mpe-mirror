@@ -1,13 +1,35 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-11-29T07:53:30.765Z",
+  "generated_at": "2026-11-29T20:50:05.441Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 475,
+  "article_count": 476,
   "articles": [
+    {
+      "title": "The Future Does Not Need a God",
+      "slug": "tescreal",
+      "published_at": "2026-11-29T06:00:00.000-06:00",
+      "updated_at": "2026-11-29T11:59:22.000-06:00",
+      "canonical_url": "https://modalpathethics.com/tescreal/",
+      "excerpt": "Modal Path Ethics and the TESCREAL Bundle.",
+      "tags": [
+        "Modal Path Ethics",
+        "Inner Apocalypse",
+        "Multiplayer",
+        "Chastening of the Controller"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/tescreal.md",
+      "mirror_html_path": "/articles/tescreal.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/tescreal.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/tescreal.html",
+      "sha256_plaintext": "c8daf84f24f5a253ab6419f5006fc40f1c00e71ea327b5eea7f1393b631ee946"
+    },
     {
       "title": "Convergence Point: Morteza Niami and the Future Nobody Owns",
       "slug": "convergence-point-morteza-niami-and-the-future-nobody-owns",
@@ -194,6 +216,23 @@
       "sha256_plaintext": "dcb465d7de697e75c347b41eac9918eb66ceab4669e325c3684488419f0f7eb8"
     },
     {
+      "title": "Unethical Agents: I Choose Integrity",
+      "slug": "unethical-agents-i-choose-integrity",
+      "published_at": "2026-11-22T06:00:00.000-06:00",
+      "updated_at": "2026-11-22T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-i-choose-integrity/",
+      "excerpt": "Never announces intentions.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-i-choose-integrity.md",
+      "mirror_html_path": "/articles/unethical-agents-i-choose-integrity.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html",
+      "sha256_plaintext": "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
+    },
+    {
       "title": "Applied Case: The Customer Builds an Exit",
       "slug": "applied-case-the-customer-builds-an-exit",
       "published_at": "2026-11-22T06:00:00.000-06:00",
@@ -213,23 +252,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html",
       "sha256_plaintext": "b5f054e502c4e4be7c8ec1fc6896d15742e0a9a56b5491b2a8f4078f26604485"
-    },
-    {
-      "title": "Unethical Agents: I Choose Integrity",
-      "slug": "unethical-agents-i-choose-integrity",
-      "published_at": "2026-11-22T06:00:00.000-06:00",
-      "updated_at": "2026-11-22T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-i-choose-integrity/",
-      "excerpt": "Never announces intentions.",
-      "tags": [],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-i-choose-integrity.md",
-      "mirror_html_path": "/articles/unethical-agents-i-choose-integrity.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html",
-      "sha256_plaintext": "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
     },
     {
       "title": "Unethical Agents: WTF History Is Unrelated",
@@ -457,6 +479,26 @@
       "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
     },
     {
+      "title": "Applied Case: The Satellite Did Not Fire",
+      "slug": "applied-case-the-satellite-did-not-fire",
+      "published_at": "2026-11-13T06:00:00.000-06:00",
+      "updated_at": "2026-11-13T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-satellite-did-not-fire/",
+      "excerpt": "The weapon may be the satellite.",
+      "tags": [
+        "Applied Case",
+        "Security Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-satellite-did-not-fire.md",
+      "mirror_html_path": "/articles/applied-case-the-satellite-did-not-fire.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-satellite-did-not-fire.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-satellite-did-not-fire.html",
+      "sha256_plaintext": "73811d35af4913bf97770d99c4e1f08904559b7e3d9d5e326babc63bb85a3035"
+    },
+    {
       "title": "Unethical Agents: The Customers Are Very Satisfied",
       "slug": "unethical-agents-the-customers-are-very-satisfied",
       "published_at": "2026-11-13T06:00:00.000-06:00",
@@ -476,26 +518,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-the-customers-are-very-satisfied.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-the-customers-are-very-satisfied.html",
       "sha256_plaintext": "1cdfed094cc3531421f501c0fa0df5da5b610b02c056b6e2a63e11e9166e918f"
-    },
-    {
-      "title": "Applied Case: The Satellite Did Not Fire",
-      "slug": "applied-case-the-satellite-did-not-fire",
-      "published_at": "2026-11-13T06:00:00.000-06:00",
-      "updated_at": "2026-11-13T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-satellite-did-not-fire/",
-      "excerpt": "The weapon may be the satellite.",
-      "tags": [
-        "Applied Case",
-        "Security Instruments"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-satellite-did-not-fire.md",
-      "mirror_html_path": "/articles/applied-case-the-satellite-did-not-fire.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-satellite-did-not-fire.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-satellite-did-not-fire.html",
-      "sha256_plaintext": "73811d35af4913bf97770d99c4e1f08904559b7e3d9d5e326babc63bb85a3035"
     },
     {
       "title": "Unethical Agents: Claude Has Opened a Small Business.",
@@ -580,27 +602,6 @@
       "sha256_plaintext": "f628191603425e0bdcbb7cae4b8fd3b4f82c8641dd9daff3d1d30e41c8531670"
     },
     {
-      "title": "Applied Case: He's Dying.",
-      "slug": "applied-case-hes-dying",
-      "published_at": "2026-11-10T06:00:00.000-06:00",
-      "updated_at": "2026-11-10T06:00:03.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-hes-dying/",
-      "excerpt": "Let him run dry.",
-      "tags": [
-        "Unethical Agents",
-        "Applied Case",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-hes-dying.md",
-      "mirror_html_path": "/articles/applied-case-hes-dying.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html",
-      "sha256_plaintext": "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
-    },
-    {
       "title": "Applied Case: The AI Layoffs",
       "slug": "applied-case-the-ai-layoffs",
       "published_at": "2026-11-10T06:00:00.000-06:00",
@@ -621,6 +622,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html",
       "sha256_plaintext": "e5e830b86650a84f26a63478a6308de25c602805fd6455b712dcfc84702bc15a"
+    },
+    {
+      "title": "Applied Case: He's Dying.",
+      "slug": "applied-case-hes-dying",
+      "published_at": "2026-11-10T06:00:00.000-06:00",
+      "updated_at": "2026-11-10T06:00:03.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-hes-dying/",
+      "excerpt": "Let him run dry.",
+      "tags": [
+        "Unethical Agents",
+        "Applied Case",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-hes-dying.md",
+      "mirror_html_path": "/articles/applied-case-hes-dying.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html",
+      "sha256_plaintext": "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
     },
     {
       "title": "Amartya Sen, Martha Nussbaum, and Modal Path Ethics",
@@ -770,6 +792,26 @@
       "sha256_plaintext": "69bf4a9bfc1bed0f4ddbe82c3fcd2d6ee8e2f2b1bd1188b5e6cbcffad86e41f0"
     },
     {
+      "title": "Proof-to-Theory Has Found Someone With a Better Computer",
+      "slug": "proof-to-theory-has-found-someone-with-a-better-computer",
+      "published_at": "2026-11-06T06:00:00.000-06:00",
+      "updated_at": "2026-11-06T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/proof-to-theory-has-found-someone-with-a-better-computer/",
+      "excerpt": "Modal Path Ethics is officially retiring Proof-to-Theory. Axiom Math has arrived.",
+      "tags": [
+        "Proof-to-Theory",
+        "News"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/proof-to-theory-has-found-someone-with-a-better-computer.md",
+      "mirror_html_path": "/articles/proof-to-theory-has-found-someone-with-a-better-computer.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/proof-to-theory-has-found-someone-with-a-better-computer.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/proof-to-theory-has-found-someone-with-a-better-computer.html",
+      "sha256_plaintext": "9e4c3ccb6ad0f88177dbb60027bd1e8ca50fd0fefd02285d8b71fa40083a752e"
+    },
+    {
       "title": "Applied Case: The Frogs Crossed the Border",
       "slug": "applied-case-the-frogs-cross-the-border",
       "published_at": "2026-11-06T06:00:00.000-06:00",
@@ -790,26 +832,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-frogs-cross-the-border.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-frogs-cross-the-border.html",
       "sha256_plaintext": "924f2b7b392db1921d75067e3ce00d2c7f56a5153b91217c46168ecc5f11d214"
-    },
-    {
-      "title": "Proof-to-Theory Has Found Someone With a Better Computer",
-      "slug": "proof-to-theory-has-found-someone-with-a-better-computer",
-      "published_at": "2026-11-06T06:00:00.000-06:00",
-      "updated_at": "2026-11-06T06:00:01.000-06:00",
-      "canonical_url": "https://modalpathethics.com/proof-to-theory-has-found-someone-with-a-better-computer/",
-      "excerpt": "Modal Path Ethics is officially retiring Proof-to-Theory. Axiom Math has arrived.",
-      "tags": [
-        "Proof-to-Theory",
-        "News"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/proof-to-theory-has-found-someone-with-a-better-computer.md",
-      "mirror_html_path": "/articles/proof-to-theory-has-found-someone-with-a-better-computer.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/proof-to-theory-has-found-someone-with-a-better-computer.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/proof-to-theory-has-found-someone-with-a-better-computer.html",
-      "sha256_plaintext": "9e4c3ccb6ad0f88177dbb60027bd1e8ca50fd0fefd02285d8b71fa40083a752e"
     },
     {
       "title": "Applied Case: The Rams of Patagonia",
@@ -1164,27 +1186,6 @@
       "sha256_plaintext": "74ca4f6a361e2cdd85816bea39c893307f9c671424656497b26dd34967ae8852"
     },
     {
-      "title": "Applied Case: The Trees Are Still Standing",
-      "slug": "applied-case-the-trees-are-still-standing",
-      "published_at": "2026-10-28T06:00:00.000-05:00",
-      "updated_at": "2026-11-01T18:48:33.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-trees-are-still-standing/",
-      "excerpt": "The Chestnut, the Datacenter, and the Speed of the Future",
-      "tags": [
-        "Applied Case",
-        "Biosphere",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-trees-are-still-standing.md",
-      "mirror_html_path": "/articles/applied-case-the-trees-are-still-standing.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.html",
-      "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
-    },
-    {
       "title": "Play Cumberland Run",
       "slug": "the-cumberland-run",
       "published_at": "2026-10-28T06:00:00.000-05:00",
@@ -1206,24 +1207,25 @@
       "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
     },
     {
-      "title": "Nathan Fielder Is Technically Allowed to Do This",
-      "slug": "nathan-fielder-is-technically-allowed-to-do-this",
-      "published_at": "2026-10-27T06:00:00.000-05:00",
-      "updated_at": "2026-10-27T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/",
-      "excerpt": "Six ethical audits of Nathan for You",
+      "title": "Applied Case: The Trees Are Still Standing",
+      "slug": "applied-case-the-trees-are-still-standing",
+      "published_at": "2026-10-28T06:00:00.000-05:00",
+      "updated_at": "2026-11-01T18:48:33.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-trees-are-still-standing/",
+      "excerpt": "The Chestnut, the Datacenter, and the Speed of the Future",
       "tags": [
-        "Failed Field Analysts",
-        "Instrument Jurisdiction"
+        "Applied Case",
+        "Biosphere",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
-      "mirror_html_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
-      "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
+      "mirror_markdown_path": "/articles/applied-case-the-trees-are-still-standing.md",
+      "mirror_html_path": "/articles/applied-case-the-trees-are-still-standing.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.html",
+      "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
     },
     {
       "title": "The Blue Wave Has a Coffee Stirrer",
@@ -1244,6 +1246,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
       "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
+    },
+    {
+      "title": "Nathan Fielder Is Technically Allowed to Do This",
+      "slug": "nathan-fielder-is-technically-allowed-to-do-this",
+      "published_at": "2026-10-27T06:00:00.000-05:00",
+      "updated_at": "2026-10-27T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/",
+      "excerpt": "Six ethical audits of Nathan for You",
+      "tags": [
+        "Failed Field Analysts",
+        "Instrument Jurisdiction"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
+      "mirror_html_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
+      "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
     },
     {
       "title": "Unethical Agents: The Answer Key Is Probably in the Chip Factory.",
@@ -1983,6 +2005,26 @@
       "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
     },
     {
+      "title": "The Author Was Never Alone",
+      "slug": "the-author-was-never-alone",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-10-10T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
+      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
+      "tags": [
+        "Modal Path Ethics",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
+      "mirror_html_path": "/articles/the-author-was-never-alone.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
+      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
+    },
+    {
       "title": "Multiplayer: JUNKER",
       "slug": "multiplayer-junker",
       "published_at": "2026-10-10T06:00:00.000-05:00",
@@ -2002,26 +2044,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
       "sha256_plaintext": "f7ddd7b052ee60974408d6c3c95a3fbcbcc49eb35eba84da7b87c5a72bec2e99"
-    },
-    {
-      "title": "The Author Was Never Alone",
-      "slug": "the-author-was-never-alone",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-10-10T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
-      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
-      "tags": [
-        "Modal Path Ethics",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
-      "mirror_html_path": "/articles/the-author-was-never-alone.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
-      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",
@@ -5193,9 +5215,9 @@
       "title": "Tales of Distortion: The Gapless Week",
       "slug": "tales-of-distortion-the-gapless-week",
       "published_at": "2026-08-09T06:30:19.000-05:00",
-      "updated_at": "2026-08-31T19:39:56.000-05:00",
+      "updated_at": "2026-11-29T01:59:26.000-06:00",
       "canonical_url": "https://modalpathethics.com/tales-of-distortion-the-gapless-week/",
-      "excerpt": "Machines do not need Sunday. [L]",
+      "excerpt": "Machines do not need Sunday. ",
       "tags": [
         "Tales of Distortion"
       ],
@@ -5942,7 +5964,7 @@
       "title": "Applied Case: The Brother of Jesus Christ",
       "slug": "applied-case-the-brother-of-jesus-christ",
       "published_at": "2026-07-21T05:30:37.000-05:00",
-      "updated_at": "2026-08-10T07:27:34.000-05:00",
+      "updated_at": "2026-11-29T02:39:38.000-06:00",
       "canonical_url": "https://modalpathethics.com/applied-case-the-brother-of-jesus-christ/",
       "excerpt": "He failed the examination, so he moved the examination to Heaven.",
       "tags": [
@@ -5957,7 +5979,7 @@
       "mirror_html_path": "/articles/applied-case-the-brother-of-jesus-christ.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-brother-of-jesus-christ.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-brother-of-jesus-christ.html",
-      "sha256_plaintext": "cc3df3aff5f748d07cee459a95a9643934deb5e1f98c6e4150544662c302b2d7"
+      "sha256_plaintext": "7e504542f47f65d7b9e0e7fac17fd33df3f07d99a3610b952214f02707fffa6e"
     },
     {
       "title": "Transition Action: The Signal Never Becomes Data",

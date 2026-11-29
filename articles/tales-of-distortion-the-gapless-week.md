@@ -4,13 +4,13 @@ slug: "tales-of-distortion-the-gapless-week"
 canonical_url: "https://modalpathethics.com/tales-of-distortion-the-gapless-week/"
 mirror_url: "https://mirror.modalpathethics.com/articles/tales-of-distortion-the-gapless-week.md"
 published_at: "2026-08-09T06:30:19.000-05:00"
-updated_at: "2026-08-31T19:39:56.000-05:00"
+updated_at: "2026-11-29T01:59:26.000-06:00"
 tags:
   - "Tales of Distortion"
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-11-29T07:53:30.765Z"
+mirror_generated_at: "2026-11-29T20:50:05.441Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f37cc21020d546a67e49e805f763eef8f00dd8ed729c364cad02244a2adfab13"
 ---
