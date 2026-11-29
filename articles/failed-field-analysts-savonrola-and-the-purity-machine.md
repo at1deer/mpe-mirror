@@ -4,13 +4,13 @@ slug: "failed-field-analysts-savonrola-and-the-purity-machine"
 canonical_url: "https://modalpathethics.com/failed-field-analysts-savonrola-and-the-purity-machine/"
 mirror_url: "https://mirror.modalpathethics.com/articles/failed-field-analysts-savonrola-and-the-purity-machine.md"
 published_at: "2026-07-15T05:30:34.000-05:00"
-updated_at: "2026-08-17T19:24:47.000-05:00"
+updated_at: "2026-11-29T01:35:58.000-06:00"
 tags:
   - "Failed Field Analysts"
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-11-28T20:30:10.565Z"
+mirror_generated_at: "2026-11-29T07:53:30.765Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3719243da0052d26b1530d448886040d5f47f3b753359efb0857a641e8df53d8"
 ---
@@ -166,8 +166,6 @@ The term did tremendous work. It brought together experiences that really were c
 A city full of distinct mechanisms of burden, domination, pleasure, art, poverty, patronage, fear, law, faith, and political exclusion could be compressed into a moral diagnosis that fit inside one sermon.
 
 The friar would become famous for this compression.
-
-[![Meet Savonarola in Bonfire of Vanities - Softpedia](https://news-cdn.softpedia.com/images/news2/Meet-Savonarola-in-Bonfire-of-Vanities-2.jpg)](https://news.softpedia.com/news/Meet-Savonarola-in-Bonfire-of-Vanities-135366.shtml?ref=modalpathethics.com)
 
 Florence had already built the machine that made the compression actionable.
 
