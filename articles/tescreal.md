@@ -4,7 +4,7 @@ slug: "tescreal"
 canonical_url: "https://modalpathethics.com/tescreal/"
 mirror_url: "https://mirror.modalpathethics.com/articles/tescreal.md"
 published_at: "2026-11-29T06:00:00.000-06:00"
-updated_at: "2026-11-29T11:59:22.000-06:00"
+updated_at: "2026-11-30T00:00:16.000-06:00"
 tags:
   - "Modal Path Ethics"
   - "Inner Apocalypse"
@@ -13,9 +13,9 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-11-29T20:50:05.441Z"
+mirror_generated_at: "2026-11-30T08:55:35.596Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "c8daf84f24f5a253ab6419f5006fc40f1c00e71ea327b5eea7f1393b631ee946"
+sha256_plaintext: "ae070a4a9099960516365b22ccc8e20cf7f41a2d4b2fc9e33a3d25683da22f8a"
 ---
 # The Future Does Not Need a God
 
@@ -836,7 +836,7 @@ An extraordinarily rational civilization might become very good at obtaining cor
 
 In [_Argument Screens Off Authority_](https://www.lesswrong.com/posts/5yFRd3cjLpm3Nd6Di/argument-screens-off-authority?ref=modalpathethics.com), Yudkowsky describes a desirable feature of epistemic life.
 
-Once we possess the actual evidence and argument, the reputation of the person presenting the conclusion can cease to supply independent evidence for it.
+Given a sufficiently complete argument and the competence to evaluate it, the credentials of its author can become epistemically redundant.
 
 The argument can travel beyond its author.
 
@@ -850,7 +850,51 @@ In July's [Kant and the Corrigible Field](https://modalpathethics.com/kant-and-t
 
 The question is particularly inconvenient for a philosophy that has spent several months inventing philosophical instruments.
 
-Kant also recognized the importance of the public use of reason. A claim must be capable of entering a field of criticism beyond the office or authority that originally produced it.
+Then, in September's [Amor Fati](https://modalpathethics.com/amor-fati/), Kant helped us shoot Nietzsche for attempting to establish the ancestry of a philosopher through the perceived character of his prose.
+
+Kant recognized the underdetermination involved in reading character from appearance.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/11/image-200.png)
+
+Unfortunately, Kant then started doing something remarkably similar at the scale of entire populations.
+
+The critical instrument had failed to survive its own enlargement.
+
+And then Friedrich August Wolf opened Homer.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/11/image-198.png)
+
+Wolf discovered that the text through which eighteenth-century Europe encountered ancient Greece possessed a complicated history of transmission and formation. Hans-Georg Gadamer subsequently reminded us that Wolf possessed one too.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/11/image-199.png)
+
+The philologist's questions, categories and conception of antiquity had themselves developed through historical transmission. The observer was already in the glass.
+
+This does not defeat Yudkowsky's argument, but it gives us another problem to solve.
+
+> Argument can screen off authority without screening off provenance.
+
+We can establish that an argument is valid independently of the prestige of its author. Establishing that its premises describe reality requires investigating the instruments, transformations and encounters through which those premises became available.
+
+Gadamer's historical situatedness does not condemn us to epistemic enclosure. As we concluded in Amor Fati:
+
+> Mediation is not the opposite of contact.
+
+Georges Bataille supplied the complementary restriction. Even extraordinary contact with reality does not establish exhaustive possession of what has been encountered.
+
+And by October, [Jacques Derrida had upended the entire concept of the source](https://modalpathethics.com/jacques-derrida-and-the-upended-source/).
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/11/image-197.png)
+
+The provenance survived. It no longer required a pristine origin standing outside history.
+
+This is particularly important for a civilization increasingly capable of retrieving, compressing and synthesizing its entire intellectual inheritance through artificial intelligence.
+
+A model could produce an impeccable argument from the surviving evidence while the distinctions needed to challenge its premises had disappeared somewhere in the production of that evidence.
+
+Homer is missing.
+
+Kant's public use of reason therefore acquires a further material significance. An argument must be able to travel beyond the authority that produced it, accompanied by the conditions through which its contact with reality can be examined.
 
 Modal Path Ethics adds another requirement.
 
