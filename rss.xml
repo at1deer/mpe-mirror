@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 08:55:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:02:17 GMT</lastBuildDate>
     
+    <item>
+      <title>Transition Action: The Last Equation</title>
+      <link>https://modalpathethics.com/transition-action-the-last-equation/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-the-last-equation.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>An epilogue to Proof-to-Theory. The return of Klein Conformance. Some unfortunate possibilities for 2027.</description>
+    </item>
+
     <item>
       <title>The Future Does Not Need a God</title>
       <link>https://modalpathethics.com/tescreal/</link>
@@ -396,14 +404,6 @@
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-searching-for-sada.html</guid>
       <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
       <description>An investigation into the disturbance beneath Area Zero. Spoilers for Pokémon Scarlet and Violet.</description>
-    </item>
-
-    <item>
-      <title>Aristotle and the Akratic Account</title>
-      <link>https://modalpathethics.com/aristotle-and-the-akratic-account/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/aristotle-and-the-akratic-account.html</guid>
-      <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Aristotle, Heather, Hendon, Burdman, and the city that never used its laws.</description>
     </item>
   </channel>
 </rss>

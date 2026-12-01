@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-11-30T08:55:35.596Z
+Mirror generated: 2026-12-01T03:02:17.374Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 476
+Published article count: 477
 
+- 2026-11-30 — [Transition Action: The Last Equation](/articles/transition-action-the-last-equation.md) ([HTML](/articles/transition-action-the-last-equation.html)) · [canonical](https://modalpathethics.com/transition-action-the-last-equation/)
 - 2026-11-29 — [The Future Does Not Need a God](/articles/tescreal.md) ([HTML](/articles/tescreal.html)) · [canonical](https://modalpathethics.com/tescreal/)
 - 2026-11-28 — [Convergence Point: Morteza Niami and the Future Nobody Owns](/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.md) ([HTML](/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html)) · [canonical](https://modalpathethics.com/convergence-point-morteza-niami-and-the-future-nobody-owns/)
 - 2026-11-27 — [Unethical Agents: Hmm!!!](/articles/unethical-agents-hmm.md) ([HTML](/articles/unethical-agents-hmm.html)) · [canonical](https://modalpathethics.com/unethical-agents-hmm/)

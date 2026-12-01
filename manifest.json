@@ -1,13 +1,35 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-11-30T08:55:35.596Z",
+  "generated_at": "2026-12-01T03:02:17.374Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 476,
+  "article_count": 477,
   "articles": [
+    {
+      "title": "Transition Action: The Last Equation",
+      "slug": "transition-action-the-last-equation",
+      "published_at": "2026-11-30T06:00:00.000-06:00",
+      "updated_at": "2026-11-30T06:00:03.000-06:00",
+      "canonical_url": "https://modalpathethics.com/transition-action-the-last-equation/",
+      "excerpt": "An epilogue to Proof-to-Theory. The return of Klein Conformance. Some unfortunate possibilities for 2027.",
+      "tags": [
+        "Transition Action",
+        "Modal Path Ethical Software",
+        "Chastening of the Controller",
+        "Proof-to-Theory"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/transition-action-the-last-equation.md",
+      "mirror_html_path": "/articles/transition-action-the-last-equation.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-last-equation.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-last-equation.html",
+      "sha256_plaintext": "2c390f08f2de59bca65b71c6b7a172676eac8ad5ddf7ade2e4fa73cc25423b8f"
+    },
     {
       "title": "The Future Does Not Need a God",
       "slug": "tescreal",
