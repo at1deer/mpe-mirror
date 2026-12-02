@@ -1,18 +1,60 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-01T03:02:17.374Z",
+  "generated_at": "2026-12-02T03:25:05.359Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 477,
+  "article_count": 479,
   "articles": [
+    {
+      "title": "THOUGHT GAUNTLET: REMATCH",
+      "slug": "thought-gauntlet-rematch",
+      "published_at": "2026-12-01T06:00:00.000-06:00",
+      "updated_at": "2026-12-01T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/thought-gauntlet-rematch/",
+      "excerpt": "New Game Plus.",
+      "tags": [
+        "Thought Gauntlet",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/thought-gauntlet-rematch.md",
+      "mirror_html_path": "/articles/thought-gauntlet-rematch.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html",
+      "sha256_plaintext": "e94ef5c019c1e499723d1036f2c0d025c2094a44fd96472fcbaed0e2ce30bd67"
+    },
+    {
+      "title": "Applied Case: The Guardian Accidentally Manifests Modal Path Ethics",
+      "slug": "applied-case-the-guardian-accidentally-manifests-modal-path-ethics",
+      "published_at": "2026-12-01T06:00:00.000-06:00",
+      "updated_at": "2026-12-01T12:52:20.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-guardian-accidentally-manifests-modal-path-ethics/",
+      "excerpt": "Seventeen readers attempt to explain manifestation. One of them constructs a building. Another dismantles the entire metaphysical apparatus.",
+      "tags": [
+        "Applied Case",
+        "Epistemic Instruments",
+        "Modal Path Ethics",
+        "Sacred Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.md",
+      "mirror_html_path": "/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html",
+      "sha256_plaintext": "dd658ed12ef1a6e1b7fadfc52467cd3faf7adcf2d976e356c90a7e0b9e91433b"
+    },
     {
       "title": "Transition Action: The Last Equation",
       "slug": "transition-action-the-last-equation",
       "published_at": "2026-11-30T06:00:00.000-06:00",
-      "updated_at": "2026-11-30T06:00:03.000-06:00",
+      "updated_at": "2026-11-30T21:19:22.000-06:00",
       "canonical_url": "https://modalpathethics.com/transition-action-the-last-equation/",
       "excerpt": "An epilogue to Proof-to-Theory. The return of Klein Conformance. Some unfortunate possibilities for 2027.",
       "tags": [
@@ -28,7 +70,7 @@
       "mirror_html_path": "/articles/transition-action-the-last-equation.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-last-equation.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-last-equation.html",
-      "sha256_plaintext": "2c390f08f2de59bca65b71c6b7a172676eac8ad5ddf7ade2e4fa73cc25423b8f"
+      "sha256_plaintext": "ec8ff676f691efc75019d024886f435f4209bcd5ccfe1877751e4e76849484c8"
     },
     {
       "title": "The Future Does Not Need a God",

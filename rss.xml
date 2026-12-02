@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 03:02:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:25:05 GMT</lastBuildDate>
     
+    <item>
+      <title>THOUGHT GAUNTLET: REMATCH</title>
+      <link>https://modalpathethics.com/thought-gauntlet-rematch/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>New Game Plus.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: The Guardian Accidentally Manifests Modal Path Ethics</title>
+      <link>https://modalpathethics.com/applied-case-the-guardian-accidentally-manifests-modal-path-ethics/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Seventeen readers attempt to explain manifestation. One of them constructs a building. Another dismantles the entire metaphysical apparatus.</description>
+    </item>
+
     <item>
       <title>Transition Action: The Last Equation</title>
       <link>https://modalpathethics.com/transition-action-the-last-equation/</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-they-didnt-put-the-newspaper-in-prison.html</guid>
       <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
       <description>Novaya Gazeta, Yuri Shchekochikhin's Slaves of the KGB, and the machinery that outlived the Soviet Union.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Maintainers Are Simulated</title>
-      <link>https://modalpathethics.com/applied-case-the-maintainers-are-simulated/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-maintainers-are-simulated.html</guid>
-      <pubDate>Mon, 02 Nov 2026 11:59:00 GMT</pubDate>
-      <description>The attack can continue.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: Searching for Sada</title>
-      <link>https://modalpathethics.com/applied-case-searching-for-sada/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-searching-for-sada.html</guid>
-      <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
-      <description>An investigation into the disturbance beneath Area Zero. Spoilers for Pokémon Scarlet and Violet.</description>
     </item>
   </channel>
 </rss>

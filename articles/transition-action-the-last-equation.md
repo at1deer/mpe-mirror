@@ -4,7 +4,7 @@ slug: "transition-action-the-last-equation"
 canonical_url: "https://modalpathethics.com/transition-action-the-last-equation/"
 mirror_url: "https://mirror.modalpathethics.com/articles/transition-action-the-last-equation.md"
 published_at: "2026-11-30T06:00:00.000-06:00"
-updated_at: "2026-11-30T06:00:03.000-06:00"
+updated_at: "2026-11-30T21:19:22.000-06:00"
 tags:
   - "Transition Action"
   - "Modal Path Ethical Software"
@@ -13,11 +13,25 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-01T03:02:17.374Z"
+mirror_generated_at: "2026-12-02T03:25:05.359Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "2c390f08f2de59bca65b71c6b7a172676eac8ad5ddf7ade2e4fa73cc25423b8f"
+sha256_plaintext: "ec8ff676f691efc75019d024886f435f4209bcd5ccfe1877751e4e76849484c8"
 ---
 # Transition Action: The Last Equation
+
+### Update, November 30: The Envelope Has Been Opened.
+
+The Cryptography Incident Review Group has now [issued its statement](https://cirg.org/statements/1/?ref=modalpathethics.com).
+
+Anthropic's machines have found a quantum algorithm that changes the asymptotic security picture for certain structured lattices underlying post-quantum cryptography. Applied to existing standards, however, the attack remains fantastically impractical.
+
+The cryptographers estimate that even 2¹⁰⁰⁰ quantum operations would be insufficient.
+
+Civilization can keep its passwords for the evening.
+
+Of particular interest are the group's recommendations: diversify the mathematical foundations of cryptographic infrastructure and ensure that individual instruments can be replaced rapidly, even at some cost to efficiency.
+
+* * *
 
 On November 6, Modal Path Ethics published the [official retirement notice for Proof-to-Theory](https://modalpathethics.com/proof-to-theory-has-found-someone-with-a-better-computer/).
 
