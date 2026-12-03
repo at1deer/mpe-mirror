@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-02T03:25:05.359Z
+Mirror generated: 2026-12-03T08:07:06.467Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 479
+Published article count: 480
 
+- 2026-12-02 — [The Conceptual Dam](/articles/the-conceptual-dam.md) ([HTML](/articles/the-conceptual-dam.html)) · [canonical](https://modalpathethics.com/the-conceptual-dam/)
 - 2026-12-01 — [THOUGHT GAUNTLET: REMATCH](/articles/thought-gauntlet-rematch.md) ([HTML](/articles/thought-gauntlet-rematch.html)) · [canonical](https://modalpathethics.com/thought-gauntlet-rematch/)
 - 2026-12-01 — [Applied Case: The Guardian Accidentally Manifests Modal Path Ethics](/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.md) ([HTML](/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html)) · [canonical](https://modalpathethics.com/applied-case-the-guardian-accidentally-manifests-modal-path-ethics/)
 - 2026-11-30 — [Transition Action: The Last Equation](/articles/transition-action-the-last-equation.md) ([HTML](/articles/transition-action-the-last-equation.html)) · [canonical](https://modalpathethics.com/transition-action-the-last-equation/)
@@ -107,7 +108,7 @@ Published article count: 479
 - 2026-10-12 — [MODAL KOMBAT: Nancy Cartwright and the Elemental Planes](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md) ([HTML](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html)) · [canonical](https://modalpathethics.com/modal-kombat-nancy-cartwright-and-the-elemental-planes/)
 - 2026-10-12 — [Applied Case: The Streets Have Standing](/articles/the-street-is-filing-an-appeal.md) ([HTML](/articles/the-street-is-filing-an-appeal.html)) · [canonical](https://modalpathethics.com/the-street-is-filing-an-appeal/)
 - 2026-10-11 — [MODAL KOMBAT: David Lewis and the Outer Extance](/articles/modal-kombat-david-lewis-and-the-outer-extance.md) ([HTML](/articles/modal-kombat-david-lewis-and-the-outer-extance.html)) · [canonical](https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/)
-- 2026-10-11 — [Applied Case: Claude Saw Someone Matching the Description](/articles/applied-case-claude-saw-someone-matching-the-description.md) ([HTML](/articles/applied-case-claude-saw-someone-matching-the-description.html)) · [canonical](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
+- 2026-10-11 — [MODAL KOMBAT: David Lewis and the Outer Extance](/articles/modal-kombat-david-lewis-and-the-outer-extance.md) ([HTML](/articles/modal-kombat-david-lewis-and-the-outer-extance.html)) · [canonical](https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/)
 - 2026-10-10 — [The Author Was Never Alone](/articles/the-author-was-never-alone.md) ([HTML](/articles/the-author-was-never-alone.html)) · [canonical](https://modalpathethics.com/the-author-was-never-alone/)
 - 2026-10-10 — [Multiplayer: JUNKER](/articles/multiplayer-junker.md) ([HTML](/articles/multiplayer-junker.html)) · [canonical](https://modalpathethics.com/multiplayer-junker/)
 - 2026-10-09 — [Luciano Floridi 1v1s Modal Path Ethics on Rust](/articles/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust.md) ([HTML](/articles/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust.html)) · [canonical](https://modalpathethics.com/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust/)

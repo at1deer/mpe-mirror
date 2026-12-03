@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 03:25:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:07:06 GMT</lastBuildDate>
     
+    <item>
+      <title>The Conceptual Dam</title>
+      <link>https://modalpathethics.com/the-conceptual-dam/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-conceptual-dam.html</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Meaning needs infrastructure. Infrastructure needs foundations.</description>
+    </item>
+
     <item>
       <title>THOUGHT GAUNTLET: REMATCH</title>
       <link>https://modalpathethics.com/thought-gauntlet-rematch/</link>
@@ -396,14 +404,6 @@
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-grok-has-punched-itself-extinct.html</guid>
       <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
       <description>You can be right about three credits and still lose the whole town.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: They Didn't Put the Newspaper in Prison</title>
-      <link>https://modalpathethics.com/applied-case-they-didnt-put-the-newspaper-in-prison/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-they-didnt-put-the-newspaper-in-prison.html</guid>
-      <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Novaya Gazeta, Yuri Shchekochikhin's Slaves of the KGB, and the machinery that outlived the Soviet Union.</description>
     </item>
   </channel>
 </rss>
