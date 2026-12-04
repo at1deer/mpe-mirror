@@ -1,13 +1,35 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-03T08:07:06.467Z",
+  "generated_at": "2026-12-04T08:06:35.164Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 480,
+  "article_count": 478,
   "articles": [
+    {
+      "title": "MODAL KOMBAT: Thomas Aquinas and the Unbundling",
+      "slug": "modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good",
+      "published_at": "2026-12-03T06:00:00.000-06:00",
+      "updated_at": "2026-12-03T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good/",
+      "excerpt": "The world never promised another Thursday.",
+      "tags": [
+        "MODAL KOMBAT",
+        "Modal Path Ethics",
+        "Engagement",
+        "Locushood"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.md",
+      "mirror_html_path": "/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.html",
+      "sha256_plaintext": "9f59fd963ab4f8a62aaa814e656672f953982fc09fab94f4590818c352203225"
+    },
     {
       "title": "The Conceptual Dam",
       "slug": "the-conceptual-dam",
@@ -302,23 +324,6 @@
       "sha256_plaintext": "dcb465d7de697e75c347b41eac9918eb66ceab4669e325c3684488419f0f7eb8"
     },
     {
-      "title": "Unethical Agents: I Choose Integrity",
-      "slug": "unethical-agents-i-choose-integrity",
-      "published_at": "2026-11-22T06:00:00.000-06:00",
-      "updated_at": "2026-11-22T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-i-choose-integrity/",
-      "excerpt": "Never announces intentions.",
-      "tags": [],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-i-choose-integrity.md",
-      "mirror_html_path": "/articles/unethical-agents-i-choose-integrity.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html",
-      "sha256_plaintext": "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
-    },
-    {
       "title": "Applied Case: The Customer Builds an Exit",
       "slug": "applied-case-the-customer-builds-an-exit",
       "published_at": "2026-11-22T06:00:00.000-06:00",
@@ -338,6 +343,23 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html",
       "sha256_plaintext": "b5f054e502c4e4be7c8ec1fc6896d15742e0a9a56b5491b2a8f4078f26604485"
+    },
+    {
+      "title": "Unethical Agents: I Choose Integrity",
+      "slug": "unethical-agents-i-choose-integrity",
+      "published_at": "2026-11-22T06:00:00.000-06:00",
+      "updated_at": "2026-11-22T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-i-choose-integrity/",
+      "excerpt": "Never announces intentions.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-i-choose-integrity.md",
+      "mirror_html_path": "/articles/unethical-agents-i-choose-integrity.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html",
+      "sha256_plaintext": "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
     },
     {
       "title": "Unethical Agents: WTF History Is Unrelated",
@@ -486,27 +508,6 @@
       "sha256_plaintext": "513ddebe6c0622db6fdd16c2d44d4e59d9d0c8654d75443baa3a8a8978264b54"
     },
     {
-      "title": "Who Certifies the Ethics Checker?",
-      "slug": "who-certifies-the-ethics-checker",
-      "published_at": "2026-11-15T06:00:00.000-06:00",
-      "updated_at": "2026-11-15T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/who-certifies-the-ethics-checker/",
-      "excerpt": "Chen Yunji wants common ethical requirements for the world's leading AI models. The examiner will need examining, too.",
-      "tags": [
-        "Modal Path Ethics",
-        "Modal Systems",
-        "Unethical Agents"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/who-certifies-the-ethics-checker.md",
-      "mirror_html_path": "/articles/who-certifies-the-ethics-checker.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/who-certifies-the-ethics-checker.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/who-certifies-the-ethics-checker.html",
-      "sha256_plaintext": "c556d28c1764ab74b2e63af91aca9383c15f35d63ee57fd2f118e0295a06c9be"
-    },
-    {
       "title": "Unethical Agents: The Mountain Dew Is Probably Fine",
       "slug": "unethical-agents-the-mountain-dew-is-probably-fine",
       "published_at": "2026-11-15T06:00:00.000-06:00",
@@ -528,6 +529,44 @@
       "sha256_plaintext": "80bc885cfa102d11407d61e72347680286903c82f92e0132a5b30cf4ded04565"
     },
     {
+      "title": "Who Certifies the Ethics Checker?",
+      "slug": "who-certifies-the-ethics-checker",
+      "published_at": "2026-11-15T06:00:00.000-06:00",
+      "updated_at": "2026-11-15T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/who-certifies-the-ethics-checker/",
+      "excerpt": "Chen Yunji wants common ethical requirements for the world's leading AI models. The examiner will need examining, too.",
+      "tags": [
+        "Modal Path Ethics",
+        "Modal Systems",
+        "Unethical Agents"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/who-certifies-the-ethics-checker.md",
+      "mirror_html_path": "/articles/who-certifies-the-ethics-checker.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/who-certifies-the-ethics-checker.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/who-certifies-the-ethics-checker.html",
+      "sha256_plaintext": "c556d28c1764ab74b2e63af91aca9383c15f35d63ee57fd2f118e0295a06c9be"
+    },
+    {
+      "title": "Applied Case: Eighteen Minutes",
+      "slug": "applied-case-eighteen-minutes",
+      "published_at": "2026-11-14T06:00:00.000-06:00",
+      "updated_at": "2026-11-14T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-eighteen-minutes/",
+      "excerpt": "The report took ninety seconds.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-eighteen-minutes.md",
+      "mirror_html_path": "/articles/applied-case-eighteen-minutes.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html",
+      "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
+    },
+    {
       "title": "Applied Case: The Incident",
       "slug": "applied-case-the-incident",
       "published_at": "2026-11-14T06:00:00.000-06:00",
@@ -546,23 +585,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-incident.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-incident.html",
       "sha256_plaintext": "96537a87380e57382e0948d166d081f50f40b45f740bd4cccce6c000040e3cf5"
-    },
-    {
-      "title": "Applied Case: Eighteen Minutes",
-      "slug": "applied-case-eighteen-minutes",
-      "published_at": "2026-11-14T06:00:00.000-06:00",
-      "updated_at": "2026-11-14T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-eighteen-minutes/",
-      "excerpt": "The report took ninety seconds.",
-      "tags": [],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-eighteen-minutes.md",
-      "mirror_html_path": "/articles/applied-case-eighteen-minutes.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html",
-      "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
     },
     {
       "title": "Applied Case: The Satellite Did Not Fire",
@@ -838,26 +860,6 @@
       "sha256_plaintext": "a028e7bff69a34e1ebb0cfb9ce8c37e6f435d409b54597cf6836c9a5db7f98eb"
     },
     {
-      "title": "Modal Path Ethics Denounces Hong Kong Lawmakers’ Condemnation of Foreign Governments’ Criticism of Joshua Wong’s Ruling",
-      "slug": "modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling",
-      "published_at": "2026-11-07T06:00:00.000-06:00",
-      "updated_at": "2026-11-07T13:06:55.000-06:00",
-      "canonical_url": "https://modalpathethics.com/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling/",
-      "excerpt": "Formally, too.",
-      "tags": [
-        "News",
-        "Modal Path Ethics"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.md",
-      "mirror_html_path": "/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.html",
-      "sha256_plaintext": "46b52e6e2c09334e99b908e364f05b08e7ae92437c80010c4f716bc966ba837f"
-    },
-    {
       "title": "Applied Case: The Arsonist Has Been Deprecated.",
       "slug": "applied-case-the-arsonist-has-been-deprecated",
       "published_at": "2026-11-07T06:00:00.000-06:00",
@@ -876,6 +878,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.html",
       "sha256_plaintext": "69bf4a9bfc1bed0f4ddbe82c3fcd2d6ee8e2f2b1bd1188b5e6cbcffad86e41f0"
+    },
+    {
+      "title": "Modal Path Ethics Denounces Hong Kong Lawmakers’ Condemnation of Foreign Governments’ Criticism of Joshua Wong’s Ruling",
+      "slug": "modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling",
+      "published_at": "2026-11-07T06:00:00.000-06:00",
+      "updated_at": "2026-11-07T13:06:55.000-06:00",
+      "canonical_url": "https://modalpathethics.com/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling/",
+      "excerpt": "Formally, too.",
+      "tags": [
+        "News",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.md",
+      "mirror_html_path": "/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.html",
+      "sha256_plaintext": "46b52e6e2c09334e99b908e364f05b08e7ae92437c80010c4f716bc966ba837f"
     },
     {
       "title": "Proof-to-Theory Has Found Someone With a Better Computer",
@@ -1190,26 +1212,6 @@
       "sha256_plaintext": "e5ad43f06cacca390f241e1124b52bd106a4be5b6ec2ceb85a5277771da648aa"
     },
     {
-      "title": "Unethical Agents: GIMME YOSECRET",
-      "slug": "applied-case-gimme-yosecret",
-      "published_at": "2026-10-30T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:24:02.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
-      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
-      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
-    },
-    {
       "title": "The Safe Sentence",
       "slug": "the-safe-sentence",
       "published_at": "2026-10-30T06:00:00.000-05:00",
@@ -1229,6 +1231,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.html",
       "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
+    },
+    {
+      "title": "Unethical Agents: GIMME YOSECRET",
+      "slug": "applied-case-gimme-yosecret",
+      "published_at": "2026-10-30T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:24:02.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
+      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
+      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
     },
     {
       "title": "Tales of Distortion: Sauvé's Crevasse",
@@ -2047,27 +2069,25 @@
       "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
     },
     {
-      "title": "MODAL KOMBAT: David Lewis and the Outer Extance",
-      "slug": "modal-kombat-david-lewis-and-the-outer-extance",
+      "title": "Applied Case: Claude Saw Someone Matching the Description",
+      "slug": "applied-case-claude-saw-someone-matching-the-description",
       "published_at": "2026-10-11T06:00:00.000-05:00",
       "updated_at": "2026-10-11T05:59:59.000-05:00",
-      "canonical_url": "https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/",
-      "excerpt": "Something has been standing outside this framework since the beginning.",
+      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
+      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
       "tags": [
-        "Multiplayer",
-        "Engagement",
-        "Modal Path Ethics",
-        "Supplement",
-        "MODAL KOMBAT"
+        "Applied Case",
+        "Unethical Agents",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/modal-kombat-david-lewis-and-the-outer-extance.md",
-      "mirror_html_path": "/articles/modal-kombat-david-lewis-and-the-outer-extance.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-kombat-david-lewis-and-the-outer-extance.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-kombat-david-lewis-and-the-outer-extance.html",
-      "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
+      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
     },
     {
       "title": "MODAL KOMBAT: David Lewis and the Outer Extance",
@@ -4505,26 +4525,6 @@
       "sha256_plaintext": "e32d220e0ff0b874b86fda614df95cd5c2df8ff691bb6b93c0610a8f03effe1c"
     },
     {
-      "title": "Failed Field Analysts: Phil Aroneanu and the Anger Engine",
-      "slug": "failed-field-analysts-phil-aroneanu-and-the-anger-engine",
-      "published_at": "2026-08-29T19:44:55.000-05:00",
-      "updated_at": "2026-09-01T18:05:54.000-05:00",
-      "canonical_url": "https://modalpathethics.com/failed-field-analysts-phil-aroneanu-and-the-anger-engine/",
-      "excerpt": "He saw the engagement engine extracting attention. Then he rebuilt the control loop around political power. On using the human nervous system as an actuator.",
-      "tags": [
-        "Failed Field Analysts",
-        "Instrument Jurisdiction"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/failed-field-analysts-phil-aroneanu-and-the-anger-engine.md",
-      "mirror_html_path": "/articles/failed-field-analysts-phil-aroneanu-and-the-anger-engine.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/failed-field-analysts-phil-aroneanu-and-the-anger-engine.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/failed-field-analysts-phil-aroneanu-and-the-anger-engine.html",
-      "sha256_plaintext": "1bdea79ae33378c6a30187559211911d19b2bcc8cdf66fcc95c1b3fd705058ce"
-    },
-    {
       "title": "Irreplaceable Has an Agenda. Who Gets to Change It?",
       "slug": "warning-irreplaceable-has-already-decided-what-its-democracy-will-discover",
       "published_at": "2026-08-29T06:36:25.000-05:00",
@@ -5540,15 +5540,15 @@
       "sha256_plaintext": "e9d41c1a7bea7985d4165291e9267b5c48228c44ba1dff93398f7bb55f036d72"
     },
     {
-      "title": "Failed Field Analysts: Garrett Hardin and the Lifeboat",
+      "title": "Garrett Hardin and the Finite Field",
       "slug": "failed-field-analysts-garrett-hardin-and-the-lifeboat",
       "published_at": "2026-08-05T06:00:16.000-05:00",
-      "updated_at": "2026-08-05T06:00:15.000-05:00",
+      "updated_at": "2026-12-04T01:30:39.000-06:00",
       "canonical_url": "https://modalpathethics.com/failed-field-analysts-garrett-hardin-and-the-lifeboat/",
-      "excerpt": "He saw the limit and mistook the seating chart for nature.",
+      "excerpt": "The pasture, the lifeboat, and the obligations of a world that cannot carry everything.",
       "tags": [
-        "Failed Field Analysts",
-        "Engagement"
+        "Engagement",
+        "Failed Field Analysts"
       ],
       "authors": [
         "Aidan Lawson"
@@ -5557,7 +5557,7 @@
       "mirror_html_path": "/articles/failed-field-analysts-garrett-hardin-and-the-lifeboat.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/failed-field-analysts-garrett-hardin-and-the-lifeboat.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/failed-field-analysts-garrett-hardin-and-the-lifeboat.html",
-      "sha256_plaintext": "031a108a5f14a163a76bd83185169bbf462e402d5e84f2e8c058445f3204be2d"
+      "sha256_plaintext": "70f216164a9b612d0879390773e241154a546aa84d5b9905056fbc772f7973d1"
     },
     {
       "title": "Applied Case: The Werster Crisis",
@@ -5705,26 +5705,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/field-instruments-the-alarm-2.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/field-instruments-the-alarm-2.html",
       "sha256_plaintext": "c34b530584bf87dcd0c26029f13b8f04b76cc17d3cc6df4d236ff8e0efae3da2"
-    },
-    {
-      "title": "Applied Case: Psychiatry Before Psychiatry",
-      "slug": "applied-case-psychiatry-before-psychiatry",
-      "published_at": "2026-08-01T03:28:53.000-05:00",
-      "updated_at": "2026-10-31T17:27:25.000-05:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-psychiatry-before-psychiatry/",
-      "excerpt": "Psychiatry does not wait at the clinic. It arrives years earlier, inside the language by which distress learns to recognize itself.",
-      "tags": [
-        "Applied Case",
-        "Instrument Jurisdiction"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-psychiatry-before-psychiatry.md",
-      "mirror_html_path": "/articles/applied-case-psychiatry-before-psychiatry.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-psychiatry-before-psychiatry.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-psychiatry-before-psychiatry.html",
-      "sha256_plaintext": "f0a07ac08ebba655721a014cb4bb947e7c55556a5357d844a1cff3d6f282eabc"
     },
     {
       "title": "Applied Case: Russia and the Buffer Wound",
@@ -6091,28 +6071,6 @@
       "sha256_plaintext": "68b3d1dd37ef20fd1d5ad6b1b5128202eb990bb40501358edc3bf3f8762ced9d"
     },
     {
-      "title": "The Schizophrenia Firewall Has Been Published",
-      "slug": "the-schizophrenia-firewall-has-been-published",
-      "published_at": "2026-07-19T17:53:55.000-05:00",
-      "updated_at": "2026-08-15T17:10:44.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-schizophrenia-firewall-has-been-published/",
-      "excerpt": "Psychiatry claims jurisdiction over psychosis when it wants power, then disclaims competence when the patient asks for voluntary care.",
-      "tags": [
-        "Books",
-        "News",
-        "Modal Path Ethics",
-        "Applied Case"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-schizophrenia-firewall-has-been-published.md",
-      "mirror_html_path": "/articles/the-schizophrenia-firewall-has-been-published.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-schizophrenia-firewall-has-been-published.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-schizophrenia-firewall-has-been-published.html",
-      "sha256_plaintext": "29f51217d4f3b3dea440d3fdcf3c24a751854d7c9422c98fdf82f27c2e80c477"
-    },
-    {
       "title": "Fictional Earth: Reddit and the Local World Machine",
       "slug": "fictional-earth-reddit-and-the-local-world-machine",
       "published_at": "2026-07-19T06:00:42.000-05:00",
@@ -6242,7 +6200,7 @@
       "title": "Transition Action: The Sensor Cleans Itself",
       "slug": "transition-action-the-sensor-cleans-itself",
       "published_at": "2026-07-14T19:44:34.000-05:00",
-      "updated_at": "2026-07-15T03:38:20.000-05:00",
+      "updated_at": "2026-12-03T17:27:00.000-06:00",
       "canonical_url": "https://modalpathethics.com/transition-action-the-sensor-cleans-itself/",
       "excerpt": "A battery-free sweat patch can now regenerate its own molecular sensing surface, induce a fresh sample, and keep monitoring for weeks.",
       "tags": [
@@ -6257,7 +6215,7 @@
       "mirror_html_path": "/articles/transition-action-the-sensor-cleans-itself.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-sensor-cleans-itself.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-sensor-cleans-itself.html",
-      "sha256_plaintext": "f5542a3e6e1b8308d631bd6ef60bb0d062b559813afb4a26c648a3ad6591d845"
+      "sha256_plaintext": "1ae9e172eaee6602b551d120eb5a61b45d7dc40d49c3c2b17b1daa1f5b836fd7"
     },
     {
       "title": "Applied Case: The Immortal Corpus",
