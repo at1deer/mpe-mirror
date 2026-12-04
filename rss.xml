@@ -4,8 +4,25 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 08:06:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:08:02 GMT</lastBuildDate>
     
+    <item>
+      <title>Yi Ding and the Speed Tiers of Life</title>
+      <link>https://modalpathethics.com/yi-ding-and-the-speed-tiers-of-life/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/yi-ding-and-the-speed-tiers-of-life.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Welcome to Kalos.</description>
+    </item>
+
+    <item>
+      <title>Failed Field Analysts: Aidan Lawson and the Failed Field Analysts</title>
+      <link>https://modalpathethics.com/failed-field-analysts-aidan-lawson-and-the-failed-field-analysts/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/failed-field-analysts-aidan-lawson-and-the-failed-field-analysts.html</guid>
+      <pubDate>Fri, 04 Dec 2026 11:59:00 GMT</pubDate>
+      <description>
+The verdict was in the title.</description>
+    </item>
+
     <item>
       <title>MODAL KOMBAT: Thomas Aquinas and the Unbundling</title>
       <link>https://modalpathethics.com/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good/</link>
@@ -388,22 +405,6 @@
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/multiplayer-ben-hayum-and-durandal.html</guid>
       <pubDate>Wed, 04 Nov 2026 12:01:00 GMT</pubDate>
       <description>When an AI learns how to survive without us.</description>
-    </item>
-
-    <item>
-      <title>Modal Path Ethics Apologizes to the Psychiatric Community</title>
-      <link>https://modalpathethics.com/modal-path-ethics-apologizes-to-the-psychiatric-community/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/modal-path-ethics-apologizes-to-the-psychiatric-community.html</guid>
-      <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Google DeepMind and Stanford have some explaining to do, though.</description>
-    </item>
-
-    <item>
-      <title>Peter van Inwagen and the Ball Of It All</title>
-      <link>https://modalpathethics.com/peter-van-inwagen-and-the-ball-of-it-all/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/peter-van-inwagen-and-the-ball-of-it-all.html</guid>
-      <pubDate>Tue, 03 Nov 2026 12:01:00 GMT</pubDate>
-      <description>Post-Game: Material composition, causal organization, and the philosopher who says my ball does not exist.</description>
     </item>
   </channel>
 </rss>
