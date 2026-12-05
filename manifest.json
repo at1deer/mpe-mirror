@@ -1,13 +1,55 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-05T08:20:11.286Z",
+  "generated_at": "2026-12-05T20:50:22.398Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 480,
+  "article_count": 482,
   "articles": [
+    {
+      "title": "Applied Case: Just Talk to the Neighbors",
+      "slug": "applied-case-just-talk-to-the-neighbors",
+      "published_at": "2026-12-05T06:00:00.000-06:00",
+      "updated_at": "2026-12-05T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/",
+      "excerpt": "The cloud has selected a pretty dangerous neighborhood.",
+      "tags": [
+        "Applied Case",
+        "Modal Systems",
+        "Security Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-just-talk-to-the-neighbors.md",
+      "mirror_html_path": "/articles/applied-case-just-talk-to-the-neighbors.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.html",
+      "sha256_plaintext": "cb8ff1ba9b7eff46cf6f71d694b88b857f1808cb19bbb920b07a109232056b9a"
+    },
+    {
+      "title": "Yi Ding 2: The Roar of Time",
+      "slug": "yi-ding-and-the-roar-of-time",
+      "published_at": "2026-12-05T06:00:00.000-06:00",
+      "updated_at": "2026-12-05T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/yi-ding-and-the-roar-of-time/",
+      "excerpt": "Justice may be required.",
+      "tags": [
+        "Modal Path Ethics",
+        "Engagement",
+        "Post-Game"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/yi-ding-and-the-roar-of-time.md",
+      "mirror_html_path": "/articles/yi-ding-and-the-roar-of-time.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.html",
+      "sha256_plaintext": "d60db4f75609e538bfe7a1132a4593022f0f75b0b0f96521a03fd0caf033a677"
+    },
     {
       "title": "Yi Ding and the Speed Tiers of Life",
       "slug": "yi-ding-and-the-speed-tiers-of-life",

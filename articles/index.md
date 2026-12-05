@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-05T08:20:11.286Z
+Mirror generated: 2026-12-05T20:50:22.398Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 480
+Published article count: 482
 
+- 2026-12-05 — [Applied Case: Just Talk to the Neighbors](/articles/applied-case-just-talk-to-the-neighbors.md) ([HTML](/articles/applied-case-just-talk-to-the-neighbors.html)) · [canonical](https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/)
+- 2026-12-05 — [Yi Ding 2: The Roar of Time](/articles/yi-ding-and-the-roar-of-time.md) ([HTML](/articles/yi-ding-and-the-roar-of-time.html)) · [canonical](https://modalpathethics.com/yi-ding-and-the-roar-of-time/)
 - 2026-12-04 — [Yi Ding and the Speed Tiers of Life](/articles/yi-ding-and-the-speed-tiers-of-life.md) ([HTML](/articles/yi-ding-and-the-speed-tiers-of-life.html)) · [canonical](https://modalpathethics.com/yi-ding-and-the-speed-tiers-of-life/)
 - 2026-12-04 — [Failed Field Analysts: Aidan Lawson and the Failed Field Analysts](/articles/failed-field-analysts-aidan-lawson-and-the-failed-field-analysts.md) ([HTML](/articles/failed-field-analysts-aidan-lawson-and-the-failed-field-analysts.html)) · [canonical](https://modalpathethics.com/failed-field-analysts-aidan-lawson-and-the-failed-field-analysts/)
 - 2026-12-03 — [MODAL KOMBAT: Thomas Aquinas and the Unbundling](/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.md) ([HTML](/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.html)) · [canonical](https://modalpathethics.com/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good/)
