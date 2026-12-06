@@ -1,13 +1,58 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-06T08:03:33.101Z",
+  "generated_at": "2026-12-06T20:52:10.134Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 482,
+  "article_count": 484,
   "articles": [
+    {
+      "title": "17 Extant Observations",
+      "slug": "17-extant-observations",
+      "published_at": "2026-12-06T13:14:55.000-06:00",
+      "updated_at": "2026-12-06T13:14:55.000-06:00",
+      "canonical_url": "https://modalpathethics.com/17-extant-observations/",
+      "excerpt": "A nontrivial impairment of a structurally significant aspect of an extant locus's own organized continuability constitutes pro tanto harm to that locus.",
+      "tags": [
+        "Modal Path Ethics",
+        "Formal",
+        "Locushood",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/17-extant-observations.md",
+      "mirror_html_path": "/articles/17-extant-observations.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/17-extant-observations.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/17-extant-observations.html",
+      "sha256_plaintext": "bc8ec603f45b7d3db8d2c4efd1af2ae64672ece885e40bd44d8d69fbba10a792"
+    },
+    {
+      "title": "Convergence Point: Manhães and the Convergence Point Convergence Point",
+      "slug": "convergence-point-manhaes-and-the-convergence-point-convergence-point",
+      "published_at": "2026-12-06T06:00:00.000-06:00",
+      "updated_at": "2026-12-06T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/convergence-point-manhaes-and-the-convergence-point-convergence-point/",
+      "excerpt": "I was putting together a team.",
+      "tags": [
+        "Convergence Point",
+        "Engagement",
+        "Epistemic Instruments",
+        "Inner Apocalypse",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.md",
+      "mirror_html_path": "/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.html",
+      "sha256_plaintext": "f6e4eb5e08e1645413812e73e7a94aa685b5ab934d6248a3a631891b5817caf9"
+    },
     {
       "title": "Applied Case: Just Talk to the Neighbors",
       "slug": "applied-case-just-talk-to-the-neighbors",
@@ -635,23 +680,6 @@
       "sha256_plaintext": "c556d28c1764ab74b2e63af91aca9383c15f35d63ee57fd2f118e0295a06c9be"
     },
     {
-      "title": "Applied Case: Eighteen Minutes",
-      "slug": "applied-case-eighteen-minutes",
-      "published_at": "2026-11-14T06:00:00.000-06:00",
-      "updated_at": "2026-11-14T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-eighteen-minutes/",
-      "excerpt": "The report took ninety seconds.",
-      "tags": [],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-eighteen-minutes.md",
-      "mirror_html_path": "/articles/applied-case-eighteen-minutes.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html",
-      "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
-    },
-    {
       "title": "Applied Case: The Incident",
       "slug": "applied-case-the-incident",
       "published_at": "2026-11-14T06:00:00.000-06:00",
@@ -670,6 +698,23 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-incident.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-incident.html",
       "sha256_plaintext": "96537a87380e57382e0948d166d081f50f40b45f740bd4cccce6c000040e3cf5"
+    },
+    {
+      "title": "Applied Case: Eighteen Minutes",
+      "slug": "applied-case-eighteen-minutes",
+      "published_at": "2026-11-14T06:00:00.000-06:00",
+      "updated_at": "2026-11-14T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-eighteen-minutes/",
+      "excerpt": "The report took ninety seconds.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-eighteen-minutes.md",
+      "mirror_html_path": "/articles/applied-case-eighteen-minutes.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html",
+      "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
     },
     {
       "title": "Applied Case: The Satellite Did Not Fire",
@@ -795,6 +840,27 @@
       "sha256_plaintext": "f628191603425e0bdcbb7cae4b8fd3b4f82c8641dd9daff3d1d30e41c8531670"
     },
     {
+      "title": "Applied Case: He's Dying.",
+      "slug": "applied-case-hes-dying",
+      "published_at": "2026-11-10T06:00:00.000-06:00",
+      "updated_at": "2026-11-10T06:00:03.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-hes-dying/",
+      "excerpt": "Let him run dry.",
+      "tags": [
+        "Unethical Agents",
+        "Applied Case",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-hes-dying.md",
+      "mirror_html_path": "/articles/applied-case-hes-dying.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html",
+      "sha256_plaintext": "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
+    },
+    {
       "title": "Applied Case: The AI Layoffs",
       "slug": "applied-case-the-ai-layoffs",
       "published_at": "2026-11-10T06:00:00.000-06:00",
@@ -815,27 +881,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html",
       "sha256_plaintext": "e5e830b86650a84f26a63478a6308de25c602805fd6455b712dcfc84702bc15a"
-    },
-    {
-      "title": "Applied Case: He's Dying.",
-      "slug": "applied-case-hes-dying",
-      "published_at": "2026-11-10T06:00:00.000-06:00",
-      "updated_at": "2026-11-10T06:00:03.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-hes-dying/",
-      "excerpt": "Let him run dry.",
-      "tags": [
-        "Unethical Agents",
-        "Applied Case",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-hes-dying.md",
-      "mirror_html_path": "/articles/applied-case-hes-dying.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html",
-      "sha256_plaintext": "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
     },
     {
       "title": "Amartya Sen, Martha Nussbaum, and Modal Path Ethics",
@@ -2112,26 +2157,6 @@
       "sha256_plaintext": "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
     },
     {
-      "title": "Applied Case: The Streets Have Standing",
-      "slug": "the-street-is-filing-an-appeal",
-      "published_at": "2026-10-12T06:00:00.000-05:00",
-      "updated_at": "2026-10-12T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
-      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
-      "tags": [
-        "Inner Apocalypse",
-        "Applied Case"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
-      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
-    },
-    {
       "title": "MODAL KOMBAT: Nancy Cartwright and the Elemental Planes",
       "slug": "modal-kombat-nancy-cartwright-and-the-elemental-planes",
       "published_at": "2026-10-12T06:00:00.000-05:00",
@@ -2152,6 +2177,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html",
       "sha256_plaintext": "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
+    },
+    {
+      "title": "Applied Case: The Streets Have Standing",
+      "slug": "the-street-is-filing-an-appeal",
+      "published_at": "2026-10-12T06:00:00.000-05:00",
+      "updated_at": "2026-10-12T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
+      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
+      "tags": [
+        "Inner Apocalypse",
+        "Applied Case"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
+      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
     },
     {
       "title": "Applied Case: Claude Saw Someone Matching the Description",
@@ -6856,7 +6901,7 @@
       "title": "Tales of Distortion: The Lake Peigneur Drilling Accident",
       "slug": "tales-of-distortion-the-lake-peigneur-drilling-accident",
       "published_at": "2026-06-30T12:00:27.000-05:00",
-      "updated_at": "2026-06-30T15:06:53.000-05:00",
+      "updated_at": "2026-12-06T02:39:34.000-06:00",
       "canonical_url": "https://modalpathethics.com/tales-of-distortion-the-lake-peigneur-drilling-accident/",
       "excerpt": "Modal Path Ethics somehow finds itself auditing yet another disaster involving an unexpected hole and Louisiana.",
       "tags": [
@@ -6871,7 +6916,7 @@
       "mirror_html_path": "/articles/tales-of-distortion-the-lake-peigneur-drilling-accident.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/tales-of-distortion-the-lake-peigneur-drilling-accident.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/tales-of-distortion-the-lake-peigneur-drilling-accident.html",
-      "sha256_plaintext": "38081c77a84555716728c9be64053fd1e485f11f180e7083fbeef1886e59b50d"
+      "sha256_plaintext": "cd798914ec0917611766718fb97e909c6035628eee0478b04c44a12d1f160f5b"
     },
     {
       "title": "Wolfram and the Moral Field",

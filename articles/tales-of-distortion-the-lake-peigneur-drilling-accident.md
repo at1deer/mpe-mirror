@@ -4,7 +4,7 @@ slug: "tales-of-distortion-the-lake-peigneur-drilling-accident"
 canonical_url: "https://modalpathethics.com/tales-of-distortion-the-lake-peigneur-drilling-accident/"
 mirror_url: "https://mirror.modalpathethics.com/articles/tales-of-distortion-the-lake-peigneur-drilling-accident.md"
 published_at: "2026-06-30T12:00:27.000-05:00"
-updated_at: "2026-06-30T15:06:53.000-05:00"
+updated_at: "2026-12-06T02:39:34.000-06:00"
 tags:
   - "Tales of Distortion"
   - "Modal Path Ethics"
@@ -12,9 +12,9 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-06T08:03:33.101Z"
+mirror_generated_at: "2026-12-06T20:52:10.134Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "38081c77a84555716728c9be64053fd1e485f11f180e7083fbeef1886e59b50d"
+sha256_plaintext: "cd798914ec0917611766718fb97e909c6035628eee0478b04c44a12d1f160f5b"
 ---
 # Tales of Distortion: The Lake Peigneur Drilling Accident
 
@@ -72,15 +72,15 @@ This is where the distortion begins.
 This field looked ordered because its surface descriptions were ordered.
 
 -   Mineral rights,
-    -   drilling coordinates,
-        -   mine charts,
-            -   lease boundaries,
-                -   corporate roles,
-                    -   subcontractor responsibilities,
-                        -   surface property,
-                            -   subsurface extraction,
-                                -   local labor,
-                                    -   emergency procedure.
+-   drilling coordinates,
+    -   mine charts,
+    -   lease boundaries,
+        -   corporate roles,
+        -   subcontractor responsibilities,
+            -   surface property,
+            -   subsurface extraction,
+                -   local labor,
+                -   emergency procedure.
 
 Each piece could be discussed.
 

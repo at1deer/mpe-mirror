@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 08:03:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:52:10 GMT</lastBuildDate>
     
+    <item>
+      <title>17 Extant Observations</title>
+      <link>https://modalpathethics.com/17-extant-observations/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/17-extant-observations.html</guid>
+      <pubDate>Sun, 06 Dec 2026 19:14:55 GMT</pubDate>
+      <description>A nontrivial impairment of a structurally significant aspect of an extant locus's own organized continuability constitutes pro tanto harm to that locus.</description>
+    </item>
+
+    <item>
+      <title>Convergence Point: Manhães and the Convergence Point Convergence Point</title>
+      <link>https://modalpathethics.com/convergence-point-manhaes-and-the-convergence-point-convergence-point/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.html</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>I was putting together a team.</description>
+    </item>
+
     <item>
       <title>Applied Case: Just Talk to the Neighbors</title>
       <link>https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/</link>
@@ -248,19 +264,19 @@ The verdict was in the title.</description>
     </item>
 
     <item>
-      <title>Applied Case: Eighteen Minutes</title>
-      <link>https://modalpathethics.com/applied-case-eighteen-minutes/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The report took ninety seconds.</description>
-    </item>
-
-    <item>
       <title>Applied Case: The Incident</title>
       <link>https://modalpathethics.com/applied-case-the-incident/</link>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-incident.html</guid>
       <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
       <description>Here's what happened. Allegedly.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: Eighteen Minutes</title>
+      <link>https://modalpathethics.com/applied-case-eighteen-minutes/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
+      <description>The report took ninety seconds.</description>
     </item>
 
     <item>
@@ -312,19 +328,19 @@ The verdict was in the title.</description>
     </item>
 
     <item>
-      <title>Applied Case: The AI Layoffs</title>
-      <link>https://modalpathethics.com/applied-case-the-ai-layoffs/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Less work should mean more life available to live. That requires an actual arrangement connecting the saved labor to the people released from it.</description>
-    </item>
-
-    <item>
       <title>Applied Case: He's Dying.</title>
       <link>https://modalpathethics.com/applied-case-hes-dying/</link>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
       <description>Let him run dry.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: The AI Layoffs</title>
+      <link>https://modalpathethics.com/applied-case-the-ai-layoffs/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Less work should mean more life available to live. That requires an actual arrangement connecting the saved labor to the people released from it.</description>
     </item>
 
     <item>
@@ -389,22 +405,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/proof-to-theory-has-found-someone-with-a-better-computer.html</guid>
       <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
       <description>Modal Path Ethics is officially retiring Proof-to-Theory. Axiom Math has arrived.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Frogs Crossed the Border</title>
-      <link>https://modalpathethics.com/applied-case-the-frogs-cross-the-border/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-frogs-cross-the-border.html</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-      <description>An undeclared research sample, an unlawful visa cancellation, and a correction that arrived after the field had changed.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Rams of Patagonia</title>
-      <link>https://modalpathethics.com/applied-case-the-rams-of-patagonia/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-rams-of-patagonia.html</guid>
-      <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
-      <description>America wants its chips back. Apparently, it would prefer the computers somewhere else.</description>
     </item>
   </channel>
 </rss>

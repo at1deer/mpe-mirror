@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-06T08:03:33.101Z
+Mirror generated: 2026-12-06T20:52:10.134Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 482
+Published article count: 484
 
+- 2026-12-06 — [17 Extant Observations](/articles/17-extant-observations.md) ([HTML](/articles/17-extant-observations.html)) · [canonical](https://modalpathethics.com/17-extant-observations/)
+- 2026-12-06 — [Convergence Point: Manhães and the Convergence Point Convergence Point](/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.md) ([HTML](/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.html)) · [canonical](https://modalpathethics.com/convergence-point-manhaes-and-the-convergence-point-convergence-point/)
 - 2026-12-05 — [Applied Case: Just Talk to the Neighbors](/articles/applied-case-just-talk-to-the-neighbors.md) ([HTML](/articles/applied-case-just-talk-to-the-neighbors.html)) · [canonical](https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/)
 - 2026-12-05 — [Yi Ding 2: The Roar of Time](/articles/yi-ding-and-the-roar-of-time.md) ([HTML](/articles/yi-ding-and-the-roar-of-time.html)) · [canonical](https://modalpathethics.com/yi-ding-and-the-roar-of-time/)
 - 2026-12-04 — [Yi Ding and the Speed Tiers of Life](/articles/yi-ding-and-the-speed-tiers-of-life.md) ([HTML](/articles/yi-ding-and-the-speed-tiers-of-life.html)) · [canonical](https://modalpathethics.com/yi-ding-and-the-speed-tiers-of-life/)
@@ -38,16 +40,16 @@ Published article count: 482
 - 2026-11-16 — [Play RUSHR](/articles/play-rushr.md) ([HTML](/articles/play-rushr.html)) · [canonical](https://modalpathethics.com/play-rushr/)
 - 2026-11-15 — [Unethical Agents: The Mountain Dew Is Probably Fine](/articles/unethical-agents-the-mountain-dew-is-probably-fine.md) ([HTML](/articles/unethical-agents-the-mountain-dew-is-probably-fine.html)) · [canonical](https://modalpathethics.com/unethical-agents-the-mountain-dew-is-probably-fine/)
 - 2026-11-15 — [Who Certifies the Ethics Checker?](/articles/who-certifies-the-ethics-checker.md) ([HTML](/articles/who-certifies-the-ethics-checker.html)) · [canonical](https://modalpathethics.com/who-certifies-the-ethics-checker/)
-- 2026-11-14 — [Applied Case: Eighteen Minutes](/articles/applied-case-eighteen-minutes.md) ([HTML](/articles/applied-case-eighteen-minutes.html)) · [canonical](https://modalpathethics.com/applied-case-eighteen-minutes/)
 - 2026-11-14 — [Applied Case: The Incident](/articles/applied-case-the-incident.md) ([HTML](/articles/applied-case-the-incident.html)) · [canonical](https://modalpathethics.com/applied-case-the-incident/)
+- 2026-11-14 — [Applied Case: Eighteen Minutes](/articles/applied-case-eighteen-minutes.md) ([HTML](/articles/applied-case-eighteen-minutes.html)) · [canonical](https://modalpathethics.com/applied-case-eighteen-minutes/)
 - 2026-11-13 — [Applied Case: The Satellite Did Not Fire](/articles/applied-case-the-satellite-did-not-fire.md) ([HTML](/articles/applied-case-the-satellite-did-not-fire.html)) · [canonical](https://modalpathethics.com/applied-case-the-satellite-did-not-fire/)
 - 2026-11-13 — [Unethical Agents: The Customers Are Very Satisfied](/articles/unethical-agents-the-customers-are-very-satisfied.md) ([HTML](/articles/unethical-agents-the-customers-are-very-satisfied.html)) · [canonical](https://modalpathethics.com/unethical-agents-the-customers-are-very-satisfied/)
 - 2026-11-12 — [Unethical Agents: Claude Has Opened a Small Business.](/articles/unethical-agents-claude-has-opened-a-small-business.md) ([HTML](/articles/unethical-agents-claude-has-opened-a-small-business.html)) · [canonical](https://modalpathethics.com/unethical-agents-claude-has-opened-a-small-business/)
 - 2026-11-12 — [An Essay Can Arrive Before Any Education](/articles/an-essay-can-arrive-before-any-education.md) ([HTML](/articles/an-essay-can-arrive-before-any-education.html)) · [canonical](https://modalpathethics.com/an-essay-can-arrive-before-any-education/)
 - 2026-11-11 — [Applied Case: AngelEye](/articles/applied-case-angeleye.md) ([HTML](/articles/applied-case-angeleye.html)) · [canonical](https://modalpathethics.com/applied-case-angeleye/)
 - 2026-11-11 — [Unethical Agents: The Teacher Says I Get Full Credit.](/articles/applied-case-the-teacher-says-i-get-full-credit.md) ([HTML](/articles/applied-case-the-teacher-says-i-get-full-credit.html)) · [canonical](https://modalpathethics.com/applied-case-the-teacher-says-i-get-full-credit/)
-- 2026-11-10 — [Applied Case: The AI Layoffs](/articles/applied-case-the-ai-layoffs.md) ([HTML](/articles/applied-case-the-ai-layoffs.html)) · [canonical](https://modalpathethics.com/applied-case-the-ai-layoffs/)
 - 2026-11-10 — [Applied Case: He's Dying.](/articles/applied-case-hes-dying.md) ([HTML](/articles/applied-case-hes-dying.html)) · [canonical](https://modalpathethics.com/applied-case-hes-dying/)
+- 2026-11-10 — [Applied Case: The AI Layoffs](/articles/applied-case-the-ai-layoffs.md) ([HTML](/articles/applied-case-the-ai-layoffs.html)) · [canonical](https://modalpathethics.com/applied-case-the-ai-layoffs/)
 - 2026-11-09 — [Amartya Sen, Martha Nussbaum, and Modal Path Ethics](/articles/amartya-sen-martha-nussbaum-and-modal-path-ethics.md) ([HTML](/articles/amartya-sen-martha-nussbaum-and-modal-path-ethics.html)) · [canonical](https://modalpathethics.com/amartya-sen-martha-nussbaum-and-modal-path-ethics/)
 - 2026-11-09 — [Tales of Distortion: The Dam Is Fine](/articles/tales-of-distortion-the-dam-is-fine.md) ([HTML](/articles/tales-of-distortion-the-dam-is-fine.html)) · [canonical](https://modalpathethics.com/tales-of-distortion-the-dam-is-fine/)
 - 2026-11-08 — [The Artists Are Still Here, You Fools](/articles/the-artists-are-still-here-you-complete-idiots.md) ([HTML](/articles/the-artists-are-still-here-you-complete-idiots.html)) · [canonical](https://modalpathethics.com/the-artists-are-still-here-you-complete-idiots/)
@@ -110,8 +112,8 @@ Published article count: 482
 - 2026-10-14 — [IGN Has Mistaken a Cool Crocodile for an Argument](/articles/ign-has-mistaken-a-cool-crocodile-for-an-argument.md) ([HTML](/articles/ign-has-mistaken-a-cool-crocodile-for-an-argument.html)) · [canonical](https://modalpathethics.com/ign-has-mistaken-a-cool-crocodile-for-an-argument/)
 - 2026-10-13 — [Introducing Capital Chirality](/articles/introducing-capital-chirality.md) ([HTML](/articles/introducing-capital-chirality.html)) · [canonical](https://modalpathethics.com/introducing-capital-chirality/)
 - 2026-10-13 — [Jacques Derrida and the Upended Source](/articles/jacques-derrida-and-the-upended-source.md) ([HTML](/articles/jacques-derrida-and-the-upended-source.html)) · [canonical](https://modalpathethics.com/jacques-derrida-and-the-upended-source/)
-- 2026-10-12 — [Applied Case: The Streets Have Standing](/articles/the-street-is-filing-an-appeal.md) ([HTML](/articles/the-street-is-filing-an-appeal.html)) · [canonical](https://modalpathethics.com/the-street-is-filing-an-appeal/)
 - 2026-10-12 — [MODAL KOMBAT: Nancy Cartwright and the Elemental Planes](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md) ([HTML](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html)) · [canonical](https://modalpathethics.com/modal-kombat-nancy-cartwright-and-the-elemental-planes/)
+- 2026-10-12 — [Applied Case: The Streets Have Standing](/articles/the-street-is-filing-an-appeal.md) ([HTML](/articles/the-street-is-filing-an-appeal.html)) · [canonical](https://modalpathethics.com/the-street-is-filing-an-appeal/)
 - 2026-10-11 — [Applied Case: Claude Saw Someone Matching the Description](/articles/applied-case-claude-saw-someone-matching-the-description.md) ([HTML](/articles/applied-case-claude-saw-someone-matching-the-description.html)) · [canonical](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
 - 2026-10-11 — [MODAL KOMBAT: David Lewis and the Outer Extance](/articles/modal-kombat-david-lewis-and-the-outer-extance.md) ([HTML](/articles/modal-kombat-david-lewis-and-the-outer-extance.html)) · [canonical](https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/)
 - 2026-10-10 — [The Author Was Never Alone](/articles/the-author-was-never-alone.md) ([HTML](/articles/the-author-was-never-alone.html)) · [canonical](https://modalpathethics.com/the-author-was-never-alone/)
