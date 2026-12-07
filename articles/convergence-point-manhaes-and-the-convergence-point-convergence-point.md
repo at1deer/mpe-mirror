@@ -4,7 +4,7 @@ slug: "convergence-point-manhaes-and-the-convergence-point-convergence-point"
 canonical_url: "https://modalpathethics.com/convergence-point-manhaes-and-the-convergence-point-convergence-point/"
 mirror_url: "https://mirror.modalpathethics.com/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.md"
 published_at: "2026-12-06T06:00:00.000-06:00"
-updated_at: "2026-12-06T05:59:59.000-06:00"
+updated_at: "2026-12-06T15:04:26.000-06:00"
 tags:
   - "Convergence Point"
   - "Engagement"
@@ -14,7 +14,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-06T20:52:10.134Z"
+mirror_generated_at: "2026-12-07T08:51:30.817Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f6e4eb5e08e1645413812e73e7a94aa685b5ab934d6248a3a631891b5817caf9"
 ---
@@ -328,7 +328,7 @@ We need some way to distinguish these situations.
 
 * * *
 
-## Thomas Aquinas Was **Definitely** Not Using Claude.
+## Thomas Aquinas Was Definitely Not Using Claude.
 
 On December 3, [Thomas Aquinas arrived](https://modalpathethics.com/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good/) with some inconvenient philosophical equipment.
 
@@ -372,7 +372,7 @@ And the existence of a common philosophical ancestor cannot establish that all i
 
 * * *
 
-## Unbundling _Convergence_.
+## Unbundling Convergence.
 
 There is a particularly important result in Section 4.3 of the Manhães paper.
 
