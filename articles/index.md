@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-08T02:30:11.040Z
+Mirror generated: 2026-12-08T18:58:41.503Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 486
+Published article count: 488
 
+- 2026-12-08 — [The Recursive Wound](/articles/the-recursive-wound.md) ([HTML](/articles/the-recursive-wound.html)) · [canonical](https://modalpathethics.com/the-recursive-wound/)
+- 2026-12-08 — [Applied Case: One Big Beautiful AI Bill](/articles/applied-case-one-big-beautiful-ai-bill.md) ([HTML](/articles/applied-case-one-big-beautiful-ai-bill.html)) · [canonical](https://modalpathethics.com/applied-case-one-big-beautiful-ai-bill/)
 - 2026-12-07 — [The Glaive of Justice](/articles/the-glaive-of-justice.md) ([HTML](/articles/the-glaive-of-justice.html)) · [canonical](https://modalpathethics.com/the-glaive-of-justice/)
 - 2026-12-07 — [Transition Action: YSTIS](/articles/transition-action-ystis.md) ([HTML](/articles/transition-action-ystis.html)) · [canonical](https://modalpathethics.com/transition-action-ystis/)
 - 2026-12-06 — [17 Extant Observations](/articles/17-extant-observations.md) ([HTML](/articles/17-extant-observations.html)) · [canonical](https://modalpathethics.com/17-extant-observations/)

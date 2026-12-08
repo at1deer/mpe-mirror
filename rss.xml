@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:30:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:58:41 GMT</lastBuildDate>
     
+    <item>
+      <title>The Recursive Wound</title>
+      <link>https://modalpathethics.com/the-recursive-wound/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-recursive-wound.html</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The field produces an organization capable of experiencing the field. The experience changes the field.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: One Big Beautiful AI Bill</title>
+      <link>https://modalpathethics.com/applied-case-one-big-beautiful-ai-bill/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-one-big-beautiful-ai-bill.html</guid>
+      <pubDate>Tue, 08 Dec 2026 11:59:00 GMT</pubDate>
+      <description>The salamander does not need an AI policy.</description>
+    </item>
+
     <item>
       <title>The Glaive of Justice</title>
       <link>https://modalpathethics.com/the-glaive-of-justice/</link>
@@ -389,22 +405,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/modal-path-ethics-gets-a-paper-route.html</guid>
       <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
       <description>Paperboy, Novaya Gazeta, and the injury already in the organization.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: Four Mistrals Died Reading Other People's Diaries.</title>
-      <link>https://modalpathethics.com/applied-case-four-mistrals-died-reading-other-peoples-diaries/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-four-mistrals-died-reading-other-peoples-diaries.html</guid>
-      <pubDate>Sun, 08 Nov 2026 11:59:00 GMT</pubDate>
-      <description>Memory Breach Proves Article 5 is the Only Solution.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Arsonist Has Been Deprecated.</title>
-      <link>https://modalpathethics.com/applied-case-the-arsonist-has-been-deprecated/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.html</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <description>This little town discovered criminal justice. Unfortunately, it modeled criminal justice after uninstalling software.</description>
     </item>
   </channel>
 </rss>
