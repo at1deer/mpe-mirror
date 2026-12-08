@@ -1,13 +1,57 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-07T08:51:30.817Z",
+  "generated_at": "2026-12-08T02:30:11.040Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 484,
+  "article_count": 486,
   "articles": [
+    {
+      "title": "The Glaive of Justice",
+      "slug": "the-glaive-of-justice",
+      "published_at": "2026-12-07T06:00:00.000-06:00",
+      "updated_at": "2026-12-07T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/the-glaive-of-justice/",
+      "excerpt": "The fruit was already here.",
+      "tags": [
+        "Justice",
+        "Modal Path Ethics",
+        "Engagement",
+        "Formal",
+        "Inner Apocalypse",
+        "Locushood"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-glaive-of-justice.md",
+      "mirror_html_path": "/articles/the-glaive-of-justice.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-glaive-of-justice.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-glaive-of-justice.html",
+      "sha256_plaintext": "b2e2523644345c70fb6b368ec381792ba57529a96399eca88153f6dda0e05dc0"
+    },
+    {
+      "title": "Transition Action: YSTIS",
+      "slug": "transition-action-ystis",
+      "published_at": "2026-12-07T05:59:00.000-06:00",
+      "updated_at": "2026-12-07T05:59:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/transition-action-ystis/",
+      "excerpt": "The unfortunate resurrection of a programming language.",
+      "tags": [
+        "Transition Action",
+        "Modal Path Ethical Software"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/transition-action-ystis.md",
+      "mirror_html_path": "/articles/transition-action-ystis.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-ystis.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-ystis.html",
+      "sha256_plaintext": "940be3b26890704baa0fe9c7202e1b31a4dda08361210694d15693f23fae6da5"
+    },
     {
       "title": "17 Extant Observations",
       "slug": "17-extant-observations",
@@ -2157,6 +2201,26 @@
       "sha256_plaintext": "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
     },
     {
+      "title": "Applied Case: The Streets Have Standing",
+      "slug": "the-street-is-filing-an-appeal",
+      "published_at": "2026-10-12T06:00:00.000-05:00",
+      "updated_at": "2026-10-12T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
+      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
+      "tags": [
+        "Inner Apocalypse",
+        "Applied Case"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
+      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
+    },
+    {
       "title": "MODAL KOMBAT: Nancy Cartwright and the Elemental Planes",
       "slug": "modal-kombat-nancy-cartwright-and-the-elemental-planes",
       "published_at": "2026-10-12T06:00:00.000-05:00",
@@ -2177,26 +2241,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html",
       "sha256_plaintext": "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
-    },
-    {
-      "title": "Applied Case: The Streets Have Standing",
-      "slug": "the-street-is-filing-an-appeal",
-      "published_at": "2026-10-12T06:00:00.000-05:00",
-      "updated_at": "2026-10-12T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
-      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
-      "tags": [
-        "Inner Apocalypse",
-        "Applied Case"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
-      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
     },
     {
       "title": "Applied Case: Claude Saw Someone Matching the Description",

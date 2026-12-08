@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 08:51:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:30:11 GMT</lastBuildDate>
     
+    <item>
+      <title>The Glaive of Justice</title>
+      <link>https://modalpathethics.com/the-glaive-of-justice/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-glaive-of-justice.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The fruit was already here.</description>
+    </item>
+
+    <item>
+      <title>Transition Action: YSTIS</title>
+      <link>https://modalpathethics.com/transition-action-ystis/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-ystis.html</guid>
+      <pubDate>Mon, 07 Dec 2026 11:59:00 GMT</pubDate>
+      <description>The unfortunate resurrection of a programming language.</description>
+    </item>
+
     <item>
       <title>17 Extant Observations</title>
       <link>https://modalpathethics.com/17-extant-observations/</link>
@@ -389,22 +405,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.html</guid>
       <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
       <description>This little town discovered criminal justice. Unfortunately, it modeled criminal justice after uninstalling software.</description>
-    </item>
-
-    <item>
-      <title>Modal Path Ethics Denounces Hong Kong Lawmakers’ Condemnation of Foreign Governments’ Criticism of Joshua Wong’s Ruling</title>
-      <link>https://modalpathethics.com/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.html</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Formally, too.</description>
-    </item>
-
-    <item>
-      <title>Proof-to-Theory Has Found Someone With a Better Computer</title>
-      <link>https://modalpathethics.com/proof-to-theory-has-found-someone-with-a-better-computer/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/proof-to-theory-has-found-someone-with-a-better-computer.html</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Modal Path Ethics is officially retiring Proof-to-Theory. Axiom Math has arrived.</description>
     </item>
   </channel>
 </rss>

@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-07T08:51:30.817Z
+Mirror generated: 2026-12-08T02:30:11.040Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 484
+Published article count: 486
 
+- 2026-12-07 — [The Glaive of Justice](/articles/the-glaive-of-justice.md) ([HTML](/articles/the-glaive-of-justice.html)) · [canonical](https://modalpathethics.com/the-glaive-of-justice/)
+- 2026-12-07 — [Transition Action: YSTIS](/articles/transition-action-ystis.md) ([HTML](/articles/transition-action-ystis.html)) · [canonical](https://modalpathethics.com/transition-action-ystis/)
 - 2026-12-06 — [17 Extant Observations](/articles/17-extant-observations.md) ([HTML](/articles/17-extant-observations.html)) · [canonical](https://modalpathethics.com/17-extant-observations/)
 - 2026-12-06 — [Convergence Point: Manhães and the Convergence Point Convergence Point](/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.md) ([HTML](/articles/convergence-point-manhaes-and-the-convergence-point-convergence-point.html)) · [canonical](https://modalpathethics.com/convergence-point-manhaes-and-the-convergence-point-convergence-point/)
 - 2026-12-05 — [Applied Case: Just Talk to the Neighbors](/articles/applied-case-just-talk-to-the-neighbors.md) ([HTML](/articles/applied-case-just-talk-to-the-neighbors.html)) · [canonical](https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/)
@@ -112,8 +114,8 @@ Published article count: 484
 - 2026-10-14 — [IGN Has Mistaken a Cool Crocodile for an Argument](/articles/ign-has-mistaken-a-cool-crocodile-for-an-argument.md) ([HTML](/articles/ign-has-mistaken-a-cool-crocodile-for-an-argument.html)) · [canonical](https://modalpathethics.com/ign-has-mistaken-a-cool-crocodile-for-an-argument/)
 - 2026-10-13 — [Introducing Capital Chirality](/articles/introducing-capital-chirality.md) ([HTML](/articles/introducing-capital-chirality.html)) · [canonical](https://modalpathethics.com/introducing-capital-chirality/)
 - 2026-10-13 — [Jacques Derrida and the Upended Source](/articles/jacques-derrida-and-the-upended-source.md) ([HTML](/articles/jacques-derrida-and-the-upended-source.html)) · [canonical](https://modalpathethics.com/jacques-derrida-and-the-upended-source/)
-- 2026-10-12 — [MODAL KOMBAT: Nancy Cartwright and the Elemental Planes](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md) ([HTML](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html)) · [canonical](https://modalpathethics.com/modal-kombat-nancy-cartwright-and-the-elemental-planes/)
 - 2026-10-12 — [Applied Case: The Streets Have Standing](/articles/the-street-is-filing-an-appeal.md) ([HTML](/articles/the-street-is-filing-an-appeal.html)) · [canonical](https://modalpathethics.com/the-street-is-filing-an-appeal/)
+- 2026-10-12 — [MODAL KOMBAT: Nancy Cartwright and the Elemental Planes](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md) ([HTML](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html)) · [canonical](https://modalpathethics.com/modal-kombat-nancy-cartwright-and-the-elemental-planes/)
 - 2026-10-11 — [Applied Case: Claude Saw Someone Matching the Description](/articles/applied-case-claude-saw-someone-matching-the-description.md) ([HTML](/articles/applied-case-claude-saw-someone-matching-the-description.html)) · [canonical](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
 - 2026-10-11 — [MODAL KOMBAT: David Lewis and the Outer Extance](/articles/modal-kombat-david-lewis-and-the-outer-extance.md) ([HTML](/articles/modal-kombat-david-lewis-and-the-outer-extance.html)) · [canonical](https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/)
 - 2026-10-10 — [The Author Was Never Alone](/articles/the-author-was-never-alone.md) ([HTML](/articles/the-author-was-never-alone.html)) · [canonical](https://modalpathethics.com/the-author-was-never-alone/)
