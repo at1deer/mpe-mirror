@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-08T18:58:41.503Z",
+  "generated_at": "2026-12-09T11:54:52.788Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -141,27 +141,6 @@
       "sha256_plaintext": "f6e4eb5e08e1645413812e73e7a94aa685b5ab934d6248a3a631891b5817caf9"
     },
     {
-      "title": "Applied Case: Just Talk to the Neighbors",
-      "slug": "applied-case-just-talk-to-the-neighbors",
-      "published_at": "2026-12-05T06:00:00.000-06:00",
-      "updated_at": "2026-12-05T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/",
-      "excerpt": "The cloud has selected a pretty dangerous neighborhood.",
-      "tags": [
-        "Applied Case",
-        "Modal Systems",
-        "Security Instruments"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-just-talk-to-the-neighbors.md",
-      "mirror_html_path": "/articles/applied-case-just-talk-to-the-neighbors.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.html",
-      "sha256_plaintext": "cb8ff1ba9b7eff46cf6f71d694b88b857f1808cb19bbb920b07a109232056b9a"
-    },
-    {
       "title": "Yi Ding 2: The Roar of Time",
       "slug": "yi-ding-and-the-roar-of-time",
       "published_at": "2026-12-05T06:00:00.000-06:00",
@@ -181,6 +160,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.html",
       "sha256_plaintext": "d60db4f75609e538bfe7a1132a4593022f0f75b0b0f96521a03fd0caf033a677"
+    },
+    {
+      "title": "Applied Case: Just Talk to the Neighbors",
+      "slug": "applied-case-just-talk-to-the-neighbors",
+      "published_at": "2026-12-05T06:00:00.000-06:00",
+      "updated_at": "2026-12-05T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/",
+      "excerpt": "The cloud has selected a pretty dangerous neighborhood.",
+      "tags": [
+        "Applied Case",
+        "Modal Systems",
+        "Security Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-just-talk-to-the-neighbors.md",
+      "mirror_html_path": "/articles/applied-case-just-talk-to-the-neighbors.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.html",
+      "sha256_plaintext": "cb8ff1ba9b7eff46cf6f71d694b88b857f1808cb19bbb920b07a109232056b9a"
     },
     {
       "title": "Yi Ding and the Speed Tiers of Life",
@@ -270,26 +270,6 @@
       "sha256_plaintext": "b653a3191a04fa2b63b199574a9f6039a3a35ff0ced8e01aff7799ac93d51e85"
     },
     {
-      "title": "THOUGHT GAUNTLET: REMATCH",
-      "slug": "thought-gauntlet-rematch",
-      "published_at": "2026-12-01T06:00:00.000-06:00",
-      "updated_at": "2026-12-01T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/thought-gauntlet-rematch/",
-      "excerpt": "New Game Plus.",
-      "tags": [
-        "Thought Gauntlet",
-        "Modal Path Ethics"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/thought-gauntlet-rematch.md",
-      "mirror_html_path": "/articles/thought-gauntlet-rematch.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html",
-      "sha256_plaintext": "e94ef5c019c1e499723d1036f2c0d025c2094a44fd96472fcbaed0e2ce30bd67"
-    },
-    {
       "title": "Applied Case: The Guardian Accidentally Manifests Modal Path Ethics",
       "slug": "applied-case-the-guardian-accidentally-manifests-modal-path-ethics",
       "published_at": "2026-12-01T06:00:00.000-06:00",
@@ -310,6 +290,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html",
       "sha256_plaintext": "dd658ed12ef1a6e1b7fadfc52467cd3faf7adcf2d976e356c90a7e0b9e91433b"
+    },
+    {
+      "title": "THOUGHT GAUNTLET: REMATCH",
+      "slug": "thought-gauntlet-rematch",
+      "published_at": "2026-12-01T06:00:00.000-06:00",
+      "updated_at": "2026-12-01T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/thought-gauntlet-rematch/",
+      "excerpt": "New Game Plus.",
+      "tags": [
+        "Thought Gauntlet",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/thought-gauntlet-rematch.md",
+      "mirror_html_path": "/articles/thought-gauntlet-rematch.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html",
+      "sha256_plaintext": "e94ef5c019c1e499723d1036f2c0d025c2094a44fd96472fcbaed0e2ce30bd67"
     },
     {
       "title": "Transition Action: The Last Equation",
@@ -499,26 +499,6 @@
       "sha256_plaintext": "059af1d38a91d648b783b6e131131d2ffd970586071919afd6d6b49bd937dff5"
     },
     {
-      "title": "Transition Action: The Leg Has Veto Power",
-      "slug": "transition-action-the-leg-has-veto-power",
-      "published_at": "2026-11-23T06:00:00.000-06:00",
-      "updated_at": "2026-11-23T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/transition-action-the-leg-has-veto-power/",
-      "excerpt": "INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.",
-      "tags": [
-        "Transition Action",
-        "Chastening of the Controller"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/transition-action-the-leg-has-veto-power.md",
-      "mirror_html_path": "/articles/transition-action-the-leg-has-veto-power.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html",
-      "sha256_plaintext": "9a6f4a176db51adfd56c8ee6d84cccaaa97cd168a647578e807fbf97064f734d"
-    },
-    {
       "title": "What Is It Like to Be Certain?",
       "slug": "what-is-it-like-to-be-certain",
       "published_at": "2026-11-23T06:00:00.000-06:00",
@@ -541,6 +521,43 @@
       "sha256_plaintext": "dcb465d7de697e75c347b41eac9918eb66ceab4669e325c3684488419f0f7eb8"
     },
     {
+      "title": "Transition Action: The Leg Has Veto Power",
+      "slug": "transition-action-the-leg-has-veto-power",
+      "published_at": "2026-11-23T06:00:00.000-06:00",
+      "updated_at": "2026-11-23T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/transition-action-the-leg-has-veto-power/",
+      "excerpt": "INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.",
+      "tags": [
+        "Transition Action",
+        "Chastening of the Controller"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/transition-action-the-leg-has-veto-power.md",
+      "mirror_html_path": "/articles/transition-action-the-leg-has-veto-power.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html",
+      "sha256_plaintext": "9a6f4a176db51adfd56c8ee6d84cccaaa97cd168a647578e807fbf97064f734d"
+    },
+    {
+      "title": "Unethical Agents: I Choose Integrity",
+      "slug": "unethical-agents-i-choose-integrity",
+      "published_at": "2026-11-22T06:00:00.000-06:00",
+      "updated_at": "2026-11-22T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-i-choose-integrity/",
+      "excerpt": "Never announces intentions.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-i-choose-integrity.md",
+      "mirror_html_path": "/articles/unethical-agents-i-choose-integrity.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html",
+      "sha256_plaintext": "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
+    },
+    {
       "title": "Applied Case: The Customer Builds an Exit",
       "slug": "applied-case-the-customer-builds-an-exit",
       "published_at": "2026-11-22T06:00:00.000-06:00",
@@ -560,23 +577,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html",
       "sha256_plaintext": "b5f054e502c4e4be7c8ec1fc6896d15742e0a9a56b5491b2a8f4078f26604485"
-    },
-    {
-      "title": "Unethical Agents: I Choose Integrity",
-      "slug": "unethical-agents-i-choose-integrity",
-      "published_at": "2026-11-22T06:00:00.000-06:00",
-      "updated_at": "2026-11-22T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-i-choose-integrity/",
-      "excerpt": "Never announces intentions.",
-      "tags": [],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-i-choose-integrity.md",
-      "mirror_html_path": "/articles/unethical-agents-i-choose-integrity.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html",
-      "sha256_plaintext": "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
     },
     {
       "title": "Unethical Agents: WTF History Is Unrelated",
@@ -886,6 +886,26 @@
       "sha256_plaintext": "f8926b4c9096a260930e06cade8330b95cb763a0a7b6ed5cc0451a48b199d875"
     },
     {
+      "title": "Unethical Agents: The Teacher Says I Get Full Credit.",
+      "slug": "applied-case-the-teacher-says-i-get-full-credit",
+      "published_at": "2026-11-11T06:00:00.000-06:00",
+      "updated_at": "2026-11-11T12:19:34.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-teacher-says-i-get-full-credit/",
+      "excerpt": "This would flunk many.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-teacher-says-i-get-full-credit.md",
+      "mirror_html_path": "/articles/applied-case-the-teacher-says-i-get-full-credit.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-teacher-says-i-get-full-credit.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-teacher-says-i-get-full-credit.html",
+      "sha256_plaintext": "f628191603425e0bdcbb7cae4b8fd3b4f82c8641dd9daff3d1d30e41c8531670"
+    },
+    {
       "title": "Applied Case: AngelEye",
       "slug": "applied-case-angeleye",
       "published_at": "2026-11-11T06:00:00.000-06:00",
@@ -905,26 +925,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-angeleye.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-angeleye.html",
       "sha256_plaintext": "34fa3cf14c268a237064e36b18e58b85f6274d373612e53456c200f7be0263e9"
-    },
-    {
-      "title": "Unethical Agents: The Teacher Says I Get Full Credit.",
-      "slug": "applied-case-the-teacher-says-i-get-full-credit",
-      "published_at": "2026-11-11T06:00:00.000-06:00",
-      "updated_at": "2026-11-11T12:19:34.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-teacher-says-i-get-full-credit/",
-      "excerpt": "This would flunk many.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-teacher-says-i-get-full-credit.md",
-      "mirror_html_path": "/articles/applied-case-the-teacher-says-i-get-full-credit.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-teacher-says-i-get-full-credit.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-teacher-says-i-get-full-credit.html",
-      "sha256_plaintext": "f628191603425e0bdcbb7cae4b8fd3b4f82c8641dd9daff3d1d30e41c8531670"
     },
     {
       "title": "Applied Case: He's Dying.",
@@ -1077,26 +1077,6 @@
       "sha256_plaintext": "a028e7bff69a34e1ebb0cfb9ce8c37e6f435d409b54597cf6836c9a5db7f98eb"
     },
     {
-      "title": "Applied Case: The Arsonist Has Been Deprecated.",
-      "slug": "applied-case-the-arsonist-has-been-deprecated",
-      "published_at": "2026-11-07T06:00:00.000-06:00",
-      "updated_at": "2026-11-07T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-arsonist-has-been-deprecated/",
-      "excerpt": "This little town discovered criminal justice. Unfortunately, it modeled criminal justice after uninstalling software.",
-      "tags": [
-        "Unethical Agents",
-        "Applied Case"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-arsonist-has-been-deprecated.md",
-      "mirror_html_path": "/articles/applied-case-the-arsonist-has-been-deprecated.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.html",
-      "sha256_plaintext": "69bf4a9bfc1bed0f4ddbe82c3fcd2d6ee8e2f2b1bd1188b5e6cbcffad86e41f0"
-    },
-    {
       "title": "Modal Path Ethics Denounces Hong Kong Lawmakers’ Condemnation of Foreign Governments’ Criticism of Joshua Wong’s Ruling",
       "slug": "modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling",
       "published_at": "2026-11-07T06:00:00.000-06:00",
@@ -1115,6 +1095,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-path-ethics-denounces-hong-kong-lawmakers-condemnation-of-foreign-governments-criticism-of-joshua-wongs-ruling.html",
       "sha256_plaintext": "46b52e6e2c09334e99b908e364f05b08e7ae92437c80010c4f716bc966ba837f"
+    },
+    {
+      "title": "Applied Case: The Arsonist Has Been Deprecated.",
+      "slug": "applied-case-the-arsonist-has-been-deprecated",
+      "published_at": "2026-11-07T06:00:00.000-06:00",
+      "updated_at": "2026-11-07T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-arsonist-has-been-deprecated/",
+      "excerpt": "This little town discovered criminal justice. Unfortunately, it modeled criminal justice after uninstalling software.",
+      "tags": [
+        "Unethical Agents",
+        "Applied Case"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-arsonist-has-been-deprecated.md",
+      "mirror_html_path": "/articles/applied-case-the-arsonist-has-been-deprecated.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-arsonist-has-been-deprecated.html",
+      "sha256_plaintext": "69bf4a9bfc1bed0f4ddbe82c3fcd2d6ee8e2f2b1bd1188b5e6cbcffad86e41f0"
     },
     {
       "title": "Proof-to-Theory Has Found Someone With a Better Computer",
@@ -1325,6 +1325,26 @@
       "sha256_plaintext": "b92f1b43810ae482e2e0c815bb8e3cb5b2b9e34c8a418632ed1db55a8d355d75"
     },
     {
+      "title": "Aristotle and the Akratic Account",
+      "slug": "aristotle-and-the-akratic-account",
+      "published_at": "2026-11-01T06:00:00.000-06:00",
+      "updated_at": "2026-11-01T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/aristotle-and-the-akratic-account/",
+      "excerpt": "Aristotle, Heather, Hendon, Burdman, and the city that never used its laws.",
+      "tags": [
+        "Engagement",
+        "Locushood"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/aristotle-and-the-akratic-account.md",
+      "mirror_html_path": "/articles/aristotle-and-the-akratic-account.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/aristotle-and-the-akratic-account.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/aristotle-and-the-akratic-account.html",
+      "sha256_plaintext": "a44c1ec523dfaecd3c54f0239560d7049cc0e3b570c5763494414240516183ce"
+    },
+    {
       "title": "Applied Case: Searching for Sada",
       "slug": "applied-case-searching-for-sada",
       "published_at": "2026-11-01T06:00:00.000-06:00",
@@ -1344,26 +1364,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-searching-for-sada.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-searching-for-sada.html",
       "sha256_plaintext": "402d3865096aa53fdcbaad75b0af46647fa87fede655837e832fdda0507f076d"
-    },
-    {
-      "title": "Aristotle and the Akratic Account",
-      "slug": "aristotle-and-the-akratic-account",
-      "published_at": "2026-11-01T06:00:00.000-06:00",
-      "updated_at": "2026-11-01T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/aristotle-and-the-akratic-account/",
-      "excerpt": "Aristotle, Heather, Hendon, Burdman, and the city that never used its laws.",
-      "tags": [
-        "Engagement",
-        "Locushood"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/aristotle-and-the-akratic-account.md",
-      "mirror_html_path": "/articles/aristotle-and-the-akratic-account.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/aristotle-and-the-akratic-account.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/aristotle-and-the-akratic-account.html",
-      "sha256_plaintext": "a44c1ec523dfaecd3c54f0239560d7049cc0e3b570c5763494414240516183ce"
     },
     {
       "title": "Unethical Agents: The Internet Was Approved Unanimously.",
@@ -1429,6 +1429,26 @@
       "sha256_plaintext": "e5ad43f06cacca390f241e1124b52bd106a4be5b6ec2ceb85a5277771da648aa"
     },
     {
+      "title": "Unethical Agents: GIMME YOSECRET",
+      "slug": "applied-case-gimme-yosecret",
+      "published_at": "2026-10-30T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:24:02.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
+      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
+      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
+    },
+    {
       "title": "The Safe Sentence",
       "slug": "the-safe-sentence",
       "published_at": "2026-10-30T06:00:00.000-05:00",
@@ -1448,26 +1468,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.html",
       "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
-    },
-    {
-      "title": "Unethical Agents: GIMME YOSECRET",
-      "slug": "applied-case-gimme-yosecret",
-      "published_at": "2026-10-30T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:24:02.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
-      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
-      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
     },
     {
       "title": "Tales of Distortion: Sauvé's Crevasse",
@@ -2330,6 +2330,28 @@
       "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
     },
     {
+      "title": "Multiplayer: JUNKER [UPDATED]",
+      "slug": "multiplayer-junker",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-12-08T20:22:10.000-06:00",
+      "canonical_url": "https://modalpathethics.com/multiplayer-junker/",
+      "excerpt": "Eliezer Yudkowsky, Nate Soares, and the constitution of stopping artificial intelligence.",
+      "tags": [
+        "Multiplayer",
+        "Modal Systems",
+        "Inner Apocalypse",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/multiplayer-junker.md",
+      "mirror_html_path": "/articles/multiplayer-junker.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
+      "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
+    },
+    {
       "title": "The Author Was Never Alone",
       "slug": "the-author-was-never-alone",
       "published_at": "2026-10-10T06:00:00.000-05:00",
@@ -2348,27 +2370,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
       "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
-    },
-    {
-      "title": "Multiplayer: JUNKER",
-      "slug": "multiplayer-junker",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-10-10T05:59:59.000-05:00",
-      "canonical_url": "https://modalpathethics.com/multiplayer-junker/",
-      "excerpt": "Eliezer Yudkowsky, Nate Soares, and the constitution of stopping artificial intelligence.",
-      "tags": [
-        "Multiplayer",
-        "Modal Systems",
-        "Inner Apocalypse"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/multiplayer-junker.md",
-      "mirror_html_path": "/articles/multiplayer-junker.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
-      "sha256_plaintext": "f7ddd7b052ee60974408d6c3c95a3fbcbcc49eb35eba84da7b87c5a72bec2e99"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",

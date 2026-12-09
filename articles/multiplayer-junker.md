@@ -1,303 +1,510 @@
 ---
-title: "Multiplayer: JUNKER"
+title: "Multiplayer: JUNKER [UPDATED]"
 slug: "multiplayer-junker"
 canonical_url: "https://modalpathethics.com/multiplayer-junker/"
 mirror_url: "https://mirror.modalpathethics.com/articles/multiplayer-junker.md"
 published_at: "2026-10-10T06:00:00.000-05:00"
-updated_at: "2026-10-10T05:59:59.000-05:00"
+updated_at: "2026-12-08T20:22:10.000-06:00"
 tags:
   - "Multiplayer"
   - "Modal Systems"
   - "Inner Apocalypse"
+  - "Justice"
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-08T18:58:41.503Z"
+mirror_generated_at: "2026-12-09T11:54:52.788Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "f7ddd7b052ee60974408d6c3c95a3fbcbcc49eb35eba84da7b87c5a72bec2e99"
+sha256_plaintext: "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
 ---
-# Multiplayer: JUNKER
+# Multiplayer: JUNKER [UPDATED]
 
--   The project is to prevent humanity from building a system it cannot control.
-    
--   The proposed remedy is a system of control.
-    
+> _Updated December 8, 2026: Rewritten for clarity and expanded the examination of research restrictions, institutional power, and the proposed exit from the prohibition regime._
 
-That is not a contradiction.
+> _The question of human intelligence enhancement is developed further in the forthcoming companion article, **Post-Game: METAL GEAR Mk. II**._
 
-That is where the institutional argument begins.
+* * *
 
-> ![Screenshot 2026-10-01 at 01-15-07 Snatcher - Hideo Kojima's Ode to Blade Runner │Yokogao Magazine.png](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/Screenshot-2026-10-01-at-01-15-07-Snatcher---Hideo-Kojima-s-Ode-to-Blade-Runner----Yokogao-Magazine.png)
+On page 43 of the [instruction manual for Hideo Kojima's _SNATCHER_](https://r.mprd.se/Sega%20CD/Manuals/Snatcher%20%28U%29.pdf?ref=modalpathethics.com#page=22), there are five regulations governing the conduct of JUNKER officers.
 
-In the materials accompanying **If Anyone Builds It, Everyone Dies**, Eliezer Yudkowsky and Nate Soares propose an international prohibition on artificial superintelligence and activities advancing toward it. Their annotated treaty is explicitly illustrative. They acknowledge unfinished details, provisional numbers, the need for expert negotiation, and the possibility that several agreements would carry the work. [\[1\]](#fn1)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-457.png)
 
-Its central problem deserves its full force.
+-   The first establishes their purpose: **the elimination of artificial beings called Snatchers.**
+-   The second prohibits harming innocent civilians in the execution of that purpose.
+-   The third establishes an evidentiary requirement for physically investigating or restraining a suspect.
 
-Suppose dangerous capability could arrive before anyone confidently recognized the threshold. Suppose an algorithmic breakthrough could make yesterday’s hardware limits inadequate. Suppose one laboratory or state could expose everyone else to the consequences.
+There is also a provision protecting civilians from being scanned by JUNKER equipment without a warrant issued by a court. This protection was introduced following a fictional historical event known as the Bio-roid Panic of 2046.
 
-Their case for research restrictions rests partly on those possibilities. [\[2\]](#fn2)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-458.png)
 
-Under those assumptions, waiting for an unmistakably dangerous finished system could mean waiting past the last useful opportunity to intervene.
+Somebody in Neo Kobe City has apparently already had this argument.
 
-Grant that problem.
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-459.png)
 
-Now distinguish three claims:
+In the materials accompanying _If Anyone Builds It, Everyone Dies_, Eliezer Yudkowsky and Nate Soares propose an international prohibition on the development of artificial superintelligence
 
-1.  a specified development path would be catastrophic;
-    
-2.  a particular intervention can prevent it;
-    
-3.  this arrangement of authority is necessary to perform that intervention.
-    
+They have even provided [an annotated draft treaty](https://ifanyonebuildsit.com/treaty?ref=modalpathethics.com).
 
-The first claim does not establish the other two. Neither does disagreeing with the third dispose of the first.
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-460.png)
 
-The argument has to reach the machinery.
+The authors acknowledge that this is an illustrative document. Its numerical thresholds are provisional, its annexes require further development, and its eventual implementation would require negotiation and expertise beyond their own.
 
-> ![Snatcher-GIF.gif](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/Snatcher-GIF.gif)
+Nevertheless, they have given us something particularly valuable.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-461.png)
+
+An actual proposal.
+
+The central problem deserves serious consideration. A dangerous artificial intelligence might emerge before we confidently recognize the threshold of danger. An algorithmic discovery might render existing hardware restrictions inadequate. A single laboratory or state might expose the entire planet to the consequences.
+
+Under these assumptions, waiting until we have an unmistakably dangerous artificial intelligence on our hands could mean waiting until it is too late to intervene.
+
+Grant the problem.
+
+We still have three propositions to establish:
+
+-   A particular technological development would be catastrophic.
+-   A particular intervention would prevent that catastrophe.
+-   The powers requested to perform that intervention are necessary.
+
+Establishing the first does not establish the second or third.
+
+We are going to have to read the regulations.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher-GIF.gif)
 
 * * *
 
 ## The Shutdown Has Already Made Choices.
 
-Yudkowsky and Soares distinguish the immediate problem of preventing catastrophe from the later question of whose values a safely controllable superintelligence should serve. They argue that people need not resolve their deepest disagreements before cooperating against extinction. They also warn against treating superintelligence as a prize awarded to whoever builds it first. [\[3\]](#fn3)
+Yudkowsky and Soares make an important distinction in their discussion of [_Aligned to whom?_](https://ifanyonebuildsit.com/13/aligned-to-whom?ref=modalpathethics.com).
 
-That distinction leaves another question immediately present: **whose decisions govern the prevention?**
+Humanity need not settle every disagreement concerning morality, religion, political organization or the distribution of future technological benefits before cooperating against extinction.
 
-A treaty assigns inspection powers, information access, research restrictions, review procedures, and enforcement responsibilities. Those choices happen before any future machine receives a theory of value. Agreement about survival does not, by itself, select them.
+They also reject the idea that superintelligence should constitute a prize awarded to whoever builds it first. Such an arrangement would give every prospective participant an incentive to reach the finish line before everybody else.
 
-The draft recognizes this. Its **International Superintelligence Agency** has three organs rather than one unreviewable director. The director serves a limited term and can be recalled. Urgent changes to certain technical boundaries can take immediate effect, but require Executive Council approval to continue beyond thirty days. The commentary acknowledges centralization costs and discusses arrangements that distribute more functions among states. [\[4\]](#fn4)
+Fair enough.
 
-An argument that they simply forgot oversight would miss the document.  
-The question is more exact: what can that oversight independently discover, change, and make happen?
+But there is already an institution being proposed here.
 
-_The Inner Apocalypse_ separates a **bounded last word** from authority over the surrounding conditions of correction. An office can settle a specified decision while other constituted routes remain able to change the rule, remedy an injury, or replace its holder. The distinction requires actual evidence and execution capacity; another box on the organizational chart does not establish it. [\[5\]](#fn5)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-464.png)
+
+Somebody is going to decide which scientific research is permitted, which facilities can operate, which discoveries can be published, which researchers warrant investigation, and which evidence justifies intervention.
+
+Somebody is going to decide when those decisions were wrong.
+
+[Article III](https://ifanyonebuildsit.com/treaty/article-iii-isia?ref=modalpathethics.com) establishes the International Superintelligence Agency (ISIA), comprising a Conference of the Parties, an Executive Council and a Technical Secretariat.
+
+Its Director-General serves a four-year term, renewable once, and can be recalled by the Council. Certain urgent technical restrictions can be introduced immediately, but require Council approval to remain in effect beyond thirty days.
+
+The authors have recognized the need for oversight. They have also considered alternative arrangements distributing more responsibilities among participating states.
+
+The problem is what happens when the oversight disagrees with the institution it oversees.
+
+-   Can it acquire the necessary evidence independently?
+-   Can it establish that a restriction is unnecessary?
+-   Can it compel the agency to change its conduct?
+-   Can it replace the people carrying out the work without losing the ability to perform the work itself?
+
+This is the central argument of _Bounded Last Words_ and [_The Inner Apocalypse_](https://modalpathethics.com/the-inner-apocalypse-has-been-published-free-download/).
+
+An institution can possess the authority to make a decision without acquiring control over everything that determines whether that decision can subsequently be challenged.
+
+An emergency might require somebody to have the final word today.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-465.png)
+
+It does not require them to have the final word about themselves tomorrow.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-466.png)
 
 * * *
 
 ## Protecting the Verification System.
 
-Article VIII contains a particularly important distinction. **Restricted Research** includes work advancing AI capabilities or undermining the parties’ ability to implement the treaty. Its categories cover improvements to frontier-model methods, decentralized training, alternative AI paradigms, and aspects of chip development. Restricted activities are then classified as Controlled or Banned; the categories and their boundaries can change through the treaty’s procedures. [\[6\]](#fn6)
+Things get considerably more interesting in [Article VIII](https://ifanyonebuildsit.com/treaty/article-viii-restricted-research-ai-algorithms-and-hardware?ref=modalpathethics.com).
 
-The rationale is intelligible. A verification system built around concentrated hardware could become ineffective if dangerous development moved onto dispersed, ordinary equipment.
+The draft establishes categories of research that would become subject to international restrictions. These include improvements to frontier AI methods, decentralized training, alternative artificial intelligence paradigms, and certain advances in semiconductor fabrication and chip design.
 
-But there are two different propositions here.
+The agency would determine which activities are permitted under monitoring and which are prohibited.
 
--   One is that a discovery makes catastrophe more reachable.
-    
--   The other is that it makes a particular method of preventing catastrophe less effective.
-    
+The stated purpose includes preventing research that advances artificial intelligence capabilities or undermines the ability of states to implement the treaty.
 
-Those can coincide. They are not interchangeable.
+Read that second part again.
 
-Consider a hypothetical technique that defeats the existing monitoring method while permitting another adequately tested method. Its effect on the incumbent verifier would not, by itself, establish its effect on every feasible protective arrangement. Conversely, a technique that eliminates all workable opportunities for intervention would present a much stronger restriction case.
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-467.png)
 
-Determining which situation exists requires evidence about both the capability and the alternatives.
+The authors have a legitimate technical concern. If dangerous artificial intelligence can presently be developed only with enormous concentrations of specialized hardware, an international monitoring regime might exploit that concentration to prevent its development.
 
-A verification system is also a technical hypothesis. Its protection may be necessary because it is presently the only adequate instrument. That necessity would then depend on the absence of adequate alternatives, the time required to build them, and the consequences of transition. It cannot be established solely by observing that the existing instrument would lose an advantage.
+An algorithmic discovery that makes equivalent capabilities accessible on ordinary computers could destroy the effectiveness of that approach.
 
-This is where the comparison with _The Inner Apocalypse_ becomes substantive. The book asks whether a function is independently required to continue, what minimum load it must carry, and whether its present carrier can be changed without losing that protection. It also distinguishes those cases from functions that may lawfully end. [\[7\]](#fn7)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher_-Mega_CD-_0064.gif)
 
-Applied here, the question is which parts of the verification arrangement protect against catastrophe, which parts support its present implementation, and who can test the difference.
+The problem is that there are now two different things being protected by the regime.
 
-> ![Snatcher_(Mega_CD)_0064.gif](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/Snatcher_-Mega_CD-_0064.gif)
+-   Humanity.
+-   And a particular method of protecting humanity.
+
+Suppose a scientific discovery makes artificial intelligence substantially easier to develop outside centralized facilities.
+
+-   It might make dangerous capabilities more widely accessible.
+-   It might also make it considerably easier for independent researchers to investigate existing systems, reproduce safety findings, develop alternatives or escape dependence upon incumbent providers.
+
+The same discovery could weaken the existing verification regime while enabling another protective arrangement.
+
+> Which effect determines whether the research is prohibited?
+
+> And who investigates the alternative?
+
+We should be especially concerned about an institution empowered to restrict discoveries that might render its own operating assumptions obsolete.
+
+An effective system of protection will sometimes have to change in response to scientific discovery. It might have to abandon particular methods. It might even have to surrender functions to another institution capable of carrying them more effectively.
+
+If scientific discovery is assessed partly according to its compatibility with the existing protective machinery, the machinery acquires an institutional interest in the continued existence of the world for which it was designed.
+
+Consider the technological concentration this could produce.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/1588719192584.gif)
+
+-   A small number of existing facilities retain specialized expertise and infrastructure.
+-   Researchers attempting to develop alternative architectures encounter restrictions precisely because their work could make computation less dependent upon those facilities.
+
+A technical advantage becomes a regulatory advantage.
+
+The regulatory advantage helps preserve the technical advantage.
+
+The treaty could therefore help perpetuate the concentration of computational capacity on which its own enforcement depends.
+
+That is an extremely dangerous dependency to establish.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-471.png)
+
+The continued necessity of a particular verification method must remain something that can be investigated.
+
+Even by somebody whose discovery would make it unnecessary.
 
 * * *
 
 ## The Person After the Paper.
 
-Article IX moves from research categories to people. It lists possible verification mechanisms including interviews, monitoring researchers’ employment and whereabouts, and embedded auditors in selected organizations. These are proposed possibilities, not a statement that every scientist would receive every measure. The article also requires confidentiality to protect sensitive information. [\[8\]](#fn8)
+[Article IX](https://ifanyonebuildsit.com/treaty/article-ix-research-restriction-verification?ref=modalpathethics.com) moves from the research to the researcher.
 
-The distinction between collection and confidentiality remains important. Information can remain confidential while its collection changes a person’s practical freedom, employment, or ability to contest an official classification.  
-A protected discovery, a monitored laboratory, and a researcher’s location are different objects. Evidence supporting intervention in one does not automatically specify the appropriate intervention in the others.
+The proposed verification mechanisms include interviews with researchers previously involved in restricted fields or presently working in adjacent ones, monitoring their employment and whereabouts, and placing auditors inside selected organizations.
 
-This is not an argument that research becomes harmless whenever it fits inside somebody’s head. Nor does waiting until a dangerous result is complete necessarily preserve a useful prevention window. Earlier intervention could be relevant under the very assumptions being examined.
+These are examples of measures the agency could adopt. The draft does not prescribe every measure for every scientist.
 
-The question is what evidence connects this person, this inquiry, this access, and this duration to the danger.
+Nevertheless, we have crossed an important boundary.
 
-The book’s **Sanctuary Boundary Trigger** makes that connection explicit. It identifies the protected interior, the specific danger, the entering office, the permitted act, the clock, and excluded powers. It also recognizes the reverse failure: protected privacy can conceal coercion or abandonment. Sanctuary is a bounded protection with conditions for crossing it, rather than an assurance that nothing dangerous happens behind a closed door. [\[9\]](#fn9)
+-   We started with a particular class of computational activity.
+-   We are now discussing where a person lives and works because they might possess the knowledge necessary to perform it.
 
-A treaty implementing researcher monitoring would need to specify those conditions. Confidential handling answers who may see the resulting record. It does not finish the argument about why the record may be created or how its subject can challenge it.
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-472.png)
+
+And, as Yudkowsky and Soares acknowledge in [their defense of the research ban](https://ifanyonebuildsit.com/13/why-a-research-ban-that-seems-extreme?ref=modalpathethics.com), researchers will retain the ability to think about these problems privately.
+
+Mathematical discoveries do not require a semiconductor fabrication plant.
+
+The more accessible the relevant research becomes, the less useful a security regime concentrated upon physical infrastructure becomes.
+
+The **human being** consequently becomes an increasingly important object of surveillance.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-485.png)
+
+The authors invoke precedents from nuclear nonproliferation, including programs established to redirect the expertise of former Soviet nuclear researchers toward peaceful scientific work.
+
+There is something worth preserving in that comparison. Providing scientists with viable alternative employment is a notably better intervention than treating their continued existence as a security liability.
+
+But the proposal also creates some particularly unpleasant questions about the future of scientific inquiry.
+
+> What happens when a mathematician working in a neighboring field inadvertently produces a restricted discovery?
+
+> What happens to the career of a researcher whose work has been incorrectly classified?
+
+> What happens when a new computational paradigm begins to emerge from several apparently unrelated disciplines?
+
+> How many disciplines must eventually come under your examination?
+
+> What happens when researchers begin avoiding legitimate questions because they cannot confidently distinguish a permissible discovery from a prohibited one?
+
+The treaty provides for confidentiality.
+
+A **confidential** surveillance record can still profoundly alter the life of the person it concerns.
+
+The protection of that record answers a question about its disclosure.
+
+It does not establish why it should exist.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-481.png)
+
+In Hideo Kojima's _SNATCHER_, Gillian Seed possesses a machine capable of scanning another human being. The government has nevertheless established conditions under which this machine may be used.
+
+-   Gillian's ability to perform the investigation does not constitute permission to perform it.
+-   Nor does the importance of his assignment erase the person standing in front of him.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-473.png)
 
 * * *
 
 ## Which Review Can Change the Answer?
 
-Article XIII assigns model evaluations to agency officials at agency facilities or monitored clusters. State officials may be told which tests occurred; the agency may supply summaries. Access to another party’s models remains dependent on owner permission under that provision. The stated purposes include protecting sensitive information and updating the regime as capabilities change. [\[10\]](#fn10)
+Under [Article XIII](https://ifanyonebuildsit.com/treaty/article-xiii-isia-reviews?ref=modalpathethics.com), the International Superintelligence Agency would conduct evaluations of artificial intelligence systems to inform revisions to its restrictions.
 
-This produces a concrete question. Suppose an evaluation is used to justify a wider restriction, and another qualified team disputes the evaluation method.
+The agency determines the evaluation methods. Other participating states may receive information about the tests and summaries of their results, while access to another party's models remains subject to the owner's permission.
 
-What route gives that team enough protected access to establish the error?
+There are legitimate security reasons for these arrangements. Giving everybody unrestricted access to a potentially dangerous model would spectacularly defeat the purpose of the exercise.
 
-A public summary may be entirely accurate and still be insufficient for reproducing the disputed result. Unrestricted publication could create a separate hazard. The relevant alternative is a specified route for independent examination under appropriate security conditions.
+But suppose the agency has developed a bad test.
 
-Article XI supplies state-to-state consultation and Executive Council involvement in disputes, including misuse of protective actions. It therefore cannot be described as having no dispute process. The separate question is how an affected researcher or institution obtains an effective remedy, with access to the evidence needed for that particular claim. Domestic implementation might supply part of the answer. The draft does not itself demonstrate that complete route. [\[11\]](#fn11)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher_-Mega_CD-_0059.gif)
 
-Timing provides another test. Article IV treats thirty days without a response as approval for certain reported runs, but allows review extensions without a numerical limit. Parties may appeal excessive delay to the director or Executive Council. That is an appeal mechanism. It is not, on its face, a maximum time by which the appeal must produce a consequential answer. [\[12\]](#fn12)
+Suppose an evaluation is consistently misidentifying certain capabilities. Its results are then used to justify restrictions across an entire field of research.
 
-Picture an otherwise permitted research project whose grant expires while review continues. An eventual favorable decision and a timely usable permission are different outcomes. The safety case for withholding permission may remain strong; the cost of delay still belongs in the record.
+An independent group of scientists suspects the error.
 
-The amendment architecture introduces a further distinction. Article XIV makes changes to the treaty’s purposes and voting procedures subject to acceptance by all parties without a negative vote. Technical changes follow a less demanding route. The authors explain that this rigidity is intended to resist short-term pressure to weaken the agreement. [\[13\]](#fn13)
+> What can they actually do?
 
-That is an explicit design tradeoff. Stability against opportunistic weakening and responsiveness to a demonstrated design error place different demands on amendment. The operational question is how the system distinguishes them and whether the evidence needed to challenge that distinction remains independently available.
+A summary of the results might be completely accurate while telling the scientists almost nothing about the defect in the evaluation itself.
 
-The issue also reaches enforcement. Article XII contemplates cyber operations, seizure, and military action by state parties, with necessity, proportionality, cessation conditions, and subsequent review. It does not simply place every use of force in the director’s hands. Here the correction problem spans both the agency and the acting state: who can contest the classification, establish that stopping conditions have been met, and make an adverse finding consequential? [\[14\]](#fn14)
+The scientists require some protected means of examining the disputed evidence and demonstrating their objection. Somebody then needs the authority to make that demonstration consequential.
 
-The institutional map has to follow every power capable of defeating the promised remedy.
+The proposed [dispute-resolution mechanism in Article XI](https://ifanyonebuildsit.com/treaty/article-xi-dispute-resolution?ref=modalpathethics.com) gives participating states avenues for raising concerns and seeking resolution through the Executive Council.
 
-> ![Snatcher_(Mega_CD)_0059.gif](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/Snatcher_-Mega_CD-_0059.gif)
+A scientist is not a participating state.
+
+Their ability to obtain a remedy would depend upon whatever additional procedures were established, including through domestic implementation.
+
+This becomes particularly important when we examine the treatment of time.
+
+[Article IV](https://ifanyonebuildsit.com/treaty/article-iv-ai-training?ref=modalpathethics.com) provides that certain reported training runs receive approval after thirty days without an agency response. The agency can, however, extend the review period without a specified numerical limit. Excessive delays can be appealed.
+
+Imagine that your research grant expires while the agency is considering whether your project is permissible.
+
+Six months later, your appeal succeeds. The agency has recognized its mistake.
+
+Your laboratory is gone.
+
+Nobody had to explicitly prohibit your research. The calendar did it for them.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-476.png)
+
+Now consider the process for correcting the treaty itself.
+
+[Article XIV](https://ifanyonebuildsit.com/treaty/article-xiv-treaty-revision-process?ref=modalpathethics.com) makes fundamental amendments extremely difficult, requiring acceptance across the participating states without a negative vote. Technical restrictions can be changed through less demanding procedures.
+
+The rationale is to prevent short-term political pressures from undermining long-term safety.
+
+But this arrangement could also make it much easier to revise **what humanity is prohibited from doing** than to revise the institutional machinery responsible for prohibiting it.
+
+A restriction introduced under one technological understanding might survive the disappearance of that understanding.
+
+A government might oppose a necessary institutional reform because the existing arrangements benefit it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-477.png)
+
+An agency might interpret its failure as evidence that it requires additional powers.
+
+And some of those powers are considerably more serious than the power to delay a research grant.
+
+[Article XII](https://ifanyonebuildsit.com/treaty/article-xii-protective-actions?ref=modalpathethics.com) contemplates cyber operations, seizure of equipment and military action against infrastructure enabling prohibited development. The draft includes requirements of necessity, proportionality, limited objectives, cessation and review.
+
+These safeguards are important. So is the possibility that an allegation is wrong.
+
+Once something has been destroyed, an investigation might establish that the action was unnecessary. It cannot return the field to its previous condition or restore every continuation that depended upon it.
+
+The greater the consequences of an error, the more important it becomes that the evidence supporting the action can encounter serious independent examination.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-478.png)
+
+We are constructing an institution around the proposition that intelligence can become catastrophically dangerous when it acquires sufficient power and becomes difficult to correct.
+
+We should probably apply this proposition to the institution.
 
 * * *
 
 ## Put the Book Through the Same Test.
 
-This is where _The Inner Apocalypse_ has to carry more than an attractive objection.
+It would be convenient for Modal Path Ethics to announce that _The Inner Apocalypse_ has solved this problem.
 
-The book separates structural representation, judgment, and correction.
+Unfortunately, I wrote that.
 
--   What real bearers and reachable continuations does an intervention affect?
-    
--   Why is that intervention warranted?
-    
--   Can an error in either answer meet an effective external response?
-    
+I know what is in it.
 
-Success in one layer does not certify the others. Applied here, an accurate danger assessment would still leave questions about the scope of the response, while a properly authorized response could still rely on a mistaken assessment. [\[15\]](#fn15)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-479.png)
 
-Its **Release Gradient** distinguishes changes in access according to benefit, misuse, targetability, replication, recall limits, and correction capacity. Its records include independent evaluation and stop authority, protected access, reserve capacity, portability, and the termination of obsolete custody powers. It explicitly records unrecoverable copies rather than treating rollback as a promise that distribution can always be undone. [\[16\]](#fn16)
+The book develops several instruments for the governance of powerful technologies. Its Release Gradient examines how different forms of access change both the benefits and dangers of a capability. Its emergency procedures permit dangerous activities to be interrupted while preserving evidence, independent investigation and the possibility of subsequent correction.
 
-Its **Constitutional Safe Mode** provides a bounded interval for preserving evidence, service, and agency while dangerous capability is isolated and independent review becomes possible. The keeper’s custody must itself have a route to transfer or termination that the keeper cannot finally withhold. [\[17\]](#fn17)
+Its constitutional argument is that every extraordinary power requires a continuing justification of its own.
 
-These instruments describe how a protective decision could remain answerable. They do not establish that every dangerous transition can be detected or contained in time.
+A dangerous system might need to remain isolated. That does not establish that the person presently responsible for its isolation must remain in charge indefinitely.
 
-That prevents a convenient but unsupported victory: narrating one successful shutdown, then announcing that global prevention has been solved.  
-Stopping the run named in the example says nothing, by itself, about the undeclared run, the unexpected algorithm, the evaluator who leaks capability, or the state that refuses enforcement. A staged-release arrangement may still require restrictions before training begins. A constitutional safe mode cannot recover an intervention window that has already closed.
+An institution might need to continue performing an essential protective function. That does not establish that its current organization is the only organization capable of performing it.
 
-The relevant application is therefore a conditional one.
+These are useful distinctions. They do not constitute a demonstrated solution to the problem Yudkowsky and Soares have identified.
 
-Specify the threat, the uncertain boundary, the available warning, and the last point at which interruption can still work. Identify the actual authority and means capable of interruption. Determine what independent evidence can justify continuing, narrowing, or ending the restriction. Then follow a challenge through judgment to execution under the refusals the design claims to withstand.
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/-11snatcher.gif)
 
-That is the book’s material-correction requirement. It asks for competent willing people, usable resources, lawful access, accepted outputs, realistic sequencing, and checks for shared dependencies. It separately tests incumbent refusal, stale state, interrupted handoff, competing calls on reserves, and correction against the receiving institution. [\[18\]](#fn18)
+If a dangerous artificial intelligence can emerge without any useful warning, an elaborate procedure for responding to the warning will be of limited assistance.
 
-A successor must be more than a name. A second evaluator must be able to perform the relevant examination. A reviewing body must have some route to a consequence beyond asking the respondent to reconsider.
+If a distributed oversight arrangement cannot act quickly enough, its distribution does not make it preferable.
 
-Those requirements also create costs and risks. Independent access can add a proliferation route. Additional facilities require security, staffing, and scarce equipment. Replacement may be slower than the danger allows. A functioning design must account for those effects rather than declaring independence free.
+If giving independent evaluators access to a dangerous capability produces an unacceptable proliferation risk, that risk has to be addressed.
 
-Nor does a time limit require dangerous capability to be released when an official’s warrant expires. The book’s power-specific renewal test separates a continuing threat from the continued justification of each exceptional power. Quarantine can remain necessary after another emergency task has ended. A restriction can continue under renewed authority while its keeper changes. [\[19\]](#fn19)
+And if one government can destroy the protective arrangement by refusing to participate, a constitution describing cooperation does not independently establish that cooperation will occur.
 
-The choice is not exhausted by immediate release and permanent custody.
+Modal Path Ethics has to answer these problems too.
 
-The book’s formal claims remain bounded too. Appendix E distinguishes an existential path result in a finite model from a strategy guarantee against every modeled response. It expressly excludes arbitrary coalitions and other real-world complications from that particular feasibility model. Those results do not establish a worldwide containment guarantee. [\[20\]](#fn20)
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-482.png)
 
-A constitution does not become a tested containment system because its appendix contains a graph. What it supplies here is a set of conditions for examining whether prevention, correction, and continued protection can coexist.
+The finite institutional models developed in _The Inner Apocalypse_ and _Material Bounded Finality_ establish that certain forms of effective correction and operational authority can coexist under specified assumptions.
 
-> ![1588719192584.gif](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/1588719192584.gif)
+They do not establish that humanity can contain every possible development of artificial intelligence.
+
+A constitution does not become an internationally tested containment system because its appendix contains a graph.
+
+What the framework does offer is a different way of approaching the problem.
+
+-   Establish the danger.
+-   Establish which intervention can prevent it.
+-   Establish the authority and resources that intervention actually requires.
+-   Preserve the ability of others to discover that the intervention is failing, unnecessary or itself producing intolerable damage.
+-   Where protection must continue, maintain alternatives capable of carrying it.
+    -   And where a restriction is no longer necessary, make its termination materially possible.
+
+We can interrupt dangerous technological development without granting the institutions responsible for the interruption permanent ownership of its future.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-483.png)
+
+Whether we can do this adequately against the full threat model proposed by Yudkowsky and Soares remains an open technical and institutional question.
 
 * * *
 
 ## The Exit Is Another Transition.
 
-Yudkowsky and Soares explicitly reject permanent monitoring as their preferred future. They expect that research progress or evasion could eventually defeat a ban. Their suggested route is to buy time for substantial biological enhancement of human intelligence, potentially producing researchers better able to navigate the transition to superintelligence. They acknowledge other conceivable routes. [\[21\]](#fn21)
+Yudkowsky and Soares do not want their monitoring regime to last forever.
 
-So a criticism claiming they want scientific civilization frozen forever would be aimed at a position they expressly reject.
+In [_Can a monitoring regime last forever?_](https://ifanyonebuildsit.com/13/can-a-monitoring-regime-last-forever?ref=modalpathethics.com), they acknowledge that scientific discoveries and eventual evasion might render the prohibition unsustainable.
 
-Their proposed exit nevertheless contains additional assumptions: that sufficient time can be bought, that the relevant enhancement becomes feasible, that it produces the needed competence, and that this competence supports a safer transition. Naming an exit does not establish its arrival conditions.
+Their most promising proposed exit involves buying decades for biotechnology to produce substantially more intelligent human researchers.
 
-The treaty’s legal exit is different again. Article XV provides for withdrawal with twelve months’ notice, accompanied by removal or permanent disablement of covered infrastructure, and retains the proposed applicability of protective actions against a former party pursuing the prohibited activity. Leaving the agreement therefore does not, under the draft, restore unrestricted access to the covered capability. [\[22\]](#fn22)
+These researchers might be capable of solving scientific problems that remain beyond the present scientific community.
 
-These are separate transitions: replacing an official, revising a restriction, leaving a treaty, changing the verification system, and eventually entering a world with greater intelligence. An answer about one cannot stand in for the others.
+The authors [develop the argument further here](https://ifanyonebuildsit.com/13/why-would-making-humans-smarter-help?ref=modalpathethics.com). They acknowledge considerable uncertainty regarding the feasibility of augmentation, recognize the possibility of a power grab by enhanced researchers, and encourage investigation of other routes.
 
-_The Inner Apocalypse_ calls the present ability to shape durable paths for later participants **constitutional firsthood**. Its associated duty is to leave usable means of revision as successors acquire standing, evidence, competence, and material independence. It does not treat their present absence as permission to cast their future votes. [\[23\]](#fn23)
+Very well.
 
-Applied to either proposal, that raises the same question: what do successors actually inherit that lets them change the arrangement without first destroying the protection it supplies?
+> Who gets the biotechnology?
+
+If the first organizations to acquire substantial cognitive advantages become increasingly capable of developing further enhancements, we have potentially transferred the competitive dynamics motivating the prohibition into another technological field.
+
+The intelligence race continues.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-486.png)
+
+Its participants are now human beings whose competitive advantages might reside permanently inside their bodies.
+
+And what happens if the enhancement succeeds, but the alignment problem remains unsolved?
+
+What happens if the technology requires another fifty years?
+
+What happens if the prohibition itself restricts scientific developments that would have accelerated its arrival?
+
+What happens if the institutions responsible for administering the prohibition have become considerably more difficult to challenge during the intervening decades?
+
+The proposed future may be _possible_.
+
+That does not establish its reachability.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-488.png)
+
+Every year spent waiting for it will produce another configuration of civilization. People will live and die. Institutions will acquire new dependencies. Scientific discoveries will become available or disappear. The conditions under which the promised exit could occur will continue to change.
+
+We cannot evaluate the regime by contemplating the future we would like to emerge from it.
+
+We have to evaluate what the regime itself does to the futures available.
+
+There is also a pretty extraordinary legal dimension to the exit.
+
+Under [Article XV](https://ifanyonebuildsit.com/treaty/article-xv-withdrawal-and-duration?ref=modalpathethics.com), the treaty would remain in force indefinitely.
+
+A withdrawing state would provide twelve months' notice and cooperate in the removal or permanent disablement of covered infrastructure.
+
+Withdrawal would not exempt the former participant from the treaty's proposed provisions authorizing protective actions against states pursuing prohibited development.
+
+-   A country can leave the agreement.
+-   It cannot thereby recover the technological freedoms the agreement was designed to restrict.
+
+That is an exit from membership.
+
+The exit from the prohibition is another matter entirely.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-489.png)
+
+> _For a fuller examination of cognitive augmentation, biological concentration and the proposed human intelligence escape route, see the forthcoming **Post-Game: METAL GEAR Mk. II**._
 
 * * *
 
 ## Two Burdens, Neither Disappears.
 
-Yudkowsky and Soares ask their coalition to keep unrelated disputes separate from the effort to prevent extinction. That is their stated organizing principle, not an assertion that everyone must agree on every use of artificial intelligence. [\[24\]](#fn24)
+In [_Keep the Coalition Large_](https://ifanyonebuildsit.com/13/keep-the-coalition-large?ref=modalpathethics.com), Yudkowsky and Soares argue against requiring everybody concerned about artificial intelligence extinction risk to agree about every other issue involving artificial intelligence.
 
-The constitution of the prevention system is not an unrelated dispute. It determines who can investigate, prohibit, inspect, disclose, compel, revise, and end. Those powers are part of the intervention whose consequences need assessment.
+People who disagree about art, education, labor and the distribution of technological benefits can still cooperate against a shared danger.
 
-The comparison therefore has two burdens.
+But the constitution of the institution responsible for preventing that danger is part of the danger assessment.
 
--   A less intrusive or more distributed arrangement must show that it can still prevent the stipulated catastrophe.
-    
--   A more restrictive arrangement must show why its additional powers are necessary, how their costs are handled, and how consequential errors remain correctable.
-    
+It cannot be postponed as an unrelated political disagreement.
 
-Neither burden disappears because the other is difficult.
+The institution will possess powers over research, infrastructure, scientific communication and the lives of researchers. It may acquire powers that justify extraordinarily consequential interventions.
 
-The narrow inference is decisive: agreement that a catastrophe must be prevented does not establish which institution should receive which powers to prevent it. That requires evidence about the proposed mechanism, alternatives, failure modes, and means of correction.
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-490.png)
 
-The same applies to Modal Path Ethics. Describing a correctable constitution does not establish that it can stop every capability transition covered by the opposing threat model.
+Its errors will happen to actual people.
 
-There are two systems to examine: the artificial intelligence whose control is in question, and the institutional arrangement built to control its development.
+Its success will reorganize the technological field.
 
-A safety case for either remains answerable to what happens when it is wrong.
+Its continued operation will change the conditions under which it can eventually be challenged.
 
-> ![#11snatcher.gif](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/-11snatcher.gif)
+Modal Path Ethics cannot grant these consequences moral insignificance on account of the desirability of the future the institution was established to protect.
+
+Nor can it grant moral insignificance to the catastrophic risks that might accompany a less restrictive arrangement.
+
+There are two burdens here.
+
+-   Those proposing a less restrictive arrangement have to establish that it can adequately address the danger.
+-   Those proposing a more restrictive arrangement have to establish the necessity of its additional powers, account for the damage those powers can produce, and preserve effective means of correcting them.
+
+The possibility of extinction makes both burdens exceptionally important.
+
+It does not make either disappear.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-491.png)
+
+Yudkowsky and Soares are concerned that humanity might create an intelligence whose superiority eventually renders meaningful human resistance impossible.
+
+Modal Path Ethics shares that concern.
+
+It also applies it equally to exceptionally intelligent human beings, international agencies, governments, laboratories and the institutions responsible for ensuring that the feared machine is never built.
+
+The problem survives a change in personnel.
+
+It survives a change in substrate.
+
+It survives the shutdown.
+
+There is a reason JUNKER officers have more than one regulation.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-492.png)
 
 * * *
 
-> **Source note:** Treaty pages checked September 28, 2026. Book references use the 300-page PDF, The-Inner-Apocalypse.pdf (download below).
+> _Source note: This article was originally published October 10, 2026, following an early examination of the treaty materials on September 28. The relevant provisions were revisited for the December 8 revision._
 
-* * *
+> _The proposed treaty is illustrative rather than an enacted international agreement. Its possible institutional consequences are examined here as conditional outcomes, not as claims about the authors' intentions._
 
-1.  Yudkowsky and Soares, “A Draft of a Treaty, with Annotations,” introduction. The authors label it an illustrative draft and identify provisional details. [https://ifanyonebuildsit.com/treaty](https://ifanyonebuildsit.com/treaty?ref=modalpathethics.com) [↩︎](#fnref1)
-    
-2.  Yudkowsky and Soares, “Why a research ban? That seems extreme.” [https://ifanyonebuildsit.com/13/why-a-research-ban-that-seems-extreme](https://ifanyonebuildsit.com/13/why-a-research-ban-that-seems-extreme?ref=modalpathethics.com) [↩︎](#fnref2)
-    
-3.  Yudkowsky and Soares, “Aligned to whom?” [https://ifanyonebuildsit.com/13/aligned-to-whom](https://ifanyonebuildsit.com/13/aligned-to-whom?ref=modalpathethics.com) [↩︎](#fnref3)
-    
-4.  Draft treaty, Article III, especially governance, urgent technical changes, and the discussion of alternative structures. [https://ifanyonebuildsit.com/treaty/article-iii-isia](https://ifanyonebuildsit.com/treaty/article-iii-isia?ref=modalpathethics.com) [↩︎](#fnref4)
-    
-5.  The Inner Apocalypse: A Post-Sovereign Constitution, “Thirteen Minutes” and A1, Bounded Last Word and Meta-Jurisdiction Audit. [↩︎](#fnref5)
-    
-6.  Draft treaty, Article VIII, paragraphs 1–4 and explanatory notes. Restricted Research is differentiated into Controlled and Banned activities. [https://ifanyonebuildsit.com/treaty/article-viii-restricted-research-ai-algorithms-and-hardware](https://ifanyonebuildsit.com/treaty/article-viii-restricted-research-ai-algorithms-and-hardware?ref=modalpathethics.com) [↩︎](#fnref6)
-    
-7.  The Inner Apocalypse, B21, Protected Continuity and Material Correction Record, printed pp. 160–161. [↩︎](#fnref7)
-    
-8.  Draft treaty, Article IX, especially paragraph 2 and confidentiality provisions. [https://ifanyonebuildsit.com/treaty/article-ix-research-restriction-verification](https://ifanyonebuildsit.com/treaty/article-ix-research-restriction-verification?ref=modalpathethics.com) [↩︎](#fnref8)
-    
-9.  The Inner Apocalypse, B11, Sanctuary Boundary Trigger. [↩︎](#fnref9)
-    
-10.  Draft treaty, Article XIII, paragraphs 1–3. [https://ifanyonebuildsit.com/treaty/article-xiii-isia-reviews](https://ifanyonebuildsit.com/treaty/article-xiii-isia-reviews?ref=modalpathethics.com) [↩︎](#fnref10)
-    
-11.  Draft treaty, Article XI. The operative consultation route is framed around state parties; this article does not establish what additional domestic remedies would be enacted. [https://ifanyonebuildsit.com/treaty/article-xi-dispute-resolution](https://ifanyonebuildsit.com/treaty/article-xi-dispute-resolution?ref=modalpathethics.com) [↩︎](#fnref11)
-    
-12.  Draft treaty, Article IV, paragraph 2, particularly nonresponse, extensions, and appeals. [https://ifanyonebuildsit.com/treaty/article-iv-ai-training](https://ifanyonebuildsit.com/treaty/article-iv-ai-training?ref=modalpathethics.com) [↩︎](#fnref12)
-    
-13.  Draft treaty, Article XIV, paragraphs 1–6 and explanatory notes. [https://ifanyonebuildsit.com/treaty/article-xiv-treaty-revision-process](https://ifanyonebuildsit.com/treaty/article-xiv-treaty-revision-process?ref=modalpathethics.com) [↩︎](#fnref13)
-    
-14.  Draft treaty, Article XII, paragraphs 2–9. These are proposed treaty permissions and safeguards, not a determination of the legality of any actual operation. [https://ifanyonebuildsit.com/treaty/article-xii-protective-actions](https://ifanyonebuildsit.com/treaty/article-xii-protective-actions?ref=modalpathethics.com) [↩︎](#fnref14)
-    
-15.  The Inner Apocalypse, B22, Structural Representation, Judgment and Correction, printed pp. 161–162. [↩︎](#fnref15)
-    
-16.  The Inner Apocalypse, B7, Release Gradient and Capability Commons Conditions. [↩︎](#fnref16)
-    
-17.  The Inner Apocalypse, B20, Constitutional Safe Mode, Archive Layers, and Escrow Resolvability, printed pp. 159–160. [↩︎](#fnref17)
-    
-18.  The Inner Apocalypse, B21, especially the complete correction sequence, dependencies, protected interval, reserve, and refusal tests. [↩︎](#fnref18)
-    
-19.  The Inner Apocalypse, B13, Emergency Dark Ledger, Afterstate, and Power-Specific Renewal Test. [↩︎](#fnref19)
-    
-20.  The Inner Apocalypse, Appendix E, “The material reserve witness and its limits,” printed pp. 266–267. This article has not independently re-executed the archived checker. [↩︎](#fnref20)
-    
-21.  Yudkowsky and Soares, “Can a monitoring regime last forever?” Their suggested biotechnology route is reported as a proposal, not established feasibility. [https://ifanyonebuildsit.com/13/can-a-monitoring-regime-last-forever](https://ifanyonebuildsit.com/13/can-a-monitoring-regime-last-forever?ref=modalpathethics.com) [↩︎](#fnref21)
-    
-22.  Draft treaty, Article XV, paragraphs 1–4. [https://ifanyonebuildsit.com/treaty/article-xv-withdrawal-and-duration](https://ifanyonebuildsit.com/treaty/article-xv-withdrawal-and-duration?ref=modalpathethics.com) [↩︎](#fnref22)
-    
-23.  Lawson, The Inner Apocalypse, “Constitutional Firsthood,” printed pp. 108–109. [↩︎](#fnref23)
-    
-24.  Yudkowsky and Soares, “Keep the Coalition Large.” [https://ifanyonebuildsit.com/13/keep-the-coalition-large](https://ifanyonebuildsit.com/13/keep-the-coalition-large?ref=modalpathethics.com) [↩︎](#fnref24)
-    
+> _**Framework references:** The Inner Apocalypse: A Post-Sovereign Constitution, particularly Constitutional Firsthood; A1, Bounded Last Word and Meta-Jurisdiction Audit; B7, Release Gradient; B11, Sanctuary Boundary Trigger; B13, Emergency Dark Ledger and Power-Specific Renewal; B20, Constitutional Safe Mode; B21, Protected Continuity and Material Correction; B22, Structural Representation, Judgment and Correction; and Appendix E. The computational results discussed in the book remain limited to their declared models and assumptions._
 
 [
 
 The Inner Apocalypse
-
-Book download
 
 The Inner Apocalypse.pdf
 
@@ -305,6 +512,22 @@ The Inner Apocalypse.pdf
 
 download-circle
 
-](https://modalpathethics.com/content/files/2026/10/The-Inner-Apocalypse.pdf "Download")
+](https://modalpathethics.com/content/files/2026/09/The-Inner-Apocalypse.pdf "Download")
+
+> _**Fictional reference:** Konami, SNATCHER, Sega CD instruction manual, pp. 42–43, JUNKER Organization and JUNKER Regulations._
+
+[
+
+Snatcher (U)
+
+Snatcher (U).pdf
+
+7 MB
+
+download-circle
+
+](https://modalpathethics.com/content/files/2026/12/Snatcher--U-.pdf "Download")
 
 ![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/snatcher-sega-cd.gif)
+
+* * *

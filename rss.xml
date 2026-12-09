@@ -4,7 +4,7 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:58:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:54:52 GMT</lastBuildDate>
     
     <item>
       <title>The Recursive Wound</title>
@@ -55,19 +55,19 @@
     </item>
 
     <item>
-      <title>Applied Case: Just Talk to the Neighbors</title>
-      <link>https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.html</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-      <description>The cloud has selected a pretty dangerous neighborhood.</description>
-    </item>
-
-    <item>
       <title>Yi Ding 2: The Roar of Time</title>
       <link>https://modalpathethics.com/yi-ding-and-the-roar-of-time/</link>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.html</guid>
       <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
       <description>Justice may be required.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: Just Talk to the Neighbors</title>
+      <link>https://modalpathethics.com/applied-case-just-talk-to-the-neighbors/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The cloud has selected a pretty dangerous neighborhood.</description>
     </item>
 
     <item>
@@ -104,19 +104,19 @@ The verdict was in the title.</description>
     </item>
 
     <item>
-      <title>THOUGHT GAUNTLET: REMATCH</title>
-      <link>https://modalpathethics.com/thought-gauntlet-rematch/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <description>New Game Plus.</description>
-    </item>
-
-    <item>
       <title>Applied Case: The Guardian Accidentally Manifests Modal Path Ethics</title>
       <link>https://modalpathethics.com/applied-case-the-guardian-accidentally-manifests-modal-path-ethics/</link>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <description>Seventeen readers attempt to explain manifestation. One of them constructs a building. Another dismantles the entire metaphysical apparatus.</description>
+    </item>
+
+    <item>
+      <title>THOUGHT GAUNTLET: REMATCH</title>
+      <link>https://modalpathethics.com/thought-gauntlet-rematch/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>New Game Plus.</description>
     </item>
 
     <item>
@@ -192,14 +192,6 @@ The verdict was in the title.</description>
     </item>
 
     <item>
-      <title>Transition Action: The Leg Has Veto Power</title>
-      <link>https://modalpathethics.com/transition-action-the-leg-has-veto-power/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <description>INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.</description>
-    </item>
-
-    <item>
       <title>What Is It Like to Be Certain?</title>
       <link>https://modalpathethics.com/what-is-it-like-to-be-certain/</link>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/what-is-it-like-to-be-certain.html</guid>
@@ -208,11 +200,11 @@ The verdict was in the title.</description>
     </item>
 
     <item>
-      <title>Applied Case: The Customer Builds an Exit</title>
-      <link>https://modalpathethics.com/applied-case-the-customer-builds-an-exit/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Jensen Huang feared an AI world built on hardware America did not control. Washington is now testing how quickly that world can be built.</description>
+      <title>Transition Action: The Leg Has Veto Power</title>
+      <link>https://modalpathethics.com/transition-action-the-leg-has-veto-power/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
+      <description>INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.</description>
     </item>
 
     <item>
@@ -221,6 +213,14 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html</guid>
       <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
       <description>Never announces intentions.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: The Customer Builds an Exit</title>
+      <link>https://modalpathethics.com/applied-case-the-customer-builds-an-exit/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html</guid>
+      <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Jensen Huang feared an AI world built on hardware America did not control. Washington is now testing how quickly that world can be built.</description>
     </item>
 
     <item>
@@ -344,19 +344,19 @@ The verdict was in the title.</description>
     </item>
 
     <item>
-      <title>Applied Case: AngelEye</title>
-      <link>https://modalpathethics.com/applied-case-angeleye/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-angeleye.html</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Who gets to question the guardian?</description>
-    </item>
-
-    <item>
       <title>Unethical Agents: The Teacher Says I Get Full Credit.</title>
       <link>https://modalpathethics.com/applied-case-the-teacher-says-i-get-full-credit/</link>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-teacher-says-i-get-full-credit.html</guid>
       <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
       <description>This would flunk many.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: AngelEye</title>
+      <link>https://modalpathethics.com/applied-case-angeleye/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-angeleye.html</guid>
+      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Who gets to question the guardian?</description>
     </item>
 
     <item>
