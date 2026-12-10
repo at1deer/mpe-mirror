@@ -4,8 +4,25 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 03:31:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:25:48 GMT</lastBuildDate>
     
+    <item>
+      <title>Post-Game: METAL GEAR Mk. II</title>
+      <link>https://modalpathethics.com/post-game-metal-gear-mk-ii/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/post-game-metal-gear-mk-ii.html</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Human primacy, the second intelligence race, and the things intelligence cannot settle.</description>
+    </item>
+
+    <item>
+      <title>Future Smarter Me</title>
+      <link>https://modalpathethics.com/future-smarter-me/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/future-smarter-me.html</guid>
+      <pubDate>Thu, 10 Dec 2026 11:59:00 GMT</pubDate>
+      <description>
+Manifestation, artificial inheritance, and an argument for leaning into update-aware reasoning.</description>
+    </item>
+
     <item>
       <title>Australia Without the Australians</title>
       <link>https://modalpathethics.com/australia-without-the-australians/</link>
@@ -390,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
       <description>Less work should mean more life available to live. That requires an actual arrangement connecting the saved labor to the people released from it.</description>
-    </item>
-
-    <item>
-      <title>Amartya Sen, Martha Nussbaum, and Modal Path Ethics</title>
-      <link>https://modalpathethics.com/amartya-sen-martha-nussbaum-and-modal-path-ethics/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/amartya-sen-martha-nussbaum-and-modal-path-ethics.html</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <description>An overdue engagement. Real opportunities, organized continuations, and what bears the loss.</description>
-    </item>
-
-    <item>
-      <title>Tales of Distortion: The Dam Is Fine</title>
-      <link>https://modalpathethics.com/tales-of-distortion-the-dam-is-fine/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/tales-of-distortion-the-dam-is-fine.html</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Longarone is not.</description>
     </item>
   </channel>
 </rss>

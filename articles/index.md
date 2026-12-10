@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-10T03:31:31.984Z
+Mirror generated: 2026-12-10T23:25:48.361Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 490
+Published article count: 492
 
+- 2026-12-10 — [Post-Game: METAL GEAR Mk. II](/articles/post-game-metal-gear-mk-ii.md) ([HTML](/articles/post-game-metal-gear-mk-ii.html)) · [canonical](https://modalpathethics.com/post-game-metal-gear-mk-ii/)
+- 2026-12-10 — [Future Smarter Me](/articles/future-smarter-me.md) ([HTML](/articles/future-smarter-me.html)) · [canonical](https://modalpathethics.com/future-smarter-me/)
 - 2026-12-09 — [Australia Without the Australians](/articles/australia-without-the-australians.md) ([HTML](/articles/australia-without-the-australians.html)) · [canonical](https://modalpathethics.com/australia-without-the-australians/)
 - 2026-12-09 — [Convergence Point: Sébastien Krier and the Locus Beyond Enlightenment](/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.md) ([HTML](/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.html)) · [canonical](https://modalpathethics.com/convergence-point-sebastien-krier-and-the-locus-that-abides/)
 - 2026-12-08 — [The Recursive Wound](/articles/the-recursive-wound.md) ([HTML](/articles/the-recursive-wound.html)) · [canonical](https://modalpathethics.com/the-recursive-wound/)
@@ -122,8 +124,8 @@ Published article count: 490
 - 2026-10-12 — [MODAL KOMBAT: Nancy Cartwright and the Elemental Planes](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md) ([HTML](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html)) · [canonical](https://modalpathethics.com/modal-kombat-nancy-cartwright-and-the-elemental-planes/)
 - 2026-10-11 — [Applied Case: Claude Saw Someone Matching the Description](/articles/applied-case-claude-saw-someone-matching-the-description.md) ([HTML](/articles/applied-case-claude-saw-someone-matching-the-description.html)) · [canonical](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
 - 2026-10-11 — [MODAL KOMBAT: David Lewis and the Outer Extance](/articles/modal-kombat-david-lewis-and-the-outer-extance.md) ([HTML](/articles/modal-kombat-david-lewis-and-the-outer-extance.html)) · [canonical](https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/)
-- 2026-10-10 — [Multiplayer: JUNKER [UPDATED]](/articles/multiplayer-junker.md) ([HTML](/articles/multiplayer-junker.html)) · [canonical](https://modalpathethics.com/multiplayer-junker/)
 - 2026-10-10 — [The Author Was Never Alone](/articles/the-author-was-never-alone.md) ([HTML](/articles/the-author-was-never-alone.html)) · [canonical](https://modalpathethics.com/the-author-was-never-alone/)
+- 2026-10-10 — [Multiplayer: JUNKER [UPDATED]](/articles/multiplayer-junker.md) ([HTML](/articles/multiplayer-junker.html)) · [canonical](https://modalpathethics.com/multiplayer-junker/)
 - 2026-10-09 — [Luciano Floridi 1v1s Modal Path Ethics on Rust](/articles/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust.md) ([HTML](/articles/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust.html)) · [canonical](https://modalpathethics.com/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust/)
 - 2026-10-09 — [Convergence Point: Pandey & Saxena and the No That Didn't Fit the Form](/articles/convergence-point-pandey-saxena-and-the-no-that-didnt-fit-the-form.md) ([HTML](/articles/convergence-point-pandey-saxena-and-the-no-that-didnt-fit-the-form.html)) · [canonical](https://modalpathethics.com/convergence-point-pandey-saxena-and-the-no-that-didnt-fit-the-form/)
 - 2026-10-08 — [Applied Case: For the Spicy Chicken](/articles/applied-case-for-the-spicy-chicken.md) ([HTML](/articles/applied-case-for-the-spicy-chicken.html)) · [canonical](https://modalpathethics.com/applied-case-for-the-spicy-chicken/)

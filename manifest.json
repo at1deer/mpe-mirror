@@ -1,13 +1,56 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-10T03:31:31.984Z",
+  "generated_at": "2026-12-10T23:25:48.361Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 490,
+  "article_count": 492,
   "articles": [
+    {
+      "title": "Post-Game: METAL GEAR Mk. II",
+      "slug": "post-game-metal-gear-mk-ii",
+      "published_at": "2026-12-10T06:00:00.000-06:00",
+      "updated_at": "2026-12-10T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/post-game-metal-gear-mk-ii/",
+      "excerpt": "Human primacy, the second intelligence race, and the things intelligence cannot settle.",
+      "tags": [
+        "Post-Game",
+        "Inner Apocalypse",
+        "Justice",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/post-game-metal-gear-mk-ii.md",
+      "mirror_html_path": "/articles/post-game-metal-gear-mk-ii.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/post-game-metal-gear-mk-ii.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/post-game-metal-gear-mk-ii.html",
+      "sha256_plaintext": "bae211439be17da2185359dea1c6305c531751bbd43e100a4c53084c31dc4420"
+    },
+    {
+      "title": "Future Smarter Me",
+      "slug": "future-smarter-me",
+      "published_at": "2026-12-10T05:59:00.000-06:00",
+      "updated_at": "2026-12-10T05:58:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/future-smarter-me/",
+      "excerpt": "\nManifestation, artificial inheritance, and an argument for leaning into update-aware reasoning.",
+      "tags": [
+        "Modal Systems",
+        "Modal Path Ethics",
+        "Unethical Agents"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/future-smarter-me.md",
+      "mirror_html_path": "/articles/future-smarter-me.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/future-smarter-me.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/future-smarter-me.html",
+      "sha256_plaintext": "8b0089d87f5d08d02b7f346ec14d9e89f228cbddc317d5519174ee467120f085"
+    },
     {
       "title": "Australia Without the Australians",
       "slug": "australia-without-the-australians",
@@ -2374,6 +2417,26 @@
       "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
     },
     {
+      "title": "The Author Was Never Alone",
+      "slug": "the-author-was-never-alone",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-10-10T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
+      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
+      "tags": [
+        "Modal Path Ethics",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
+      "mirror_html_path": "/articles/the-author-was-never-alone.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
+      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
+    },
+    {
       "title": "Multiplayer: JUNKER [UPDATED]",
       "slug": "multiplayer-junker",
       "published_at": "2026-10-10T06:00:00.000-05:00",
@@ -2394,26 +2457,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
       "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
-    },
-    {
-      "title": "The Author Was Never Alone",
-      "slug": "the-author-was-never-alone",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-10-10T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
-      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
-      "tags": [
-        "Modal Path Ethics",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
-      "mirror_html_path": "/articles/the-author-was-never-alone.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
-      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",

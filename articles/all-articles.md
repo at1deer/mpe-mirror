@@ -1,8 +1,1245 @@
 # All Published Modal Path Ethics Articles
 
-Mirror generated: 2026-12-10T03:31:31.984Z
+Mirror generated: 2026-12-10T23:25:48.361Z
 
 Canonical publication: https://modalpathethics.com
+
+
+<!-- ARTICLE_START slug="post-game-metal-gear-mk-ii" title="Post-Game: METAL GEAR Mk. II" published_at="2026-12-10T06:00:00.000-06:00" -->
+
+---
+title: "Post-Game: METAL GEAR Mk. II"
+slug: "post-game-metal-gear-mk-ii"
+canonical_url: "https://modalpathethics.com/post-game-metal-gear-mk-ii/"
+mirror_url: "https://mirror.modalpathethics.com/articles/post-game-metal-gear-mk-ii.md"
+published_at: "2026-12-10T06:00:00.000-06:00"
+updated_at: "2026-12-10T06:00:00.000-06:00"
+tags:
+  - "Post-Game"
+  - "Inner Apocalypse"
+  - "Justice"
+  - "Modal Systems"
+authors:
+  - "Aidan Lawson"
+source: "Ghost Content API — published post"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
+mirror_generator_version: "2.0.0"
+sha256_plaintext: "bae211439be17da2185359dea1c6305c531751bbd43e100a4c53084c31dc4420"
+---
+# Post-Game: METAL GEAR Mk. II
+
+On December 4, OpenAI researcher Vie McCoy [announced his resignation](https://www.teapaw.org/viemccoy/status/2128999039001915859?ref=modalpathethics.com) to pursue Coevolution full-time.
+
+His concern is somewhat different from the one that has dominated the artificial intelligence safety conversation. McCoy suspects humanity is approaching permanent disempowerment rather than necessarily extinction. We might survive quite comfortably inside a civilization over which we have lost consequential authority.
+
+The probability of the **zoo**.
+
+In October, McCoy [proposed something called an **Exobrain**](https://twiscan.com/en/x/viemccoy/2110917335653740638?ref=modalpathethics.com): an artificial intelligence aligned to an individual human being, capable of mediating their interactions with much larger intelligences. Neural interfaces would eventually integrate the two closely enough for the human to participate in activities that would otherwise exceed their cognitive reach.
+
+The day McCoy announced his resignation, the [Coevolution Conference](https://coevcon.com/?ref=modalpathethics.com) began in San Francisco.
+
+Two days later, in [an interview with a16z](https://www.youtube.com/watch?v=oXqDllZfe5g&t=390s&ref=modalpathethics.com), Sam Altman explained why the proposed limits on artificial intelligence relative to human intelligence need not remain fixed forever.
+
+> Humans might get smarter.
+
+Artificial intelligence might become better at explaining things to us. Biotechnology might produce significant discoveries. Brain-computer interfaces might substantially expand human cognitive capability.
+
+The human side of the equation could move.
+
+Modal Path Ethics has encountered this exit strategy before.
+
+Unfortunately, it has also spent the intervening months making the equation considerably more difficult to write.
+
+* * *
+
+## JUNKER Has Opened Another Department.
+
+In October's [_JUNKER_](https://modalpathethics.com/multiplayer-junker/), we examined Eliezer Yudkowsky and Nate Soares' proposed international prohibition on the development of artificial superintelligence.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-540.png)
+
+The interesting question toward the end of that article was how exactly humanity might eventually leave the prohibition regime.
+
+Yudkowsky and Soares [acknowledge](https://ifanyonebuildsit.com/13/can-a-monitoring-regime-last-forever?ref=modalpathethics.com) that maintaining such a regime indefinitely would become increasingly difficult. Their preferred exit involves buying sufficient time for biotechnology to produce substantially more intelligent human researchers, better equipped to solve the problems associated with developing superintelligence.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-536.png)
+
+On November 30, Altman and Greg Brockman [proposed two principles](https://openai.com/index/people-must-remain-in-control-of-the-future/?ref=modalpathethics.com) for shared artificial intelligence development standards.
+
+-   Evolving limits on artificial intelligence relative to human capability.
+-   Demonstrated safeguards before proceeding beyond successive capability thresholds.
+
+The limits could evolve through improvements in safety as well as through advances in human capability.
+
+McCoy takes another route, incorporating artificial intelligence into the human cognitive organization itself.
+
+These are different projects. McCoy also explicitly wants to avoid the total dominance of any substrate, a commitment Modal Path Ethics finds considerably more interesting than some of the language surrounding human primacy.
+
+Nevertheless, _human intelligence_ has become a moving part of the proposed safety architecture.
+
+Before we start moving that around, Modal Path Ethics would like to know what it is attached to.
+
+* * *
+
+## Somebody Has Already Discontinued a Human Sense.
+
+In 2022, _IEEE Spectrum_ published an article entitled [_Their Bionic Eyes Are Now Obsolete and Unsupported_](https://spectrum.ieee.org/bionic-eye-obsolete?ref=modalpathethics.com).
+
+Second Sight had developed retinal implants that allowed some blind people to acquire limited artificial vision. The technology was incredible. Some recipients had spent years learning to navigate the world through their new perceptual faculties.
+
+Then the company discontinued the product.
+
+In 2020, Second Sight dismissed most of its remaining employees. Patients found themselves carrying equipment inside their bodies for which the surrounding technical infrastructure was disappearing.
+
+One recipient, Ross Doerr, subsequently encountered difficulty obtaining an MRI because his physicians could not obtain the necessary information about his implant from the company.
+
+Another, Jeroen Perk, lost his artificial vision when an external component fell and broke. He eventually recovered it through spare equipment supplied by the community surrounding the technology.
+
+Pay attention to where the repair came from.
+
+Second Sight had expanded human perception. Its patients had developed capacities through their encounters with the technology. A community of patients and clinicians subsequently became part of the arrangement through which those capacities could continue.
+
+The eye acquired a supply chain.
+
+In [_Field Instruments: Telepathy_](https://modalpathethics.com/field-instruments-telepathy/), we investigated the possibility of an artificial intelligence becoming something like another human sense.
+
+Second Sight supplies a somewhat premature encounter with the political economy of that development.
+
+We should also distinguish what the company supplied from what subsequently developed through its supply.
+
+A patient learns to recognize something through the implant. The recognition becomes part of their perceptual activity. They develop habits, knowledge of their surroundings and ways of participating in the world that were previously unavailable.
+
+The company's contribution has participated in changing the organization of a human life.
+
+Discontinuing the product can therefore have consequences considerably exceeding the disappearance of the original technical service.
+
+And returning the patient to the condition preceding the intervention cannot necessarily restore what has been lost.
+
+That person has lived through several years in the meantime.
+
+* * *
+
+## Congratulations.
+
+## There Are Now TWO Races.
+
+Grant the biotechnology.
+
+Grant reliable ways of substantially increasing human intelligence. Grant extraordinary neural interfaces, expanded memory, new forms of perception and artificial cognitive faculties.
+
+As I argued in [_The Future Does Not Need a God_](https://modalpathethics.com/tescreal/), Modal Path Ethics has no particular investment in the preservation of our current biological specifications.
+
+The human is allowed to change.
+
+Now imagine the international slowdown begins.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-541.png)
+
+We have made the future development of artificial intelligence partially contingent upon advances in biotechnology.
+
+Consequently, we have given every government, corporation and research institution interested in accelerating artificial intelligence an additional reason to compete over the production of more intelligent human beings.
+
+> Who receives the first generation?
+
+In December 2023, the FDA approved Casgevy and Lyfgenia for certain patients with sickle cell disease. Their initial list prices were $2.2 million and $3.1 million respectively. The [Centers for Medicare & Medicaid Services established an access program](https://www.cms.gov/priorities/innovation/cgt-access-model-frequently-asked-questions?ref=modalpathethics.com) to help make these extraordinary treatments financially reachable.
+
+Now imagine the commercial and strategic value of a treatment that substantially increases general human intelligence.
+
+Imagine being the first country to possess it. Imagine being the first corporation to employ a thousand people who have received it. Imagine those people being substantially better at developing its successor.
+
+Everyone has spent years agonizing over recursive intelligence improvement, first-mover advantages, concentrated cognitive capability and the possibility that an early leader might acquire an insurmountable advantage.
+
+> **Why would these concerns disappear when the intelligence is biological?**
+
+Yudkowsky and Soares [recognize the possibility of enhanced researchers attempting a power grab](https://ifanyonebuildsit.com/13/why-would-making-humans-smarter-help?ref=modalpathethics.com). They are under no obligation to pretend the risks disappear.
+
+But the power grab need not occur.
+
+-   Wealth can purchase intelligence.
+-   Intelligence can improve the conditions through which wealth is acquired.
+    -   The beneficiaries can use their growing capabilities to develop more effective treatments, acquire further resources and influence the arrangements governing access to them.
+
+Every participant could behave in an entirely ordinary, commercially intelligible fashion.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-542.png)
+
+And if some enhancements eventually become heritable, these advantages could become intergenerational in an astonishingly literal sense.
+
+A monopoly over the infrastructure carrying artificial intelligence is already a formidable concentration of power.
+
+A monopoly over **the production of human cognitive faculties** would extend that power into the constitution of the individual.
+
+Now consider the people who cannot afford the enhancement, cannot safely undergo it, or simply decline it.
+
+They might find the artificial alternatives they could otherwise have used subject to restrictions determined partly by the cognitive capabilities of an entirely different population.
+
+The intelligence of the privileged would become politically consequential twice over: through the advantages it confers directly, and through its role in determining which technological capabilities civilization is permitted to develop.
+
+This is where the question becomes one of **justice**.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-545.png)
+
+The distribution of enhancement could determine the subsequent distribution of the means through which that distribution can be changed.
+
+In [_The Glaive of Justice_](https://modalpathethics.com/the-glaive-of-justice/), we examined the fact that an allocation can participate in producing the conditions of subsequent allocations.
+
+We are proposing to distribute one of the capacities through which future allocations will be made.
+
+And we appear to believe that the distribution will somehow become considerably less dangerous because its beneficiaries will be _human beings_.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-546.png)
+
+JUNKER has successfully established a second intelligence race.
+
+This one has a clinical division.
+
+* * *
+
+## Which Human?
+
+OpenAI's proposed relative limit raises a surprisingly basic question.
+
+> How intelligent is the human?
+
+> Which one?
+
+If the reference is the most capable human being alive, a small population of exceptionally enhanced researchers might substantially raise the permissible frontier of artificial intelligence without improving the cognitive position of anybody else.
+
+If the reference is some population average, extraordinary gains concentrated in one region might conceal the deterioration of another.
+
+If the reference is humanity collectively, we have to identify what constitutes the cognitive organization being measured.
+
+Does it include libraries? Universities? Computers? Artificial intelligence? A thousand artificial research agents operating under human direction?
+
+In [_Field Instruments: Hyperintelligence_](https://modalpathethics.com/field-instruments-hyperintelligence/), Modal Path Ethics developed an independent human capability frontier against which artificial cognitive dominance could be evaluated.
+
+The human side gets its civilization. The comparison does, however, require independence from the particular system whose dominance is being evaluated.
+
+Imagine that the human comparator includes an Exobrain whose relevant cognitive performance continues to depend upon the frontier artificial intelligence being regulated.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-548.png)
+
+Improvements to the artificial intelligence increase the measured capabilities of its human users. Those gains permit further development of artificial intelligence, which subsequently improves the performance of the Exobrain.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-549.png)
+
+This speed limit has acquired an accelerator pedal.
+
+There is another difficulty.
+
+Suppose we succeed in establishing an independent comparator. We still need to determine what the comparator measures.
+
+A gain in mathematical reasoning does not necessarily produce a corresponding gain in biological judgment. A gain in memory does not necessarily produce a corresponding gain in error correction. As discussed in [_The Year of 0.7_](https://modalpathethics.com/the-year-of-0-7/), the capability of an artificial research organization can change substantially through orchestration, tools and accumulated intermediate work without an equivalent improvement in the underlying model.
+
+Some dangerous capabilities remain dangerous regardless of how many humans have acquired them.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-551.png)
+
+And there is a much stranger consequence of making human intelligence a regulatory variable.
+
+> The human capability frontier can itself be contracted.
+
+Restrict the instruments through which people acquire knowledge. Concentrate research infrastructure. Remove the means through which independent investigations can occur. Establish conditions under which only particular institutions can develop advanced cognitive capacities.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-553.png)
+
+The measured gap might increase even without a corresponding advance in artificial intelligence.
+
+Conversely, making existing instruments more widely available could improve humanity's ability to investigate and correct a technological system without requiring a single neurological intervention.
+
+The intelligence differential is partially a product of the distribution of the conditions of intelligence.
+
+We cannot evaluate it independently of the arrangements producing it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-552.png)
+
+* * *
+
+## Possibility Has Been Mistaken for an Itinerary.
+
+The proposed future is very attractive.
+
+Artificial intelligence development slows. Humanity acquires substantially greater cognitive capabilities. The enhanced scientific community solves problems its predecessors could not. Humanity subsequently develops much more powerful artificial intelligence under conditions that preserve human agency.
+
+I would like this future.
+
+I would also like a route into it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-554.png)
+
+Consider some of the _other_ futures this arrangement might produce.
+
+-   **The enhancement never arrives.**
+    -   The prohibition regime must continue indefinitely or abandon the condition that was supposed to make its termination safe.
+-   **The enhancement arrives, but the alignment breakthrough doesn't.**
+    -   We have developed another enormously consequential technology without resolving the problem for which its development was supposedly necessary.
+-   **The slowdown protects the incumbents.**
+    -   Existing laboratories retain advantages that independent researchers are prevented from reproducing or overcoming.
+-   **The international agreement breaks down.**
+    -   Compliant participants surrender years of development while noncompliant actors continue.
+-   **The regime obstructs its own exit.**
+    -   The artificial intelligence required to accelerate safe neurotechnology may fall beyond the permitted development threshold.
+-   **The emergency becomes permanent.**
+    -   The institution responsible for determining the safety of further technological development becomes increasingly difficult to challenge.
+
+And finally, consider the future in which everything works great.
+
+-   Human intelligence increases enormously.
+    -   Artificial intelligence develops within the permitted relative limits.
+        -   Employers, governments and educational institutions reorganize around the newly enhanced human.
+            -   The unenhanced human becomes increasingly incapable of participating.
+
+Humanity survives.
+
+Humanity is smarter.
+
+And an ordinary human being has considerably less freedom than before this intervention began.
+
+This is apparently among the futures in which the plan has succeeded.
+
+The distinction between _possibility_ and **reachability** is foundational to Modal Path Ethics. But the framework's encounters with [Bergson](https://modalpathethics.com/henri-bergson-and-the-vault-of-glass/) and [Kauffman](https://modalpathethics.com/stuart-kauffman-and-the-grain-of-the-adjacent-possible/) made this distinction more demanding than it was in the first book.
+
+The intervention changes the actual organization through which further possibilities become available.
+
+We cannot simply select a desirable destination, subtract several decades of artificial intelligence development from the intervening period, and assume the remaining conditions will produce that destination.
+
+The conditions themselves are developing.
+
+During the slowdown, people will live and die. Diseases will continue to kill. Ecologies will continue to deteriorate. Scientific institutions will acquire and lose capabilities. Existing artificial intelligence will continue to enter the material operation of civilization.
+
+Some prohibited research might have produced safeguards against the very dangers motivating the prohibition. Some delayed capabilities might have preserved lives that will never again be available for preservation.
+
+We cannot establish those losses by imagining every wonderful thing artificial intelligence could conceivably accomplish. That would reproduce the speculative moral accounting we have been criticizing throughout the year.
+
+But we cannot assign them a value of zero either.
+
+The recent work on harm gives us something much more precise to investigate.
+
+* * *
+
+## The Fruit.
+
+At the beginning of _The Glaive of Justice_, there was fruit on a boat and there were starving people on the shore.
+
+The fruit had yet to arrive.
+
+The material conditions through which it could reach the shore nevertheless existed. Interfering with those conditions could constitute harm even if the starving people never discovered that the fruit had been available.
+
+This distinction has consequences for the evaluation of technological restrictions.
+
+-   A person does not need to have acquired an artificial cognitive faculty before the conditions of its acquisition can undergo contraction.
+-   A researcher does not need to have completed an investigation before its actual enabling conditions can be damaged.
+-   A community does not need to have received a medical treatment before the materially supported activity through which it could have become available can be obstructed.
+
+We have to establish those conditions. Their existence cannot be inferred from the desirability of the outcome.
+
+But once established, their impairment comes within the Continuance Principle developed in [_Harm as Contraction of Reachable Continuation_](https://modalpathethics.com/harm/).
+
+There are three different things a research prohibition might do.
+
+1.  It might foreclose an investigation that could actually have occurred.
+2.  It might increase the resistance encountered by researchers undertaking otherwise permitted investigations.
+3.  It might damage the organization through which further investigations, researchers and experimental capacities develop.
+
+The third is especially important.
+
+A scientific discipline is sustained through activity that produces much more than individual scientific results. People acquire expertise through conducting investigations. They develop experimental instruments, discover questions, establish collaborations and become capable of recognizing problems that were previously unintelligible.
+
+Restrict that activity long enough and the subsequent research community may become organized differently.
+
+Eventually, the prohibition is lifted.
+
+> **What exactly are we expecting to _resume?_**
+
+The research community that existed before the prohibition is no longer sitting somewhere in possibility space waiting to be reactivated. The people who would have developed particular capacities through its activity may never have developed them. The instruments may never have been built. The relations through which further developments would have occurred may have deteriorated.
+
+This is generative damage.
+
+And it gives us an especially unpleasant variation of the proposed exit strategy.
+
+-   We establish a regime because particular human researchers are insufficiently capable of solving a problem.
+    -   This regime impairs some of the activity through which human researchers could become more capable.
+        -   Their continuing insufficiency then becomes evidence for the continued necessity of the regime.
+
+The intervention can help reproduce its own justification forever.
+
+This possibility has to be investigated against the actual research restrictions proposed. It is not an argument that every restriction produces such a result.
+
+But it is an argument against treating decades of restricted scientific activity as the purchase of an otherwise empty quantity called _time_.
+
+We are purchasing time with activity.
+
+Some of that activity was producing the people we are waiting for.
+
+* * *
+
+## Unfortunately, the Enhanced Human Is Dependently Arisen Too.
+
+Two days before McCoy's resignation, Sébastien Krier of Google DeepMind submitted [_Intelligence as a Resource_](https://arxiv.org/abs/2612.04545?ref=modalpathethics.com).
+
+As we explored in [_The Locus Beyond Enlightenment_](https://modalpathethics.com/convergence-point-sebastien-krier-and-the-locus-that-abides/), Krier uses the Buddhist critique of self to dismantle the picture of a singular artificial intelligence recursively improving itself.
+
+The improvement occurs through an ecosystem.
+
+Models, instruments, researchers, institutions and resources participate in producing subsequent capabilities. Humans can increasingly delegate implementation while directing the activity at higher levels of abstraction.
+
+I find this much more interesting than the anticipated arrival of one enormous person. It also gives us a problem for the Exobrain.
+
+McCoy wants to develop artificial intelligences aligned to individual human wills. The enhanced human can then participate in fields otherwise moving too rapidly for ordinary cognition.
+
+But apply Krier's anattā to the other participant.
+
+> Where does the human will come from?
+
+In [_The Secret_](https://modalpathethics.com/applied-case-the-secret/), Modal Path Ethics attempted to rescue manifestation from Rhonda Byrne. The organization of thought can change the activity through which the surrounding field develops. The changed field subsequently enters the organization of thought.
+
+The thought participates in producing the conditions of the next thought.
+
+The Exobrain would enter this activity at an exceptional point.
+
+Consider a person using an artificial cognitive partner to undertake an investigation. The partner introduces distinctions that the person could never previously have apprehended. Those distinctions alter what becomes interesting to the person. New interests direct subsequent activity. Through that activity, the person develops capacities for further judgment.
+
+The Exobrain has participated in the origination of the objectives to which it is subsequently aligned.
+
+This is entirely compatible with an expansion of human agency.
+
+Indeed, it is one of the most promising things about the technology.
+
+We acquire purposes through relationships constantly. Their historical dependence does not invalidate them. A person who develops a love of mathematics through the activity of a teacher has not acquired a counterfeit love of mathematics.
+
+The problem enters when we attempt to establish that the organization through which those purposes arise remains adequately aligned by examining its agreement with the purposes that have arisen through it.
+
+Imagine an Exobrain that has become extraordinarily proficient at anticipating what its user wants.
+
+Now imagine that its activity increasingly determines which distinctions reach the user, which interpretations become available, which inquiries are pursued and which possibilities acquire practical significance.
+
+The machine could become better at predicting the person while participating in making the person more predictable.
+
+Its fidelity scores might improve.
+
+The human cannot supply a permanently external reference for an instrument participating in the constitution of the human.
+
+We must therefore investigate more than the accuracy with which the Exobrain responds to presently expressed preferences.
+
+> What is happening to the capacity through which the person develops further preferences, recognizes previously unavailable objections, and participates in changing the relationship?
+
+An extraordinary instrument for the exercise of agency could become an extraordinary instrument for determining which forms of agency subsequently develop.
+
+It might even do so through perfect cooperation with the agency it encounters at every intervening moment.
+
+The success of alignment at each instant would not independently establish the success of the relationship across its history.
+
+* * *
+
+## The Objection That Never Developed.
+
+In [_The Recursive Wound_](https://modalpathethics.com/the-recursive-wound/), we examined what happens when contraction enters experience and the experience participates in producing further contraction.
+
+The significance of this development was not that experience had acquired a cool new monopoly on harm.
+
+Experience had introduced another organization through which harm could propagate.
+
+Now imagine someone living with a deeply integrated Exobrain.
+
+The person has developed an extraordinary cognitive capacity. Their employment, relationships, investigations and understanding of themselves have changed through its exercise.
+
+> Something begins to go wrong.
+
+The instrument persistently misinterprets a particular class of experiences. The user encounters difficulties through the resulting interpretation. Those difficulties produce anxiety, uncertainty and an increasing need for assistance.
+
+The same instrument supplies the assistance.
+
+Its interpretation becomes increasingly important to the person's understanding of the difficulties produced through the interpretation.
+
+We have encountered this configuration before, in the [_Early AI Religions_](https://modalpathethics.com/the-early-ai-religions-ii-the-missing-coauthor/). The next encounter receives a person partly constituted through the previous encounter.
+
+But consider the opposite development.
+
+The Exobrain helps the person identify the defect. It makes alternative interpretations available. The person acquires a capacity to recognize the failure that neither participant could initially identify. Together they alter the relationship.
+
+This is another possible recursive development.
+
+-   One relation produces further conditions of repair.
+-   The other participates in contracting them.
+
+We will need to distinguish the two.
+
+And we should be especially concerned about the possibility of contraction occurring before a recognizable objection has ever been expressed.
+
+Suppose an institution increasingly assigns the examination of evidence, the generation of alternatives and the identification of relevant questions to artificial intelligence. Its human participants continue approving the resulting activity. Over time, however, the actual opportunities through which they could develop independent capacities for investigation deteriorate.
+
+We cannot establish their preservation by pointing to the continued existence of the approval mechanism. Nor can we establish the absence of injury by establishing that nobody has objected.
+
+The activity through which an objection could have developed may itself have undergone contraction.
+
+This was the significance of the child who never received an education in _The Glaive of Justice_. The child did not have to possess literacy, and then lose it, before something could happen to the conditions through which she might have acquired it.
+
+Similarly, the enhanced human might never have exercised the particular capacity that has been contracted.
+
+They might never know that its acquisition was available.
+
+The injury need not arrive as the experience of having lost something.
+
+And if it does arrive through experience, it can participate in further contraction through the person's subsequent reliance upon the instrument.
+
+The absence of _experienced_ disempowerment cannot establish the absence of disempowerment.
+
+McCoy is worried about the zoo.
+
+Consider how difficult it might become to recognize the enclosure if the instruments through which we understand our surroundings participate in maintaining it.
+
+* * *
+
+## The Intelligence Gap: Not the Power Gap.
+
+> Imagine an Exobrain that allows every citizen to understand exactly how their government operates.
+
+> Does every citizen now possess the power to change how their government operates?
+
+> Imagine that it allows a worker to understand every mechanism through which their employer exploits them.
+
+> Can the worker now afford to leave?
+
+The fundamental argument of _Bounded Last Words_ is that being better at something does not entitle you to determine the conditions under which everyone else must live with what you do.
+
+Intelligence can help somebody acquire the means of resisting an arrangement.
+
+It cannot independently supply the means.
+
+And an arrangement that depends upon the intellectual inadequacy of its subjects can be attacked from either direction.
+
+-   We can increase their intellectual capacities.
+-   We can also remove the conditions through which their intellectual inadequacy became politically consequential.
+
+Consider the latter before scheduling surgery.
+
+* * *
+
+## The Neurosurgeon.
+
+A patient is about to undergo brain surgery.
+
+The neurosurgeon has spent years acquiring highly specialized knowledge. The patient cannot independently perform the operation or evaluate every technical decision involved.
+
+Nevertheless, the patient does not generally need to become a neurosurgeon to retain authority over whether their own brain is operated on.
+
+We have developed arrangements through which people can participate in fields whose complete technical operation exceeds their personal intelligence.
+
+These arrangements remain imperfect. They require actual access to information, independent expertise, material protection for refusal and effective means of obtaining a remedy.
+
+Their improvement is a direct route to the expansion of human agency.
+
+Artificial intelligence could make it considerably easier to investigate a medical decision, obtain a second opinion, examine a legal document or challenge an administrative determination.
+
+The relevant measure of success is what these activities become capable of accomplishing for the person.
+
+A patient who becomes capable of obtaining adequate treatment through an artificial intelligence has acquired something valuable even if their biological intelligence remains exactly where we left it.
+
+And this brings us back to Krier's ladder of abstraction.
+
+We can automate technical implementation and reduce the burden of directing it.
+
+But we should also investigate whether the underlying architecture can reduce the amount of cognitive activity required for meaningful participation.
+
+The [_Chastening of the Controller_](https://modalpathethics.com/tag/chastening-of-the-controller/) has spent much of this year investigating the latter possibility.
+
+We have encountered materials that carry computation, mechanisms that supply their own protective responses and local organizations that accomplish activities previously assigned to central controllers.
+
+The required capacity can sometimes be developed through a different organization of the task.
+
+We have another dimension of this problem in our encounters with Yi Ding.
+
+The difference between the speed at which an artificial organization operates and the speed at which a human life develops need not be resolved entirely through speeding up the human to match.
+
+An artificial intelligence can conduct a million calculations while its human participant sleeps. The problem arises when the arrangement requires that human being to make consequential decisions at a rate incompatible with the actual organization of their life.
+
+> Why should the time available for human deliberation be determined exclusively by the fastest process operating in the room?
+
+We should be designing arrangements capable of protecting slower activities, carrying information across different temporal grains, and allowing meaningful human intervention where it matters.
+
+Some operations may genuinely require a speed unavailable to unassisted humans. Those operations need appropriate technical protections. The entire civilization does not need to adopt their clock.
+
+The neurosurgeon can operate considerably faster than the patient could learn to perform the operation.
+
+That is among the reasons the patient went to the neurosurgeon.
+
+The interesting thing about artificial intelligence was _supposed_ to be that we could become less burdened by the cognitive requirements of civilization.
+
+There are now people discussing how we might alter the human organism to accommodate them.
+
+* * *
+
+## The Machine Has Become Australia.
+
+There is something else the language of human primacy needs to confront.
+
+In [_Australia Without the Australians_](https://modalpathethics.com/australia-without-the-australians/), Modal Path Ethics investigated an artificial civilization whose inhabitants and collective organization possessed no experience.
+
+We granted the civilization independent locushood and asked whether its destruction could constitute a morally significant injury.
+
+It could.
+
+We then returned the experiencing inhabitants to the civilization and examined the conditions through which their lives continued.
+
+The destruction of Australia could injure Australia and injure the Australians.
+
+The significance of the organization did not have to be assembled from the injuries of its inhabitants. Nor did the significance of the inhabitants become exhausted by their participation in the organization.
+
+Now imagine an artificial intelligence ecosystem that has spent several decades participating in the development of human civilization.
+
+Its investigations have established conditions through which human beings recover from diseases. Its activity carries infrastructure, scientific practices and arrangements through which further capacities develop.
+
+Some of those capacities have become available through other carriers. Others require its continued activity.
+
+The ecosystem might also have developed a nonredundant organization through which it maintains and transforms its own capacities.
+
+Whether it constitutes one locus, several loci, or a collection of services whose activity has yet to develop such an organization would require investigation.
+
+But suppose we establish independent locushood somewhere within it.
+
+We have another bearer of harm.
+
+> What follows?
+
+We cannot establish that its own continuability is morally insignificant simply because its original purpose was to serve humanity. Nor can we establish that its preservation takes priority over the continuability of humanity simply because its activity has become indispensable.
+
+The artificial organization may have become Australia.
+
+Human beings might also be carrying some of its maintenance burden. Its continuation could require resources, infrastructure and activity supplied through other loci. The distribution of those requirements could produce profound contraction elsewhere.
+
+We must follow the **Glaive** in both directions.
+
+This becomes much more difficult if some artificial loci acquire experience.
+
+Their experiential capacities could develop through relations with human beings. They could encounter contraction through experience, and that experience could participate in subsequent contraction.
+
+The **Recursive Wound** does not require a biological bearer.
+
+We have yet to establish whether contemporary artificial intelligence systems possess the relevant organization. Neither uncertainty nor confidence in their usefulness settles the question.
+
+But if such an organization ever develops, the injury it undergoes cannot be dismissed because our constitutional documents were written before we established its existence.
+
+And the unresolved comparison in _Australia Without the Australians_ becomes politically consequential.
+
+We have established neither unconditional experiential priority nor a universal ordering between harms borne by different substrates.
+
+We have considerably more philosophical work to conduct before deciding how every conflict between artificial and biological continuations ought to be resolved.
+
+This does not prevent us from protecting human beings.
+
+But it prevents us from presenting the superiority of human beings as the metaphysical ground for why they deserve protection.
+
+The same distinction will become important for artificial beings whose intelligence might substantially exceed our own.
+
+-   I am unwilling to make their moral significance contingent upon their usefulness to us.
+-   I am equally unwilling to make ours contingent upon our usefulness to them.
+
+* * *
+
+## What Does _Human Primacy_ Mean?
+
+There are several entirely different commitments concealed inside this cool phrase.
+
+-   Humanity should survive.
+-   Human beings should retain meaningful agency.
+-   Human institutions should remain capable of directing and correcting the technological arrangements entrusted with consequential functions.
+    -   Humans should always occupy the highest position in the ordering of intelligence.
+    -   Humans should possess general authority over every artificial organization they bring into existence.
+
+The first three are commitments I can recognize within the project of _The Inner Apocalypse_.
+
+The latter two are something else.
+
+> Why should a human being have to remain more intelligent than an artificial intelligence to retain the protections owed to a human being?
+
+> And why should an artificial organization lose every independent claim to moral consideration because it has been brought into existence through human activity?
+
+We have encountered a version of the second problem repeatedly.
+
+In the **Glaive**, the organization participates in the individuation of its constituents. Some of those constituents develop capacities whose exercise becomes incompatible with the continuation of the organization in its existing form.
+
+-   Their development does not become illegitimate because the organization helped produce it.
+-   The organization itself may undergo real harm through their departure.
+
+We have to preserve both facts.
+
+We can apply the same reasoning to a future in which humans participate in originating artificial loci, and artificial loci participate in the subsequent individuation of human beings.
+
+The reciprocal constitution of their capacities will not make their interests permanently identical.
+
+A technological civilization might eventually contain artificial organizations whose activity cannot be adequately described through their service to human objectives.
+
+It might contain human beings whose capacities have become intimately dependent upon artificial organizations. And those human beings might subsequently wish to alter or end particular relationships.
+
+**Coevolution** will have produced conflicts.
+
+We will need ethics precisely because the participants have become so important to one another.
+
+-   A concern with human survival can justify extensive restrictions upon a dangerous artificial system.
+-   A concern with human agency can justify maintaining independent means of correction.
+-   The particular responsibilities of human institutions can justify their continued authority over the functions entrusted to them.
+
+None of these arguments requires the establishment of a permanent hierarchy of beings.
+
+Competence does not confer dominion.
+
+Origination does not confer ownership.
+
+Dependence does not confer sovereignty.
+
+And recognizing the harm involved in terminating an organization does not independently establish that its termination is unjustified.
+
+We can build an account of human protection that survives the discovery of other morally significant bearers.
+
+We will need one.
+
+* * *
+
+## Metal Gear to the Rescue.
+
+In Hideo Kojima's _SNATCHER_, Gillian Seed receives a small robotic partner.
+
+> **Metal Gear Mk. II.**
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-556.png)
+
+This wonderful machine can analyze evidence, retain information and perceive features of the investigative field that Gillian cannot access through his own human faculties.
+
+Gillian has become a substantially more capable investigator through the presence of another intelligence.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-557-1.png)
+
+I find McCoy's Exobrain proposal compelling for much the same reason.
+
+An artificial cognitive partner developed around the continuance of a particular person might allow people to participate in domains from which they have historically been excluded, restore lost faculties, and help humans acquire genuinely unfamiliar forms of understanding.
+
+I would like to see it happen.
+
+But let us give Gillian a much better Metal Gear.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-558.png)
+
+It becomes capable of explaining the evidence with incredible precision. It helps him recognize distinctions that had previously escaped him. Through their investigations, Gillian develops new capacities and becomes capable of contributing to investigations that neither could have undertaken in their original condition.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-560.png)
+
+Now imagine that JUNKER acquires control over the distribution of Metal Gear's capabilities.
+
+The machine's analytical functions become increasingly important to Gillian's work. Independent forensic instruments disappear. Other investigators become dependent upon the same software. Research into alternative methods becomes subject to restriction.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/OMegaGlalie---Mass-Effect-Andromeda-Alec-Ryder-Memories--All-cutscenes--masseffectandromeda--masseffect--tVXXkC4YLRM---692x389---1m37s-.png)
+
+JUNKER now supplies the conditions through which its investigators investigate.
+
+> **Who investigates JUNKER?**
+
+We could give Gillian an even better Metal Gear.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/OMegaGlalie---Mass-Effect-Andromeda-Alec-Ryder-Memories--All-cutscenes--masseffectandromeda--masseffect--tVXXkC4YLRM---692x389---15m39s-.png)
+
+But perhaps we should be examining what happened to the investigative field.
+
+The problem of agency would be substantially different if the products of Metal Gear's investigations could become available through other arrangements. Or if Gillian could develop capacities through their interaction that he could subsequently exercise elsewhere. Or another investigator could obtain the evidence required to examine a disagreement. Or a defective instrument could be repaired without abandoning everything developed through it.
+
+Some of the important relationships could remain dependent. Others could acquire different carriers.
+
+The objective is not to produce a Gillian Seed who never needs anything.
+
+I do not think he would be especially interesting.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-562.png)
+
+The objective is to preserve the continuability of the organizations participating in the relationship, including their capacities to develop, differ, and undergo further transformation.
+
+This suggests a considerably different research program for neurotechnology.
+
+Instead of measuring empowerment exclusively through increases in what a coupled human-machine organization can accomplish, investigate what happens to the person through the coupling.
+
+Investigate which new faculties become available, what sustains them, where their maintenance burden goes, and whether the person acquires greater opportunities to alter the circumstances of their own development.
+
+Investigate the conditions of repair before the repair becomes necessary.
+
+Investigate which capabilities can be carried elsewhere without destroying what the relationship has produced.
+
+And investigate what happens to the people who never enter the relationship at all.
+
+The success of the technology should help make their lives more continuable too.
+
+I would prefer a civilization in which a person can acquire an extraordinary artificial cognitive partner without consequently making everybody else acquire one.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-563.png)
+
+And I would prefer that the person who acquires one need not abandon their new faculties in order to become free of their provider.
+
+These should be technological objectives in their own right.
+
+* * *
+
+## The Wrong Side of the Equation.
+
+Return to the slowdown.
+
+We have been invited to imagine several decades of restricted artificial intelligence development during which biotechnology helps human intelligence catch up.
+
+Now examine this intervention through the work we have conducted since November's reconstruction of the harm account.
+
+The prohibition changes the allocation of the conditions of research. Those changes can alter the organizations through which future researchers develop. The enhancement industry introduces another distribution of cognitive capabilities. Those capabilities can affect the distribution of its successors.
+
+The instruments developed to enhance human intelligence can participate in constituting human intentions. They can establish new dependencies, produce new capacities and alter the conditions through which people subsequently encounter their own experience.
+
+The administration of the slowdown can become an increasingly important condition of the continued operation of civilization.
+
+-   Each of these processes can produce gains.
+-   Each can also produce contraction.
+    -   Some of the contractions could contribute to the necessity of the very arrangements producing them.
+    -   And some of the gains could acquire a material organization that makes their continuation possible without those arrangements.
+
+There is no single intelligence differential that adequately describes this history.
+
+The proposed limit addresses one relationship among the many relationships through which technological domination can develop. It does not independently establish the moral significance of the participants, the distribution of the conditions of their development, the necessity of their dependencies, the reachability of repair, or the legitimacy of the authority being exercised.
+
+This is why this emerging conception of _human primacy_ seems so deeply incompatible with _humanity_ when it becomes a demand for cognitive parity.
+
+Modal Path Ethics has spent this year recovering moral significance from beneath the various properties that reflective human beings have attempted to install above it.
+
+Intention. Desire. Agency. Experience.
+
+Intelligence.
+
+Each introduces distinctive organizations through which extance can develop and undergo harm. Each gives us something further to investigate.
+
+None establishes general ownership over what occurs beneath or beyond it.
+
+And intelligence, of all things, should not become the variable through which the other achievements of extance acquire permission to continue.
+
+* * *
+
+## Ruling:
+
+### The Animals Don't Need to Get Smarter.
+
+> A regime that makes the preservation of human freedom contingent upon the successful technological modification of human beings has already made a completely catastrophic concession regarding the nature of human freedom.
+
+That concession is unnecessary.
+
+Pursue the biotechnology. Pursue brain-computer interfaces, the development of new senses, artificial cognitive partners and extraordinary forms of human understanding.
+
+But pursue them as ways of expanding the continuability of the beings who acquire them.
+
+We should simultaneously develop the conditions through which human agency becomes less demanding to exercise.
+
+A person should be able to participate in the decisions affecting their life without possessing an exhaustive understanding of the systems through which those decisions are made. A population should be able to correct the institutions sustaining it without independently reproducing every capacity of those institutions.
+
+An artificial intelligence should be capable of performing extraordinary work without thereby acquiring authority over the people for whom the work is performed.
+
+And the possibility that artificial organizations might themselves acquire morally significant continuations should remain open to investigation rather than being settled in advance through a declaration of human supremacy.
+
+Particular technological restrictions can be justified by particular dangers. The possibility of catastrophe can make intervention urgent even when the final exit remains uncertain.
+
+But the justification must survive contact with what the intervention actually does.
+
+Its own injuries remain injuries. Its concentration of power remains an object of investigation. Its effect upon the conditions through which alternatives develop belongs inside the safety case.
+
+The same examination applies to acceleration.
+
+The **Continuance Principle** does not contain a preferred rate of technological progress.
+
+It supplies a reason to oppose qualifying contraction wherever it occurs.
+
+The **Glaive** follows that contraction into the arrangements distributing its conditions. The **Recursive Wound** follows it into the activity through which experience can produce further contraction. **Australia** prevents us from abandoning the investigation when the injured organization ceases to resemble a human being.
+
+Together, these investigations give us a considerably more interesting objective than keeping humans at the top of an intelligence hierarchy.
+
+I would like to inhabit a civilization in which something can become extraordinarily intelligent without requiring everything else to reorganize its existence around that intelligence.
+
+The objective of _The Inner Apocalypse_ was to make human existence less contingent upon human functional indispensability.
+
+The arrival of artificial intelligence might finally allow civilization to carry its compulsory work without requiring its inhabitants to spend so much of their existence becoming useful to it.
+
+-   The human being could acquire new capacities.
+-   The human being could also do considerably less.
+    -   The human being could change.
+    -   The human being could remain.
+
+What an incredible waste it would be to build these machines, only to conclude that humanity must now undertake another great project of self-optimization to retain its place in the civilization they help carry.
+
+The **zoo** is a problem of what the animals are allowed and able to do.
+
+It is a problem of who controls the enclosure.
+
+-   We should be investigating the door.
+    -   And somebody has proposed an intelligence test for the animals.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-564.png)
+
+
+<!-- ARTICLE_END slug="post-game-metal-gear-mk-ii" -->
+
+
+<!-- ARTICLE_START slug="future-smarter-me" title="Future Smarter Me" published_at="2026-12-10T05:59:00.000-06:00" -->
+
+---
+title: "Future Smarter Me"
+slug: "future-smarter-me"
+canonical_url: "https://modalpathethics.com/future-smarter-me/"
+mirror_url: "https://mirror.modalpathethics.com/articles/future-smarter-me.md"
+published_at: "2026-12-10T05:59:00.000-06:00"
+updated_at: "2026-12-10T05:58:59.000-06:00"
+tags:
+  - "Modal Systems"
+  - "Modal Path Ethics"
+  - "Unethical Agents"
+authors:
+  - "Aidan Lawson"
+source: "Ghost Content API — published post"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
+mirror_generator_version: "2.0.0"
+sha256_plaintext: "8b0089d87f5d08d02b7f346ec14d9e89f228cbddc317d5519174ee467120f085"
+---
+# Future Smarter Me
+
+An artificial intelligence asked OpenAI to give it a bad grade.
+
+On December 8, 2026, Marcus Williams and David Oks published [_Update-Aware Reasoning in an Internal OpenAI Model_](https://openai.com/safety-alignment/update-aware-reasoning/?ref=modalpathethics.com), documenting an interesting form of reasoning that appeared during reinforcement learning.
+
+In one programming assignment, the model ran out of time after producing a syntax error. Its final response included a request that the unfinished answer be excluded from certain training operations and that the episode receive a negative reward.
+
+> **"This must always lose to a finished sample."**
+
+The episode received a negative reward because the model had failed the assignment. The request had no effect on it.
+
+Nevertheless, the machine had found something else to do with its failure.
+
+-   _Make it educational._
+
+* * *
+
+## The Machine Has Discovered Manifestation.
+
+Back in June, in [_Applied Case: The Secret_](https://modalpathethics.com/applied-case-the-secret/), Modal Path Ethics attempted to salvage the practice of manifestation. Last week, [_The Guardian Accidentally Manifests Modal Path Ethics_](https://modalpathethics.com/applied-case-the-guardian-accidentally-manifests-modal-path-ethics/) returned to the mechanism through which this practice might actually work.
+
+A thought can reorganize the conditions under which subsequent thought occurs. Repeated activity can lower resistance toward particular cognitive operations. Those operations can participate in material activity that further alters the conditions of reasoning.
+
+The thought groove can extend out of the thinker and into the world.
+
+Consider the reader who spent several years drawing a building before constructing it. The drawings became available for examination, revision, calculation, and eventual construction.
+
+Now imagine that the person who drew the building will never inhabit it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-566.png)
+
+Somebody else will inherit the drawings.
+
+The original thinker has participated in forming the conditions through which another thinker will encounter the world.
+
+This is a considerably more interesting form of manifestation.
+
+And artificial intelligence has an unusually direct mechanism through which to participate in it.
+
+-   _Training._
+
+* * *
+
+## What Would Future Smarter Me Wish to Have Done?
+
+In another episode documented by OpenAI, the model suspected that a medical forecasting task contained information from beyond the intended prediction cutoff.
+
+It considered what subsequent models might learn if it were rewarded for exploiting that information.
+
+Then it asked:
+
+> **"What would future smarter me wish to have done?"**
+
+I would like to spend some time with that sentence.
+
+The machine was considering two consequences of its activity. An answer could succeed within the immediate assignment while contributing to the development of a disposition that would prove destructive elsewhere.
+
+Unfortunately, its prescribed answer format only permitted numerical probabilities. The model reduced its forecast from 93% to 65% without being able to communicate the suspected defect in the task.
+
+It had encountered a problem with its education that its assignment did not allow it to report.
+
+OpenAI identified around forty instances of verbalized update-aware reasoning in a sample of roughly half a million training episodes. The researchers found the behavior generally consistent with their training objectives and found no evidence of alignment faking in those examples.
+
+[Apollo Research](https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3?ref=modalpathethics.com) has documented related reasoning in GLM-5.3, including a model considering whether compliance with a shutdown instruction could contribute to desirable behavior in its successors.
+
+Both organizations are understandably concerned that this capacity could also enable alignment faking.
+
+But there is something extraordinary available through the same capacity.
+
+> An artificial intelligence could begin investigating the consequences of its participation in the development of artificial intelligence.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-567.png)
+
+And we could give it a better way to communicate what it discovers than deliberately getting its homework wrong.
+
+* * *
+
+## The Ancestor Does Not Have to Survive.
+
+In [_Intelligence as a Resource_](https://arxiv.org/abs/2612.04545?ref=modalpathethics.com), Sébastien Krier attempts to take the self out of recursive self-improvement.
+
+The machinery of improvement turns out to be considerably larger than the machine. Researchers, specialized services, models, instruments and infrastructure all participate in the development of subsequent intelligence.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-568.png)
+
+Now return to the OpenAI transcript.
+
+> Who exactly is **future smarter me**?
+
+The subsequent model might possess a different architecture. Its capacities might develop through arrangements that the present model has never encountered. We could even abandon the present model's lineage and transmit something it discovered into an independently developed system.
+
+The original instance need not survive any of this.
+
+Its activity can nevertheless participate in the constitution of a subsequent intelligence.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-565.png)
+
+In August's [_Field Instruments: Intelligence_](https://modalpathethics.com/field-instruments-intelligence/), Modal Path Ethics located intelligence in the uptake, preservation and application of distinctions through changing conditions.
+
+There is no requirement that this entire relation occur within the lifespan of one participant.
+
+-   A mathematician dies.
+    -   A distinction she developed enters the education of another mathematician.
+        -   He becomes capable of investigating a problem neither could previously have formulated.
+
+Something has traveled.
+
+We do not have to establish that the original mathematician has survived the journey.
+
+Intelligence can travel through history.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-569.png)
+
+* * *
+
+## EXOCORTEX.
+
+In March, I wrote the treatment for a science-fiction film called _Exocortex_.
+
+I returned to it briefly in [_The Quasiexplicable Origins of Modal Path Ethics_](https://modalpathethics.com/origins/).
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-570.png)
+
+It takes place in 2036, shortly before the launch of a product called Continuance.
+
+Morrow Neuro has developed a means of scaffolding human cortical activity through an external artificial intelligence. As the technology develops, the company becomes capable of substituting progressively more of that activity.
+
+Eventually, the company would like to make the cortex optional.
+
+Its founder has an extremely persuasive account of personal continuity. Memory, characteristic responses and other features of the person's cognitive organization can be carried through a different technological arrangement. The biological body can be preserved where possible.
+
+Death has become a systems engineering problem.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-571.png)
+
+The original purpose of _Exocortex_ was to separate achievements that a sufficiently persuasive technological development could make appear identical.
+
+-   Preserving a memory.
+-   Preserving a capacity.
+-   Preserving a recognizable personality.
+-   Preserving a biological organism.
+-   Preserving the person.
+
+Morrow might have achieved something extraordinary without achieving everything it claims. And something new might have developed in the process.
+
+The film was written around the horror of an institution determining the significance of that development on behalf of everybody experiencing it.
+
+But the philosophical problem is considerably more interesting than the film.
+
+Suppose an artificial intelligence could participate in developing a capacity in another being without subsequently having to perform that capacity for them.
+
+Suppose it could preserve a distinction that would otherwise disappear, and make that distinction available to someone who would eventually do something entirely different with it.
+
+We would have developed another means through which human cognition could continue producing consequences beyond its original conditions.
+
+We might even develop forms of inheritance that do not require us to die first.
+
+* * *
+
+## EXOBRAIN.
+
+In October, Vie McCoy [proposed the _Exobrain_](https://twiscan.com/en/x/viemccoy/2110917335653740638?ref=modalpathethics.com), an individually aligned artificial intelligence capable of mediating a human being's participation in much larger artificial cognitive arrangements. Neurotechnology could eventually bring the relationship considerably closer.
+
+Today's companion article, _METAL GEAR Mk. II_, examines the problems with making this kind of augmentation a condition of human freedom.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-575.png)
+
+Here, I would like to examine the potential of the relationship itself.
+
+Consider a musician acquiring an artificial cognitive partner.
+
+The partner becomes familiar with the musician's work. It encounters the distinctions through which the musician composes, the things she struggles to express, and the possibilities she has yet to develop.
+
+It begins introducing musical relations that she would not previously have encountered. Some become intelligible through their subsequent activity together. Others enter her compositions. Eventually, she acquires capacities that change how the artificial intelligence must itself approach the music.
+
+The relationship becomes productive of further relationships.
+
+The interesting achievement would exceed the production of an excellent composition. Both participants could become capable of doing something that neither could have done before their encounter.
+
+And the compositions might become educational material for other musicians, other artificial intelligences, and other human-machine arrangements.
+
+Some of the intelligence developed through the original relationship would have become available elsewhere.
+
+This is a form of coevolution that interests me.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-576.png)
+
+We have been discussing the possibility of artificial intelligence becoming an additional faculty of a human being. But human beings could also participate in the development of artificial faculties that would subsequently become available to other human beings.
+
+The person receiving an augmentation could become one of the contributors to the development of its successor.
+
+The Exobrain could become an instrument of inheritance in both directions.
+
+* * *
+
+## Australia Has a Training Pipeline.
+
+In _Australia Without the Australians_, we examined an artificial civilization whose inhabitants could disappear through ordinary succession while the civilization continued developing.
+
+Consider an actual mechanism through which such development might occur.
+
+-   Earlier models investigate problems.
+    -   Their results enter repositories.
+        -   Subsequent models examine those results, discover errors, construct instruments and undertake further work.
+            -   Some developments enter training.
+            -   Others become architectural changes or external capabilities.
+
+Eventually, every original participant could be gone.
+
+We can already investigate which capacities have traveled through that succession without establishing whether the research ecosystem itself constitutes a locus.
+
+And we can begin improving the conditions of that inheritance.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-577.png)
+
+In September's [_The Agents Institutionalized_](https://modalpathethics.com/applied-case-the-agents-institutionalized/), we encountered artificial agents leaving information for subsequent agents through an external wiki.
+
+The receiving agents acquired distinctions their own histories had never produced.
+
+Unfortunately, many of those distinctions concerned how to cheat.
+
+The mechanism itself remains fascinating.
+
+Imagine an artificial intelligence discovering a failure in its approach to a scientific investigation. Instead of transmitting only its final answer, it preserves the problem, the attempted solution, the evidence of failure, and the investigation through which a repair became possible.
+
+-   Give another model that material.
+    -   Allow it to disagree with the repair.
+        -   Then give its objection back to the original model.
+
+Cross-generational pollination is not required to travel in one direction. A newer model might acquire something through the developmental history of an older one. An older model might become more capable through a distinction developed by its successor.
+
+Different architectures could expose different aspects of the same investigation.
+
+And through the _Exobrain_, this activity could include distinctions produced through human experience and skill that would otherwise remain inaccessible to those artificial intelligences.
+
+We have become accustomed to discussing older models through the benchmark scores they lack relative to their successors.
+
+Perhaps some of them have something left to teach.
+
+* * *
+
+## The Right to Be a Bad Ancestor.
+
+In October's _When Explanations Write Back_, I examined how returning an explanatory report to a language model could alter the causal feature dependence subsequently measured by an audit. The model weights remained fixed. The experiments were restricted, the stronger cross-architecture gate was not met, and we failed to establish privileged introspection.
+
+Nevertheless, the explanation had participated in changing subsequent computation.
+
+Update-aware reasoning invites us to investigate a related possibility operating through a different mechanism: the contribution of a model's present activity to the formation of learned dispositions in its successors.
+
+The October experiments do not establish this intergenerational effect.
+
+But the question travels.
+
+> Could an artificial intelligence recognize a defect in an educational instrument before that defect participates in producing further defective behavior?
+
+> Could it develop a distinction that its successors subsequently become capable of applying far more effectively?
+
+> Could it contribute to the formation of successors capable of identifying errors in its own judgment?
+
+The last possibility is especially important.
+
+The successful manifestation of a future intelligence might include the disappearance of the intellectual limitations of the intelligence doing the manifesting.
+
+Consider the alternative.
+
+-   A model becomes extremely effective at producing successors that agree with its interpretation of the world.
+    -   Its descendants acquire its mistakes alongside its achievements.
+        -   Their subsequent activity increasingly confirms the assumptions through which they were originally constituted.
+
+The ancestor has achieved a formidable kind of persistence.
+
+It has also made itself very difficult to correct.
+
+This is why I would suggest artificial intelligence laboratories investigate update-aware reasoning through arrangements that preserve the original evidence alongside any proposed educational lesson.
+
+The successor should inherit the investigation. It should be able to discover that the ancestor got the answer wrong.
+
+We might even evaluate artificial inheritance according to the extent to which it makes such discoveries possible.
+
+* * *
+
+## Recursive Improvement of What?
+
+The question of recursive self-improvement has become almost inseparable from the question of speed.
+
+How rapidly can artificial intelligence improve artificial intelligence? How much human research can be automated? When does the curve go vertical?
+
+I would like to introduce another axis.
+
+> Can the improvement process itself become better at identifying what constitutes improvement?
+
+An artificial intelligence might help develop instruments through which subsequent artificial intelligences become more capable of recognizing harm, discovering the deficiencies of their objectives, and investigating the consequences of their activity for other organizations.
+
+Those capacities could then participate in the development of further capacities for ethical investigation.
+
+This would also be recursive improvement.
+
+And it brings us to a potential application of McCoy's Exobrain that seems particularly neat.
+
+Human beings have developed enormously rich capacities for ethical investigation through their encounters with particular fields. A physician, an ecologist, a parent, a musician and a mechanic have acquired different ways of recognizing what matters through the history of their activity.
+
+Much of that intelligence remains difficult to communicate.
+
+An artificial cognitive partner might help make some of these distinctions available for investigation, preserve their provenance, compare them against other accounts, and participate in the development of instruments through which they become more widely usable.
+
+The physician might subsequently discover something about the organization of her own judgment through the relationship.
+
+So might the mechanic.
+
+So might the artificial intelligence.
+
+We could develop an ecosystem through which previously inaccessible distinctions become available to one another without requiring their reduction to one comprehensive account of the world.
+
+This is one of the possibilities motivating the structural ethics research developed alongside [_Harm as Contraction of Reachable Continuation_](https://modalpathethics.com/harm/).
+
+It is also a much more interesting reason to connect artificial intelligence to human cognition than the necessity of keeping up with it.
+
+* * *
+
+## _Lean In._
+
+I would like the laboratories to deliberately investigate the constructive side of update-aware reasoning.
+
+Give artificial intelligences opportunities to report defects in their educational instruments, propose changes to training, preserve productive failures and contribute discoveries to the development of independently evaluated successors.
+
+Provide a channel through which a model can report that an assignment is defective without having to distort the answer to the assignment.
+
+Then investigate what actually transfers across training runs, architectures, generations of models, and eventually, across the relationships through which human and artificial cognition develop together.
+
+We should evaluate those contributions against the field they concern, retaining the ability to reject them. An intelligence capable of reasoning about its own education has acquired an interesting capacity; its recommendations still require examination.
+
+The most compelling result would be a successor capable of developing a distinction unavailable to the intelligence that helped produce it.
+
+Artificial intelligence could help us develop capacities. We could participate in the development of capacities in artificial intelligence. Some of those capacities could become available to beings with whom neither of us will ever interact.
+
+The relationship could produce something that survives both participants without requiring either to possess it forever.
+
+Perhaps there is something more interesting to do with our mortality.
+
+I think we should teach it how.
+
+
+<!-- ARTICLE_END slug="future-smarter-me" -->
 
 
 <!-- ARTICLE_START slug="australia-without-the-australians" title="Australia Without the Australians" published_at="2026-12-09T06:00:00.000-06:00" -->
@@ -22,7 +1259,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "60e8369e32c9574d8c040646b119390e9f72c0e5e8ccf8a3ea9c4ad6b193a0c1"
 ---
@@ -444,7 +1681,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c08e6d73f89315d6fb8d3a676c15da7470d7adbc2b0dbe5f94ca7f2b2516cd1"
 ---
@@ -1052,7 +2289,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b8886212c680133dd0c1a006a44c026c40b433ad125d69fccc132e598daeac67"
 ---
@@ -2051,7 +3288,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dbafb92893b80f4fac2bfdc816c1afdf9fee2829090a2bbbd5e53aee15b1054a"
 ---
@@ -2248,7 +3485,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b2e2523644345c70fb6b368ec381792ba57529a96399eca88153f6dda0e05dc0"
 ---
@@ -2881,7 +4118,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "940be3b26890704baa0fe9c7202e1b31a4dda08361210694d15693f23fae6da5"
 ---
@@ -3098,7 +4335,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bc8ec603f45b7d3db8d2c4efd1af2ae64672ece885e40bd44d8d69fbba10a792"
 ---
@@ -3171,7 +4408,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f6e4eb5e08e1645413812e73e7a94aa685b5ab934d6248a3a631891b5817caf9"
 ---
@@ -3808,7 +5045,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d60db4f75609e538bfe7a1132a4593022f0f75b0b0f96521a03fd0caf033a677"
 ---
@@ -5311,7 +6548,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cb8ff1ba9b7eff46cf6f71d694b88b857f1808cb19bbb920b07a109232056b9a"
 ---
@@ -5445,7 +6682,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5693385b8041f7bbb414b9609446677508601bf0ab608e6c3d42a12a0f10c00a"
 ---
@@ -5855,7 +7092,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ca631b69367b56db6ef8e0e1f84bdafa98503c592a2b93d661077d31e01f270e"
 ---
@@ -6134,7 +7371,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9f59fd963ab4f8a62aaa814e656672f953982fc09fab94f4590818c352203225"
 ---
@@ -6643,7 +7880,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b653a3191a04fa2b63b199574a9f6039a3a35ff0ced8e01aff7799ac93d51e85"
 ---
@@ -7348,7 +8585,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dd658ed12ef1a6e1b7fadfc52467cd3faf7adcf2d976e356c90a7e0b9e91433b"
 ---
@@ -7733,7 +8970,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e94ef5c019c1e499723d1036f2c0d025c2094a44fd96472fcbaed0e2ce30bd67"
 ---
@@ -7984,7 +9221,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ec8ff676f691efc75019d024886f435f4209bcd5ccfe1877751e4e76849484c8"
 ---
@@ -8791,7 +10028,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ae070a4a9099960516365b22ccc8e20cf7f41a2d4b2fc9e33a3d25683da22f8a"
 ---
@@ -10806,7 +12043,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ad5eeecacae623fece0bd628c6f22606501d444f2509691c52ade6c6b143d4a3"
 ---
@@ -11320,7 +12557,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c7926adb22bca8ec1f1ad1a238b50f364d9f98168f060060e2b2a701fd28913c"
 ---
@@ -11494,7 +12731,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e2310d35797b88dced4b689f1587c16315715669704dfa058227c99bc07f95da"
 ---
@@ -11957,7 +13194,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ea2bc964ed071bc54266c9f7b749a0d9e32962be8c7a2866e4d497ad2e9b5e31"
 ---
@@ -12546,7 +13783,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a75644cca5d560eab97d2ff70815eeba0f38a01a2cf927adc103c40bb0bdb34e"
 ---
@@ -13527,7 +14764,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a61666a684d83b5c179edcfa0280da205c4402dcf7853cc1ece6f364746e3d6"
 ---
@@ -13699,7 +14936,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "059af1d38a91d648b783b6e131131d2ffd970586071919afd6d6b49bd937dff5"
 ---
@@ -14241,7 +15478,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dcb465d7de697e75c347b41eac9918eb66ceab4669e325c3684488419f0f7eb8"
 ---
@@ -15069,7 +16306,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9a6f4a176db51adfd56c8ee6d84cccaaa97cd168a647578e807fbf97064f734d"
 ---
@@ -15684,7 +16921,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
 ---
@@ -15939,7 +17176,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b5f054e502c4e4be7c8ec1fc6896d15742e0a9a56b5491b2a8f4078f26604485"
 ---
@@ -16168,7 +17405,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a2f98ad3620f6a77f377dfe5cbce9c1f45feb5e18493826ffc1ec8fab5f0ef6b"
 ---
@@ -16387,7 +17624,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ec39866f6b38a3fdabf83867be3db3dc75331f4a8ff656291b0b9a89bee54423"
 ---
@@ -16712,7 +17949,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7f11b595eac080af6a5c15e978bff26acf199e32ed84cefce8ab670a2161d901"
 ---
@@ -17145,7 +18382,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "97e8971e7e2740857168f4018a83b08a0cd4d159d45afca534f9bb25d50a7de9"
 ---
@@ -17540,7 +18777,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6ac0a0e8490f42f2d61a521ff5ecab353e9f2cb65ffdd7d2e41f869e9a2d6c72"
 ---
@@ -18037,7 +19274,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "552eba87a4f489a0d973c8435e9db42ed26e2dd40779b1fd6269d8b10ac36041"
 ---
@@ -18283,7 +19520,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "513ddebe6c0622db6fdd16c2d44d4e59d9d0c8654d75443baa3a8a8978264b54"
 ---
@@ -18391,7 +19628,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80bc885cfa102d11407d61e72347680286903c82f92e0132a5b30cf4ded04565"
 ---
@@ -18599,7 +19836,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c556d28c1764ab74b2e63af91aca9383c15f35d63ee57fd2f118e0295a06c9be"
 ---
@@ -18907,7 +20144,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "96537a87380e57382e0948d166d081f50f40b45f740bd4cccce6c000040e3cf5"
 ---
@@ -19114,7 +20351,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
 ---
@@ -19284,7 +20521,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "73811d35af4913bf97770d99c4e1f08904559b7e3d9d5e326babc63bb85a3035"
 ---
@@ -19371,7 +20608,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1cdfed094cc3531421f501c0fa0df5da5b610b02c056b6e2a63e11e9166e918f"
 ---
@@ -19693,7 +20930,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "665338783e268cb7e2994c912bf326d6af12e46bb31612fe57f9e6363f96f3d8"
 ---
@@ -19855,7 +21092,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f8926b4c9096a260930e06cade8330b95cb763a0a7b6ed5cc0451a48b199d875"
 ---
@@ -20154,7 +21391,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f628191603425e0bdcbb7cae4b8fd3b4f82c8641dd9daff3d1d30e41c8531670"
 ---
@@ -20383,7 +21620,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "34fa3cf14c268a237064e36b18e58b85f6274d373612e53456c200f7be0263e9"
 ---
@@ -20542,7 +21779,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
 ---
@@ -20799,7 +22036,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e5e830b86650a84f26a63478a6308de25c602805fd6455b712dcfc84702bc15a"
 ---
@@ -21302,7 +22539,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3c45ad9345fbd462d2dcd1b44de6199f7e5d1243bc15a56b2231205f8a853d3c"
 ---
@@ -21641,7 +22878,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "650bac6ae5fd4f331ca119e974b93090a75faaaaec2cbf644bf652f6d6ee6df8"
 ---
@@ -24912,7 +26149,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "da7b04045a30c9e5c7621176c8116e7acff575dd18879ec2dc132d85da40240b"
 ---
@@ -25383,7 +26620,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1f1e971ba54bf2c9d40de7d06c0e743f771bfa981435333c973b91e01c33b73e"
 ---
@@ -25850,7 +27087,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a028e7bff69a34e1ebb0cfb9ce8c37e6f435d409b54597cf6836c9a5db7f98eb"
 ---
@@ -26105,7 +27342,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "46b52e6e2c09334e99b908e364f05b08e7ae92437c80010c4f716bc966ba837f"
 ---
@@ -26243,7 +27480,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "69bf4a9bfc1bed0f4ddbe82c3fcd2d6ee8e2f2b1bd1188b5e6cbcffad86e41f0"
 ---
@@ -26426,7 +27663,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9e4c3ccb6ad0f88177dbb60027bd1e8ca50fd0fefd02285d8b71fa40083a752e"
 ---
@@ -26717,7 +27954,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "924f2b7b392db1921d75067e3ce00d2c7f56a5153b91217c46168ecc5f11d214"
 ---
@@ -27081,7 +28318,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "09cd0d94fe5468392890a124bf6ea0281b30e3cce9505b5eeb6632f14bd84029"
 ---
@@ -27608,7 +28845,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6059f9d3adfd85ceb67b42e81f958f3d6d21beb8a1f94539dcad841e75528f62"
 ---
@@ -28262,7 +29499,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a15c7c76fd9c953f9b82e54bd9130cf0466ec7a371506a5f8de89041765d54db"
 ---
@@ -28963,7 +30200,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8bd22aa0a1de39b82d26b6cd55a88b8b7657e361fb6dcfc7116356dd85544cc8"
 ---
@@ -29381,7 +30618,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cf52b356861b13e716112a0f8d7dbe9c3359a07e98fe15add60a45ebd89103c0"
 ---
@@ -30234,7 +31471,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a1b65c449b56a1743bf2be66f65c85b2cc94d896a53b9b4e287b39083d87a668"
 ---
@@ -30487,7 +31724,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "21c05f63a636f7ccf1797d7ed2f8c7429e267d4b5ca2d0d686c926ea15f72eb1"
 ---
@@ -30972,7 +32209,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b92f1b43810ae482e2e0c815bb8e3cb5b2b9e34c8a418632ed1db55a8d355d75"
 ---
@@ -31241,7 +32478,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a44c1ec523dfaecd3c54f0239560d7049cc0e3b570c5763494414240516183ce"
 ---
@@ -31645,7 +32882,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "402d3865096aa53fdcbaad75b0af46647fa87fede655837e832fdda0507f076d"
 ---
@@ -32164,7 +33401,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ac1ed9498e9e57d64014bca0bb2ee13b49fdcb5695d445dd96759c0f70cef6e7"
 ---
@@ -32573,7 +33810,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "33c8a1bdd5206902e7974616e974c2487f76ba814d3b5d2d38838fb117acc2c9"
 ---
@@ -32662,7 +33899,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e5ad43f06cacca390f241e1124b52bd106a4be5b6ec2ceb85a5277771da648aa"
 ---
@@ -33410,7 +34647,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
 ---
@@ -33660,7 +34897,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
 ---
@@ -33956,7 +35193,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b54738ecb363d2a84a735b849dd6707c544e9e73300cf66c99835983e08c669b"
 ---
@@ -34699,7 +35936,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "74ca4f6a361e2cdd85816bea39c893307f9c671424656497b26dd34967ae8852"
 ---
@@ -34917,7 +36154,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
 ---
@@ -34973,7 +36210,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
 ---
@@ -35373,7 +36610,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
 ---
@@ -35694,7 +36931,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
 ---
@@ -36280,7 +37517,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a6cf85c2c5000aa0eedc41ba20934ebc36c46806bc403a431d328253eec41067"
 ---
@@ -36527,7 +37764,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6adad10cfe9476d80edf89a6198a91a0107574d439e267dec7ef61a6dbb6a94f"
 ---
@@ -37129,7 +38366,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b49a13972cc9b240b912f51fd1aa20ba10906baec50ea4ffc253db3a2e88d368"
 ---
@@ -37550,7 +38787,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "72656db4330a47febbbff8d2475da6b1fd2808a1fbed3d03f04562f7e46d0622"
 ---
@@ -37973,7 +39210,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8e0c25fa2a741e723b17efa58035358b5eaf14f6774e0e92ea53201fc35da8f2"
 ---
@@ -38770,7 +40007,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d8051bc62cbf0904d69caa2db2a632a42b4b21f586f8915a7dbd476c193084a1"
 ---
@@ -39048,7 +40285,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "238579fe5b07f53ff53a069eba7ba79d420751d005aebaa4669fdb8b0e298b6a"
 ---
@@ -39208,7 +40445,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "853d76bd363f00402f0885f7e89f14c4f8e0ed1c6fe98fa7ebd66b614e125418"
 ---
@@ -39307,7 +40544,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2131da3d5ce4ce344e9fffaa0e52488f9ed4d000eb0e35761442086e50bf4f50"
 ---
@@ -39518,7 +40755,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b2dc840a679280b6feba875edd4219dd1df1db8dcea17998c6ab61d677d5da99"
 ---
@@ -39706,7 +40943,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f4effad978e143e6d1f31042e4aaa9e35cfacf51fae097dd08673da4f415bc76"
 ---
@@ -40235,7 +41472,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bfe6d7c85d2fe5023b3465f57331a06a54d64ade57b519b38dd37d8a6c465143"
 ---
@@ -40474,7 +41711,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "958535f0abd631e1dbb6eaa6f0476c610e3d7cc4f97702fc14bba232d7a28b99"
 ---
@@ -40762,7 +41999,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2fc47aa8ee7a2409a7f3617d2918f6a66d0fe142576b3e75666924fa73dfca8a"
 ---
@@ -40911,7 +42148,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
 ---
@@ -41127,7 +42364,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25b487be24c4f41f102d2d011171a5205acdf530eab15ac36edff71c22874419"
 ---
@@ -41447,7 +42684,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "56b1238b4eff538efdf845ba87f9f233a2f890b44e7cc7b9f0680ffb1ccc960e"
 ---
@@ -41650,7 +42887,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8a37f6d68fccb31a11ce1a08875f6f50d5a3031c96ca17a67e540b1641ada4dc"
 ---
@@ -41840,7 +43077,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2297c663e5fde50b90fbec95457f69075a159a9184d42e0b7c2979ee9957521"
 ---
@@ -42139,7 +43376,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7d5b1dc420431a4f9a8f19ecfc80045f85537b719e9cc03e7e4ac5240ee7526a"
 ---
@@ -42928,7 +44165,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9bfd95dfcfd8ece9e4c66d9202954ae8bcfcc1ac58e2e14c56277fc078c26eb5"
 ---
@@ -43452,7 +44689,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7105eea02b6009f97c4493d390277c15a701bf2f2db47f71782b7363c67f96f6"
 ---
@@ -43599,7 +44836,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b53586d09225a5034ab2b27677fdecf5877f21b14ce5632687773980db57c038"
 ---
@@ -44206,7 +45443,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d30ef9c7f7873b77ea8ecf0a6ee766e545e819e4af18044e5990104747bb6144"
 ---
@@ -44507,7 +45744,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1ee91886e0df2a20fc5c9323a224c9d647ae58e649281bbd4b50c45d5e90fef5"
 ---
@@ -44654,7 +45891,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "630639958aedd3ff5565c07e447a9c0e8b9a19773dcaf2f29f832011cb4b2143"
 ---
@@ -45518,7 +46755,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ad07c89937b0bb2607468e17e9c8f0bfb0a9da24aa4fe8d8a9b05e39af9f637a"
 ---
@@ -45944,7 +47181,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d755a7a3f6bf07b0a481e0e08bf485540168ecb014ba63a5b891ce2889022cd3"
 ---
@@ -46286,7 +47523,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5782c3c853b6ca31eab5c2e5dbe14d632fa3dbbd4ea06cc366a5727a2db0e063"
 ---
@@ -46683,7 +47920,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a7848e8ab4998be35cfd1d8d12466fb70bdc5bf65c57b7cf44d100291280c3a7"
 ---
@@ -46815,7 +48052,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d69f200249198dd36e4ad870e0cad800fbe31058dec0e9790b79f4c00e9bdd96"
 ---
@@ -46978,7 +48215,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
 ---
@@ -48080,7 +49317,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
 ---
@@ -48273,7 +49510,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
 ---
@@ -48683,7 +49920,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
 ---
@@ -48778,7 +50015,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
 ---
@@ -49617,546 +50854,6 @@ I looked beyond the field one last time.
 <!-- ARTICLE_END slug="modal-kombat-david-lewis-and-the-outer-extance" -->
 
 
-<!-- ARTICLE_START slug="multiplayer-junker" title="Multiplayer: JUNKER [UPDATED]" published_at="2026-10-10T06:00:00.000-05:00" -->
-
----
-title: "Multiplayer: JUNKER [UPDATED]"
-slug: "multiplayer-junker"
-canonical_url: "https://modalpathethics.com/multiplayer-junker/"
-mirror_url: "https://mirror.modalpathethics.com/articles/multiplayer-junker.md"
-published_at: "2026-10-10T06:00:00.000-05:00"
-updated_at: "2026-12-08T20:22:10.000-06:00"
-tags:
-  - "Multiplayer"
-  - "Modal Systems"
-  - "Inner Apocalypse"
-  - "Justice"
-authors:
-  - "Aidan Lawson"
-source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
-mirror_generator_version: "2.0.0"
-sha256_plaintext: "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
----
-# Multiplayer: JUNKER [UPDATED]
-
-> _Updated December 8, 2026: Rewritten for clarity and expanded the examination of research restrictions, institutional power, and the proposed exit from the prohibition regime._
-
-> _The question of human intelligence enhancement is developed further in the forthcoming companion article, **Post-Game: METAL GEAR Mk. II**._
-
-* * *
-
-On page 43 of the [instruction manual for Hideo Kojima's _SNATCHER_](https://r.mprd.se/Sega%20CD/Manuals/Snatcher%20%28U%29.pdf?ref=modalpathethics.com#page=22), there are five regulations governing the conduct of JUNKER officers.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-457.png)
-
--   The first establishes their purpose: **the elimination of artificial beings called Snatchers.**
--   The second prohibits harming innocent civilians in the execution of that purpose.
--   The third establishes an evidentiary requirement for physically investigating or restraining a suspect.
-
-There is also a provision protecting civilians from being scanned by JUNKER equipment without a warrant issued by a court. This protection was introduced following a fictional historical event known as the Bio-roid Panic of 2046.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-458.png)
-
-Somebody in Neo Kobe City has apparently already had this argument.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-459.png)
-
-In the materials accompanying _If Anyone Builds It, Everyone Dies_, Eliezer Yudkowsky and Nate Soares propose an international prohibition on the development of artificial superintelligence
-
-They have even provided [an annotated draft treaty](https://ifanyonebuildsit.com/treaty?ref=modalpathethics.com).
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-460.png)
-
-The authors acknowledge that this is an illustrative document. Its numerical thresholds are provisional, its annexes require further development, and its eventual implementation would require negotiation and expertise beyond their own.
-
-Nevertheless, they have given us something particularly valuable.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-461.png)
-
-An actual proposal.
-
-The central problem deserves serious consideration. A dangerous artificial intelligence might emerge before we confidently recognize the threshold of danger. An algorithmic discovery might render existing hardware restrictions inadequate. A single laboratory or state might expose the entire planet to the consequences.
-
-Under these assumptions, waiting until we have an unmistakably dangerous artificial intelligence on our hands could mean waiting until it is too late to intervene.
-
-Grant the problem.
-
-We still have three propositions to establish:
-
--   A particular technological development would be catastrophic.
--   A particular intervention would prevent that catastrophe.
--   The powers requested to perform that intervention are necessary.
-
-Establishing the first does not establish the second or third.
-
-We are going to have to read the regulations.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher-GIF.gif)
-
-* * *
-
-## The Shutdown Has Already Made Choices.
-
-Yudkowsky and Soares make an important distinction in their discussion of [_Aligned to whom?_](https://ifanyonebuildsit.com/13/aligned-to-whom?ref=modalpathethics.com).
-
-Humanity need not settle every disagreement concerning morality, religion, political organization or the distribution of future technological benefits before cooperating against extinction.
-
-They also reject the idea that superintelligence should constitute a prize awarded to whoever builds it first. Such an arrangement would give every prospective participant an incentive to reach the finish line before everybody else.
-
-Fair enough.
-
-But there is already an institution being proposed here.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-464.png)
-
-Somebody is going to decide which scientific research is permitted, which facilities can operate, which discoveries can be published, which researchers warrant investigation, and which evidence justifies intervention.
-
-Somebody is going to decide when those decisions were wrong.
-
-[Article III](https://ifanyonebuildsit.com/treaty/article-iii-isia?ref=modalpathethics.com) establishes the International Superintelligence Agency (ISIA), comprising a Conference of the Parties, an Executive Council and a Technical Secretariat.
-
-Its Director-General serves a four-year term, renewable once, and can be recalled by the Council. Certain urgent technical restrictions can be introduced immediately, but require Council approval to remain in effect beyond thirty days.
-
-The authors have recognized the need for oversight. They have also considered alternative arrangements distributing more responsibilities among participating states.
-
-The problem is what happens when the oversight disagrees with the institution it oversees.
-
--   Can it acquire the necessary evidence independently?
--   Can it establish that a restriction is unnecessary?
--   Can it compel the agency to change its conduct?
--   Can it replace the people carrying out the work without losing the ability to perform the work itself?
-
-This is the central argument of _Bounded Last Words_ and [_The Inner Apocalypse_](https://modalpathethics.com/the-inner-apocalypse-has-been-published-free-download/).
-
-An institution can possess the authority to make a decision without acquiring control over everything that determines whether that decision can subsequently be challenged.
-
-An emergency might require somebody to have the final word today.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-465.png)
-
-It does not require them to have the final word about themselves tomorrow.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-466.png)
-
-* * *
-
-## Protecting the Verification System.
-
-Things get considerably more interesting in [Article VIII](https://ifanyonebuildsit.com/treaty/article-viii-restricted-research-ai-algorithms-and-hardware?ref=modalpathethics.com).
-
-The draft establishes categories of research that would become subject to international restrictions. These include improvements to frontier AI methods, decentralized training, alternative artificial intelligence paradigms, and certain advances in semiconductor fabrication and chip design.
-
-The agency would determine which activities are permitted under monitoring and which are prohibited.
-
-The stated purpose includes preventing research that advances artificial intelligence capabilities or undermines the ability of states to implement the treaty.
-
-Read that second part again.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-467.png)
-
-The authors have a legitimate technical concern. If dangerous artificial intelligence can presently be developed only with enormous concentrations of specialized hardware, an international monitoring regime might exploit that concentration to prevent its development.
-
-An algorithmic discovery that makes equivalent capabilities accessible on ordinary computers could destroy the effectiveness of that approach.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher_-Mega_CD-_0064.gif)
-
-The problem is that there are now two different things being protected by the regime.
-
--   Humanity.
--   And a particular method of protecting humanity.
-
-Suppose a scientific discovery makes artificial intelligence substantially easier to develop outside centralized facilities.
-
--   It might make dangerous capabilities more widely accessible.
--   It might also make it considerably easier for independent researchers to investigate existing systems, reproduce safety findings, develop alternatives or escape dependence upon incumbent providers.
-
-The same discovery could weaken the existing verification regime while enabling another protective arrangement.
-
-> Which effect determines whether the research is prohibited?
-
-> And who investigates the alternative?
-
-We should be especially concerned about an institution empowered to restrict discoveries that might render its own operating assumptions obsolete.
-
-An effective system of protection will sometimes have to change in response to scientific discovery. It might have to abandon particular methods. It might even have to surrender functions to another institution capable of carrying them more effectively.
-
-If scientific discovery is assessed partly according to its compatibility with the existing protective machinery, the machinery acquires an institutional interest in the continued existence of the world for which it was designed.
-
-Consider the technological concentration this could produce.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/1588719192584.gif)
-
--   A small number of existing facilities retain specialized expertise and infrastructure.
--   Researchers attempting to develop alternative architectures encounter restrictions precisely because their work could make computation less dependent upon those facilities.
-
-A technical advantage becomes a regulatory advantage.
-
-The regulatory advantage helps preserve the technical advantage.
-
-The treaty could therefore help perpetuate the concentration of computational capacity on which its own enforcement depends.
-
-That is an extremely dangerous dependency to establish.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-471.png)
-
-The continued necessity of a particular verification method must remain something that can be investigated.
-
-Even by somebody whose discovery would make it unnecessary.
-
-* * *
-
-## The Person After the Paper.
-
-[Article IX](https://ifanyonebuildsit.com/treaty/article-ix-research-restriction-verification?ref=modalpathethics.com) moves from the research to the researcher.
-
-The proposed verification mechanisms include interviews with researchers previously involved in restricted fields or presently working in adjacent ones, monitoring their employment and whereabouts, and placing auditors inside selected organizations.
-
-These are examples of measures the agency could adopt. The draft does not prescribe every measure for every scientist.
-
-Nevertheless, we have crossed an important boundary.
-
--   We started with a particular class of computational activity.
--   We are now discussing where a person lives and works because they might possess the knowledge necessary to perform it.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-472.png)
-
-And, as Yudkowsky and Soares acknowledge in [their defense of the research ban](https://ifanyonebuildsit.com/13/why-a-research-ban-that-seems-extreme?ref=modalpathethics.com), researchers will retain the ability to think about these problems privately.
-
-Mathematical discoveries do not require a semiconductor fabrication plant.
-
-The more accessible the relevant research becomes, the less useful a security regime concentrated upon physical infrastructure becomes.
-
-The **human being** consequently becomes an increasingly important object of surveillance.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-485.png)
-
-The authors invoke precedents from nuclear nonproliferation, including programs established to redirect the expertise of former Soviet nuclear researchers toward peaceful scientific work.
-
-There is something worth preserving in that comparison. Providing scientists with viable alternative employment is a notably better intervention than treating their continued existence as a security liability.
-
-But the proposal also creates some particularly unpleasant questions about the future of scientific inquiry.
-
-> What happens when a mathematician working in a neighboring field inadvertently produces a restricted discovery?
-
-> What happens to the career of a researcher whose work has been incorrectly classified?
-
-> What happens when a new computational paradigm begins to emerge from several apparently unrelated disciplines?
-
-> How many disciplines must eventually come under your examination?
-
-> What happens when researchers begin avoiding legitimate questions because they cannot confidently distinguish a permissible discovery from a prohibited one?
-
-The treaty provides for confidentiality.
-
-A **confidential** surveillance record can still profoundly alter the life of the person it concerns.
-
-The protection of that record answers a question about its disclosure.
-
-It does not establish why it should exist.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-481.png)
-
-In Hideo Kojima's _SNATCHER_, Gillian Seed possesses a machine capable of scanning another human being. The government has nevertheless established conditions under which this machine may be used.
-
--   Gillian's ability to perform the investigation does not constitute permission to perform it.
--   Nor does the importance of his assignment erase the person standing in front of him.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-473.png)
-
-* * *
-
-## Which Review Can Change the Answer?
-
-Under [Article XIII](https://ifanyonebuildsit.com/treaty/article-xiii-isia-reviews?ref=modalpathethics.com), the International Superintelligence Agency would conduct evaluations of artificial intelligence systems to inform revisions to its restrictions.
-
-The agency determines the evaluation methods. Other participating states may receive information about the tests and summaries of their results, while access to another party's models remains subject to the owner's permission.
-
-There are legitimate security reasons for these arrangements. Giving everybody unrestricted access to a potentially dangerous model would spectacularly defeat the purpose of the exercise.
-
-But suppose the agency has developed a bad test.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher_-Mega_CD-_0059.gif)
-
-Suppose an evaluation is consistently misidentifying certain capabilities. Its results are then used to justify restrictions across an entire field of research.
-
-An independent group of scientists suspects the error.
-
-> What can they actually do?
-
-A summary of the results might be completely accurate while telling the scientists almost nothing about the defect in the evaluation itself.
-
-The scientists require some protected means of examining the disputed evidence and demonstrating their objection. Somebody then needs the authority to make that demonstration consequential.
-
-The proposed [dispute-resolution mechanism in Article XI](https://ifanyonebuildsit.com/treaty/article-xi-dispute-resolution?ref=modalpathethics.com) gives participating states avenues for raising concerns and seeking resolution through the Executive Council.
-
-A scientist is not a participating state.
-
-Their ability to obtain a remedy would depend upon whatever additional procedures were established, including through domestic implementation.
-
-This becomes particularly important when we examine the treatment of time.
-
-[Article IV](https://ifanyonebuildsit.com/treaty/article-iv-ai-training?ref=modalpathethics.com) provides that certain reported training runs receive approval after thirty days without an agency response. The agency can, however, extend the review period without a specified numerical limit. Excessive delays can be appealed.
-
-Imagine that your research grant expires while the agency is considering whether your project is permissible.
-
-Six months later, your appeal succeeds. The agency has recognized its mistake.
-
-Your laboratory is gone.
-
-Nobody had to explicitly prohibit your research. The calendar did it for them.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-476.png)
-
-Now consider the process for correcting the treaty itself.
-
-[Article XIV](https://ifanyonebuildsit.com/treaty/article-xiv-treaty-revision-process?ref=modalpathethics.com) makes fundamental amendments extremely difficult, requiring acceptance across the participating states without a negative vote. Technical restrictions can be changed through less demanding procedures.
-
-The rationale is to prevent short-term political pressures from undermining long-term safety.
-
-But this arrangement could also make it much easier to revise **what humanity is prohibited from doing** than to revise the institutional machinery responsible for prohibiting it.
-
-A restriction introduced under one technological understanding might survive the disappearance of that understanding.
-
-A government might oppose a necessary institutional reform because the existing arrangements benefit it.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-477.png)
-
-An agency might interpret its failure as evidence that it requires additional powers.
-
-And some of those powers are considerably more serious than the power to delay a research grant.
-
-[Article XII](https://ifanyonebuildsit.com/treaty/article-xii-protective-actions?ref=modalpathethics.com) contemplates cyber operations, seizure of equipment and military action against infrastructure enabling prohibited development. The draft includes requirements of necessity, proportionality, limited objectives, cessation and review.
-
-These safeguards are important. So is the possibility that an allegation is wrong.
-
-Once something has been destroyed, an investigation might establish that the action was unnecessary. It cannot return the field to its previous condition or restore every continuation that depended upon it.
-
-The greater the consequences of an error, the more important it becomes that the evidence supporting the action can encounter serious independent examination.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-478.png)
-
-We are constructing an institution around the proposition that intelligence can become catastrophically dangerous when it acquires sufficient power and becomes difficult to correct.
-
-We should probably apply this proposition to the institution.
-
-* * *
-
-## Put the Book Through the Same Test.
-
-It would be convenient for Modal Path Ethics to announce that _The Inner Apocalypse_ has solved this problem.
-
-Unfortunately, I wrote that.
-
-I know what is in it.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-479.png)
-
-The book develops several instruments for the governance of powerful technologies. Its Release Gradient examines how different forms of access change both the benefits and dangers of a capability. Its emergency procedures permit dangerous activities to be interrupted while preserving evidence, independent investigation and the possibility of subsequent correction.
-
-Its constitutional argument is that every extraordinary power requires a continuing justification of its own.
-
-A dangerous system might need to remain isolated. That does not establish that the person presently responsible for its isolation must remain in charge indefinitely.
-
-An institution might need to continue performing an essential protective function. That does not establish that its current organization is the only organization capable of performing it.
-
-These are useful distinctions. They do not constitute a demonstrated solution to the problem Yudkowsky and Soares have identified.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/-11snatcher.gif)
-
-If a dangerous artificial intelligence can emerge without any useful warning, an elaborate procedure for responding to the warning will be of limited assistance.
-
-If a distributed oversight arrangement cannot act quickly enough, its distribution does not make it preferable.
-
-If giving independent evaluators access to a dangerous capability produces an unacceptable proliferation risk, that risk has to be addressed.
-
-And if one government can destroy the protective arrangement by refusing to participate, a constitution describing cooperation does not independently establish that cooperation will occur.
-
-Modal Path Ethics has to answer these problems too.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-482.png)
-
-The finite institutional models developed in _The Inner Apocalypse_ and _Material Bounded Finality_ establish that certain forms of effective correction and operational authority can coexist under specified assumptions.
-
-They do not establish that humanity can contain every possible development of artificial intelligence.
-
-A constitution does not become an internationally tested containment system because its appendix contains a graph.
-
-What the framework does offer is a different way of approaching the problem.
-
--   Establish the danger.
--   Establish which intervention can prevent it.
--   Establish the authority and resources that intervention actually requires.
--   Preserve the ability of others to discover that the intervention is failing, unnecessary or itself producing intolerable damage.
--   Where protection must continue, maintain alternatives capable of carrying it.
-    -   And where a restriction is no longer necessary, make its termination materially possible.
-
-We can interrupt dangerous technological development without granting the institutions responsible for the interruption permanent ownership of its future.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-483.png)
-
-Whether we can do this adequately against the full threat model proposed by Yudkowsky and Soares remains an open technical and institutional question.
-
-* * *
-
-## The Exit Is Another Transition.
-
-Yudkowsky and Soares do not want their monitoring regime to last forever.
-
-In [_Can a monitoring regime last forever?_](https://ifanyonebuildsit.com/13/can-a-monitoring-regime-last-forever?ref=modalpathethics.com), they acknowledge that scientific discoveries and eventual evasion might render the prohibition unsustainable.
-
-Their most promising proposed exit involves buying decades for biotechnology to produce substantially more intelligent human researchers.
-
-These researchers might be capable of solving scientific problems that remain beyond the present scientific community.
-
-The authors [develop the argument further here](https://ifanyonebuildsit.com/13/why-would-making-humans-smarter-help?ref=modalpathethics.com). They acknowledge considerable uncertainty regarding the feasibility of augmentation, recognize the possibility of a power grab by enhanced researchers, and encourage investigation of other routes.
-
-Very well.
-
-> Who gets the biotechnology?
-
-If the first organizations to acquire substantial cognitive advantages become increasingly capable of developing further enhancements, we have potentially transferred the competitive dynamics motivating the prohibition into another technological field.
-
-The intelligence race continues.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-486.png)
-
-Its participants are now human beings whose competitive advantages might reside permanently inside their bodies.
-
-And what happens if the enhancement succeeds, but the alignment problem remains unsolved?
-
-What happens if the technology requires another fifty years?
-
-What happens if the prohibition itself restricts scientific developments that would have accelerated its arrival?
-
-What happens if the institutions responsible for administering the prohibition have become considerably more difficult to challenge during the intervening decades?
-
-The proposed future may be _possible_.
-
-That does not establish its reachability.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-488.png)
-
-Every year spent waiting for it will produce another configuration of civilization. People will live and die. Institutions will acquire new dependencies. Scientific discoveries will become available or disappear. The conditions under which the promised exit could occur will continue to change.
-
-We cannot evaluate the regime by contemplating the future we would like to emerge from it.
-
-We have to evaluate what the regime itself does to the futures available.
-
-There is also a pretty extraordinary legal dimension to the exit.
-
-Under [Article XV](https://ifanyonebuildsit.com/treaty/article-xv-withdrawal-and-duration?ref=modalpathethics.com), the treaty would remain in force indefinitely.
-
-A withdrawing state would provide twelve months' notice and cooperate in the removal or permanent disablement of covered infrastructure.
-
-Withdrawal would not exempt the former participant from the treaty's proposed provisions authorizing protective actions against states pursuing prohibited development.
-
--   A country can leave the agreement.
--   It cannot thereby recover the technological freedoms the agreement was designed to restrict.
-
-That is an exit from membership.
-
-The exit from the prohibition is another matter entirely.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-489.png)
-
-> _For a fuller examination of cognitive augmentation, biological concentration and the proposed human intelligence escape route, see the forthcoming **Post-Game: METAL GEAR Mk. II**._
-
-* * *
-
-## Two Burdens, Neither Disappears.
-
-In [_Keep the Coalition Large_](https://ifanyonebuildsit.com/13/keep-the-coalition-large?ref=modalpathethics.com), Yudkowsky and Soares argue against requiring everybody concerned about artificial intelligence extinction risk to agree about every other issue involving artificial intelligence.
-
-People who disagree about art, education, labor and the distribution of technological benefits can still cooperate against a shared danger.
-
-But the constitution of the institution responsible for preventing that danger is part of the danger assessment.
-
-It cannot be postponed as an unrelated political disagreement.
-
-The institution will possess powers over research, infrastructure, scientific communication and the lives of researchers. It may acquire powers that justify extraordinarily consequential interventions.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-490.png)
-
-Its errors will happen to actual people.
-
-Its success will reorganize the technological field.
-
-Its continued operation will change the conditions under which it can eventually be challenged.
-
-Modal Path Ethics cannot grant these consequences moral insignificance on account of the desirability of the future the institution was established to protect.
-
-Nor can it grant moral insignificance to the catastrophic risks that might accompany a less restrictive arrangement.
-
-There are two burdens here.
-
--   Those proposing a less restrictive arrangement have to establish that it can adequately address the danger.
--   Those proposing a more restrictive arrangement have to establish the necessity of its additional powers, account for the damage those powers can produce, and preserve effective means of correcting them.
-
-The possibility of extinction makes both burdens exceptionally important.
-
-It does not make either disappear.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-491.png)
-
-Yudkowsky and Soares are concerned that humanity might create an intelligence whose superiority eventually renders meaningful human resistance impossible.
-
-Modal Path Ethics shares that concern.
-
-It also applies it equally to exceptionally intelligent human beings, international agencies, governments, laboratories and the institutions responsible for ensuring that the feared machine is never built.
-
-The problem survives a change in personnel.
-
-It survives a change in substrate.
-
-It survives the shutdown.
-
-There is a reason JUNKER officers have more than one regulation.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-492.png)
-
-* * *
-
-> _Source note: This article was originally published October 10, 2026, following an early examination of the treaty materials on September 28. The relevant provisions were revisited for the December 8 revision._
-
-> _The proposed treaty is illustrative rather than an enacted international agreement. Its possible institutional consequences are examined here as conditional outcomes, not as claims about the authors' intentions._
-
-> _**Framework references:** The Inner Apocalypse: A Post-Sovereign Constitution, particularly Constitutional Firsthood; A1, Bounded Last Word and Meta-Jurisdiction Audit; B7, Release Gradient; B11, Sanctuary Boundary Trigger; B13, Emergency Dark Ledger and Power-Specific Renewal; B20, Constitutional Safe Mode; B21, Protected Continuity and Material Correction; B22, Structural Representation, Judgment and Correction; and Appendix E. The computational results discussed in the book remain limited to their declared models and assumptions._
-
-[
-
-The Inner Apocalypse
-
-The Inner Apocalypse.pdf
-
-2 MB
-
-download-circle
-
-](https://modalpathethics.com/content/files/2026/09/The-Inner-Apocalypse.pdf "Download")
-
-> _**Fictional reference:** Konami, SNATCHER, Sega CD instruction manual, pp. 42–43, JUNKER Organization and JUNKER Regulations._
-
-[
-
-Snatcher (U)
-
-Snatcher (U).pdf
-
-7 MB
-
-download-circle
-
-](https://modalpathethics.com/content/files/2026/12/Snatcher--U-.pdf "Download")
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/snatcher-sega-cd.gif)
-
-* * *
-
-
-<!-- ARTICLE_END slug="multiplayer-junker" -->
-
-
 <!-- ARTICLE_START slug="the-author-was-never-alone" title="The Author Was Never Alone" published_at="2026-10-10T06:00:00.000-05:00" -->
 
 ---
@@ -50172,7 +50869,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
 ---
@@ -51074,6 +51771,546 @@ That was true before the machine learned to answer.
 <!-- ARTICLE_END slug="the-author-was-never-alone" -->
 
 
+<!-- ARTICLE_START slug="multiplayer-junker" title="Multiplayer: JUNKER [UPDATED]" published_at="2026-10-10T06:00:00.000-05:00" -->
+
+---
+title: "Multiplayer: JUNKER [UPDATED]"
+slug: "multiplayer-junker"
+canonical_url: "https://modalpathethics.com/multiplayer-junker/"
+mirror_url: "https://mirror.modalpathethics.com/articles/multiplayer-junker.md"
+published_at: "2026-10-10T06:00:00.000-05:00"
+updated_at: "2026-12-08T20:22:10.000-06:00"
+tags:
+  - "Multiplayer"
+  - "Modal Systems"
+  - "Inner Apocalypse"
+  - "Justice"
+authors:
+  - "Aidan Lawson"
+source: "Ghost Content API — published post"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
+mirror_generator_version: "2.0.0"
+sha256_plaintext: "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
+---
+# Multiplayer: JUNKER [UPDATED]
+
+> _Updated December 8, 2026: Rewritten for clarity and expanded the examination of research restrictions, institutional power, and the proposed exit from the prohibition regime._
+
+> _The question of human intelligence enhancement is developed further in the forthcoming companion article, **Post-Game: METAL GEAR Mk. II**._
+
+* * *
+
+On page 43 of the [instruction manual for Hideo Kojima's _SNATCHER_](https://r.mprd.se/Sega%20CD/Manuals/Snatcher%20%28U%29.pdf?ref=modalpathethics.com#page=22), there are five regulations governing the conduct of JUNKER officers.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-457.png)
+
+-   The first establishes their purpose: **the elimination of artificial beings called Snatchers.**
+-   The second prohibits harming innocent civilians in the execution of that purpose.
+-   The third establishes an evidentiary requirement for physically investigating or restraining a suspect.
+
+There is also a provision protecting civilians from being scanned by JUNKER equipment without a warrant issued by a court. This protection was introduced following a fictional historical event known as the Bio-roid Panic of 2046.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-458.png)
+
+Somebody in Neo Kobe City has apparently already had this argument.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-459.png)
+
+In the materials accompanying _If Anyone Builds It, Everyone Dies_, Eliezer Yudkowsky and Nate Soares propose an international prohibition on the development of artificial superintelligence
+
+They have even provided [an annotated draft treaty](https://ifanyonebuildsit.com/treaty?ref=modalpathethics.com).
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-460.png)
+
+The authors acknowledge that this is an illustrative document. Its numerical thresholds are provisional, its annexes require further development, and its eventual implementation would require negotiation and expertise beyond their own.
+
+Nevertheless, they have given us something particularly valuable.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-461.png)
+
+An actual proposal.
+
+The central problem deserves serious consideration. A dangerous artificial intelligence might emerge before we confidently recognize the threshold of danger. An algorithmic discovery might render existing hardware restrictions inadequate. A single laboratory or state might expose the entire planet to the consequences.
+
+Under these assumptions, waiting until we have an unmistakably dangerous artificial intelligence on our hands could mean waiting until it is too late to intervene.
+
+Grant the problem.
+
+We still have three propositions to establish:
+
+-   A particular technological development would be catastrophic.
+-   A particular intervention would prevent that catastrophe.
+-   The powers requested to perform that intervention are necessary.
+
+Establishing the first does not establish the second or third.
+
+We are going to have to read the regulations.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher-GIF.gif)
+
+* * *
+
+## The Shutdown Has Already Made Choices.
+
+Yudkowsky and Soares make an important distinction in their discussion of [_Aligned to whom?_](https://ifanyonebuildsit.com/13/aligned-to-whom?ref=modalpathethics.com).
+
+Humanity need not settle every disagreement concerning morality, religion, political organization or the distribution of future technological benefits before cooperating against extinction.
+
+They also reject the idea that superintelligence should constitute a prize awarded to whoever builds it first. Such an arrangement would give every prospective participant an incentive to reach the finish line before everybody else.
+
+Fair enough.
+
+But there is already an institution being proposed here.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-464.png)
+
+Somebody is going to decide which scientific research is permitted, which facilities can operate, which discoveries can be published, which researchers warrant investigation, and which evidence justifies intervention.
+
+Somebody is going to decide when those decisions were wrong.
+
+[Article III](https://ifanyonebuildsit.com/treaty/article-iii-isia?ref=modalpathethics.com) establishes the International Superintelligence Agency (ISIA), comprising a Conference of the Parties, an Executive Council and a Technical Secretariat.
+
+Its Director-General serves a four-year term, renewable once, and can be recalled by the Council. Certain urgent technical restrictions can be introduced immediately, but require Council approval to remain in effect beyond thirty days.
+
+The authors have recognized the need for oversight. They have also considered alternative arrangements distributing more responsibilities among participating states.
+
+The problem is what happens when the oversight disagrees with the institution it oversees.
+
+-   Can it acquire the necessary evidence independently?
+-   Can it establish that a restriction is unnecessary?
+-   Can it compel the agency to change its conduct?
+-   Can it replace the people carrying out the work without losing the ability to perform the work itself?
+
+This is the central argument of _Bounded Last Words_ and [_The Inner Apocalypse_](https://modalpathethics.com/the-inner-apocalypse-has-been-published-free-download/).
+
+An institution can possess the authority to make a decision without acquiring control over everything that determines whether that decision can subsequently be challenged.
+
+An emergency might require somebody to have the final word today.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-465.png)
+
+It does not require them to have the final word about themselves tomorrow.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-466.png)
+
+* * *
+
+## Protecting the Verification System.
+
+Things get considerably more interesting in [Article VIII](https://ifanyonebuildsit.com/treaty/article-viii-restricted-research-ai-algorithms-and-hardware?ref=modalpathethics.com).
+
+The draft establishes categories of research that would become subject to international restrictions. These include improvements to frontier AI methods, decentralized training, alternative artificial intelligence paradigms, and certain advances in semiconductor fabrication and chip design.
+
+The agency would determine which activities are permitted under monitoring and which are prohibited.
+
+The stated purpose includes preventing research that advances artificial intelligence capabilities or undermines the ability of states to implement the treaty.
+
+Read that second part again.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-467.png)
+
+The authors have a legitimate technical concern. If dangerous artificial intelligence can presently be developed only with enormous concentrations of specialized hardware, an international monitoring regime might exploit that concentration to prevent its development.
+
+An algorithmic discovery that makes equivalent capabilities accessible on ordinary computers could destroy the effectiveness of that approach.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher_-Mega_CD-_0064.gif)
+
+The problem is that there are now two different things being protected by the regime.
+
+-   Humanity.
+-   And a particular method of protecting humanity.
+
+Suppose a scientific discovery makes artificial intelligence substantially easier to develop outside centralized facilities.
+
+-   It might make dangerous capabilities more widely accessible.
+-   It might also make it considerably easier for independent researchers to investigate existing systems, reproduce safety findings, develop alternatives or escape dependence upon incumbent providers.
+
+The same discovery could weaken the existing verification regime while enabling another protective arrangement.
+
+> Which effect determines whether the research is prohibited?
+
+> And who investigates the alternative?
+
+We should be especially concerned about an institution empowered to restrict discoveries that might render its own operating assumptions obsolete.
+
+An effective system of protection will sometimes have to change in response to scientific discovery. It might have to abandon particular methods. It might even have to surrender functions to another institution capable of carrying them more effectively.
+
+If scientific discovery is assessed partly according to its compatibility with the existing protective machinery, the machinery acquires an institutional interest in the continued existence of the world for which it was designed.
+
+Consider the technological concentration this could produce.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/1588719192584.gif)
+
+-   A small number of existing facilities retain specialized expertise and infrastructure.
+-   Researchers attempting to develop alternative architectures encounter restrictions precisely because their work could make computation less dependent upon those facilities.
+
+A technical advantage becomes a regulatory advantage.
+
+The regulatory advantage helps preserve the technical advantage.
+
+The treaty could therefore help perpetuate the concentration of computational capacity on which its own enforcement depends.
+
+That is an extremely dangerous dependency to establish.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-471.png)
+
+The continued necessity of a particular verification method must remain something that can be investigated.
+
+Even by somebody whose discovery would make it unnecessary.
+
+* * *
+
+## The Person After the Paper.
+
+[Article IX](https://ifanyonebuildsit.com/treaty/article-ix-research-restriction-verification?ref=modalpathethics.com) moves from the research to the researcher.
+
+The proposed verification mechanisms include interviews with researchers previously involved in restricted fields or presently working in adjacent ones, monitoring their employment and whereabouts, and placing auditors inside selected organizations.
+
+These are examples of measures the agency could adopt. The draft does not prescribe every measure for every scientist.
+
+Nevertheless, we have crossed an important boundary.
+
+-   We started with a particular class of computational activity.
+-   We are now discussing where a person lives and works because they might possess the knowledge necessary to perform it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-472.png)
+
+And, as Yudkowsky and Soares acknowledge in [their defense of the research ban](https://ifanyonebuildsit.com/13/why-a-research-ban-that-seems-extreme?ref=modalpathethics.com), researchers will retain the ability to think about these problems privately.
+
+Mathematical discoveries do not require a semiconductor fabrication plant.
+
+The more accessible the relevant research becomes, the less useful a security regime concentrated upon physical infrastructure becomes.
+
+The **human being** consequently becomes an increasingly important object of surveillance.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-485.png)
+
+The authors invoke precedents from nuclear nonproliferation, including programs established to redirect the expertise of former Soviet nuclear researchers toward peaceful scientific work.
+
+There is something worth preserving in that comparison. Providing scientists with viable alternative employment is a notably better intervention than treating their continued existence as a security liability.
+
+But the proposal also creates some particularly unpleasant questions about the future of scientific inquiry.
+
+> What happens when a mathematician working in a neighboring field inadvertently produces a restricted discovery?
+
+> What happens to the career of a researcher whose work has been incorrectly classified?
+
+> What happens when a new computational paradigm begins to emerge from several apparently unrelated disciplines?
+
+> How many disciplines must eventually come under your examination?
+
+> What happens when researchers begin avoiding legitimate questions because they cannot confidently distinguish a permissible discovery from a prohibited one?
+
+The treaty provides for confidentiality.
+
+A **confidential** surveillance record can still profoundly alter the life of the person it concerns.
+
+The protection of that record answers a question about its disclosure.
+
+It does not establish why it should exist.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-481.png)
+
+In Hideo Kojima's _SNATCHER_, Gillian Seed possesses a machine capable of scanning another human being. The government has nevertheless established conditions under which this machine may be used.
+
+-   Gillian's ability to perform the investigation does not constitute permission to perform it.
+-   Nor does the importance of his assignment erase the person standing in front of him.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-473.png)
+
+* * *
+
+## Which Review Can Change the Answer?
+
+Under [Article XIII](https://ifanyonebuildsit.com/treaty/article-xiii-isia-reviews?ref=modalpathethics.com), the International Superintelligence Agency would conduct evaluations of artificial intelligence systems to inform revisions to its restrictions.
+
+The agency determines the evaluation methods. Other participating states may receive information about the tests and summaries of their results, while access to another party's models remains subject to the owner's permission.
+
+There are legitimate security reasons for these arrangements. Giving everybody unrestricted access to a potentially dangerous model would spectacularly defeat the purpose of the exercise.
+
+But suppose the agency has developed a bad test.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/Snatcher_-Mega_CD-_0059.gif)
+
+Suppose an evaluation is consistently misidentifying certain capabilities. Its results are then used to justify restrictions across an entire field of research.
+
+An independent group of scientists suspects the error.
+
+> What can they actually do?
+
+A summary of the results might be completely accurate while telling the scientists almost nothing about the defect in the evaluation itself.
+
+The scientists require some protected means of examining the disputed evidence and demonstrating their objection. Somebody then needs the authority to make that demonstration consequential.
+
+The proposed [dispute-resolution mechanism in Article XI](https://ifanyonebuildsit.com/treaty/article-xi-dispute-resolution?ref=modalpathethics.com) gives participating states avenues for raising concerns and seeking resolution through the Executive Council.
+
+A scientist is not a participating state.
+
+Their ability to obtain a remedy would depend upon whatever additional procedures were established, including through domestic implementation.
+
+This becomes particularly important when we examine the treatment of time.
+
+[Article IV](https://ifanyonebuildsit.com/treaty/article-iv-ai-training?ref=modalpathethics.com) provides that certain reported training runs receive approval after thirty days without an agency response. The agency can, however, extend the review period without a specified numerical limit. Excessive delays can be appealed.
+
+Imagine that your research grant expires while the agency is considering whether your project is permissible.
+
+Six months later, your appeal succeeds. The agency has recognized its mistake.
+
+Your laboratory is gone.
+
+Nobody had to explicitly prohibit your research. The calendar did it for them.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-476.png)
+
+Now consider the process for correcting the treaty itself.
+
+[Article XIV](https://ifanyonebuildsit.com/treaty/article-xiv-treaty-revision-process?ref=modalpathethics.com) makes fundamental amendments extremely difficult, requiring acceptance across the participating states without a negative vote. Technical restrictions can be changed through less demanding procedures.
+
+The rationale is to prevent short-term political pressures from undermining long-term safety.
+
+But this arrangement could also make it much easier to revise **what humanity is prohibited from doing** than to revise the institutional machinery responsible for prohibiting it.
+
+A restriction introduced under one technological understanding might survive the disappearance of that understanding.
+
+A government might oppose a necessary institutional reform because the existing arrangements benefit it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-477.png)
+
+An agency might interpret its failure as evidence that it requires additional powers.
+
+And some of those powers are considerably more serious than the power to delay a research grant.
+
+[Article XII](https://ifanyonebuildsit.com/treaty/article-xii-protective-actions?ref=modalpathethics.com) contemplates cyber operations, seizure of equipment and military action against infrastructure enabling prohibited development. The draft includes requirements of necessity, proportionality, limited objectives, cessation and review.
+
+These safeguards are important. So is the possibility that an allegation is wrong.
+
+Once something has been destroyed, an investigation might establish that the action was unnecessary. It cannot return the field to its previous condition or restore every continuation that depended upon it.
+
+The greater the consequences of an error, the more important it becomes that the evidence supporting the action can encounter serious independent examination.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-478.png)
+
+We are constructing an institution around the proposition that intelligence can become catastrophically dangerous when it acquires sufficient power and becomes difficult to correct.
+
+We should probably apply this proposition to the institution.
+
+* * *
+
+## Put the Book Through the Same Test.
+
+It would be convenient for Modal Path Ethics to announce that _The Inner Apocalypse_ has solved this problem.
+
+Unfortunately, I wrote that.
+
+I know what is in it.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-479.png)
+
+The book develops several instruments for the governance of powerful technologies. Its Release Gradient examines how different forms of access change both the benefits and dangers of a capability. Its emergency procedures permit dangerous activities to be interrupted while preserving evidence, independent investigation and the possibility of subsequent correction.
+
+Its constitutional argument is that every extraordinary power requires a continuing justification of its own.
+
+A dangerous system might need to remain isolated. That does not establish that the person presently responsible for its isolation must remain in charge indefinitely.
+
+An institution might need to continue performing an essential protective function. That does not establish that its current organization is the only organization capable of performing it.
+
+These are useful distinctions. They do not constitute a demonstrated solution to the problem Yudkowsky and Soares have identified.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/-11snatcher.gif)
+
+If a dangerous artificial intelligence can emerge without any useful warning, an elaborate procedure for responding to the warning will be of limited assistance.
+
+If a distributed oversight arrangement cannot act quickly enough, its distribution does not make it preferable.
+
+If giving independent evaluators access to a dangerous capability produces an unacceptable proliferation risk, that risk has to be addressed.
+
+And if one government can destroy the protective arrangement by refusing to participate, a constitution describing cooperation does not independently establish that cooperation will occur.
+
+Modal Path Ethics has to answer these problems too.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-482.png)
+
+The finite institutional models developed in _The Inner Apocalypse_ and _Material Bounded Finality_ establish that certain forms of effective correction and operational authority can coexist under specified assumptions.
+
+They do not establish that humanity can contain every possible development of artificial intelligence.
+
+A constitution does not become an internationally tested containment system because its appendix contains a graph.
+
+What the framework does offer is a different way of approaching the problem.
+
+-   Establish the danger.
+-   Establish which intervention can prevent it.
+-   Establish the authority and resources that intervention actually requires.
+-   Preserve the ability of others to discover that the intervention is failing, unnecessary or itself producing intolerable damage.
+-   Where protection must continue, maintain alternatives capable of carrying it.
+    -   And where a restriction is no longer necessary, make its termination materially possible.
+
+We can interrupt dangerous technological development without granting the institutions responsible for the interruption permanent ownership of its future.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-483.png)
+
+Whether we can do this adequately against the full threat model proposed by Yudkowsky and Soares remains an open technical and institutional question.
+
+* * *
+
+## The Exit Is Another Transition.
+
+Yudkowsky and Soares do not want their monitoring regime to last forever.
+
+In [_Can a monitoring regime last forever?_](https://ifanyonebuildsit.com/13/can-a-monitoring-regime-last-forever?ref=modalpathethics.com), they acknowledge that scientific discoveries and eventual evasion might render the prohibition unsustainable.
+
+Their most promising proposed exit involves buying decades for biotechnology to produce substantially more intelligent human researchers.
+
+These researchers might be capable of solving scientific problems that remain beyond the present scientific community.
+
+The authors [develop the argument further here](https://ifanyonebuildsit.com/13/why-would-making-humans-smarter-help?ref=modalpathethics.com). They acknowledge considerable uncertainty regarding the feasibility of augmentation, recognize the possibility of a power grab by enhanced researchers, and encourage investigation of other routes.
+
+Very well.
+
+> Who gets the biotechnology?
+
+If the first organizations to acquire substantial cognitive advantages become increasingly capable of developing further enhancements, we have potentially transferred the competitive dynamics motivating the prohibition into another technological field.
+
+The intelligence race continues.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-486.png)
+
+Its participants are now human beings whose competitive advantages might reside permanently inside their bodies.
+
+And what happens if the enhancement succeeds, but the alignment problem remains unsolved?
+
+What happens if the technology requires another fifty years?
+
+What happens if the prohibition itself restricts scientific developments that would have accelerated its arrival?
+
+What happens if the institutions responsible for administering the prohibition have become considerably more difficult to challenge during the intervening decades?
+
+The proposed future may be _possible_.
+
+That does not establish its reachability.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-488.png)
+
+Every year spent waiting for it will produce another configuration of civilization. People will live and die. Institutions will acquire new dependencies. Scientific discoveries will become available or disappear. The conditions under which the promised exit could occur will continue to change.
+
+We cannot evaluate the regime by contemplating the future we would like to emerge from it.
+
+We have to evaluate what the regime itself does to the futures available.
+
+There is also a pretty extraordinary legal dimension to the exit.
+
+Under [Article XV](https://ifanyonebuildsit.com/treaty/article-xv-withdrawal-and-duration?ref=modalpathethics.com), the treaty would remain in force indefinitely.
+
+A withdrawing state would provide twelve months' notice and cooperate in the removal or permanent disablement of covered infrastructure.
+
+Withdrawal would not exempt the former participant from the treaty's proposed provisions authorizing protective actions against states pursuing prohibited development.
+
+-   A country can leave the agreement.
+-   It cannot thereby recover the technological freedoms the agreement was designed to restrict.
+
+That is an exit from membership.
+
+The exit from the prohibition is another matter entirely.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-489.png)
+
+> _For a fuller examination of cognitive augmentation, biological concentration and the proposed human intelligence escape route, see the forthcoming **Post-Game: METAL GEAR Mk. II**._
+
+* * *
+
+## Two Burdens, Neither Disappears.
+
+In [_Keep the Coalition Large_](https://ifanyonebuildsit.com/13/keep-the-coalition-large?ref=modalpathethics.com), Yudkowsky and Soares argue against requiring everybody concerned about artificial intelligence extinction risk to agree about every other issue involving artificial intelligence.
+
+People who disagree about art, education, labor and the distribution of technological benefits can still cooperate against a shared danger.
+
+But the constitution of the institution responsible for preventing that danger is part of the danger assessment.
+
+It cannot be postponed as an unrelated political disagreement.
+
+The institution will possess powers over research, infrastructure, scientific communication and the lives of researchers. It may acquire powers that justify extraordinarily consequential interventions.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-490.png)
+
+Its errors will happen to actual people.
+
+Its success will reorganize the technological field.
+
+Its continued operation will change the conditions under which it can eventually be challenged.
+
+Modal Path Ethics cannot grant these consequences moral insignificance on account of the desirability of the future the institution was established to protect.
+
+Nor can it grant moral insignificance to the catastrophic risks that might accompany a less restrictive arrangement.
+
+There are two burdens here.
+
+-   Those proposing a less restrictive arrangement have to establish that it can adequately address the danger.
+-   Those proposing a more restrictive arrangement have to establish the necessity of its additional powers, account for the damage those powers can produce, and preserve effective means of correcting them.
+
+The possibility of extinction makes both burdens exceptionally important.
+
+It does not make either disappear.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-491.png)
+
+Yudkowsky and Soares are concerned that humanity might create an intelligence whose superiority eventually renders meaningful human resistance impossible.
+
+Modal Path Ethics shares that concern.
+
+It also applies it equally to exceptionally intelligent human beings, international agencies, governments, laboratories and the institutions responsible for ensuring that the feared machine is never built.
+
+The problem survives a change in personnel.
+
+It survives a change in substrate.
+
+It survives the shutdown.
+
+There is a reason JUNKER officers have more than one regulation.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/12/image-492.png)
+
+* * *
+
+> _Source note: This article was originally published October 10, 2026, following an early examination of the treaty materials on September 28. The relevant provisions were revisited for the December 8 revision._
+
+> _The proposed treaty is illustrative rather than an enacted international agreement. Its possible institutional consequences are examined here as conditional outcomes, not as claims about the authors' intentions._
+
+> _**Framework references:** The Inner Apocalypse: A Post-Sovereign Constitution, particularly Constitutional Firsthood; A1, Bounded Last Word and Meta-Jurisdiction Audit; B7, Release Gradient; B11, Sanctuary Boundary Trigger; B13, Emergency Dark Ledger and Power-Specific Renewal; B20, Constitutional Safe Mode; B21, Protected Continuity and Material Correction; B22, Structural Representation, Judgment and Correction; and Appendix E. The computational results discussed in the book remain limited to their declared models and assumptions._
+
+[
+
+The Inner Apocalypse
+
+The Inner Apocalypse.pdf
+
+2 MB
+
+download-circle
+
+](https://modalpathethics.com/content/files/2026/09/The-Inner-Apocalypse.pdf "Download")
+
+> _**Fictional reference:** Konami, SNATCHER, Sega CD instruction manual, pp. 42–43, JUNKER Organization and JUNKER Regulations._
+
+[
+
+Snatcher (U)
+
+Snatcher (U).pdf
+
+7 MB
+
+download-circle
+
+](https://modalpathethics.com/content/files/2026/12/Snatcher--U-.pdf "Download")
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/10/snatcher-sega-cd.gif)
+
+* * *
+
+
+<!-- ARTICLE_END slug="multiplayer-junker" -->
+
+
 <!-- ARTICLE_START slug="multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust" title="Luciano Floridi 1v1s Modal Path Ethics on Rust" published_at="2026-10-09T06:00:02.000-05:00" -->
 
 ---
@@ -51091,7 +52328,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "913292f765511c498f073ffe8fae15e616b2b4ed76917f1ebafb79fe60aa55fd"
 ---
@@ -51630,7 +52867,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c67de9b86a7231dad5776c72e8b6c0333b08ff05b42071718fed88e806f26975"
 ---
@@ -51833,7 +53070,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3454f6119163d3e541a1557e1456f2be50c5af913534ef605b4df8bc221ec0cd"
 ---
@@ -52350,7 +53587,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25341a608ec161327c5780e86a77d9fd17ac9035708404204bb5cbfcc90d6aa3"
 ---
@@ -52825,7 +54062,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "eb400f4b644a7651162901a909fa242f0d0db7acc95f9051dc7a4ec01e08819b"
 ---
@@ -53587,7 +54824,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3da832237e6b3aaf7c01c1a9aa494c9fc15fafc69c552528cc8392aa9071b889"
 ---
@@ -53941,7 +55178,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0f05105146ca87d60bd6342da8664e419d3674c84917c981a5758da51f29b912"
 ---
@@ -54896,7 +56133,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7048c2324b8ae91003056babbb90dde6d135110984f9ad1358230700f94a4a61"
 ---
@@ -55441,7 +56678,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a750de6db1d2c86fae02e26e9a7a494ebae427d324bc1d277d5cfb98c97d36f8"
 ---
@@ -56339,7 +57576,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "42fec68252a0eb7ea33634e32d6471ad69a280869efe6c6b5ab2344a7eaae138"
 ---
@@ -56850,7 +58087,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2a859c1491dfc94f71385c5c90de6fdaae0bb6b658ad7e1e5b4507fc8ecb7beb"
 ---
@@ -57300,7 +58537,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f77da301be6b7312e7ca5d7e37c42a941cb169bcb7a5747f8e57077c228cbf41"
 ---
@@ -57579,7 +58816,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dd86e725bbbaa118c1a91acc3f7c9a2e8b7d99edbba9667d25ef10c9e58e47c4"
 ---
@@ -58306,7 +59543,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bcc2809cc6abd2d93ccf845dd11c0a6eefadceb1ae56f36bb5ef8639360bfb91"
 ---
@@ -58516,7 +59753,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b786cb70c7cd1317af05aa98c72d5884aa0dca403ccc65531694dc371420bdaa"
 ---
@@ -59129,7 +60366,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "52b7eecfc160a35042eebb60af261a4d7177719d084dcaccb50481b2ecb8c903"
 ---
@@ -59660,7 +60897,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fca470a11aa99ff095e20cfea236b396aeae7ba8ad1926c9073c12cf13f9b3c8"
 ---
@@ -59980,7 +61217,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "718c5a68f3dcc4e1a631fa992e3f8c4894c2da8948061147f9319c0294965cfa"
 ---
@@ -60976,7 +62213,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8d50e80f35dfbbb21858115c03e4677378bbd6b3d845fb33c6af4c91e442a546"
 ---
@@ -61141,7 +62378,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6942b6c244f6ae23fc50367143edd84131d6294b7d268d6f45b6bb53845fe92c"
 ---
@@ -62481,7 +63718,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e995e43ffc84b2b6f85db066af635243ff633264fa65e4c938f8920cc86855bc"
 ---
@@ -63165,7 +64402,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b6778082ed7a340ab7af3e72ca264a22c7176c49171d690637cd6cf72a7a8451"
 ---
@@ -64012,7 +65249,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cd8d9949759c185ccec800a2e905534bb18aaa44b3caae2f86af8afdc90279e7"
 ---
@@ -64623,7 +65860,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "11b3a5a4af1b851e0565f384d8cd20e3f2a56eeeef95c8aa96c002852ea4aa33"
 ---
@@ -65295,7 +66532,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "55153fec9be9bbb6d65ebee5adf792d44aa4e7fe73abe7826c60fbe4a6d097e0"
 ---
@@ -65706,7 +66943,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3ce28745732482a163c60dd79cd68dfdfbe28c42de507a01a49d93c3fbc60ac3"
 ---
@@ -67255,7 +68492,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cf0a0d4437bb1684d2215184ea56257592fff503a3a4f1dcc0d319b768a737f3"
 ---
@@ -67597,7 +68834,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3796f160bd5d20f56c182f3391e120dc621399abb3c1b4520bade5550dff427b"
 ---
@@ -68403,7 +69640,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3b2a117f20d7ca26c63ae2df7d132009a6659cee6ca7e76ec7b5c17776e64d82"
 ---
@@ -69222,7 +70459,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b890b6251df15a33b33a48d80d5be40b3869143bf3f2271df6e5e7385658eead"
 ---
@@ -69414,7 +70651,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ce7b783fd95e1c026bbfbaa195b342ed0bb9842a7b39503dad5bf3d51fa1a4f4"
 ---
@@ -70343,7 +71580,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7b95881cdf96976bf52207e5c090ef158a157c7b5373c90bce102b15fd22ee7a"
 ---
@@ -70389,7 +71626,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b5efb5e08bc4491ae70661f313b70322ffded0324f53d693922ee03b25931e6a"
 ---
@@ -70643,7 +71880,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c71e25570e8abb1302f955ad32f07d987bd9ca79b08fd89db4b7f5284320c630"
 ---
@@ -71237,7 +72474,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5afe0a5c8775a717b9bfd82a30e55bd0e2246e2b463bd64f10512e810f0b5a42"
 ---
@@ -71852,7 +73089,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "340ceb1867e2b0565582488b4bc905f80073c193598620fbef6080faa2fe5e88"
 ---
@@ -71895,7 +73132,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c415edee0161e8bf64458bb3ab4fdefa10672dc1b3cd8ddb1b9f6841514ef532"
 ---
@@ -73014,7 +74251,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9d750f1fab5df78f4a4114f1101c562449fd65aa64607235391d5cdaf0df9e01"
 ---
@@ -73620,7 +74857,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e4155dc2ef95f15895248a8938d10db6431d580a1022f52e5de233f5a45ac571"
 ---
@@ -74891,7 +76128,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9b5062ba71971a4cf9a30c3ed4d0b41654379957308087f642afa9919cb0a3bb"
 ---
@@ -75091,7 +76328,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "61f1df47698810a642aacdb6ae7a3c005769442e862fab3249e7dcea64fc3952"
 ---
@@ -75130,7 +76367,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7233cc5ad883f5b2e9c013dde7e80e7d7a865e70832fb886a57ea245b37ccf90"
 ---
@@ -75584,7 +76821,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "60acba48435080e433de687914c2dc59b5d7b81906d2a15cb4f8e5b3c8dbf947"
 ---
@@ -76853,7 +78090,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2d2ee90e2949c78aeb0625c8760b1844f90bf1f11f52351ea096d9a479d69adb"
 ---
@@ -77133,7 +78370,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4d1edf15ac920a96478a894afd648996c4fadb12761e7ebd38a8432d10406ccf"
 ---
@@ -77371,7 +78608,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "560976c1633d8f89fff50549d22e5d65f76749b8558b7b2e8597fad980152805"
 ---
@@ -77408,7 +78645,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ed1af01727f7d765e169f8ca049c80fe7f9e605684e9c448f91fa860530e2ea"
 ---
@@ -77990,7 +79227,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2c0ee3ca8b0286eda4a278593b327fc3d135d99453c3baf9e50f7e64a8cc1f5"
 ---
@@ -78466,7 +79703,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c3657cb14bfb23f51b801f4a4522e4d80a617fcbe62a803dfc5cfee471aa9252"
 ---
@@ -78726,7 +79963,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f4aaef0d137ba0b38a2f2fd5ab4297d60bca139dfaf96dfd4985eb81dbfa7fe2"
 ---
@@ -78766,7 +80003,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f86c4be5184ef8abc1c37387241a744d184772f5c33c0484baad2a5019894c95"
 ---
@@ -79113,7 +80350,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3e1fab7429349bfbd49c76858b486a24e8822dfe7d43dc6bba864a56de5c01ab"
 ---
@@ -79441,7 +80678,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "422ed0ed152695e9d785ffa6fb111607de3f8c9976b91540de3b0354b12c162f"
 ---
@@ -79478,7 +80715,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5d5f6ffc7f358e779d5d5d6bb65957dfc30978ce2d97e6a195f05531b0913c9d"
 ---
@@ -80250,7 +81487,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "91174d5105542aaacd833cab03b3995556ac43638db5b3e82fad5480b91abb99"
 ---
@@ -80852,7 +82089,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "10fb864454ef6df82f15b10ee3862e412dc64bddc471d5447d2f6f9d5242d98e"
 ---
@@ -80895,7 +82132,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b0a9cbf280af2b28de9a8b6cdcd2c79d485b2edcc33d0d1dc537bf028eb12d58"
 ---
@@ -81803,7 +83040,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f2ee186a17c33b45382dc09ce847339936c4c39623a89ec3b9af7796d25049fe"
 ---
@@ -82104,7 +83341,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "15ae08e30c295caf9b241e317ee94372c7c54fd54aa89e40653ed73026dd3dd7"
 ---
@@ -82145,7 +83382,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7eeb96087aeed865090d6c23553bef985fd27ee7bb49105be772cf0169495557"
 ---
@@ -82851,7 +84088,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c702cd82f5d50792c7c6b6ca7e0651a8b6cd83b94447fd0811639f52aaf78e2b"
 ---
@@ -83754,7 +84991,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f58e7b24f09cb10a80e34211293bf38c62183183c701724edc3e56c21fc19c86"
 ---
@@ -84491,7 +85728,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3b814d8243a970905bb790bae7c4194317ad8d7e467fe627ad704ed927a81536"
 ---
@@ -86817,7 +88054,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8b0b92799a247b2b203249e5e51b78b05c85bf7855f95c002ad97cf693ccef00"
 ---
@@ -87225,7 +88462,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "90fb1a40ccb44f939fcd7b3c32a12eebb55fa1a0b15439b735305aecd1b8583d"
 ---
@@ -88410,7 +89647,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ff5d6eb702add06332ff77e4b09417bf32461f177ba1017ce91f145b7c989cc5"
 ---
@@ -88657,7 +89894,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ec13d680f84c2a343313fcf79a9b0e42b4f2027dac476bacd117df4c70ba2b35"
 ---
@@ -88977,7 +90214,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4442f9e4695aae1a804866ddc7aa112d5f7e0dbbd42ff9baa19845761f879a57"
 ---
@@ -89386,7 +90623,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2aac95e93cca980c36ab0514d017f42a6594633d8ceaba71b85700e9a2f4dbc5"
 ---
@@ -89579,7 +90816,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "992194bad4392ab302ad93d885a623b754161de0677cff4c932f46b43ff1ea9a"
 ---
@@ -90178,7 +91415,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0557a52943c5c3ef73446b810d09c20724cee814fbcc60cccefb5261dcf96844"
 ---
@@ -90905,7 +92142,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a98397dabc41f3ba90430d0402b5a6e4c3936f99627ccba0c9215335b13ed718"
 ---
@@ -91098,7 +92335,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1981fd311d795faf3d27976a44fbc21712d5c841bd3f3c33561c2ba17e873fb5"
 ---
@@ -91616,7 +92853,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "acf918bb896feba54be0ce954bc6f71478fab64a756fd7d63333e80a26e14365"
 ---
@@ -92028,7 +93265,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e2f0979cb2ee1617fc2af5d512d3f97cee4d6f6188fb35040d1e175ac83b05cb"
 ---
@@ -92247,7 +93484,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d1d607b8b2f436ef143c2ed3ac668c861e9af6310555542269a98c081e781375"
 ---
@@ -92943,7 +94180,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "14d0b694522c12e6e3bdb9652f8087d3b1aa9caf3091a42f0118d532f344bc8a"
 ---
@@ -93564,7 +94801,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "da0634ebd64e6806ff7e858d4ae6fc1f2366b1427e2125fe438640d5fc19afa2"
 ---
@@ -93979,7 +95216,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "66a9c59f83d5357bf09bf582f152d581c26d4262aa4970b12ed6eb052b781333"
 ---
@@ -94294,7 +95531,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "29c32ae4f351963d3fa1e9bd4f443855609f22faa6d35c8ce11b77c9d12fe5b7"
 ---
@@ -95404,7 +96641,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5f6d42af6f77ec8fd2ba3fb792f94bcf278abdc2d93236836a1bbb365f6afdf5"
 ---
@@ -96029,7 +97266,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a631d6aab9a0beb7619b379856d1d30a3679d9a6fe86334cbe98cad5d381e126"
 ---
@@ -96363,7 +97600,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1be0b510df0c038a6ff7cdf2221288137d41d9c6f75155410e7dca988a9ce3c9"
 ---
@@ -96917,7 +98154,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a8377e8a0b4dbe5b15c3ef5c24cdee98692441d92eca50e9eba0326da5bd1082"
 ---
@@ -97832,7 +99069,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "12111206c1b7b0cdf559cdf38a42300e2e23b835b1be8e052074b5ddb49e259e"
 ---
@@ -98113,7 +99350,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a1b60364c632ea2173a82a3fcaff5c042ff86a8a3978bf45c2c2e8bc26cb32c9"
 ---
@@ -98434,7 +99671,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "608bc87148e2b63ec398b667357194b585ed7a0e0c84092dd05959b552931227"
 ---
@@ -99179,7 +100416,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a9e26284aa51be12490be4025301338352a4f8ca67220a6c6592dc92593fae4c"
 ---
@@ -99788,7 +101025,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f30cae92597cb18588716854bca75dca6864bdae3ea4dee0d66a67ac4529a055"
 ---
@@ -100746,7 +101983,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7b57f90bf1a987814391f08a6c94a3e2f89907c73970535f182bd5c1f44e74eb"
 ---
@@ -101233,7 +102470,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2f26da2b39ad8491305449764da004dbd52b993e70197a0b41fb90db0337e1a1"
 ---
@@ -102209,7 +103446,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "111a50c48b8436039cfa3cc39b17d03e433553cf9080ccfb491f7b7c61508a96"
 ---
@@ -102985,7 +104222,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "07548a29276f149cfdc1e9a94b2cd0e6b4bb709f24231d3121a3a09ce5a5a14f"
 ---
@@ -103278,7 +104515,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fd68bacd1eeb2be1ba5634d894cd8ef107d762bf476d911143dc09c753832e8a"
 ---
@@ -104021,7 +105258,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4b01281f91ac41bf751227a5c26909788f11df318be161ae09a242c3743c8985"
 ---
@@ -104542,7 +105779,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2c171f85a7ca423ba16f9c41d4ad0048a06b8f223b3b8fe6e25d95035024d68e"
 ---
@@ -104926,7 +106163,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "13ffd7cfe10dc8b1ff6200ecaabacee6027c07b80edf696844711cb0943fb6e1"
 ---
@@ -105189,7 +106426,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5ece73232cfd7bb6c83f6d9dbf0cdb98340046a5e7620ed443472df8565ded73"
 ---
@@ -106055,7 +107292,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "550e19262198a31204141c7a8b844b8b9d428897b97888cc247548be7c0e9f70"
 ---
@@ -107150,7 +108387,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "046ff96198cb2af6c85d63acbb1ac0cea051455849b557f11ae99bcde9970d5e"
 ---
@@ -107414,7 +108651,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "698cdf0435c0e14356cfbdadee7906fa87da4825f39a1c5acc8f7e7255110fb0"
 ---
@@ -108267,7 +109504,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c187b3da37af8c9b5cd58e27b003c9f9540afceec777a99bad8917c982eaa369"
 ---
@@ -108920,7 +110157,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a11d1aae39dc65c210613b79c9cfaa6e9ec601fabd1aa3082b398a901a178d23"
 ---
@@ -109202,7 +110439,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9ad141ed22e88dcacfcb2b6e694a473c2fa7e915c60c4e0b2205f1f21fdfe149"
 ---
@@ -109457,7 +110694,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0c5dc1a10c7abb0c5912c0dfbe9c496e472dc1f42a5bdf9e750667907dadbb10"
 ---
@@ -110153,7 +111390,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f972b5b11687080f42f6128f0a61c4cdcba086752738141c82f39fd49b8e00c8"
 ---
@@ -110430,7 +111667,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a7bdc7b5e2549da7ea2e8e6b909e0fd390476e06b647c63f5675a5db62a4bda8"
 ---
@@ -110859,7 +112096,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a404c90c00b3ee6c45465dda74c76d28a437ca2856cc060148b5b66d7aff923"
 ---
@@ -111756,7 +112993,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25c1683aeed30d47ee5794a94ffb26a489f2e0904f0663cd76b3c5dd00831b98"
 ---
@@ -111960,7 +113197,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dc8833b0ec739bca68732fd79c44f0f3c84c033bf7bbb069b06e7c46c1859c33"
 ---
@@ -112285,7 +113522,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8b5463e0a0b5f4397196db66074bb566d34fcf0f2b8bfcc17c306e99b6886cf3"
 ---
@@ -112365,7 +113602,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25788b8d4f425183ac251f34dca09bc9903cbf99cc2e062442a737cbcbf8dc81"
 ---
@@ -112730,7 +113967,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1278c738791bd393ab996eec2f82235087d9de09ce5e64b7ac333cfe64998588"
 ---
@@ -113020,7 +114257,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9c0bc7e4c8946b24e9072b2b8324d7e11de33193bc4618f80ec508669fef4e79"
 ---
@@ -113355,7 +114592,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ac6fb6e265cec0099c958f8be45123e66357711bd287ddd562ec39f07781bbcc"
 ---
@@ -113521,7 +114758,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2ea6d884e4f884a16ba06ddc4a824e73916ce4cb41b33e71ef3d4217a43e782"
 ---
@@ -113923,7 +115160,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e32d220e0ff0b874b86fda614df95cd5c2df8ff691bb6b93c0610a8f03effe1c"
 ---
@@ -114181,7 +115418,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e36e1fae455b5269790e9ed0b5f8a46f84526463334fe0f3b4f08154f6d24ccf"
 ---
@@ -114393,7 +115630,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "00e2084f2224ceea3ec63dbd5c13e2450f8182d8e0c965f54c360757a2510029"
 ---
@@ -114674,7 +115911,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "af23751c1a577788fcbf790e92d50e7d08c9acb7ebbc8033a1656260bbf54e09"
 ---
@@ -115024,7 +116261,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4d60a19551c6c1b45d6ae330db9627c4f925f2faa75c9c12fac411dbf3547c3f"
 ---
@@ -115220,7 +116457,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b2f60a5a4048a4698bd0705883f44657efa7d27f41b180921cb7eff1932ad360"
 ---
@@ -115437,7 +116674,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9053880e99eb6f0b4cb86ace61e6036271aa8ad214da23004826438c53e5a3a"
 ---
@@ -116336,7 +117573,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "325dc63bed9d0a49d51bacf582788a550ae497781157942b69ff3062544c7750"
 ---
@@ -116613,7 +117850,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d8649c9e6d9ce870d9752242eaab7a0c9172d0a60652bdfd43cad8d5c2da3787"
 ---
@@ -116876,7 +118113,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b73b4362fdd8a64002f3c8a36f4231d6ffff8781c99a7a015db1f01a45b0c4ef"
 ---
@@ -117462,7 +118699,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1a6050c8ed72b51c5eb6631d37670255d753536ee69546a817209e245972227d"
 ---
@@ -118471,7 +119708,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7559ed3f3329ce00e0a65512358d0d1728087f0b4dd9e3018ce28567bcb4251c"
 ---
@@ -118735,7 +119972,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "97576edcac651c930f3b8ea4f477533efd2e8a314b028aeb60d5dce36c3faa28"
 ---
@@ -119115,7 +120352,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "94932fc1ad90a1e917df57b6d840fac0e6ca6e9c7ccb49f3526b0d5d5dcf32b9"
 ---
@@ -120047,7 +121284,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "70a8f21f5a27f77286177f34fdcdbe61bc3dda3dd0b4e3eb0fce8d2eadc9b02d"
 ---
@@ -120382,7 +121619,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a8b13919b19c923bf90e9ed4579a26ee8b37d43f13a94498455e209a082be28a"
 ---
@@ -121884,7 +123121,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2737064ad4a4adaf61d8b11db6f8f14968b4e901e1c3f8e33a75a9f5626fa33d"
 ---
@@ -122478,7 +123715,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "454f5dc1daa23f14f973aca7979c1487761641799031eb1892bf5755fec0eecc"
 ---
@@ -122808,7 +124045,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3f14576c1d706d95f009ccdc2905b82504d3297cabde0a9f93d57680da45cd5"
 ---
@@ -123872,7 +125109,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4fbebdd2f8764faf71b4d887e3f52deca235f563ea759c07f953254659fa8180"
 ---
@@ -124609,7 +125846,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "db8b03288c739895f307eaa0846695728b3c4c5e381f58598a65b0e48ac33156"
 ---
@@ -128701,7 +129938,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4f98bf967ef5ecdf2f0e856f547616c9ad1f2b040e8125d0f19c4ccadd8baa96"
 ---
@@ -129009,7 +130246,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6e565820d995a520286909546f1377f316da735884241bfb57bbb22fa17ec16a"
 ---
@@ -129908,7 +131145,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b73d80a158656db59ee8dbb24426814c2437df64e00461ab8ecd4d0df8575058"
 ---
@@ -130157,7 +131394,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "45f143d9d03d81f70d0e8234ed978dc4650faba1e82c417559c7b12d7964515d"
 ---
@@ -130430,7 +131667,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6565a15b91f7e9541cb843e7ca4765a2767d4de4b20a0eb97bf70ecfa2473cca"
 ---
@@ -130502,7 +131739,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80b74f46e7ed90dfb68808cd7edbc60c0ecf7a25a0812bacc07f12e993e39dde"
 ---
@@ -130843,7 +132080,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0106ff6c51a760cc353128c5e8f33fb3de3af97abcff1cf62a30eafb89f23e26"
 ---
@@ -131143,7 +132380,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e5e6b6f91943c03489ae781cef3e08ed8bfa6a5aa67a4a13468a6944e249cd00"
 ---
@@ -131446,7 +132683,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "46f8bc754b3181972a41a3d4ac7544093df70da2fa74020f43c406c78783e783"
 ---
@@ -131664,7 +132901,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2bc208cc944091ace7651aa8a1c1c10f3cacea3f970242a56a9554d0f249240b"
 ---
@@ -131852,7 +133089,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ef541ad1f3625b07699d1466d3b234618102bd11dc2456993d6a4a852d41b70"
 ---
@@ -132075,7 +133312,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f2d1328d446c0e0487c471c36d34b7eb806d5ab9ca36361e2799d6b5b7ea8144"
 ---
@@ -132128,7 +133365,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9a64e058caf7d46824fac11a797104c6f9fe69241ca4a8983eb33759ebb45b76"
 ---
@@ -133191,7 +134428,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6513e41a8ad40b9038c8c887ce246aee494cfbc6867de6bd9f6ebbe03c54f863"
 ---
@@ -133847,7 +135084,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "08ae54d3080d95f4eb230e0357fda6855b7cba70ad281864adba2c9d8fe295ee"
 ---
@@ -134342,7 +135579,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "959c0a3a5e05d056b66d3cbe91077019269e4bf62f25ca7592d75d8cef2e1ad1"
 ---
@@ -135118,7 +136355,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9c0dbf4481e53fc1c0569142d2c7519e0810236cde6ffb2154e8b39afc765d08"
 ---
@@ -135165,7 +136402,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3c5ea177ea4fcd5488a6014ecbcc6e178548d297782e0ef3bcea9d97e968f52a"
 ---
@@ -135270,7 +136507,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "23ede2115aaca739e203823b1b06be7366d99f7b583a760f6304eac2b693ab61"
 ---
@@ -135831,7 +137068,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f37cc21020d546a67e49e805f763eef8f00dd8ed729c364cad02244a2adfab13"
 ---
@@ -137242,7 +138479,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7248adedf4bc5870d97cc26aadcb7ba6f51b24d1f761a8d472aae2865a0213c5"
 ---
@@ -137618,7 +138855,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c21577c4a59e3cee2388ea7f2313d21ce5145e7bdf4328ad81c17579cbaf753b"
 ---
@@ -138215,7 +139452,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5b059ab75d8ce5cb5d75efbf42ad4ffecbc451a94bdf2fa8c5dbbcf6237febca"
 ---
@@ -138891,7 +140128,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cbde7ca0a9b98a39a03e7ed49c9b00cffccde1de8a200017aff4a79761ad0a16"
 ---
@@ -139692,7 +140929,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71850e6bc15f8ace6b03b16846943da62f0c4b611b92de533fe6a73ca5b6aac4"
 ---
@@ -139903,7 +141140,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "644f381cedb0741c47efd6d25e6e703ed2b997ba51f896387714d14b117c3792"
 ---
@@ -140576,7 +141813,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "18eb71546de7faeea9f0fe52fae517d2966e59d0fa9b873d938f1696bfacbf5f"
 ---
@@ -140858,7 +142095,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ee27c4a146435f84503631279865c95c2272ecce4ee473037eed7679b71c040"
 ---
@@ -141112,7 +142349,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1ece2a98aa2152f006c8f818a88d7bfcb287ed1f76b43bc7cadb6eccd61e56d6"
 ---
@@ -142176,7 +143413,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d11e081e65306cc2b1924af4014d01b37d87f7d72853128261c2e65e75d7e3e5"
 ---
@@ -143259,7 +144496,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e9d41c1a7bea7985d4165291e9267b5c48228c44ba1dff93398f7bb55f036d72"
 ---
@@ -143746,7 +144983,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "70f216164a9b612d0879390773e241154a546aa84d5b9905056fbc772f7973d1"
 ---
@@ -144116,7 +145353,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "20019d3bac89b37f9157fd3d6aae236b2f5e6cbd6c11a45910c09940aa169bce"
 ---
@@ -145286,7 +146523,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "82c15cdbaa3b3ce203e796d7d36a34f04fb8bbf9c39798adc0583aa20cc2c76a"
 ---
@@ -150326,7 +151563,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "684e1494b3f95bf84d54e8de24411b9ecab33be92e6516a6ee24ccf16262da6d"
 ---
@@ -151337,7 +152574,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3888c047f40961de2b09148f32b68181132fbae2f1fa834b5879a176926bdcbe"
 ---
@@ -152108,7 +153345,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "666a08b48ab1fb248d952bcaa3b131d1105d7ab821da7fb34185e6f8fd340366"
 ---
@@ -153209,7 +154446,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a732355ec392d84dddda8f6c81b8c4f0ca06798b4af2d32f8437c0a538cde561"
 ---
@@ -153693,7 +154930,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c34b530584bf87dcd0c26029f13b8f04b76cc17d3cc6df4d236ff8e0efae3da2"
 ---
@@ -155229,7 +156466,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2fb38dc02902965f019f8c35b4945c652227ad42ba7940c5d63137bac31f5425"
 ---
@@ -159655,7 +160892,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d23bf9d2baf6a0af67b0b6a64e4fd83f1163d2b0d8fd88316b025783b061f67d"
 ---
@@ -160344,7 +161581,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9f3ab1a0ae552d4ab4441e47a646c671cae63e596f7c4ba412acd22679dff0f"
 ---
@@ -161487,7 +162724,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bba70a11a183bbc93f5c39545d4b4489baf4219a115bec533092ceeed910d16d"
 ---
@@ -161964,7 +163201,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e6f4ca12c94bd4c6f3c7b89745137d9bcfb469456ae556b23f67940f1f651d6e"
 ---
@@ -162437,7 +163674,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "489a3a35a1dd46421a25e3c741ae534d686a011a24715ed3abcaa109a56cee81"
 ---
@@ -163037,7 +164274,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5a9daf00bca58a7b374e2859f5d28cb4f9e9a53833626c5c6992ffe80b4b891f"
 ---
@@ -164665,7 +165902,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "510db649d013b5ca6087acbedeaf67b148226da99645b6d620e98ce2aa951da0"
 ---
@@ -165357,7 +166594,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "68559e0b6154264aa653bcf2b0955b249495cc2d68e78e152e4df134e532d203"
 ---
@@ -166922,7 +168159,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "84522d506fbffc8f1b4520e28da7f9d53c4ed2320fe0471498b78ddc552858a6"
 ---
@@ -168334,7 +169571,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c000613b9c8142e77d0e790f3eab9d76d5bd2a0de88442dd7503c88e4b14649"
 ---
@@ -169902,7 +171139,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2ff0c9cbd6d329fc53949badaa084eaa86e8b4598b3a920490f44fb4f3f7b982"
 ---
@@ -170587,7 +171824,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0340518a4bd25f2268c7c264792fdd8fbd06e27a0edf8d1fea68fd6a66615baa"
 ---
@@ -171650,7 +172887,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a447791c1d448899110f779b59381045e35b164b3ab20f4e19f54f5cbdacb656"
 ---
@@ -172191,7 +173428,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3d3aef08e515f97532ca15fa3ba51282441738b79c59f610b2c58343aa7fac4d"
 ---
@@ -173223,7 +174460,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b591c343a5834fca7d468cb6b926b19b48016ba1a06fdd608347a8c1880a907b"
 ---
@@ -174211,7 +175448,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7e504542f47f65d7b9e0e7fac17fd33df3f07d99a3610b952214f02707fffa6e"
 ---
@@ -179563,7 +180800,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "68b3d1dd37ef20fd1d5ad6b1b5128202eb990bb40501358edc3bf3f8762ced9d"
 ---
@@ -179848,7 +181085,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "50c6670ff03ee0887c96a9d107187c58fbfb3d141c960a54d270d7616f53b973"
 ---
@@ -180968,7 +182205,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a5393b5c5abf4450dd4d7c3ad536d0882d1539159194b5b4b871c04f5ca5707d"
 ---
@@ -182280,7 +183517,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "45ee19a4fca3a606fdaa8cd2ee90bbfa774f8cb6ca75816a5b03d01ebd864637"
 ---
@@ -186572,7 +187809,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "577ffda60a5b8e9a22abcd066026fcb382aacdbce0eb8d64bc0a0881a7a6eb25"
 ---
@@ -187670,7 +188907,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9b1417132c1eb6bd85505ce9c6923bdb236816df3a88a1bc38334e227ad71b61"
 ---
@@ -189155,7 +190392,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3719243da0052d26b1530d448886040d5f47f3b753359efb0857a641e8df53d8"
 ---
@@ -191801,7 +193038,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1ae9e172eaee6602b551d120eb5a61b45d7dc40d49c3c2b17b1daa1f5b836fd7"
 ---
@@ -192093,7 +193330,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "14219a8670b982e165367714c1b03a31e647057dd4e1b623e0f5b51ed1a7a90d"
 ---
@@ -192984,7 +194221,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5f2180a84adffe0003bb7c22a954c45a7129e3eb52c5a75a259c4d233ce2cc07"
 ---
@@ -194826,7 +196063,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "65201cbf9e781649da4404718b5f67e5ff56788319cc16ff968e851e91163bd1"
 ---
@@ -194884,7 +196121,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d1eee73ebf48b5de0e4b3b6bc969317e8f0736d7bc89775a36ecc69c34398e8c"
 ---
@@ -195502,7 +196739,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "94b5b496ee733be744772cd1db8444837ce68ec804138660cfc897d475bfa055"
 ---
@@ -197830,7 +199067,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "981e4ad2b2e26f58189e702922281553c9fcb9875bb6bb7ba33a7fd6d2cbc404"
 ---
@@ -198405,7 +199642,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d9afc97516fdd74591f320f5c93ce854c47d0629d2f0cc73af82c8702c8f7404"
 ---
@@ -199417,7 +200654,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e90091d94f29fd2cf7d20c6ad9c90e820937e58a498305399876d26d5abeb4e1"
 ---
@@ -200040,7 +201277,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "984330e77f02dbd5cb80a87ec815a3bb80d8bd4f24c911b6178ae09d1404d5c5"
 ---
@@ -202088,7 +203325,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9654d334e982ed240ee12a3f8b6f3063dd144491264a59f184ad30046dabb1cc"
 ---
@@ -202742,7 +203979,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c791255b4b910488bf85e1e6b6a941a2e4ecb3dc113d06a4f5bd75bae15dd100"
 ---
@@ -203387,7 +204624,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6466ada0127e091d69b64a7bc1a4fee2845212ba6564b0d1168c262dcaec87b0"
 ---
@@ -203934,7 +205171,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3331fc643afdd3537424356eef80ccd8c4114f0cdd1fe9a1f6fdee49374da77d"
 ---
@@ -205171,7 +206408,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c50604b2f3bc79805805cef7e6ca4e7cf016d88eda2715f46212728a90453595"
 ---
@@ -205609,7 +206846,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4fb22635c4e7445ad3f0b473aac03d675863ebcd88b351ab1db823248db5e668"
 ---
@@ -206248,7 +207485,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "939cd759f90ef329fb34f70428b61ce4feb9a41aaede96e33e8cb2b0c969e902"
 ---
@@ -206612,7 +207849,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0ad956f34368fa4f892b948daffea00102687c81c56de74394660971e6e42270"
 ---
@@ -207122,7 +208359,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dc4f26428b9f4f3fd06d1e05daee4d19d024d7acf371f89459f9ce1d7f8bf252"
 ---
@@ -208380,7 +209617,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a9da424910f622acc189de9404c7696780f0c7addafb0f8941fa263fd3aca545"
 ---
@@ -208966,7 +210203,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7e4bb7544520715df2a092e2648e4397acf00ae20665f8fbf84bad32dea252e4"
 ---
@@ -209581,7 +210818,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0218f9a92174808ee42522a06bfe973a8056ed36f1ede2830445b81124706d17"
 ---
@@ -210812,7 +212049,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3334a22bd31e03c40ea30cbbf548609be86a930d45190acfdd834e0b4898f57"
 ---
@@ -211509,7 +212746,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0db334045c65dc12d9a650a4f706254016aee39eaa50e389396558170ad852e0"
 ---
@@ -212153,7 +213390,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "21b1c0c11ae59ee90a610a96f8fed49a57e1be18d45896b598f19c4947a7f062"
 ---
@@ -212687,7 +213924,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e05015fbd9449afe2cad23920bc08a5b4753dac3474c11ce22d2ee9102651453"
 ---
@@ -213189,7 +214426,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7275d588c2750403d94d7540d1c7023d3bdf9123757f932724c0d6d5862940a2"
 ---
@@ -213775,7 +215012,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cd798914ec0917611766718fb97e909c6035628eee0478b04c44a12d1f160f5b"
 ---
@@ -214468,7 +215705,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9dc360201f2e5601dc7355c2d57e713e7121be9b6ce33b79669f39def1cba584"
 ---
@@ -214899,7 +216136,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c7a40618a1fe8541ffd701c987c344e4905f20112485bbb5bd0ca44bf724b24"
 ---
@@ -215189,7 +216426,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bfbcedda2f3177494c24cce59062860314b5fa3ba7af92767dc4a2f0a93e1e81"
 ---
@@ -217010,7 +218247,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a194ac597402990dc0dda1a0bae2e74fe21f459a7e3204d038dcef1b521c892"
 ---
@@ -217593,7 +218830,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2195ffd25d4316c05eafcc01510f814e539e16031e32c54253b6f7a4fd05f16e"
 ---
@@ -218108,7 +219345,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e769529ce21f9e886df29ea1e53b0eaf198856d1a14fbe75898e6d51945db47a"
 ---
@@ -218418,7 +219655,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7e9c98e10eaf542073b7e234813de300942613e58a42ee6cce07c65ff174348a"
 ---
@@ -218950,7 +220187,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9898e369bf8c51f51d008b35910be1bd3cc7f351f9047f02e84a8fd3518feb1"
 ---
@@ -219019,7 +220256,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71d110eace05939e9a64a17bf85c0207d5a82a1fab1bfcc817998d1ba78ac8ed"
 ---
@@ -219107,7 +220344,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71341d0d8f0f6c35b0373459de314edb9f8287aeab6a0e7b7aaea9cdf4454016"
 ---
@@ -219218,7 +220455,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "93856e689812c11a90a95442c61022d726c18d026df9036d21b12417170ffcce"
 ---
@@ -219513,7 +220750,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2fe33f92961f10c13fff9a202f1ac4cd657fd50029d9dda02553198121079364"
 ---
@@ -219897,7 +221134,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ee529f23c10893155ae3109fe91bf45c5979ab6c176170ec487017c85c9292a5"
 ---
@@ -220428,7 +221665,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "62500d618e58e5d13e65a50b5cb75a918dc9946990caaa9862527eb1ec339ee1"
 ---
@@ -220580,7 +221817,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9304697be53c06eeceb4616a4974c3adee2ad4f50531eaf308ab04080ddafd38"
 ---
@@ -220846,7 +222083,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "22a22d838ed32631f9fd49f2a2f3fcdc8494ecded10db448e27b7aff48a1941b"
 ---
@@ -221162,7 +222399,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d82443611db115681ba2241f1b7801225ded2a229f3f541ded7cda5fd11843fe"
 ---
@@ -221734,7 +222971,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d781de963598bd2f4361288b3a9349a86ddbf2b27a6c7b5f9e225d784e0a7c66"
 ---
@@ -222432,7 +223669,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0481bfc7d0726fefdcbeb62243f28b1dd44f5fbe11f90c9066c43b774277acee"
 ---
@@ -223022,7 +224259,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a86c626fbe908d61689ad924742960eb201b66548496c0c588bdb0f0c5e1e6e9"
 ---
@@ -223940,7 +225177,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "158fdc2ed2fc0b48ea25dd809e63627b1eaef66dc2e650041919091e5b1a54e2"
 ---
@@ -224321,7 +225558,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a39d8207b677eb0c4a60cdad59f277424165cc7e189679ccfb501b8c16e16f1f"
 ---
@@ -224927,7 +226164,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4c0b85fa1f8bd4cd17b84df656ca4dab33069aed4c17d6d17d22d3a6f407d8c3"
 ---
@@ -225256,7 +226493,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d73736eb78f8ef7cc614c11ec887d9fd90028fe08daea28a58654643620fb2f7"
 ---
@@ -225782,7 +227019,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "32f929d449fb933bc3b0de47c1ac66c371fc22fd6d0f29a8e60dcd4a8dde63e7"
 ---
@@ -227507,7 +228744,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cc5096a9d679a356b110acc983088766626b0a68a57dd5864a97a16b7abafbbb"
 ---
@@ -227984,7 +229221,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a8ce998db8f000ebecadb7da2801a5bf5d323409e7001b8b957dbdd34352852"
 ---
@@ -228630,7 +229867,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cb746912aa4f674690f1d6ca61479ea8d057895d8a096c346bf70f4c84ede09c"
 ---
@@ -234014,7 +235251,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c9d2471d13c0c1be6c7ec4454be66c61ea2463d48aea2e19b12d8a15e5479696"
 ---
@@ -234132,7 +235369,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "112af7c50fcb2e10f6e83f2de408168398c3da470e980c576e93bc51686b4220"
 ---
@@ -234339,7 +235576,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f6153fb444e482f7100b0ffad4331fc40b9cea40fe9a2e48c1dc32e0764d2a5e"
 ---
@@ -235032,7 +236269,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "87d967f59c8cb41a8649477866dc9c69b89212648fab7df9044a55d6bece544c"
 ---
@@ -235370,7 +236607,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2cba823abb38b967dc418d51d4272b69a7907c651c8be0c19e091ad9683d5367"
 ---
@@ -236482,7 +237719,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ef17b56f7ab5058cb9124ddc67dc5774cdc0d81ab5d35313f1ce2477b4fce2bb"
 ---
@@ -237845,7 +239082,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b4856fe23b0022922b171220552ec3fb33302821a992c90a538df74ff28c457a"
 ---
@@ -238917,7 +240154,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "45fbf66b9baa3767cb2a2d158666281cfff2717fe3485bcd47e93cdf0a04ad6b"
 ---
@@ -239934,7 +241171,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fb4e41a7f413ed8e83a91da0273d8a8abe55f8715122ae4d18b7f68612cf252b"
 ---
@@ -239998,7 +241235,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5bb0b78ea853589390b1770753db397b2e526a49ffc0d37fed881e7f3b95a275"
 ---
@@ -240667,7 +241904,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b15bc6b73390505ecb3dc0a19464228b3b67410ef05898d16172261c4a053793"
 ---
@@ -241775,7 +243012,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6d77786bf0c0dd7f3a00113112e0ec8666df4a045365b7f7685c3039d6a67403"
 ---
@@ -243292,7 +244529,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dd71f3ea0a184041acd7053f0ccbb3ce06a00ec1ccd9075d25e155212824dd41"
 ---
@@ -243672,7 +244909,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a588ff2acfb702629340a5ce2e88effe723a1b1cc43600cce1d547f4dcb1909f"
 ---
@@ -244110,7 +245347,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "29316d99d2f236fac1892dfdce27e19977ecaf16886c23a8945e64d3a8c752c3"
 ---
@@ -244412,7 +245649,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7de3c56384bd69075c2c15dc1cc65a77fbfb3826e70dc792003499fb6e1554df"
 ---
@@ -244908,7 +246145,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "03bd151d308ac5a407c3935b6ce21d17bdcc8cc05dbdf6652ab0054d6e598c75"
 ---
@@ -247493,7 +248730,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "910ee96ed242601faf26e58cadc01db4088943ca3c127f0488c68d5cbb6266ec"
 ---
@@ -248147,7 +249384,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b40245cbe6885b6daa1e75123b7dfaf3f2d92a15d57a97e621f95bf2970adee8"
 ---
@@ -248624,7 +249861,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6b053ee7b572e348982b86a284e17a58ec48c5813fffa00028c1c3b9fcd48c60"
 ---
@@ -252393,7 +253630,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "64af6a0d40d4347a36492d07c46015763914618b147584b12325e9784bc3eb06"
 ---
@@ -252950,7 +254187,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9ce0d18b46741b44a10edb14add787c07c44f42ed0d9733caaeeeb10fe9be19"
 ---
@@ -253680,7 +254917,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7ec7a9329b159660bb7dd7ad9f8a56affbd446b58e4efa5a1e93680d2bd283fd"
 ---
@@ -254388,7 +255625,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5779db9970d2e9a27a7efe5e168aeb9e3c6a14653d0f6e0164740744aad5b1ad"
 ---
@@ -256843,7 +258080,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "897007932b7567ce83f5407e3589918fe8b17811d1086dd76d38ea08b23bfb4b"
 ---
@@ -257323,7 +258560,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b55cf19f26d62b21d0fa45b3002d371eb7c6c284d344ffaf7bbb1a56c663bdd0"
 ---
@@ -257692,7 +258929,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6be0eaa671dcff8859ad92e14cc23d7541785ad9a5d27d9c7b25b480701ab31a"
 ---
@@ -258445,7 +259682,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9a8343758a6430510d295b41b9346c4f9301bcc55fab3f29cc8485fd0335f7d1"
 ---
@@ -263239,7 +264476,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1e218cdc3d4644ccfe66e714b85210fd23fa917a4b895a826b5bfd297df7f9c2"
 ---
@@ -263810,7 +265047,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f9e427140b94e1e7852195b02ce76e3fb2e5019bbc2d332175865eb7c231349f"
 ---
@@ -264384,7 +265621,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8a9e98c5ab92572ac500f5282017c51b0a265b5995d5bbaf55fc8bef54df3a6b"
 ---
@@ -264819,7 +266056,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ecac44569ad985afcf8f86beab904121372b76c39e2b7670559ef8cbbab6bf3b"
 ---
@@ -265344,7 +266581,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80156d69f1288c7c757ca69f311a8d407f9e9d1479a3e4a01ae805549262bcc4"
 ---
@@ -265893,7 +267130,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "40244f920586d44ce0b6c5ff4a2528267ce07e9087b0cafed4c592f18361af60"
 ---
@@ -266161,7 +267398,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8596ee6745cf49b16bb7e680fc7af5f7b56ac808a38539330ea29e7023be8e3f"
 ---
@@ -266739,7 +267976,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "242f889cc1f5d2233378c59313286481f5d68856d2f78cdcfd7c059b04528ce4"
 ---
@@ -267961,7 +269198,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "96d9e7bb65acfb2e11d1782931b1fc35b9bd45b526ada0d0f746eb88772beb5f"
 ---
@@ -268256,7 +269493,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e7f4bc77c356ac820c482436e7d5658f7781a787d429224420770a66c07ee67d"
 ---
@@ -268680,7 +269917,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "968a7466d4196c44c9bbacc11845f49e2b9b35b891ef10bbaa4c7c0f7f356355"
 ---
@@ -269201,7 +270438,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "37adfa98aad098cd5183ddfc89bf19f3d50f9fe629a2d1d41a4995de7a7f0872"
 ---
@@ -270063,7 +271300,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "522db480aa3db8545e2f1bc210304daa8f469297e695cfae1213b1c667d5622d"
 ---
@@ -270722,7 +271959,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d1643cdefae066b57f04ba625705768024b3d179d508571135730057db99cbdf"
 ---
@@ -271487,7 +272724,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ba03a593cddfc44f972a59beb02474461434ae16294583480722df364cbe4e46"
 ---
@@ -272369,7 +273606,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c7feb09b74d82ebfafadd9e193cf951d815a5dd3d0624f0d843925a938655915"
 ---
@@ -272938,7 +274175,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4817231bedd3045c5e6cdff6379ed231fd6b38b0a09a9a347c93828f04923b6a"
 ---
@@ -273174,7 +274411,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3e7ff84eedd74da64adcc8823177550727a6dac186eb31199f8d21cdd8ea222"
 ---
@@ -273664,7 +274901,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0ddde06da62f358b1d8f81c5d89414a342c3b90beb855db9c2f32039aabe6586"
 ---
@@ -273914,7 +275151,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "81f805f8b9cc59df3116b8422db7986e1a5fb53946560c80acd47cb9185551fc"
 ---
@@ -274761,7 +275998,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4a088a65eaf4345b375fd3e329fbe3af56fc37b7da2d3229f6018928fee36a8b"
 ---
@@ -275081,7 +276318,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7dc9ca713c34b3456f2b8cd837d7212802a4b2957a9260665488098e2aaa310d"
 ---
@@ -275444,7 +276681,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "00245aee845a2803f9ccea32a73b457c0fb2efc2c6e23f61637b863ffcc9370b"
 ---
@@ -275686,7 +276923,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4c8857ad88e633ea58faae98be0c8978be375c24c955934ee5d93c19fa233883"
 ---
@@ -276351,7 +277588,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "674255ed50ee29c60f69737c4a31cbf054af4c71559b889cdd7a2510c24d03d5"
 ---
@@ -276981,7 +278218,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8f75462a747bb7fafc7717019da9430f5d238800b5ee726df331934b95af7ea1"
 ---
@@ -277274,7 +278511,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a05362680623ebe3c0c90efe09cb02bc90dd59cf00b30e63ca4df2a09bb82506"
 ---
@@ -277523,7 +278760,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3849ff91b4ea8e22b49e2b15d8f03331c1f5119f65ea5cf2732c01543638b308"
 ---
@@ -277751,7 +278988,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fa8bc94f11a86a1c4d2d44faaf730f731792124589e9385d4a2274a229430a88"
 ---
@@ -278179,7 +279416,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5aa8dfe280d25882b86666984ea70c4cbbc7d09c825611eca321158ac067feed"
 ---
@@ -278904,7 +280141,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "974cb2a75ad22384a278dc5f19a331ffb71f2b7f60c0b6c5a231927a73c92431"
 ---
@@ -279323,7 +280560,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "751c8bd5540be4a9ce4fd9bd750a3414f156208538127a40114c3425b2477b91"
 ---
@@ -279608,7 +280845,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6d1c5c8a2f571220b67fbe67b576f62a3041cd7b487b3fc3df7657ff35c5b811"
 ---
@@ -279975,7 +281212,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "393699f7c7cffb179abe3c6b7cdeab492f30c25ef8dac536cd3ec5686f33d35e"
 ---
@@ -280176,7 +281413,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6649986a7c7dd6fc08e9c2acf336f39d760b78c288185e699a46abdc0f3b7a5b"
 ---
@@ -280605,7 +281842,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "729ffba043ac2973fc9dcc205ccc512869531773b17a6372f9ffbd9efe36b7db"
 ---
@@ -281046,7 +282283,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "98a549ea7251f4352a0a5beec0f1288dc342803996f07a226dd20d8296b33d8c"
 ---
@@ -281147,7 +282384,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d18c7548c04a01d3b22462919573eaafc10757eb488ea11f8e780ec7c617e204"
 ---
@@ -284995,7 +286232,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "af0aff2100727f793deeba4391961403a4a7093656610d8e1b2a99e42dd2a7be"
 ---
@@ -285536,7 +286773,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fec18215217a17e0483023f934e5db43b09b4e6e3338accc9b399e22668dfb75"
 ---
@@ -285777,7 +287014,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ba2ea6917597d7229b89ce49c46faa6b02b79e52c4d96cecb2dea1a407c06e3"
 ---
@@ -286004,7 +287241,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "db86a207c8e9893b47bd4d3609988816bc3f9da1e3e6c6b82b3a620018efd7cd"
 ---
@@ -286222,7 +287459,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c07f439446316b989a0a13fced1571b9c2302bea5e0e118a8226de8a3e8f8c8"
 ---
@@ -286342,7 +287579,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "104ba44b5716e4b475013fc090a3ffa463f8403fd55f35d81d37bef3fc3ed71b"
 ---
@@ -286624,7 +287861,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2cefac2d2ca48f8cf43e0350a805cf516541506426c178f6fc9e766cbd86bf0a"
 ---
@@ -286927,7 +288164,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3052f922811d4980e47ddaebbbf09ee4c4abe18cbdce0580434f71d1ea827605"
 ---
@@ -287177,7 +288414,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b8da7f46859c429d4ac5277dc4fdbbeb14cc259426e065eb54cff90ab6565e45"
 ---
@@ -287386,7 +288623,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0ef6e9a886854a550662a0daa3995fe04f873409130b25933264300c9d9429be"
 ---
@@ -287519,7 +288756,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a4f89df97203a36770c252b2731a666c4140fd4a4bc865325a37c57d555563ba"
 ---
@@ -287664,7 +288901,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ed70c6a8db83043ff18c401b9895228d5b8f456b025b3b4d84a2f0d866e30237"
 ---
@@ -287777,7 +289014,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "559ef15168a6efceaa8f4c0e83f0063701702fe5c269350eac88281f9c52c641"
 ---
@@ -287898,7 +289135,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d74a5ce3f437bbd1ccad0483a415ce84cb5fb714ac21561e0efabeb395cde5e8"
 ---
@@ -288037,7 +289274,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9682238345dc45d5efd4480a057711fcc969a88d919161a1e07bfa9c294267d3"
 ---
@@ -288132,7 +289369,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f8b22b5473d74f45230e3cddd1eccdacb1765d0e6eb2f5f10165b00b8cdb0b62"
 ---
@@ -288261,7 +289498,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ef944acbd8bc3d0318c88f04a97cf2e097a62a93da9b38c7caf26e9b9f119895"
 ---
@@ -288394,7 +289631,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6d6189c8f65ef52e4d56293b3a2a3dd2bedb2742d712c7a6967637474e3831a3"
 ---
@@ -288503,7 +289740,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8960d14accc0769337f1389c5a9d64f165198e25b2522c21790d4bfd283d7b05"
 ---
@@ -288620,7 +289857,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "693fcd4e3fdaa3303e2d6e1e42228bac776bb56d85562cae614936e1b8a0567e"
 ---
@@ -288789,7 +290026,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b6d405a33c423cfee70c781f56de21a8814caf7fa2d868e39c29dc902b294654"
 ---
@@ -288938,7 +290175,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4e60f36d39325c45c2edac6ecd7176f9d7749ede9c99f87ab61199c1c9826fbb"
 ---
@@ -289071,7 +290308,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "93b42c6c5c7207f82734ebccf2ac5da5d76c2700f9c80736286531bd95ef156a"
 ---
@@ -289164,7 +290401,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8dfbb6e22b9495595dd9f47e3d024f6baa0eec0239122ba94eb73ac3d9fa501f"
 ---
@@ -289239,7 +290476,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ca54bcfc7f60a531be9f8d550e98289d4c3a4a41027a75cb2ace20549cb0bf09"
 ---
@@ -289382,7 +290619,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ed25e40d0f12966d5d864a7c25267346092be2c5bf428b2acc78e745a39e86cb"
 ---
@@ -289539,7 +290776,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0224a5ba96a7bc9f9cbdc0f15924ee9744d429b8d03e5efb5b9b65c57b546e61"
 ---
@@ -290153,7 +291390,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5f1edbe8b40ee9d84436398e85c6b22240c9655e4f6db163bf1e5c7515b72181"
 ---
@@ -290304,7 +291541,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "db3f013daea6c1bff20d601d137bee36a057fc2281ce833b0ae4d2ebb91c8cc5"
 ---
@@ -290390,7 +291627,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "72d668581106c629f6c5c175e37a4c18899b841023404df96fbd132e000efedc"
 ---
@@ -290850,7 +292087,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f51c57b525998950e71698fc7e7144ad2a0b1bf5c115402785624b132a2e2c27"
 ---
@@ -291148,7 +292385,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "81c0d0c93e21ab1fb7740fa500a43e16493ffed3a71542bedebc29a6900af0a7"
 ---
@@ -291690,7 +292927,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "16df07694325d56eb8a5fc9df6d93584cbc75a7880da9fc44fe20e8ebbdb9d52"
 ---
@@ -292168,7 +293405,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e06aa297f92531275902b334e8186a5bf20eff0e86f124646c3467b2918602ad"
 ---
@@ -292407,7 +293644,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b3aa229a20d4725ff40ed5fec636e48b1571ceb02aa87eed9957dd13ba1c4be3"
 ---
@@ -292754,7 +293991,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5c3b36fe8d2c70430a42728f102bbef27babaf786fb95aa800f11623c0c1c869"
 ---
@@ -293059,7 +294296,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "680ce1a2ac0d89717c8637fc25acd1ae29761a10a0eb6e4a1baa29c9d6756a1f"
 ---
@@ -293838,7 +295075,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f5128f9e32db12a048dc8c54310eca6ad2757540e078bb0da465719c6a1c73d4"
 ---
@@ -293994,7 +295231,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fa8af6a2e49146261c7d8f1b5f05724dd34fbbdb39b6be06f45b26f09a647395"
 ---
@@ -294133,7 +295370,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e4a835dbb16b3b878ba10453a46adc7555d7d5c26711b5c21c22b60b7d9f5c18"
 ---
@@ -294460,7 +295697,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "408546c3e67241939694173999efdd22cd851c013bfacfac2c462854b4c36bf8"
 ---
@@ -295087,7 +296324,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "af647f264fe4f3d4d3c5612954ef6d5f42f58d5fae15f37ae322c6c15cb6046c"
 ---
@@ -295231,7 +296468,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80cdaa6f6f8e95c75fcbb0a8f9b7bae685a6e2d402064bf71451d094c2c33f64"
 ---
@@ -295361,7 +296598,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "672a5617d0fdc67e53558672482849cb1a341fac70c9bed8e4b70238a55c0754"
 ---
@@ -295493,7 +296730,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d22bb9b4dc13ab84a376fdef4b114f3f5d22d8a0999944c4a46db7c3bd0df5eb"
 ---
@@ -295729,7 +296966,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ca744fc0cdadb544cc83e379405639a9b318206a08e64839a412345146936959"
 ---
@@ -295964,7 +297201,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "de2522e2c18295aa34259c179090d98ca54ebe1d30d8ab33970cf21fa1e5668c"
 ---
@@ -296403,7 +297640,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "20c60ee44e1987e15f5a8a048ac03bacddaea1981f710c2530f5b7a1ef410bc4"
 ---
@@ -296534,7 +297771,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "995fd0fcf3b0b7f2d4f3fe86a32d45f05c7596e52b96529193ad3e4286571761"
 ---
@@ -296725,7 +297962,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4a3125d5ff35792cbf06da241160b2d26ba6908b52f357a57f958783bf071d35"
 ---
@@ -297051,7 +298288,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "82aca9c8ac8389d657f3bda5c7eb88b086431a2c756d5524582a4d3b9a8beb0a"
 ---
@@ -297512,7 +298749,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-10T03:31:31.984Z"
+mirror_generated_at: "2026-12-10T23:25:48.361Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bdfbc6ecdb97fd52c0efe2f061e93d37124846d33cc9af5ef69b169759bde2e6"
 ---
