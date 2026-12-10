@@ -4,8 +4,25 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 11:54:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:31:31 GMT</lastBuildDate>
     
+    <item>
+      <title>Australia Without the Australians</title>
+      <link>https://modalpathethics.com/australia-without-the-australians/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/australia-without-the-australians.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>How many seconds of suffering is Australia worth?</description>
+    </item>
+
+    <item>
+      <title>Convergence Point: Sébastien Krier and the Locus Beyond Enlightenment</title>
+      <link>https://modalpathethics.com/convergence-point-sebastien-krier-and-the-locus-that-abides/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:59:00 GMT</pubDate>
+      <description>
+Intelligence as a resource. Intelligence as a relation. And the unfortunate discovery that the controller is dependently arisen too.</description>
+    </item>
+
     <item>
       <title>The Recursive Wound</title>
       <link>https://modalpathethics.com/the-recursive-wound/</link>
@@ -389,22 +406,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/tales-of-distortion-the-dam-is-fine.html</guid>
       <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
       <description>Longarone is not.</description>
-    </item>
-
-    <item>
-      <title>The Artists Are Still Here, You Fools</title>
-      <link>https://modalpathethics.com/the-artists-are-still-here-you-complete-idiots/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-artists-are-still-here-you-complete-idiots.html</guid>
-      <pubDate>Sun, 08 Nov 2026 19:35:10 GMT</pubDate>
-      <description>Modal Path Ethics has requested a correction or clarification from BBC News. </description>
-    </item>
-
-    <item>
-      <title>Modal Path Ethics Gets a Paper Route</title>
-      <link>https://modalpathethics.com/modal-path-ethics-gets-a-paper-route/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/modal-path-ethics-gets-a-paper-route.html</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Paperboy, Novaya Gazeta, and the injury already in the organization.</description>
     </item>
   </channel>
 </rss>

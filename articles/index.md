@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-09T11:54:52.788Z
+Mirror generated: 2026-12-10T03:31:31.984Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 488
+Published article count: 490
 
+- 2026-12-09 — [Australia Without the Australians](/articles/australia-without-the-australians.md) ([HTML](/articles/australia-without-the-australians.html)) · [canonical](https://modalpathethics.com/australia-without-the-australians/)
+- 2026-12-09 — [Convergence Point: Sébastien Krier and the Locus Beyond Enlightenment](/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.md) ([HTML](/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.html)) · [canonical](https://modalpathethics.com/convergence-point-sebastien-krier-and-the-locus-that-abides/)
 - 2026-12-08 — [The Recursive Wound](/articles/the-recursive-wound.md) ([HTML](/articles/the-recursive-wound.html)) · [canonical](https://modalpathethics.com/the-recursive-wound/)
 - 2026-12-08 — [Applied Case: One Big Beautiful AI Bill](/articles/applied-case-one-big-beautiful-ai-bill.md) ([HTML](/articles/applied-case-one-big-beautiful-ai-bill.html)) · [canonical](https://modalpathethics.com/applied-case-one-big-beautiful-ai-bill/)
 - 2026-12-07 — [The Glaive of Justice](/articles/the-glaive-of-justice.md) ([HTML](/articles/the-glaive-of-justice.html)) · [canonical](https://modalpathethics.com/the-glaive-of-justice/)

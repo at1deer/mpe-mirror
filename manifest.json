@@ -1,13 +1,57 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-09T11:54:52.788Z",
+  "generated_at": "2026-12-10T03:31:31.984Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 488,
+  "article_count": 490,
   "articles": [
+    {
+      "title": "Australia Without the Australians",
+      "slug": "australia-without-the-australians",
+      "published_at": "2026-12-09T06:00:00.000-06:00",
+      "updated_at": "2026-12-09T18:36:50.000-06:00",
+      "canonical_url": "https://modalpathethics.com/australia-without-the-australians/",
+      "excerpt": "How many seconds of suffering is Australia worth?",
+      "tags": [
+        "Australia vs. The Biosphere",
+        "Modal Path Ethics",
+        "Locushood",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/australia-without-the-australians.md",
+      "mirror_html_path": "/articles/australia-without-the-australians.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/australia-without-the-australians.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/australia-without-the-australians.html",
+      "sha256_plaintext": "60e8369e32c9574d8c040646b119390e9f72c0e5e8ccf8a3ea9c4ad6b193a0c1"
+    },
+    {
+      "title": "Convergence Point: Sébastien Krier and the Locus Beyond Enlightenment",
+      "slug": "convergence-point-sebastien-krier-and-the-locus-that-abides",
+      "published_at": "2026-12-09T05:59:00.000-06:00",
+      "updated_at": "2026-12-09T18:44:31.000-06:00",
+      "canonical_url": "https://modalpathethics.com/convergence-point-sebastien-krier-and-the-locus-that-abides/",
+      "excerpt": "\nIntelligence as a resource. Intelligence as a relation. And the unfortunate discovery that the controller is dependently arisen too.",
+      "tags": [
+        "Convergence Point",
+        "Engagement",
+        "Modal Systems",
+        "Sacred Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.md",
+      "mirror_html_path": "/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/convergence-point-sebastien-krier-and-the-locus-that-abides.html",
+      "sha256_plaintext": "8c08e6d73f89315d6fb8d3a676c15da7470d7adbc2b0dbe5f94ca7f2b2516cd1"
+    },
     {
       "title": "The Recursive Wound",
       "slug": "the-recursive-wound",
