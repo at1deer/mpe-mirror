@@ -1,13 +1,57 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-10T23:25:48.361Z",
+  "generated_at": "2026-12-11T15:40:17.207Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 492,
+  "article_count": 494,
   "articles": [
+    {
+      "title": "Convergence Point: Goel et al. and the Three Subscriptions",
+      "slug": "convergence-point-goel-et-al-and-the-market-for-the-same-mistake",
+      "published_at": "2026-12-11T06:00:00.000-06:00",
+      "updated_at": "2026-12-11T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/",
+      "excerpt": "Which part converged?",
+      "tags": [
+        "Convergence Point",
+        "Modal Systems",
+        "Business",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md",
+      "mirror_html_path": "/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html",
+      "sha256_plaintext": "2db4f1fc439fc5b3708a72799eaa0ae9bffe7916c4710b56236e7fe930759f1a"
+    },
+    {
+      "title": "Applied Case: The NSA Would Like to See Your Work",
+      "slug": "applied-case-the-nsa-would-like-to-see-your-work",
+      "published_at": "2026-12-11T06:00:00.000-06:00",
+      "updated_at": "2026-12-11T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-nsa-would-like-to-see-your-work/",
+      "excerpt": "Cryptography and the distribution of insecurity.",
+      "tags": [
+        "Applied Case",
+        "Justice",
+        "Epistemic Instruments",
+        "Inner Apocalypse"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-nsa-would-like-to-see-your-work.md",
+      "mirror_html_path": "/articles/applied-case-the-nsa-would-like-to-see-your-work.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-nsa-would-like-to-see-your-work.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-nsa-would-like-to-see-your-work.html",
+      "sha256_plaintext": "d10ca45ab86f446ee7eddb63dcc6c1e410b9bd6c0dc208d0694afa64610f93ff"
+    },
     {
       "title": "Post-Game: METAL GEAR Mk. II",
       "slug": "post-game-metal-gear-mk-ii",

@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 23:25:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:40:17 GMT</lastBuildDate>
     
+    <item>
+      <title>Convergence Point: Goel et al. and the Three Subscriptions</title>
+      <link>https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Which part converged?</description>
+    </item>
+
+    <item>
+      <title>Applied Case: The NSA Would Like to See Your Work</title>
+      <link>https://modalpathethics.com/applied-case-the-nsa-would-like-to-see-your-work/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-nsa-would-like-to-see-your-work.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cryptography and the distribution of insecurity.</description>
+    </item>
+
     <item>
       <title>Post-Game: METAL GEAR Mk. II</title>
       <link>https://modalpathethics.com/post-game-metal-gear-mk-ii/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-angeleye.html</guid>
       <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
       <description>Who gets to question the guardian?</description>
-    </item>
-
-    <item>
-      <title>Applied Case: He's Dying.</title>
-      <link>https://modalpathethics.com/applied-case-hes-dying/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Let him run dry.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The AI Layoffs</title>
-      <link>https://modalpathethics.com/applied-case-the-ai-layoffs/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Less work should mean more life available to live. That requires an actual arrangement connecting the saved labor to the people released from it.</description>
     </item>
   </channel>
 </rss>

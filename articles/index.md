@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-10T23:25:48.361Z
+Mirror generated: 2026-12-11T15:40:17.207Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 492
+Published article count: 494
 
+- 2026-12-11 — [Convergence Point: Goel et al. and the Three Subscriptions](/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md) ([HTML](/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html)) · [canonical](https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/)
+- 2026-12-11 — [Applied Case: The NSA Would Like to See Your Work](/articles/applied-case-the-nsa-would-like-to-see-your-work.md) ([HTML](/articles/applied-case-the-nsa-would-like-to-see-your-work.html)) · [canonical](https://modalpathethics.com/applied-case-the-nsa-would-like-to-see-your-work/)
 - 2026-12-10 — [Post-Game: METAL GEAR Mk. II](/articles/post-game-metal-gear-mk-ii.md) ([HTML](/articles/post-game-metal-gear-mk-ii.html)) · [canonical](https://modalpathethics.com/post-game-metal-gear-mk-ii/)
 - 2026-12-10 — [Future Smarter Me](/articles/future-smarter-me.md) ([HTML](/articles/future-smarter-me.html)) · [canonical](https://modalpathethics.com/future-smarter-me/)
 - 2026-12-09 — [Australia Without the Australians](/articles/australia-without-the-australians.md) ([HTML](/articles/australia-without-the-australians.html)) · [canonical](https://modalpathethics.com/australia-without-the-australians/)
