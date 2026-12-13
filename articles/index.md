@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-12T09:52:57.226Z
+Mirror generated: 2026-12-13T04:50:13.495Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 494
+Published article count: 496
 
+- 2026-12-12 — [Moonlight With Figures: Heaven And Hell](/articles/moonlight-with-figures-heaven-and-hell.md) ([HTML](/articles/moonlight-with-figures-heaven-and-hell.html)) · [canonical](https://modalpathethics.com/moonlight-with-figures-heaven-and-hell/)
+- 2026-12-12 — [The Better Frontier and The Unfinished World](/articles/the-better-frontier-and-the-unfinished-world.md) ([HTML](/articles/the-better-frontier-and-the-unfinished-world.html)) · [canonical](https://modalpathethics.com/the-better-frontier-and-the-unfinished-world/)
 - 2026-12-11 — [Convergence Point: Goel et al. and the Three Subscriptions](/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md) ([HTML](/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html)) · [canonical](https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/)
 - 2026-12-11 — [Applied Case: The NSA Would Like to See Your Work](/articles/applied-case-the-nsa-would-like-to-see-your-work.md) ([HTML](/articles/applied-case-the-nsa-would-like-to-see-your-work.html)) · [canonical](https://modalpathethics.com/applied-case-the-nsa-would-like-to-see-your-work/)
 - 2026-12-10 — [Post-Game: METAL GEAR Mk. II](/articles/post-game-metal-gear-mk-ii.md) ([HTML](/articles/post-game-metal-gear-mk-ii.html)) · [canonical](https://modalpathethics.com/post-game-metal-gear-mk-ii/)

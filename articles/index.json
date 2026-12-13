@@ -1,13 +1,56 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-12T09:52:57.226Z",
+  "generated_at": "2026-12-13T04:50:13.495Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 494,
+  "article_count": 496,
   "articles": [
+    {
+      "title": "Moonlight With Figures: Heaven And Hell",
+      "slug": "moonlight-with-figures-heaven-and-hell",
+      "published_at": "2026-12-12T06:00:00.000-06:00",
+      "updated_at": "2026-12-12T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/moonlight-with-figures-heaven-and-hell/",
+      "excerpt": "Emanuel Swedenborg, Ralph Albert Blakelock, Representation, and Correspondence",
+      "tags": [
+        "Moonlight with Figures",
+        "Modal Path Ethics",
+        "Epistemic Instruments",
+        "Engagement"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/moonlight-with-figures-heaven-and-hell.md",
+      "mirror_html_path": "/articles/moonlight-with-figures-heaven-and-hell.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/moonlight-with-figures-heaven-and-hell.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/moonlight-with-figures-heaven-and-hell.html",
+      "sha256_plaintext": "ccd94fd4ebefa92f136476ad5ccee5504c9826944e2d1ccd749a76a9eec3e09a"
+    },
+    {
+      "title": "The Better Frontier and The Unfinished World",
+      "slug": "the-better-frontier-and-the-unfinished-world",
+      "published_at": "2026-12-12T05:59:00.000-06:00",
+      "updated_at": "2026-12-12T05:58:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/the-better-frontier-and-the-unfinished-world/",
+      "excerpt": "Scott Alexander, Emmanuel Levinas, and the conditions of right action.",
+      "tags": [
+        "Modal Path Ethics",
+        "Multiplayer",
+        "Glaive of Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-better-frontier-and-the-unfinished-world.md",
+      "mirror_html_path": "/articles/the-better-frontier-and-the-unfinished-world.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-better-frontier-and-the-unfinished-world.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-better-frontier-and-the-unfinished-world.html",
+      "sha256_plaintext": "30db0d34480f207d2ec98e6461bee44ef651dba49a5bddb23c1edffd28c06083"
+    },
     {
       "title": "Convergence Point: Goel et al. and the Three Subscriptions",
       "slug": "convergence-point-goel-et-al-and-the-market-for-the-same-mistake",
