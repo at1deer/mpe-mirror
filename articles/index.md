@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-13T04:50:13.495Z
+Mirror generated: 2026-12-13T22:09:09.588Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 496
+Published article count: 498
 
+- 2026-12-13 — [The Political Field](/articles/the-political-field.md) ([HTML](/articles/the-political-field.html)) · [canonical](https://modalpathethics.com/the-political-field/)
+- 2026-12-13 — [Applied Case: Variola](/articles/applied-case-variola.md) ([HTML](/articles/applied-case-variola.html)) · [canonical](https://modalpathethics.com/applied-case-variola/)
 - 2026-12-12 — [Moonlight With Figures: Heaven And Hell](/articles/moonlight-with-figures-heaven-and-hell.md) ([HTML](/articles/moonlight-with-figures-heaven-and-hell.html)) · [canonical](https://modalpathethics.com/moonlight-with-figures-heaven-and-hell/)
 - 2026-12-12 — [The Better Frontier and The Unfinished World](/articles/the-better-frontier-and-the-unfinished-world.md) ([HTML](/articles/the-better-frontier-and-the-unfinished-world.html)) · [canonical](https://modalpathethics.com/the-better-frontier-and-the-unfinished-world/)
 - 2026-12-11 — [Convergence Point: Goel et al. and the Three Subscriptions](/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md) ([HTML](/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html)) · [canonical](https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/)
@@ -106,8 +108,8 @@ Published article count: 496
 - 2026-10-23 — [Unethical Agents: The Train Ticket Outrage](/articles/applied-case-the-train-ticket-outrage.md) ([HTML](/articles/applied-case-the-train-ticket-outrage.html)) · [canonical](https://modalpathethics.com/applied-case-the-train-ticket-outrage/)
 - 2026-10-22 — [The Humans Still Get to Vote](/articles/the-humans-still-get-to-vote.md) ([HTML](/articles/the-humans-still-get-to-vote.html)) · [canonical](https://modalpathethics.com/the-humans-still-get-to-vote/)
 - 2026-10-22 — [Applied Case: The Future Came Home in a Backpack](/articles/applied-case-the-future-came-home-in-a-backpack.md) ([HTML](/articles/applied-case-the-future-came-home-in-a-backpack.html)) · [canonical](https://modalpathethics.com/applied-case-the-future-came-home-in-a-backpack/)
-- 2026-10-21 — [Unethical Agents: The Great Zoo Entrance Incident](/articles/applied-case-the-great-zoo-entrance-incident.md) ([HTML](/articles/applied-case-the-great-zoo-entrance-incident.html)) · [canonical](https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/)
 - 2026-10-21 — [Applied Case: Humanity's First Exam](/articles/applied-case-humanitys-first-exam.md) ([HTML](/articles/applied-case-humanitys-first-exam.html)) · [canonical](https://modalpathethics.com/applied-case-humanitys-first-exam/)
+- 2026-10-21 — [Unethical Agents: The Great Zoo Entrance Incident](/articles/applied-case-the-great-zoo-entrance-incident.md) ([HTML](/articles/applied-case-the-great-zoo-entrance-incident.html)) · [canonical](https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/)
 - 2026-10-20 — [Applied Case: East Palestine's Second Last Word](/articles/applied-case-east-palestines-second-last-word.md) ([HTML](/articles/applied-case-east-palestines-second-last-word.html)) · [canonical](https://modalpathethics.com/applied-case-east-palestines-second-last-word/)
 - 2026-10-20 — [Unethical Agents: OpenAI's Grader Tried to Destroy Its Computer](/articles/applied-case-openais-grader-tried-to-destroy-its-computer.md) ([HTML](/articles/applied-case-openais-grader-tried-to-destroy-its-computer.html)) · [canonical](https://modalpathethics.com/applied-case-openais-grader-tried-to-destroy-its-computer/)
 - 2026-10-19 — [ASTRAL QUEST ETHICS: Artificer's Extra](/articles/astral-quest-ethics-artificers-extra.md) ([HTML](/articles/astral-quest-ethics-artificers-extra.html)) · [canonical](https://modalpathethics.com/astral-quest-ethics-artificers-extra/)

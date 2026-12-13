@@ -1,13 +1,57 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-13T04:50:13.495Z",
+  "generated_at": "2026-12-13T22:09:09.588Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 496,
+  "article_count": 498,
   "articles": [
+    {
+      "title": "The Political Field",
+      "slug": "the-political-field",
+      "published_at": "2026-12-13T06:00:00.000-06:00",
+      "updated_at": "2026-12-13T06:00:02.000-06:00",
+      "canonical_url": "https://modalpathethics.com/the-political-field/",
+      "excerpt": "Extance, individuation, the constitution of a people, and the political life of a wound.",
+      "tags": [
+        "Modal Path Ethics",
+        "Formal",
+        "Justice",
+        "Political Field"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-political-field.md",
+      "mirror_html_path": "/articles/the-political-field.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-political-field.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-political-field.html",
+      "sha256_plaintext": "7d1286698d2a76fdc44ef772f92ecbe985702194b220637127dbaa39ed08610e"
+    },
+    {
+      "title": "Applied Case: Variola",
+      "slug": "applied-case-variola",
+      "published_at": "2026-12-13T05:59:00.000-06:00",
+      "updated_at": "2026-12-13T05:58:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-variola/",
+      "excerpt": "The other seed in Swedenborg's garden.",
+      "tags": [
+        "Applied Case",
+        "Modal Path Ethics",
+        "Biosphere",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-variola.md",
+      "mirror_html_path": "/articles/applied-case-variola.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-variola.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-variola.html",
+      "sha256_plaintext": "55fa01436d1226a692ed93577a6c688a6b3d82ee7fa04ba4fdbc1498ac1822d0"
+    },
     {
       "title": "Moonlight With Figures: Heaven And Hell",
       "slug": "moonlight-with-figures-heaven-and-hell",
@@ -2048,26 +2092,6 @@
       "sha256_plaintext": "2fc47aa8ee7a2409a7f3617d2918f6a66d0fe142576b3e75666924fa73dfca8a"
     },
     {
-      "title": "Unethical Agents: The Great Zoo Entrance Incident",
-      "slug": "applied-case-the-great-zoo-entrance-incident",
-      "published_at": "2026-10-21T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:26:41.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
-      "excerpt": "\"I am a single session, not the fleet you investigated\"",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
-    },
-    {
       "title": "Applied Case: Humanity's First Exam",
       "slug": "applied-case-humanitys-first-exam",
       "published_at": "2026-10-21T06:00:00.000-05:00",
@@ -2088,6 +2112,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.html",
       "sha256_plaintext": "25b487be24c4f41f102d2d011171a5205acdf530eab15ac36edff71c22874419"
+    },
+    {
+      "title": "Unethical Agents: The Great Zoo Entrance Incident",
+      "slug": "applied-case-the-great-zoo-entrance-incident",
+      "published_at": "2026-10-21T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:26:41.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
+      "excerpt": "\"I am a single session, not the fleet you investigated\"",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
     },
     {
       "title": "Applied Case: East Palestine's Second Last Word",
