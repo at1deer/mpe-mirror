@@ -4,7 +4,7 @@ slug: "the-political-field"
 canonical_url: "https://modalpathethics.com/the-political-field/"
 mirror_url: "https://mirror.modalpathethics.com/articles/the-political-field.md"
 published_at: "2026-12-13T06:00:00.000-06:00"
-updated_at: "2026-12-13T06:00:02.000-06:00"
+updated_at: "2026-12-13T23:19:21.000-06:00"
 tags:
   - "Modal Path Ethics"
   - "Formal"
@@ -13,9 +13,9 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-13T22:09:09.588Z"
+mirror_generated_at: "2026-12-14T14:48:49.456Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "7d1286698d2a76fdc44ef772f92ecbe985702194b220637127dbaa39ed08610e"
+sha256_plaintext: "71def5fb4aaf6f4a76be0b469c457e779028a60b65b92bb4cb4cf2a61ac71718"
 ---
 # The Political Field
 
@@ -492,12 +492,17 @@ Something valuable has been formed through the response.
 
 Now, consider another organization of these same relations.
 
--   An injury enters experiential activity.
-    -   A representation identifies an object toward which the resulting activity can be directed.
-        -   The activity sustains a collective organization.
-            -   The collective acquires greater power over the distribution of the conditions of continuability.
-                -   Its activity produces additional injuries.
-                    -   Those injuries enter the experiential activity of its participants and opponents.
+An injury enters experiential activity.
+
+A representation identifies an object toward which the resulting activity can be directed.
+
+The activity sustains a collective organization.
+
+The collective acquires greater power over the distribution of the conditions of continuability.
+
+Its activity produces additional injuries.
+
+Those injuries enter the experiential activity of its participants and opponents.
 
 Some of the subsequent injuries can participate in sustaining the original representation.
 

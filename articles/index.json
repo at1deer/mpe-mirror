@@ -1,18 +1,62 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-13T22:09:09.588Z",
+  "generated_at": "2026-12-14T14:48:49.456Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 498,
+  "article_count": 500,
   "articles": [
+    {
+      "title": "Applied Case: The Death of Jacky Liang",
+      "slug": "applied-case-the-death-of-jacky-liang",
+      "published_at": "2026-12-14T06:00:00.000-06:00",
+      "updated_at": "2026-12-14T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-death-of-jacky-liang/",
+      "excerpt": "The subway is still running.",
+      "tags": [
+        "Applied Case",
+        "Modal Path Ethics",
+        "Political Field",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-death-of-jacky-liang.md",
+      "mirror_html_path": "/articles/applied-case-the-death-of-jacky-liang.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.html",
+      "sha256_plaintext": "abd0322a4e429ea5f6fc9a7facc32c4a1e31e494bfcbbfb3de8026d0b5cf339e"
+    },
+    {
+      "title": "R. John Williams and the Tank",
+      "slug": "r-john-williams-and-the-tank",
+      "published_at": "2026-12-14T06:00:00.000-06:00",
+      "updated_at": "2026-12-14T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/r-john-williams-and-the-tank/",
+      "excerpt": "The world has been very carefully arranged to disappear.",
+      "tags": [
+        "Engagement",
+        "Modal Path Ethics",
+        "Epistemic Instruments",
+        "Locushood"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/r-john-williams-and-the-tank.md",
+      "mirror_html_path": "/articles/r-john-williams-and-the-tank.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/r-john-williams-and-the-tank.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/r-john-williams-and-the-tank.html",
+      "sha256_plaintext": "98a0b533e8f67dd589fdc33de6d1cdab51c47a05fd4130750d9162471de3d734"
+    },
     {
       "title": "The Political Field",
       "slug": "the-political-field",
       "published_at": "2026-12-13T06:00:00.000-06:00",
-      "updated_at": "2026-12-13T06:00:02.000-06:00",
+      "updated_at": "2026-12-13T23:19:21.000-06:00",
       "canonical_url": "https://modalpathethics.com/the-political-field/",
       "excerpt": "Extance, individuation, the constitution of a people, and the political life of a wound.",
       "tags": [
@@ -28,7 +72,7 @@
       "mirror_html_path": "/articles/the-political-field.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-political-field.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-political-field.html",
-      "sha256_plaintext": "7d1286698d2a76fdc44ef772f92ecbe985702194b220637127dbaa39ed08610e"
+      "sha256_plaintext": "71def5fb4aaf6f4a76be0b469c457e779028a60b65b92bb4cb4cf2a61ac71718"
     },
     {
       "title": "Applied Case: Variola",

@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-13T22:09:09.588Z
+Mirror generated: 2026-12-14T14:48:49.456Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 498
+Published article count: 500
 
+- 2026-12-14 — [Applied Case: The Death of Jacky Liang](/articles/applied-case-the-death-of-jacky-liang.md) ([HTML](/articles/applied-case-the-death-of-jacky-liang.html)) · [canonical](https://modalpathethics.com/applied-case-the-death-of-jacky-liang/)
+- 2026-12-14 — [R. John Williams and the Tank](/articles/r-john-williams-and-the-tank.md) ([HTML](/articles/r-john-williams-and-the-tank.html)) · [canonical](https://modalpathethics.com/r-john-williams-and-the-tank/)
 - 2026-12-13 — [The Political Field](/articles/the-political-field.md) ([HTML](/articles/the-political-field.html)) · [canonical](https://modalpathethics.com/the-political-field/)
 - 2026-12-13 — [Applied Case: Variola](/articles/applied-case-variola.md) ([HTML](/articles/applied-case-variola.html)) · [canonical](https://modalpathethics.com/applied-case-variola/)
 - 2026-12-12 — [Moonlight With Figures: Heaven And Hell](/articles/moonlight-with-figures-heaven-and-hell.md) ([HTML](/articles/moonlight-with-figures-heaven-and-hell.html)) · [canonical](https://modalpathethics.com/moonlight-with-figures-heaven-and-hell/)

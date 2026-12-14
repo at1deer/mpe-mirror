@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 22:09:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:48:49 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: The Death of Jacky Liang</title>
+      <link>https://modalpathethics.com/applied-case-the-death-of-jacky-liang/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The subway is still running.</description>
+    </item>
+
+    <item>
+      <title>R. John Williams and the Tank</title>
+      <link>https://modalpathethics.com/r-john-williams-and-the-tank/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/r-john-williams-and-the-tank.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The world has been very carefully arranged to disappear.</description>
+    </item>
+
     <item>
       <title>The Political Field</title>
       <link>https://modalpathethics.com/the-political-field/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html</guid>
       <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
       <description>The report took ninety seconds.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Satellite Did Not Fire</title>
-      <link>https://modalpathethics.com/applied-case-the-satellite-did-not-fire/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-satellite-did-not-fire.html</guid>
-      <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The weapon may be the satellite.</description>
-    </item>
-
-    <item>
-      <title>Unethical Agents: The Customers Are Very Satisfied</title>
-      <link>https://modalpathethics.com/unethical-agents-the-customers-are-very-satisfied/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-the-customers-are-very-satisfied.html</guid>
-      <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-      <description>No need mention network issue.</description>
     </item>
   </channel>
 </rss>
