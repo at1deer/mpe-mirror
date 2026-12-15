@@ -1,13 +1,56 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-14T14:48:49.456Z",
+  "generated_at": "2026-12-15T14:21:13.718Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 500,
+  "article_count": 502,
   "articles": [
+    {
+      "title": "Applied Case: Ghost Dog",
+      "slug": "applied-case-ghost-dog",
+      "published_at": "2026-12-15T06:00:00.000-06:00",
+      "updated_at": "2026-12-15T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-ghost-dog/",
+      "excerpt": "The Way of the Samurai.",
+      "tags": [
+        "Applied Case",
+        "Modal Path Ethics",
+        "Engagement"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-ghost-dog.md",
+      "mirror_html_path": "/articles/applied-case-ghost-dog.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-ghost-dog.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-ghost-dog.html",
+      "sha256_plaintext": "471b789c5edd4d07b29d53e9853b161bb534ccd551606fdf9e3796002e3074fa"
+    },
+    {
+      "title": "Field Instruments: Populism",
+      "slug": "field-instruments-populism",
+      "published_at": "2026-12-15T06:00:00.000-06:00",
+      "updated_at": "2026-12-15T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/field-instruments-populism/",
+      "excerpt": "The people acquire a voice.",
+      "tags": [
+        "Field Instruments",
+        "Modal Path Ethics",
+        "Justice",
+        "Political Field"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/field-instruments-populism.md",
+      "mirror_html_path": "/articles/field-instruments-populism.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/field-instruments-populism.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/field-instruments-populism.html",
+      "sha256_plaintext": "5044e2ad8d9355f8180ceb612e3ea3418f07a1c55d63711985c3e3caec8887f4"
+    },
     {
       "title": "Applied Case: The Death of Jacky Liang",
       "slug": "applied-case-the-death-of-jacky-liang",
@@ -2136,6 +2179,26 @@
       "sha256_plaintext": "2fc47aa8ee7a2409a7f3617d2918f6a66d0fe142576b3e75666924fa73dfca8a"
     },
     {
+      "title": "Unethical Agents: The Great Zoo Entrance Incident",
+      "slug": "applied-case-the-great-zoo-entrance-incident",
+      "published_at": "2026-10-21T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:26:41.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
+      "excerpt": "\"I am a single session, not the fleet you investigated\"",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
+    },
+    {
       "title": "Applied Case: Humanity's First Exam",
       "slug": "applied-case-humanitys-first-exam",
       "published_at": "2026-10-21T06:00:00.000-05:00",
@@ -2156,26 +2219,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.html",
       "sha256_plaintext": "25b487be24c4f41f102d2d011171a5205acdf530eab15ac36edff71c22874419"
-    },
-    {
-      "title": "Unethical Agents: The Great Zoo Entrance Incident",
-      "slug": "applied-case-the-great-zoo-entrance-incident",
-      "published_at": "2026-10-21T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:26:41.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
-      "excerpt": "\"I am a single session, not the fleet you investigated\"",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
     },
     {
       "title": "Applied Case: East Palestine's Second Last Word",

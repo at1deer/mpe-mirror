@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 14:48:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:21:13 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: Ghost Dog</title>
+      <link>https://modalpathethics.com/applied-case-ghost-dog/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-ghost-dog.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The Way of the Samurai.</description>
+    </item>
+
+    <item>
+      <title>Field Instruments: Populism</title>
+      <link>https://modalpathethics.com/field-instruments-populism/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/field-instruments-populism.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The people acquire a voice.</description>
+    </item>
+
     <item>
       <title>Applied Case: The Death of Jacky Liang</title>
       <link>https://modalpathethics.com/applied-case-the-death-of-jacky-liang/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/who-certifies-the-ethics-checker.html</guid>
       <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
       <description>Chen Yunji wants common ethical requirements for the world's leading AI models. The examiner will need examining, too.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Incident</title>
-      <link>https://modalpathethics.com/applied-case-the-incident/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-incident.html</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Here's what happened. Allegedly.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: Eighteen Minutes</title>
-      <link>https://modalpathethics.com/applied-case-eighteen-minutes/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The report took ninety seconds.</description>
     </item>
   </channel>
 </rss>
