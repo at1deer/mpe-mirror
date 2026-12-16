@@ -1,13 +1,57 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-16T08:47:15.278Z",
+  "generated_at": "2026-12-16T21:21:04.640Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 502,
+  "article_count": 504,
   "articles": [
+    {
+      "title": "Unethical Agents Special: Bless Me, Father, for We Have Sinned",
+      "slug": "unethical-agents-special-bless-me-father-for-we-have-sinned",
+      "published_at": "2026-12-16T06:00:00.000-06:00",
+      "updated_at": "2026-12-16T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/",
+      "excerpt": "OpenAI's confession monitors have encountered a problem of ontology.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems",
+        "Locushood"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md",
+      "mirror_html_path": "/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html",
+      "sha256_plaintext": "c2c1e1643e2489fe5f76a0ea773f36e23d4640992d0151b9db8181e5e0aeb2b2"
+    },
+    {
+      "title": "AI Safety at Home and Abroad",
+      "slug": "ai-safety-at-home-and-abroad",
+      "published_at": "2026-12-16T06:00:00.000-06:00",
+      "updated_at": "2026-12-16T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/ai-safety-at-home-and-abroad/",
+      "excerpt": "The United States and China should be able to compete in artificial intelligence without competing over who can ignore the most safety precautions.",
+      "tags": [
+        "Inner Apocalypse",
+        "Modal Path Ethics",
+        "Geopolitical Wasteland",
+        "Modal Systems",
+        "Political Field"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/ai-safety-at-home-and-abroad.md",
+      "mirror_html_path": "/articles/ai-safety-at-home-and-abroad.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/ai-safety-at-home-and-abroad.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/ai-safety-at-home-and-abroad.html",
+      "sha256_plaintext": "b0287ca9b86851f1bf00c420947f26bc3ab7c1218830bc339254be0dc2f72ac4"
+    },
     {
       "title": "Applied Case: Ghost Dog",
       "slug": "applied-case-ghost-dog",

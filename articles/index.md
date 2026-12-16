@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-16T08:47:15.278Z
+Mirror generated: 2026-12-16T21:21:04.640Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 502
+Published article count: 504
 
+- 2026-12-16 — [Unethical Agents Special: Bless Me, Father, for We Have Sinned](/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md) ([HTML](/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html)) · [canonical](https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/)
+- 2026-12-16 — [AI Safety at Home and Abroad](/articles/ai-safety-at-home-and-abroad.md) ([HTML](/articles/ai-safety-at-home-and-abroad.html)) · [canonical](https://modalpathethics.com/ai-safety-at-home-and-abroad/)
 - 2026-12-15 — [Applied Case: Ghost Dog](/articles/applied-case-ghost-dog.md) ([HTML](/articles/applied-case-ghost-dog.html)) · [canonical](https://modalpathethics.com/applied-case-ghost-dog/)
 - 2026-12-15 — [Field Instruments: Populism](/articles/field-instruments-populism.md) ([HTML](/articles/field-instruments-populism.html)) · [canonical](https://modalpathethics.com/field-instruments-populism/)
 - 2026-12-14 — [Applied Case: The Death of Jacky Liang](/articles/applied-case-the-death-of-jacky-liang.md) ([HTML](/articles/applied-case-the-death-of-jacky-liang.html)) · [canonical](https://modalpathethics.com/applied-case-the-death-of-jacky-liang/)

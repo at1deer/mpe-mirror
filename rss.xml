@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:21:04 GMT</lastBuildDate>
     
+    <item>
+      <title>Unethical Agents Special: Bless Me, Father, for We Have Sinned</title>
+      <link>https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>OpenAI's confession monitors have encountered a problem of ontology.</description>
+    </item>
+
+    <item>
+      <title>AI Safety at Home and Abroad</title>
+      <link>https://modalpathethics.com/ai-safety-at-home-and-abroad/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/ai-safety-at-home-and-abroad.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The United States and China should be able to compete in artificial intelligence without competing over who can ignore the most safety precautions.</description>
+    </item>
+
     <item>
       <title>Applied Case: Ghost Dog</title>
       <link>https://modalpathethics.com/applied-case-ghost-dog/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/play-rushr.html</guid>
       <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
       <description>An excellent new videogame from Modal Path Ethics. </description>
-    </item>
-
-    <item>
-      <title>Unethical Agents: The Mountain Dew Is Probably Fine</title>
-      <link>https://modalpathethics.com/unethical-agents-the-mountain-dew-is-probably-fine/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-the-mountain-dew-is-probably-fine.html</guid>
-      <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
-      <description>likely expired.</description>
-    </item>
-
-    <item>
-      <title>Who Certifies the Ethics Checker?</title>
-      <link>https://modalpathethics.com/who-certifies-the-ethics-checker/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/who-certifies-the-ethics-checker.html</guid>
-      <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Chen Yunji wants common ethical requirements for the world's leading AI models. The examiner will need examining, too.</description>
     </item>
   </channel>
 </rss>
