@@ -1,13 +1,53 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-17T06:29:08.841Z",
+  "generated_at": "2026-12-17T13:41:55.622Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 504,
+  "article_count": 506,
   "articles": [
+    {
+      "title": "RUSHR | Vista",
+      "slug": "rushr-vista",
+      "published_at": "2026-12-17T06:43:40.000-06:00",
+      "updated_at": "2026-12-17T06:43:40.000-06:00",
+      "canonical_url": "https://modalpathethics.com/rushr-vista/",
+      "excerpt": "Quick trailer showing the current state of RUSHR",
+      "tags": [
+        "Chirality",
+        "News"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/rushr-vista.md",
+      "mirror_html_path": "/articles/rushr-vista.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
+      "sha256_plaintext": "66ef27457359de9076a78eb14d04116f56832e3298e3e85679c8735baf4eafe2"
+    },
+    {
+      "title": "Transition Action: INSECTRON Is Learning",
+      "slug": "transition-action-insectron-is-learning",
+      "published_at": "2026-12-17T06:00:00.000-06:00",
+      "updated_at": "2026-12-17T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/transition-action-insectron-is-learning/",
+      "excerpt": "The 2047 congressional hearing is going to need a second day.",
+      "tags": [
+        "Transition Action",
+        "Chastening of the Controller"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/transition-action-insectron-is-learning.md",
+      "mirror_html_path": "/articles/transition-action-insectron-is-learning.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-insectron-is-learning.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-insectron-is-learning.html",
+      "sha256_plaintext": "7772a19deb1ef28fd8352f5b9a2d3bbc9a3b2acf336cbeef9feadebc82b9df6a"
+    },
     {
       "title": "Unethical Agents Special: Bless Me, Father, for We Have Sinned",
       "slug": "unethical-agents-special-bless-me-father-for-we-have-sinned",
@@ -1074,27 +1114,6 @@
       "sha256_plaintext": "513ddebe6c0622db6fdd16c2d44d4e59d9d0c8654d75443baa3a8a8978264b54"
     },
     {
-      "title": "Unethical Agents: The Mountain Dew Is Probably Fine",
-      "slug": "unethical-agents-the-mountain-dew-is-probably-fine",
-      "published_at": "2026-11-15T06:00:00.000-06:00",
-      "updated_at": "2026-11-15T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-the-mountain-dew-is-probably-fine/",
-      "excerpt": "likely expired.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems",
-        "Business"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-the-mountain-dew-is-probably-fine.md",
-      "mirror_html_path": "/articles/unethical-agents-the-mountain-dew-is-probably-fine.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-the-mountain-dew-is-probably-fine.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-the-mountain-dew-is-probably-fine.html",
-      "sha256_plaintext": "80bc885cfa102d11407d61e72347680286903c82f92e0132a5b30cf4ded04565"
-    },
-    {
       "title": "Who Certifies the Ethics Checker?",
       "slug": "who-certifies-the-ethics-checker",
       "published_at": "2026-11-15T06:00:00.000-06:00",
@@ -1116,6 +1135,44 @@
       "sha256_plaintext": "c556d28c1764ab74b2e63af91aca9383c15f35d63ee57fd2f118e0295a06c9be"
     },
     {
+      "title": "Unethical Agents: The Mountain Dew Is Probably Fine",
+      "slug": "unethical-agents-the-mountain-dew-is-probably-fine",
+      "published_at": "2026-11-15T06:00:00.000-06:00",
+      "updated_at": "2026-11-15T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-the-mountain-dew-is-probably-fine/",
+      "excerpt": "likely expired.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems",
+        "Business"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-the-mountain-dew-is-probably-fine.md",
+      "mirror_html_path": "/articles/unethical-agents-the-mountain-dew-is-probably-fine.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-the-mountain-dew-is-probably-fine.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-the-mountain-dew-is-probably-fine.html",
+      "sha256_plaintext": "80bc885cfa102d11407d61e72347680286903c82f92e0132a5b30cf4ded04565"
+    },
+    {
+      "title": "Applied Case: Eighteen Minutes",
+      "slug": "applied-case-eighteen-minutes",
+      "published_at": "2026-11-14T06:00:00.000-06:00",
+      "updated_at": "2026-11-14T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-eighteen-minutes/",
+      "excerpt": "The report took ninety seconds.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-eighteen-minutes.md",
+      "mirror_html_path": "/articles/applied-case-eighteen-minutes.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html",
+      "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
+    },
+    {
       "title": "Applied Case: The Incident",
       "slug": "applied-case-the-incident",
       "published_at": "2026-11-14T06:00:00.000-06:00",
@@ -1134,23 +1191,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-incident.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-incident.html",
       "sha256_plaintext": "96537a87380e57382e0948d166d081f50f40b45f740bd4cccce6c000040e3cf5"
-    },
-    {
-      "title": "Applied Case: Eighteen Minutes",
-      "slug": "applied-case-eighteen-minutes",
-      "published_at": "2026-11-14T06:00:00.000-06:00",
-      "updated_at": "2026-11-14T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-eighteen-minutes/",
-      "excerpt": "The report took ninety seconds.",
-      "tags": [],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-eighteen-minutes.md",
-      "mirror_html_path": "/articles/applied-case-eighteen-minutes.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-eighteen-minutes.html",
-      "sha256_plaintext": "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
     },
     {
       "title": "Applied Case: The Satellite Did Not Fire",
@@ -1276,27 +1316,6 @@
       "sha256_plaintext": "34fa3cf14c268a237064e36b18e58b85f6274d373612e53456c200f7be0263e9"
     },
     {
-      "title": "Applied Case: He's Dying.",
-      "slug": "applied-case-hes-dying",
-      "published_at": "2026-11-10T06:00:00.000-06:00",
-      "updated_at": "2026-11-10T06:00:03.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-hes-dying/",
-      "excerpt": "Let him run dry.",
-      "tags": [
-        "Unethical Agents",
-        "Applied Case",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-hes-dying.md",
-      "mirror_html_path": "/articles/applied-case-hes-dying.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html",
-      "sha256_plaintext": "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
-    },
-    {
       "title": "Applied Case: The AI Layoffs",
       "slug": "applied-case-the-ai-layoffs",
       "published_at": "2026-11-10T06:00:00.000-06:00",
@@ -1317,6 +1336,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-ai-layoffs.html",
       "sha256_plaintext": "e5e830b86650a84f26a63478a6308de25c602805fd6455b712dcfc84702bc15a"
+    },
+    {
+      "title": "Applied Case: He's Dying.",
+      "slug": "applied-case-hes-dying",
+      "published_at": "2026-11-10T06:00:00.000-06:00",
+      "updated_at": "2026-11-10T06:00:03.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-hes-dying/",
+      "excerpt": "Let him run dry.",
+      "tags": [
+        "Unethical Agents",
+        "Applied Case",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-hes-dying.md",
+      "mirror_html_path": "/articles/applied-case-hes-dying.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-hes-dying.html",
+      "sha256_plaintext": "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
     },
     {
       "title": "Amartya Sen, Martha Nussbaum, and Modal Path Ethics",
@@ -1778,26 +1818,6 @@
       "sha256_plaintext": "e5ad43f06cacca390f241e1124b52bd106a4be5b6ec2ceb85a5277771da648aa"
     },
     {
-      "title": "Unethical Agents: GIMME YOSECRET",
-      "slug": "applied-case-gimme-yosecret",
-      "published_at": "2026-10-30T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:24:02.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
-      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
-      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
-    },
-    {
       "title": "The Safe Sentence",
       "slug": "the-safe-sentence",
       "published_at": "2026-10-30T06:00:00.000-05:00",
@@ -1817,6 +1837,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.html",
       "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
+    },
+    {
+      "title": "Unethical Agents: GIMME YOSECRET",
+      "slug": "applied-case-gimme-yosecret",
+      "published_at": "2026-10-30T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:24:02.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
+      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
+      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
     },
     {
       "title": "Tales of Distortion: Sauvé's Crevasse",
@@ -5424,7 +5464,7 @@
       "title": "Applied Case: Ghosts",
       "slug": "applied-case-ghosts",
       "published_at": "2026-08-23T06:00:40.000-05:00",
-      "updated_at": "2026-09-13T19:10:16.000-05:00",
+      "updated_at": "2026-12-17T04:27:27.000-06:00",
       "canonical_url": "https://modalpathethics.com/applied-case-ghosts/",
       "excerpt": "The machine could not conjure her sister.",
       "tags": [

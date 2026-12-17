@@ -4,7 +4,7 @@ slug: "applied-case-ghosts"
 canonical_url: "https://modalpathethics.com/applied-case-ghosts/"
 mirror_url: "https://mirror.modalpathethics.com/articles/applied-case-ghosts.md"
 published_at: "2026-08-23T06:00:40.000-05:00"
-updated_at: "2026-09-13T19:10:16.000-05:00"
+updated_at: "2026-12-17T04:27:27.000-06:00"
 tags:
   - "Applied Case"
   - "Modal Systems"
@@ -13,7 +13,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-17T06:29:08.841Z"
+mirror_generated_at: "2026-12-17T13:41:55.622Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3f14576c1d706d95f009ccdc2905b82504d3297cabde0a9f93d57680da45cd5"
 ---
@@ -251,27 +251,15 @@ We should still divide it. We just need better cuts.
 -   Different life.
 -   Same structural problem.
 
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/image-1553.png)
-
 For roughly five straight years, the overwhelming majority of the writing I did was for a Dungeons & Dragons 5e campaign I ran for my friends.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/image-1554.png)
 
 A **lot** of writing can hide inside a campaign nobody outside or even sitting at the table besides me will ever read.
 
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/image-1549-1.png)
-
 Characters. Histories. Conspiracies. Dialogue. Letters. In-universe fiction. Myths.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/image-1550.png)
 
 Locations. Religions. Political structures. Descriptions. Scenes. Villains. Jokes.
 
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/image-1551.png)
-
 Documents players will immediately ignore because there is a suspicious door six feet away.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/image-1555.png)
 
 > And the game is every week.
 
@@ -279,13 +267,9 @@ Documents players will immediately ignore because there is a suspicious door six
 
 I wrote **_overwhelming_** amounts **_constantly_**. Only most was for D&D. There were also many half-screenplays. There are unfinished novels. There was experimental fiction.
 
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/20260822_191530-1-1-1-1-1-1.jpg)
-
 Wherever my unassisted prose-placement has actually been compared locally against the prose-placers beside me, I have been identified with suspicious consistency as a top-tier prose-placer in my immediate field.
 
 This is not a claim that the Nobel committee has been attempting to reach me.
-
-![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/2026/08/20260822_191643-1-1.jpg)
 
 I was just the locally recognizable _writing guy_.
 

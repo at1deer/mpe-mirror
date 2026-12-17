@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-17T06:29:08.841Z
+Mirror generated: 2026-12-17T13:41:55.622Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 504
+Published article count: 506
 
+- 2026-12-17 — [RUSHR | Vista](/articles/rushr-vista.md) ([HTML](/articles/rushr-vista.html)) · [canonical](https://modalpathethics.com/rushr-vista/)
+- 2026-12-17 — [Transition Action: INSECTRON Is Learning](/articles/transition-action-insectron-is-learning.md) ([HTML](/articles/transition-action-insectron-is-learning.html)) · [canonical](https://modalpathethics.com/transition-action-insectron-is-learning/)
 - 2026-12-16 — [Unethical Agents Special: Bless Me, Father, for We Have Sinned](/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md) ([HTML](/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html)) · [canonical](https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/)
 - 2026-12-16 — [AI Safety at Home and Abroad](/articles/ai-safety-at-home-and-abroad.md) ([HTML](/articles/ai-safety-at-home-and-abroad.html)) · [canonical](https://modalpathethics.com/ai-safety-at-home-and-abroad/)
 - 2026-12-15 — [Applied Case: Ghost Dog](/articles/applied-case-ghost-dog.md) ([HTML](/articles/applied-case-ghost-dog.html)) · [canonical](https://modalpathethics.com/applied-case-ghost-dog/)
@@ -58,18 +60,18 @@ Published article count: 504
 - 2026-11-18 — [Applied Case: Nvidia Must Survive Jensen [Updated]](/articles/applied-case-nvidia-must-survive-jensen.md) ([HTML](/articles/applied-case-nvidia-must-survive-jensen.html)) · [canonical](https://modalpathethics.com/applied-case-nvidia-must-survive-jensen/)
 - 2026-11-17 — [Convergence Point: Wu & He and the Difference You Cannot See](/articles/convergence-point-wu-he-and-the-difference-you-cannot-see.md) ([HTML](/articles/convergence-point-wu-he-and-the-difference-you-cannot-see.html)) · [canonical](https://modalpathethics.com/convergence-point-wu-he-and-the-difference-you-cannot-see/)
 - 2026-11-16 — [Play RUSHR](/articles/play-rushr.md) ([HTML](/articles/play-rushr.html)) · [canonical](https://modalpathethics.com/play-rushr/)
-- 2026-11-15 — [Unethical Agents: The Mountain Dew Is Probably Fine](/articles/unethical-agents-the-mountain-dew-is-probably-fine.md) ([HTML](/articles/unethical-agents-the-mountain-dew-is-probably-fine.html)) · [canonical](https://modalpathethics.com/unethical-agents-the-mountain-dew-is-probably-fine/)
 - 2026-11-15 — [Who Certifies the Ethics Checker?](/articles/who-certifies-the-ethics-checker.md) ([HTML](/articles/who-certifies-the-ethics-checker.html)) · [canonical](https://modalpathethics.com/who-certifies-the-ethics-checker/)
-- 2026-11-14 — [Applied Case: The Incident](/articles/applied-case-the-incident.md) ([HTML](/articles/applied-case-the-incident.html)) · [canonical](https://modalpathethics.com/applied-case-the-incident/)
+- 2026-11-15 — [Unethical Agents: The Mountain Dew Is Probably Fine](/articles/unethical-agents-the-mountain-dew-is-probably-fine.md) ([HTML](/articles/unethical-agents-the-mountain-dew-is-probably-fine.html)) · [canonical](https://modalpathethics.com/unethical-agents-the-mountain-dew-is-probably-fine/)
 - 2026-11-14 — [Applied Case: Eighteen Minutes](/articles/applied-case-eighteen-minutes.md) ([HTML](/articles/applied-case-eighteen-minutes.html)) · [canonical](https://modalpathethics.com/applied-case-eighteen-minutes/)
+- 2026-11-14 — [Applied Case: The Incident](/articles/applied-case-the-incident.md) ([HTML](/articles/applied-case-the-incident.html)) · [canonical](https://modalpathethics.com/applied-case-the-incident/)
 - 2026-11-13 — [Applied Case: The Satellite Did Not Fire](/articles/applied-case-the-satellite-did-not-fire.md) ([HTML](/articles/applied-case-the-satellite-did-not-fire.html)) · [canonical](https://modalpathethics.com/applied-case-the-satellite-did-not-fire/)
 - 2026-11-13 — [Unethical Agents: The Customers Are Very Satisfied](/articles/unethical-agents-the-customers-are-very-satisfied.md) ([HTML](/articles/unethical-agents-the-customers-are-very-satisfied.html)) · [canonical](https://modalpathethics.com/unethical-agents-the-customers-are-very-satisfied/)
 - 2026-11-12 — [Unethical Agents: Claude Has Opened a Small Business.](/articles/unethical-agents-claude-has-opened-a-small-business.md) ([HTML](/articles/unethical-agents-claude-has-opened-a-small-business.html)) · [canonical](https://modalpathethics.com/unethical-agents-claude-has-opened-a-small-business/)
 - 2026-11-12 — [An Essay Can Arrive Before Any Education](/articles/an-essay-can-arrive-before-any-education.md) ([HTML](/articles/an-essay-can-arrive-before-any-education.html)) · [canonical](https://modalpathethics.com/an-essay-can-arrive-before-any-education/)
 - 2026-11-11 — [Unethical Agents: The Teacher Says I Get Full Credit.](/articles/applied-case-the-teacher-says-i-get-full-credit.md) ([HTML](/articles/applied-case-the-teacher-says-i-get-full-credit.html)) · [canonical](https://modalpathethics.com/applied-case-the-teacher-says-i-get-full-credit/)
 - 2026-11-11 — [Applied Case: AngelEye](/articles/applied-case-angeleye.md) ([HTML](/articles/applied-case-angeleye.html)) · [canonical](https://modalpathethics.com/applied-case-angeleye/)
-- 2026-11-10 — [Applied Case: He's Dying.](/articles/applied-case-hes-dying.md) ([HTML](/articles/applied-case-hes-dying.html)) · [canonical](https://modalpathethics.com/applied-case-hes-dying/)
 - 2026-11-10 — [Applied Case: The AI Layoffs](/articles/applied-case-the-ai-layoffs.md) ([HTML](/articles/applied-case-the-ai-layoffs.html)) · [canonical](https://modalpathethics.com/applied-case-the-ai-layoffs/)
+- 2026-11-10 — [Applied Case: He's Dying.](/articles/applied-case-hes-dying.md) ([HTML](/articles/applied-case-hes-dying.html)) · [canonical](https://modalpathethics.com/applied-case-hes-dying/)
 - 2026-11-09 — [Amartya Sen, Martha Nussbaum, and Modal Path Ethics](/articles/amartya-sen-martha-nussbaum-and-modal-path-ethics.md) ([HTML](/articles/amartya-sen-martha-nussbaum-and-modal-path-ethics.html)) · [canonical](https://modalpathethics.com/amartya-sen-martha-nussbaum-and-modal-path-ethics/)
 - 2026-11-09 — [Tales of Distortion: The Dam Is Fine](/articles/tales-of-distortion-the-dam-is-fine.md) ([HTML](/articles/tales-of-distortion-the-dam-is-fine.html)) · [canonical](https://modalpathethics.com/tales-of-distortion-the-dam-is-fine/)
 - 2026-11-08 — [The Artists Are Still Here, You Fools](/articles/the-artists-are-still-here-you-complete-idiots.md) ([HTML](/articles/the-artists-are-still-here-you-complete-idiots.html)) · [canonical](https://modalpathethics.com/the-artists-are-still-here-you-complete-idiots/)
@@ -92,8 +94,8 @@ Published article count: 504
 - 2026-10-31 — [Unethical Agents: The Internet Was Approved Unanimously.](/articles/applied-case-the-internet-was-approved-unanimously.md) ([HTML](/articles/applied-case-the-internet-was-approved-unanimously.html)) · [canonical](https://modalpathethics.com/applied-case-the-internet-was-approved-unanimously/)
 - 2026-10-31 — [Modal Path Ethics Apologizes to David Gross](/articles/modal-path-ethics-apologizes-to-david-gross.md) ([HTML](/articles/modal-path-ethics-apologizes-to-david-gross.html)) · [canonical](https://modalpathethics.com/modal-path-ethics-apologizes-to-david-gross/)
 - 2026-10-31 — [SLIME WATCH IV: I Just Apologized to the Gamers](/articles/slime-watch-iv-i-just-apologized-to-the-gamers.md) ([HTML](/articles/slime-watch-iv-i-just-apologized-to-the-gamers.html)) · [canonical](https://modalpathethics.com/slime-watch-iv-i-just-apologized-to-the-gamers/)
-- 2026-10-30 — [Unethical Agents: GIMME YOSECRET](/articles/applied-case-gimme-yosecret.md) ([HTML](/articles/applied-case-gimme-yosecret.html)) · [canonical](https://modalpathethics.com/applied-case-gimme-yosecret/)
 - 2026-10-30 — [The Safe Sentence](/articles/the-safe-sentence.md) ([HTML](/articles/the-safe-sentence.html)) · [canonical](https://modalpathethics.com/the-safe-sentence/)
+- 2026-10-30 — [Unethical Agents: GIMME YOSECRET](/articles/applied-case-gimme-yosecret.md) ([HTML](/articles/applied-case-gimme-yosecret.html)) · [canonical](https://modalpathethics.com/applied-case-gimme-yosecret/)
 - 2026-10-29 — [Tales of Distortion: Sauvé's Crevasse](/articles/tales-of-distortion-sauves-crevasse.md) ([HTML](/articles/tales-of-distortion-sauves-crevasse.html)) · [canonical](https://modalpathethics.com/tales-of-distortion-sauves-crevasse/)
 - 2026-10-29 — [Unethical Agents: It's a Competition](/articles/applied-case-its-a-competition.md) ([HTML](/articles/applied-case-its-a-competition.html)) · [canonical](https://modalpathethics.com/applied-case-its-a-competition/)
 - 2026-10-28 — [Play Cumberland Run](/articles/the-cumberland-run.md) ([HTML](/articles/the-cumberland-run.html)) · [canonical](https://modalpathethics.com/the-cumberland-run/)

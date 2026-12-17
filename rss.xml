@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 06:29:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:41:55 GMT</lastBuildDate>
     
+    <item>
+      <title>RUSHR | Vista</title>
+      <link>https://modalpathethics.com/rushr-vista/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/rushr-vista.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:43:40 GMT</pubDate>
+      <description>Quick trailer showing the current state of RUSHR</description>
+    </item>
+
+    <item>
+      <title>Transition Action: INSECTRON Is Learning</title>
+      <link>https://modalpathethics.com/transition-action-insectron-is-learning/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-insectron-is-learning.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The 2047 congressional hearing is going to need a second day.</description>
+    </item>
+
     <item>
       <title>Unethical Agents Special: Bless Me, Father, for We Have Sinned</title>
       <link>https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-nvidia-must-survive-jensen.html</guid>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>The founder can leave. The obligations cannot.</description>
-    </item>
-
-    <item>
-      <title>Convergence Point: Wu &amp; He and the Difference You Cannot See</title>
-      <link>https://modalpathethics.com/convergence-point-wu-he-and-the-difference-you-cannot-see/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-wu-he-and-the-difference-you-cannot-see.html</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The outputs match. The mechanism does not.</description>
-    </item>
-
-    <item>
-      <title>Play RUSHR</title>
-      <link>https://modalpathethics.com/play-rushr/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/play-rushr.html</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-      <description>An excellent new videogame from Modal Path Ethics. </description>
     </item>
   </channel>
 </rss>
