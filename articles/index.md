@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-18T05:50:15.133Z
+Mirror generated: 2026-12-18T13:15:47.845Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 506
+Published article count: 507
 
+- 2026-12-18 — [God Does Not Need a Board of Directors](/articles/god-does-not-need-a-board-of-directors.md) ([HTML](/articles/god-does-not-need-a-board-of-directors.html)) · [canonical](https://modalpathethics.com/god-does-not-need-a-board-of-directors/)
 - 2026-12-17 — [RUSHR | Vista](/articles/rushr-vista.md) ([HTML](/articles/rushr-vista.html)) · [canonical](https://modalpathethics.com/rushr-vista/)
 - 2026-12-17 — [Transition Action: INSECTRON Is Learning](/articles/transition-action-insectron-is-learning.md) ([HTML](/articles/transition-action-insectron-is-learning.html)) · [canonical](https://modalpathethics.com/transition-action-insectron-is-learning/)
 - 2026-12-16 — [Unethical Agents Special: Bless Me, Father, for We Have Sinned](/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md) ([HTML](/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html)) · [canonical](https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/)

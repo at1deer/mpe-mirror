@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 05:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:15:47 GMT</lastBuildDate>
     
+    <item>
+      <title>God Does Not Need a Board of Directors</title>
+      <link>https://modalpathethics.com/god-does-not-need-a-board-of-directors/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/god-does-not-need-a-board-of-directors.html</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Modal Path Ethics and the New Industrialists</description>
+    </item>
+
     <item>
       <title>RUSHR | Vista</title>
       <link>https://modalpathethics.com/rushr-vista/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-acephale.html</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
       <description>The students built a movement without a head. Now the movement has won the power to govern.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: Nvidia Must Survive Jensen [Updated]</title>
-      <link>https://modalpathethics.com/applied-case-nvidia-must-survive-jensen/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-nvidia-must-survive-jensen.html</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The founder can leave. The obligations cannot.</description>
     </item>
   </channel>
 </rss>

@@ -1,13 +1,37 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-18T05:50:15.133Z",
+  "generated_at": "2026-12-18T13:15:47.845Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 506,
+  "article_count": 507,
   "articles": [
+    {
+      "title": "God Does Not Need a Board of Directors",
+      "slug": "god-does-not-need-a-board-of-directors",
+      "published_at": "2026-12-18T06:00:00.000-06:00",
+      "updated_at": "2026-12-18T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/god-does-not-need-a-board-of-directors/",
+      "excerpt": "Modal Path Ethics and the New Industrialists",
+      "tags": [
+        "Inner Apocalypse",
+        "Modal Path Ethics",
+        "Applied Case",
+        "Justice",
+        "Sacred Instruments",
+        "Business"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/god-does-not-need-a-board-of-directors.md",
+      "mirror_html_path": "/articles/god-does-not-need-a-board-of-directors.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/god-does-not-need-a-board-of-directors.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/god-does-not-need-a-board-of-directors.html",
+      "sha256_plaintext": "4185d9de0d577d94c9546cbc752836e8847f4f7374055e167a4e56471ad6d37a"
+    },
     {
       "title": "RUSHR | Vista",
       "slug": "rushr-vista",
@@ -26,7 +50,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "735e35e0b1e2fd6866bffd8fba835686d1b6360cab12cffc5dba5972c20270d1"
+      "sha256_plaintext": "3cc9cc32d7482882c0e5eb6ebed622659f99902c18d7332413cdeb4e78db64fe"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
