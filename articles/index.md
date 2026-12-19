@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-19T05:40:03.016Z
+Mirror generated: 2026-12-19T12:42:05.165Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 507
+Published article count: 509
 
+- 2026-12-19 — [Play DEATHSPIRAL](/articles/play-deathspiral.md) ([HTML](/articles/play-deathspiral.html)) · [canonical](https://modalpathethics.com/play-deathspiral/)
+- 2026-12-19 — [The Problem of Persistence](/articles/the-problem-of-persistence.md) ([HTML](/articles/the-problem-of-persistence.html)) · [canonical](https://modalpathethics.com/the-problem-of-persistence/)
 - 2026-12-18 — [God Does Not Need a Board of Directors](/articles/god-does-not-need-a-board-of-directors.md) ([HTML](/articles/god-does-not-need-a-board-of-directors.html)) · [canonical](https://modalpathethics.com/god-does-not-need-a-board-of-directors/)
 - 2026-12-17 — [RUSHR | Vista](/articles/rushr-vista.md) ([HTML](/articles/rushr-vista.html)) · [canonical](https://modalpathethics.com/rushr-vista/)
 - 2026-12-17 — [Transition Action: INSECTRON Is Learning](/articles/transition-action-insectron-is-learning.md) ([HTML](/articles/transition-action-insectron-is-learning.html)) · [canonical](https://modalpathethics.com/transition-action-insectron-is-learning/)

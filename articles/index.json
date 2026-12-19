@@ -1,13 +1,57 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-19T05:40:03.016Z",
+  "generated_at": "2026-12-19T12:42:05.165Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 507,
+  "article_count": 509,
   "articles": [
+    {
+      "title": "Play DEATHSPIRAL",
+      "slug": "play-deathspiral",
+      "published_at": "2026-12-19T06:00:00.000-06:00",
+      "updated_at": "2026-12-19T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/play-deathspiral/",
+      "excerpt": "A great new beta from Modal Path Ethics.",
+      "tags": [
+        "Chirality",
+        "News",
+        "Multiplayer"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/play-deathspiral.md",
+      "mirror_html_path": "/articles/play-deathspiral.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/play-deathspiral.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/play-deathspiral.html",
+      "sha256_plaintext": "5555b209c9ffbdbc18ce33a58bbfa82ccef8e69d6948ef36fcfc2eb3fece9461"
+    },
+    {
+      "title": "The Problem of Persistence",
+      "slug": "the-problem-of-persistence",
+      "published_at": "2026-12-19T06:00:00.000-06:00",
+      "updated_at": "2026-12-19T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/the-problem-of-persistence/",
+      "excerpt": "What to do with the moon?",
+      "tags": [
+        "Modal Path Ethics",
+        "Epistemic Instruments",
+        "Aquatic Curriculum",
+        "Engagement",
+        "Applied Case"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-problem-of-persistence.md",
+      "mirror_html_path": "/articles/the-problem-of-persistence.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-problem-of-persistence.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-problem-of-persistence.html",
+      "sha256_plaintext": "50cf0de9aa21709aae408106ad86d9ffff50a19179ade47984a7c3c48e8da69b"
+    },
     {
       "title": "God Does Not Need a Board of Directors",
       "slug": "god-does-not-need-a-board-of-directors",
@@ -50,7 +94,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "344b88bb44706ce7b1125ad2c7cf9edc6d13de74206ef292a0a72ab084d3d0ed"
+      "sha256_plaintext": "9cfb3b272caee61dd8d0ad07d32ca188307dcbef0c0d410a0e1ed1c8d5d6f188"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",

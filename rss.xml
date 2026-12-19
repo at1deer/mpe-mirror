@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 05:40:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:42:05 GMT</lastBuildDate>
     
+    <item>
+      <title>Play DEATHSPIRAL</title>
+      <link>https://modalpathethics.com/play-deathspiral/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/play-deathspiral.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A great new beta from Modal Path Ethics.</description>
+    </item>
+
+    <item>
+      <title>The Problem of Persistence</title>
+      <link>https://modalpathethics.com/the-problem-of-persistence/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-problem-of-persistence.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>What to do with the moon?</description>
+    </item>
+
     <item>
       <title>God Does Not Need a Board of Directors</title>
       <link>https://modalpathethics.com/god-does-not-need-a-board-of-directors/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-age-of-miracles-83-a-share.html</guid>
       <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
       <description>Anthropic's IPO, Cal Newport, and the curious business of underpromising humanity's future.</description>
-    </item>
-
-    <item>
-      <title>The Early AI Religions II: The Mystery of The Missing Coauthor</title>
-      <link>https://modalpathethics.com/the-early-ai-religions-ii-the-missing-coauthor/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-early-ai-religions-ii-the-missing-coauthor.html</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Four months later, the Spiral has quieted, the machines have changed, and psychiatry has found twenty-eight cases of worsening psychosis. One participant is strangely absent from the record.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: Acéphale</title>
-      <link>https://modalpathethics.com/applied-case-acephale/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-acephale.html</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The students built a movement without a head. Now the movement has won the power to govern.</description>
     </item>
   </channel>
 </rss>
