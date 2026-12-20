@@ -1,13 +1,36 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-20T05:33:48.348Z",
+  "generated_at": "2026-12-20T12:47:42.944Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 509,
+  "article_count": 510,
   "articles": [
+    {
+      "title": "Applied Case: The Silver Flame",
+      "slug": "applied-case-the-silver-flame",
+      "published_at": "2026-12-20T06:00:00.000-06:00",
+      "updated_at": "2026-12-20T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-silver-flame/",
+      "excerpt": "The Progenitor Wyrms breathed creation into the void. ",
+      "tags": [
+        "Applied Case",
+        "Engagement",
+        "Epistemic Instruments",
+        "Modal Path Ethics",
+        "Sacred Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-silver-flame.md",
+      "mirror_html_path": "/articles/applied-case-the-silver-flame.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-silver-flame.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-silver-flame.html",
+      "sha256_plaintext": "b0e1f6101f630d812b45bda27bdfc532fe1918a892ec384f2fedebd48e495aa7"
+    },
     {
       "title": "Play DEATHSPIRAL",
       "slug": "play-deathspiral",
@@ -94,7 +117,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "1a99846d49cc2076006b28b5f712e694cee4b0fed8d3b289ff32d069c8834f78"
+      "sha256_plaintext": "3a1c94ee7709f843ad5739cd3fe151f657c7764b19c38c150cfc1c8c0dccd357"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",

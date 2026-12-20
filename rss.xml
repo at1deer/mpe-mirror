@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 05:33:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:47:42 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: The Silver Flame</title>
+      <link>https://modalpathethics.com/applied-case-the-silver-flame/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-silver-flame.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The Progenitor Wyrms breathed creation into the void. </description>
+    </item>
+
     <item>
       <title>Play DEATHSPIRAL</title>
       <link>https://modalpathethics.com/play-deathspiral/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-wtf-history-is-unrelated.html</guid>
       <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
       <description>this is problem environment weird. Need ignore.</description>
-    </item>
-
-    <item>
-      <title>The Age of Miracles, $83 a Share</title>
-      <link>https://modalpathethics.com/the-age-of-miracles-83-a-share/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-age-of-miracles-83-a-share.html</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Anthropic's IPO, Cal Newport, and the curious business of underpromising humanity's future.</description>
     </item>
   </channel>
 </rss>

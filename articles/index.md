@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-20T05:33:48.348Z
+Mirror generated: 2026-12-20T12:47:42.944Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 509
+Published article count: 510
 
+- 2026-12-20 — [Applied Case: The Silver Flame](/articles/applied-case-the-silver-flame.md) ([HTML](/articles/applied-case-the-silver-flame.html)) · [canonical](https://modalpathethics.com/applied-case-the-silver-flame/)
 - 2026-12-19 — [Play DEATHSPIRAL](/articles/play-deathspiral.md) ([HTML](/articles/play-deathspiral.html)) · [canonical](https://modalpathethics.com/play-deathspiral/)
 - 2026-12-19 — [The Problem of Persistence](/articles/the-problem-of-persistence.md) ([HTML](/articles/the-problem-of-persistence.html)) · [canonical](https://modalpathethics.com/the-problem-of-persistence/)
 - 2026-12-18 — [God Does Not Need a Board of Directors](/articles/god-does-not-need-a-board-of-directors.md) ([HTML](/articles/god-does-not-need-a-board-of-directors.html)) · [canonical](https://modalpathethics.com/god-does-not-need-a-board-of-directors/)
