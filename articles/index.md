@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-21T06:10:54.427Z
+Mirror generated: 2026-12-21T16:04:04.801Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 510
+Published article count: 511
 
+- 2026-12-21 — [Applied Case: The Unicompany](/articles/applied-case-the-unicompany.md) ([HTML](/articles/applied-case-the-unicompany.html)) · [canonical](https://modalpathethics.com/applied-case-the-unicompany/)
 - 2026-12-20 — [Applied Case: The Silver Flame](/articles/applied-case-the-silver-flame.md) ([HTML](/articles/applied-case-the-silver-flame.html)) · [canonical](https://modalpathethics.com/applied-case-the-silver-flame/)
 - 2026-12-19 — [Play DEATHSPIRAL](/articles/play-deathspiral.md) ([HTML](/articles/play-deathspiral.html)) · [canonical](https://modalpathethics.com/play-deathspiral/)
 - 2026-12-19 — [The Problem of Persistence](/articles/the-problem-of-persistence.md) ([HTML](/articles/the-problem-of-persistence.html)) · [canonical](https://modalpathethics.com/the-problem-of-persistence/)

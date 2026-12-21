@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 06:10:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:04:04 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: The Unicompany</title>
+      <link>https://modalpathethics.com/applied-case-the-unicompany/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-unicompany.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Anthropic has identified a security vulnerability in the human being.</description>
+    </item>
+
     <item>
       <title>Applied Case: The Silver Flame</title>
       <link>https://modalpathethics.com/applied-case-the-silver-flame/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html</guid>
       <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
       <description>Jensen Huang feared an AI world built on hardware America did not control. Washington is now testing how quickly that world can be built.</description>
-    </item>
-
-    <item>
-      <title>Unethical Agents: WTF History Is Unrelated</title>
-      <link>https://modalpathethics.com/unethical-agents-wtf-history-is-unrelated/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-wtf-history-is-unrelated.html</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
-      <description>this is problem environment weird. Need ignore.</description>
     </item>
   </channel>
 </rss>

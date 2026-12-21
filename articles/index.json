@@ -1,13 +1,35 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-21T06:10:54.427Z",
+  "generated_at": "2026-12-21T16:04:04.801Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 510,
+  "article_count": 511,
   "articles": [
+    {
+      "title": "Applied Case: The Unicompany",
+      "slug": "applied-case-the-unicompany",
+      "published_at": "2026-12-21T06:00:00.000-06:00",
+      "updated_at": "2026-12-21T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-unicompany/",
+      "excerpt": "Anthropic has identified a security vulnerability in the human being.",
+      "tags": [
+        "Inner Apocalypse",
+        "Applied Case",
+        "Modal Systems",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-unicompany.md",
+      "mirror_html_path": "/articles/applied-case-the-unicompany.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-unicompany.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-unicompany.html",
+      "sha256_plaintext": "1515fea3e7fe6e3a3e3c1afb921758c3dff5251999d51b24d330b2b5fa74a764"
+    },
     {
       "title": "Applied Case: The Silver Flame",
       "slug": "applied-case-the-silver-flame",
@@ -117,7 +139,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "fbe739aad102e16698d3e5c5216d9f31b3de8002803414d65205e4da9e2ef0db"
+      "sha256_plaintext": "d8620823489072a6a0bbfad5f5c870849f4e54266c617425dcbec95e487220e0"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
