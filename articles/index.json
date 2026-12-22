@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-21T16:04:04.801Z",
+  "generated_at": "2026-12-22T00:58:12.867Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -139,7 +139,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "d8620823489072a6a0bbfad5f5c870849f4e54266c617425dcbec95e487220e0"
+      "sha256_plaintext": "04deb92723f965b10331705ee802431140fa3ef528834f55333604f17ec48319"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
