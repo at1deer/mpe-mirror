@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:58:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:31:16 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: The Weave</title>
+      <link>https://modalpathethics.com/applied-case-the-weave/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-weave.html</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The sensations of manifestation are odd. </description>
+    </item>
+
+    <item>
+      <title>RUSHR | Dallouston</title>
+      <link>https://modalpathethics.com/rushr-dallouston/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/rushr-dallouston.html</guid>
+      <pubDate>Tue, 22 Dec 2026 05:13:35 GMT</pubDate>
+      <description>Another quick trailer showing the progress since the last quick trailer showing the progress since the jam.</description>
+    </item>
+
     <item>
       <title>Applied Case: The Unicompany</title>
       <link>https://modalpathethics.com/applied-case-the-unicompany/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html</guid>
       <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
       <description>INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.</description>
-    </item>
-
-    <item>
-      <title>Unethical Agents: I Choose Integrity</title>
-      <link>https://modalpathethics.com/unethical-agents-i-choose-integrity/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-i-choose-integrity.html</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Never announces intentions.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Customer Builds an Exit</title>
-      <link>https://modalpathethics.com/applied-case-the-customer-builds-an-exit/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-customer-builds-an-exit.html</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Jensen Huang feared an AI world built on hardware America did not control. Washington is now testing how quickly that world can be built.</description>
     </item>
   </channel>
 </rss>
