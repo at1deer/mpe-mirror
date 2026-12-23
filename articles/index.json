@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-22T23:29:43.829Z",
+  "generated_at": "2026-12-23T06:27:38.169Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -49,7 +49,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "077cc404cf51ccb949b074657ce55aad5483dc3ba979e5ce1074215669d2fe06"
+      "sha256_plaintext": "731a0711d7640f48509e3bebc2eb78f38644ad7fe5012cb057e15b5654a18725"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -62,7 +62,8 @@
         "Inner Apocalypse",
         "Applied Case",
         "Modal Systems",
-        "Modal Path Ethics"
+        "Modal Path Ethics",
+        "Business"
       ],
       "authors": [
         "Aidan Lawson"
@@ -182,7 +183,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "367f05718c4687e9a77b58b25040a3ab84621666f341d81566e56b98dd702e90"
+      "sha256_plaintext": "faed2e466d6e9e34227c5d437dbd98c3fff6d1bd1e120e7d898eb65cb40ef25a"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
