@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 06:27:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:14:18 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: Advanced Cookie Economics</title>
+      <link>https://modalpathethics.com/applied-case-advanced-cookie-economics/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-advanced-cookie-economics.html</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Modal Path Ethics has another assignment for the Girl Scouts.</description>
+    </item>
+
+    <item>
+      <title>Applied Case: God Smote A Datacenter</title>
+      <link>https://modalpathethics.com/applied-case-god-smote-a-datacenter/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-god-smote-a-datacenter.html</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>It wasn't me.</description>
+    </item>
+
     <item>
       <title>Applied Case: The Weave</title>
       <link>https://modalpathethics.com/applied-case-the-weave/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-year-of-0-7.html</guid>
       <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
       <description>OpenAI, the next intelligence threshold, and some openly irresponsible extrapolation about 2027.</description>
-    </item>
-
-    <item>
-      <title>What Is It Like to Be Certain?</title>
-      <link>https://modalpathethics.com/what-is-it-like-to-be-certain/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/what-is-it-like-to-be-certain.html</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Thomas Nagel has some strong reasons to doubt artificial consciousness. Unfortunately, Thomas Nagel has also written some strong reasons to doubt Thomas Nagel's certainty.</description>
-    </item>
-
-    <item>
-      <title>Transition Action: The Leg Has Veto Power</title>
-      <link>https://modalpathethics.com/transition-action-the-leg-has-veto-power/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <description>INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.</description>
     </item>
   </channel>
 </rss>
