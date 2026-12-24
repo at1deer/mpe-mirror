@@ -8,11 +8,11 @@ updated_at: "2026-12-12T05:58:59.000-06:00"
 tags:
   - "Modal Path Ethics"
   - "Multiplayer"
-  - "Glaive of Justice"
+  - "Justice"
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-23T23:27:27.354Z"
+mirror_generated_at: "2026-12-24T06:38:15.213Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "30db0d34480f207d2ec98e6461bee44ef651dba49a5bddb23c1edffd28c06083"
 ---

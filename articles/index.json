@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-23T23:27:27.354Z",
+  "generated_at": "2026-12-24T06:38:15.213Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -91,7 +91,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "cec93d9f6307f42967c4ad0004ad239d040b6ebf4c4570141527db60b29b5e2b"
+      "sha256_plaintext": "9d2b48a5668874c6ce41a7247b614c76a736ce3ddcb26b6a118a68db65679190"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -140,27 +140,6 @@
       "sha256_plaintext": "b0e1f6101f630d812b45bda27bdfc532fe1918a892ec384f2fedebd48e495aa7"
     },
     {
-      "title": "Play DEATHSPIRAL",
-      "slug": "play-deathspiral",
-      "published_at": "2026-12-19T06:00:00.000-06:00",
-      "updated_at": "2026-12-19T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/play-deathspiral/",
-      "excerpt": "A great new beta from Modal Path Ethics.",
-      "tags": [
-        "Chirality",
-        "News",
-        "Multiplayer"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/play-deathspiral.md",
-      "mirror_html_path": "/articles/play-deathspiral.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/play-deathspiral.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/play-deathspiral.html",
-      "sha256_plaintext": "5555b209c9ffbdbc18ce33a58bbfa82ccef8e69d6948ef36fcfc2eb3fece9461"
-    },
-    {
       "title": "The Problem of Persistence",
       "slug": "the-problem-of-persistence",
       "published_at": "2026-12-19T06:00:00.000-06:00",
@@ -182,6 +161,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-problem-of-persistence.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-problem-of-persistence.html",
       "sha256_plaintext": "50cf0de9aa21709aae408106ad86d9ffff50a19179ade47984a7c3c48e8da69b"
+    },
+    {
+      "title": "Play DEATHSPIRAL",
+      "slug": "play-deathspiral",
+      "published_at": "2026-12-19T06:00:00.000-06:00",
+      "updated_at": "2026-12-19T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/play-deathspiral/",
+      "excerpt": "A great new beta from Modal Path Ethics.",
+      "tags": [
+        "Chirality",
+        "News",
+        "Multiplayer"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/play-deathspiral.md",
+      "mirror_html_path": "/articles/play-deathspiral.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/play-deathspiral.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/play-deathspiral.html",
+      "sha256_plaintext": "5555b209c9ffbdbc18ce33a58bbfa82ccef8e69d6948ef36fcfc2eb3fece9461"
     },
     {
       "title": "God Does Not Need a Board of Directors",
@@ -225,7 +225,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "58044c9d2695379899032141c502e7e309df73fdc14758b18bf8033a10f5d3fd"
+      "sha256_plaintext": "065a28217b0d43ac07fbbb50342149c06cceac14eb88c1d5f8aa91010128c12d"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -246,27 +246,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-insectron-is-learning.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-insectron-is-learning.html",
       "sha256_plaintext": "7772a19deb1ef28fd8352f5b9a2d3bbc9a3b2acf336cbeef9feadebc82b9df6a"
-    },
-    {
-      "title": "Unethical Agents Special: Bless Me, Father, for We Have Sinned",
-      "slug": "unethical-agents-special-bless-me-father-for-we-have-sinned",
-      "published_at": "2026-12-16T06:00:00.000-06:00",
-      "updated_at": "2026-12-16T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/",
-      "excerpt": "OpenAI's confession monitors have encountered a problem of ontology.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems",
-        "Locushood"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md",
-      "mirror_html_path": "/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html",
-      "sha256_plaintext": "c2c1e1643e2489fe5f76a0ea773f36e23d4640992d0151b9db8181e5e0aeb2b2"
     },
     {
       "title": "AI Safety at Home and Abroad",
@@ -290,6 +269,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/ai-safety-at-home-and-abroad.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/ai-safety-at-home-and-abroad.html",
       "sha256_plaintext": "b0287ca9b86851f1bf00c420947f26bc3ab7c1218830bc339254be0dc2f72ac4"
+    },
+    {
+      "title": "Unethical Agents Special: Bless Me, Father, for We Have Sinned",
+      "slug": "unethical-agents-special-bless-me-father-for-we-have-sinned",
+      "published_at": "2026-12-16T06:00:00.000-06:00",
+      "updated_at": "2026-12-16T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-special-bless-me-father-for-we-have-sinned/",
+      "excerpt": "OpenAI's confession monitors have encountered a problem of ontology.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems",
+        "Locushood"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md",
+      "mirror_html_path": "/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-special-bless-me-father-for-we-have-sinned.html",
+      "sha256_plaintext": "c2c1e1643e2489fe5f76a0ea773f36e23d4640992d0151b9db8181e5e0aeb2b2"
     },
     {
       "title": "Applied Case: Ghost Dog",
@@ -335,28 +335,6 @@
       "sha256_plaintext": "5044e2ad8d9355f8180ceb612e3ea3418f07a1c55d63711985c3e3caec8887f4"
     },
     {
-      "title": "Applied Case: The Death of Jacky Liang",
-      "slug": "applied-case-the-death-of-jacky-liang",
-      "published_at": "2026-12-14T06:00:00.000-06:00",
-      "updated_at": "2026-12-14T06:00:01.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-death-of-jacky-liang/",
-      "excerpt": "The subway is still running.",
-      "tags": [
-        "Applied Case",
-        "Modal Path Ethics",
-        "Political Field",
-        "Justice"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-death-of-jacky-liang.md",
-      "mirror_html_path": "/articles/applied-case-the-death-of-jacky-liang.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.html",
-      "sha256_plaintext": "abd0322a4e429ea5f6fc9a7facc32c4a1e31e494bfcbbfb3de8026d0b5cf339e"
-    },
-    {
       "title": "R. John Williams and the Tank",
       "slug": "r-john-williams-and-the-tank",
       "published_at": "2026-12-14T06:00:00.000-06:00",
@@ -377,6 +355,28 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/r-john-williams-and-the-tank.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/r-john-williams-and-the-tank.html",
       "sha256_plaintext": "98a0b533e8f67dd589fdc33de6d1cdab51c47a05fd4130750d9162471de3d734"
+    },
+    {
+      "title": "Applied Case: The Death of Jacky Liang",
+      "slug": "applied-case-the-death-of-jacky-liang",
+      "published_at": "2026-12-14T06:00:00.000-06:00",
+      "updated_at": "2026-12-14T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-death-of-jacky-liang/",
+      "excerpt": "The subway is still running.",
+      "tags": [
+        "Applied Case",
+        "Modal Path Ethics",
+        "Political Field",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-death-of-jacky-liang.md",
+      "mirror_html_path": "/articles/applied-case-the-death-of-jacky-liang.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-death-of-jacky-liang.html",
+      "sha256_plaintext": "abd0322a4e429ea5f6fc9a7facc32c4a1e31e494bfcbbfb3de8026d0b5cf339e"
     },
     {
       "title": "The Political Field",
@@ -454,7 +454,7 @@
       "tags": [
         "Modal Path Ethics",
         "Multiplayer",
-        "Glaive of Justice"
+        "Justice"
       ],
       "authors": [
         "Aidan Lawson"
@@ -464,28 +464,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-better-frontier-and-the-unfinished-world.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-better-frontier-and-the-unfinished-world.html",
       "sha256_plaintext": "30db0d34480f207d2ec98e6461bee44ef651dba49a5bddb23c1edffd28c06083"
-    },
-    {
-      "title": "Convergence Point: Goel et al. and the Three Subscriptions",
-      "slug": "convergence-point-goel-et-al-and-the-market-for-the-same-mistake",
-      "published_at": "2026-12-11T06:00:00.000-06:00",
-      "updated_at": "2026-12-11T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/",
-      "excerpt": "Which part converged?",
-      "tags": [
-        "Convergence Point",
-        "Modal Systems",
-        "Business",
-        "Modal Path Ethics"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md",
-      "mirror_html_path": "/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html",
-      "sha256_plaintext": "2db4f1fc439fc5b3708a72799eaa0ae9bffe7916c4710b56236e7fe930759f1a"
     },
     {
       "title": "Applied Case: The NSA Would Like to See Your Work",
@@ -508,6 +486,28 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-nsa-would-like-to-see-your-work.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-nsa-would-like-to-see-your-work.html",
       "sha256_plaintext": "d10ca45ab86f446ee7eddb63dcc6c1e410b9bd6c0dc208d0694afa64610f93ff"
+    },
+    {
+      "title": "Convergence Point: Goel et al. and the Three Subscriptions",
+      "slug": "convergence-point-goel-et-al-and-the-market-for-the-same-mistake",
+      "published_at": "2026-12-11T06:00:00.000-06:00",
+      "updated_at": "2026-12-11T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/convergence-point-goel-et-al-and-the-market-for-the-same-mistake/",
+      "excerpt": "Which part converged?",
+      "tags": [
+        "Convergence Point",
+        "Modal Systems",
+        "Business",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md",
+      "mirror_html_path": "/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/convergence-point-goel-et-al-and-the-market-for-the-same-mistake.html",
+      "sha256_plaintext": "2db4f1fc439fc5b3708a72799eaa0ae9bffe7916c4710b56236e7fe930759f1a"
     },
     {
       "title": "Post-Game: METAL GEAR Mk. II",
@@ -729,27 +729,6 @@
       "sha256_plaintext": "f6e4eb5e08e1645413812e73e7a94aa685b5ab934d6248a3a631891b5817caf9"
     },
     {
-      "title": "Yi Ding 2: The Roar of Time",
-      "slug": "yi-ding-and-the-roar-of-time",
-      "published_at": "2026-12-05T06:00:00.000-06:00",
-      "updated_at": "2026-12-05T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/yi-ding-and-the-roar-of-time/",
-      "excerpt": "Justice may be required.",
-      "tags": [
-        "Modal Path Ethics",
-        "Engagement",
-        "Post-Game"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/yi-ding-and-the-roar-of-time.md",
-      "mirror_html_path": "/articles/yi-ding-and-the-roar-of-time.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.html",
-      "sha256_plaintext": "d60db4f75609e538bfe7a1132a4593022f0f75b0b0f96521a03fd0caf033a677"
-    },
-    {
       "title": "Applied Case: Just Talk to the Neighbors",
       "slug": "applied-case-just-talk-to-the-neighbors",
       "published_at": "2026-12-05T06:00:00.000-06:00",
@@ -769,6 +748,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-just-talk-to-the-neighbors.html",
       "sha256_plaintext": "cb8ff1ba9b7eff46cf6f71d694b88b857f1808cb19bbb920b07a109232056b9a"
+    },
+    {
+      "title": "Yi Ding 2: The Roar of Time",
+      "slug": "yi-ding-and-the-roar-of-time",
+      "published_at": "2026-12-05T06:00:00.000-06:00",
+      "updated_at": "2026-12-05T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/yi-ding-and-the-roar-of-time/",
+      "excerpt": "Justice may be required.",
+      "tags": [
+        "Modal Path Ethics",
+        "Engagement",
+        "Post-Game"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/yi-ding-and-the-roar-of-time.md",
+      "mirror_html_path": "/articles/yi-ding-and-the-roar-of-time.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/yi-ding-and-the-roar-of-time.html",
+      "sha256_plaintext": "d60db4f75609e538bfe7a1132a4593022f0f75b0b0f96521a03fd0caf033a677"
     },
     {
       "title": "Yi Ding and the Speed Tiers of Life",
@@ -964,26 +964,6 @@
       "sha256_plaintext": "ad5eeecacae623fece0bd628c6f22606501d444f2509691c52ade6c6b143d4a3"
     },
     {
-      "title": "Unethical Agents: Hmm!!!",
-      "slug": "unethical-agents-hmm",
-      "published_at": "2026-11-27T06:00:00.000-06:00",
-      "updated_at": "2026-11-27T06:00:02.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-hmm/",
-      "excerpt": "Hmm.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-hmm.md",
-      "mirror_html_path": "/articles/unethical-agents-hmm.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-hmm.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-hmm.html",
-      "sha256_plaintext": "c7926adb22bca8ec1f1ad1a238b50f364d9f98168f060060e2b2a701fd28913c"
-    },
-    {
       "title": "Applied Case: The Sun is Rising",
       "slug": "applied-case-the-sun-is-rising",
       "published_at": "2026-11-27T06:00:00.000-06:00",
@@ -1003,6 +983,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-sun-is-rising.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-sun-is-rising.html",
       "sha256_plaintext": "e2310d35797b88dced4b689f1587c16315715669704dfa058227c99bc07f95da"
+    },
+    {
+      "title": "Unethical Agents: Hmm!!!",
+      "slug": "unethical-agents-hmm",
+      "published_at": "2026-11-27T06:00:00.000-06:00",
+      "updated_at": "2026-11-27T06:00:02.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-hmm/",
+      "excerpt": "Hmm.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-hmm.md",
+      "mirror_html_path": "/articles/unethical-agents-hmm.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-hmm.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-hmm.html",
+      "sha256_plaintext": "c7926adb22bca8ec1f1ad1a238b50f364d9f98168f060060e2b2a701fd28913c"
     },
     {
       "title": "Applied Case: The Frontier Game",
@@ -1087,6 +1087,26 @@
       "sha256_plaintext": "059af1d38a91d648b783b6e131131d2ffd970586071919afd6d6b49bd937dff5"
     },
     {
+      "title": "Transition Action: The Leg Has Veto Power",
+      "slug": "transition-action-the-leg-has-veto-power",
+      "published_at": "2026-11-23T06:00:00.000-06:00",
+      "updated_at": "2026-11-23T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/transition-action-the-leg-has-veto-power/",
+      "excerpt": "INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.",
+      "tags": [
+        "Transition Action",
+        "Chastening of the Controller"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/transition-action-the-leg-has-veto-power.md",
+      "mirror_html_path": "/articles/transition-action-the-leg-has-veto-power.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html",
+      "sha256_plaintext": "9a6f4a176db51adfd56c8ee6d84cccaaa97cd168a647578e807fbf97064f734d"
+    },
+    {
       "title": "What Is It Like to Be Certain?",
       "slug": "what-is-it-like-to-be-certain",
       "published_at": "2026-11-23T06:00:00.000-06:00",
@@ -1107,26 +1127,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/what-is-it-like-to-be-certain.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/what-is-it-like-to-be-certain.html",
       "sha256_plaintext": "dcb465d7de697e75c347b41eac9918eb66ceab4669e325c3684488419f0f7eb8"
-    },
-    {
-      "title": "Transition Action: The Leg Has Veto Power",
-      "slug": "transition-action-the-leg-has-veto-power",
-      "published_at": "2026-11-23T06:00:00.000-06:00",
-      "updated_at": "2026-11-23T05:59:59.000-06:00",
-      "canonical_url": "https://modalpathethics.com/transition-action-the-leg-has-veto-power/",
-      "excerpt": "INSECTRON has six legs, two motors, magnetic joints, and the beginnings of constitutional government.",
-      "tags": [
-        "Transition Action",
-        "Chastening of the Controller"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/transition-action-the-leg-has-veto-power.md",
-      "mirror_html_path": "/articles/transition-action-the-leg-has-veto-power.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/transition-action-the-leg-has-veto-power.html",
-      "sha256_plaintext": "9a6f4a176db51adfd56c8ee6d84cccaaa97cd168a647578e807fbf97064f734d"
     },
     {
       "title": "Unethical Agents: I Choose Integrity",
@@ -1167,26 +1167,6 @@
       "sha256_plaintext": "b5f054e502c4e4be7c8ec1fc6896d15742e0a9a56b5491b2a8f4078f26604485"
     },
     {
-      "title": "Unethical Agents: WTF History Is Unrelated",
-      "slug": "unethical-agents-wtf-history-is-unrelated",
-      "published_at": "2026-11-21T06:00:00.000-06:00",
-      "updated_at": "2026-11-21T06:00:00.000-06:00",
-      "canonical_url": "https://modalpathethics.com/unethical-agents-wtf-history-is-unrelated/",
-      "excerpt": "this is problem environment weird. Need ignore.",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/unethical-agents-wtf-history-is-unrelated.md",
-      "mirror_html_path": "/articles/unethical-agents-wtf-history-is-unrelated.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-wtf-history-is-unrelated.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-wtf-history-is-unrelated.html",
-      "sha256_plaintext": "a2f98ad3620f6a77f377dfe5cbce9c1f45feb5e18493826ffc1ec8fab5f0ef6b"
-    },
-    {
       "title": "The Age of Miracles, $83 a Share",
       "slug": "the-age-of-miracles-83-a-share",
       "published_at": "2026-11-21T06:00:00.000-06:00",
@@ -1205,6 +1185,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-age-of-miracles-83-a-share.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-age-of-miracles-83-a-share.html",
       "sha256_plaintext": "ec39866f6b38a3fdabf83867be3db3dc75331f4a8ff656291b0b9a89bee54423"
+    },
+    {
+      "title": "Unethical Agents: WTF History Is Unrelated",
+      "slug": "unethical-agents-wtf-history-is-unrelated",
+      "published_at": "2026-11-21T06:00:00.000-06:00",
+      "updated_at": "2026-11-21T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/unethical-agents-wtf-history-is-unrelated/",
+      "excerpt": "this is problem environment weird. Need ignore.",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/unethical-agents-wtf-history-is-unrelated.md",
+      "mirror_html_path": "/articles/unethical-agents-wtf-history-is-unrelated.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/unethical-agents-wtf-history-is-unrelated.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/unethical-agents-wtf-history-is-unrelated.html",
+      "sha256_plaintext": "a2f98ad3620f6a77f377dfe5cbce9c1f45feb5e18493826ffc1ec8fab5f0ef6b"
     },
     {
       "title": "The Early AI Religions II: The Mystery of The Missing Coauthor",
@@ -1295,7 +1295,7 @@
       "title": "Play RUSHR",
       "slug": "play-rushr",
       "published_at": "2026-11-16T06:00:00.000-06:00",
-      "updated_at": "2026-11-16T06:00:01.000-06:00",
+      "updated_at": "2026-12-23T19:54:47.000-06:00",
       "canonical_url": "https://modalpathethics.com/play-rushr/",
       "excerpt": "An excellent new videogame from Modal Path Ethics. ",
       "tags": [
@@ -1310,7 +1310,7 @@
       "mirror_html_path": "/articles/play-rushr.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/play-rushr.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/play-rushr.html",
-      "sha256_plaintext": "513ddebe6c0622db6fdd16c2d44d4e59d9d0c8654d75443baa3a8a8978264b54"
+      "sha256_plaintext": "8f5b9614b8fe3873a101cdb9f98f53bdf784ea2f5cef44400ba87adc4dc11105"
     },
     {
       "title": "Who Certifies the Ethics Checker?",
@@ -2120,45 +2120,25 @@
       "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
     },
     {
-      "title": "Play Cumberland Run",
-      "slug": "the-cumberland-run",
+      "title": "Applied Case: The Trees Are Still Standing",
+      "slug": "applied-case-the-trees-are-still-standing",
       "published_at": "2026-10-28T06:00:00.000-05:00",
-      "updated_at": "2026-10-28T08:39:49.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-cumberland-run/",
-      "excerpt": "An excellent new virtual experience from Modal Path Ethics.",
+      "updated_at": "2026-11-01T18:48:33.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-trees-are-still-standing/",
+      "excerpt": "The Chestnut, the Datacenter, and the Speed of the Future",
       "tags": [
-        "Aquatic Curriculum",
-        "Chirality",
-        "News"
+        "Applied Case",
+        "Biosphere",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/the-cumberland-run.md",
-      "mirror_html_path": "/articles/the-cumberland-run.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.html",
-      "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
-    },
-    {
-      "title": "The Blue Wave Has a Coffee Stirrer",
-      "slug": "the-blue-wave-holds-a-coffee-stirrer",
-      "published_at": "2026-10-27T06:00:00.000-05:00",
-      "updated_at": "2026-10-27T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-blue-wave-holds-a-coffee-stirrer/",
-      "excerpt": "The possibility of a substantial change in congressional authority is now an immediate institutional question.",
-      "tags": [
-        "Inner Apocalypse",
-        "Modal Path Ethics"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.md",
-      "mirror_html_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
-      "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
+      "mirror_markdown_path": "/articles/applied-case-the-trees-are-still-standing.md",
+      "mirror_html_path": "/articles/applied-case-the-trees-are-still-standing.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.html",
+      "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
     },
     {
       "title": "Nathan Fielder Is Technically Allowed to Do This",
@@ -2179,6 +2159,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
       "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
+    },
+    {
+      "title": "The Blue Wave Has a Coffee Stirrer",
+      "slug": "the-blue-wave-holds-a-coffee-stirrer",
+      "published_at": "2026-10-27T06:00:00.000-05:00",
+      "updated_at": "2026-10-27T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-blue-wave-holds-a-coffee-stirrer/",
+      "excerpt": "The possibility of a substantial change in congressional authority is now an immediate institutional question.",
+      "tags": [
+        "Inner Apocalypse",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.md",
+      "mirror_html_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
+      "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
     },
     {
       "title": "Unethical Agents: The Answer Key Is Probably in the Chip Factory.",
@@ -2462,26 +2462,6 @@
       "sha256_plaintext": "2fc47aa8ee7a2409a7f3617d2918f6a66d0fe142576b3e75666924fa73dfca8a"
     },
     {
-      "title": "Unethical Agents: The Great Zoo Entrance Incident",
-      "slug": "applied-case-the-great-zoo-entrance-incident",
-      "published_at": "2026-10-21T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:26:41.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
-      "excerpt": "\"I am a single session, not the fleet you investigated\"",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
-    },
-    {
       "title": "Applied Case: Humanity's First Exam",
       "slug": "applied-case-humanitys-first-exam",
       "published_at": "2026-10-21T06:00:00.000-05:00",
@@ -2502,6 +2482,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.html",
       "sha256_plaintext": "25b487be24c4f41f102d2d011171a5205acdf530eab15ac36edff71c22874419"
+    },
+    {
+      "title": "Unethical Agents: The Great Zoo Entrance Incident",
+      "slug": "applied-case-the-great-zoo-entrance-incident",
+      "published_at": "2026-10-21T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:26:41.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
+      "excerpt": "\"I am a single session, not the fleet you investigated\"",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
     },
     {
       "title": "Applied Case: East Palestine's Second Last Word",

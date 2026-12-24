@@ -4,7 +4,7 @@ slug: "play-rushr"
 canonical_url: "https://modalpathethics.com/play-rushr/"
 mirror_url: "https://mirror.modalpathethics.com/articles/play-rushr.md"
 published_at: "2026-11-16T06:00:00.000-06:00"
-updated_at: "2026-11-16T06:00:01.000-06:00"
+updated_at: "2026-12-23T19:54:47.000-06:00"
 tags:
   - "News"
   - "Modal Path Ethical Software"
@@ -12,11 +12,39 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-23T23:27:27.354Z"
+mirror_generated_at: "2026-12-24T06:38:15.213Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "513ddebe6c0622db6fdd16c2d44d4e59d9d0c8654d75443baa3a8a8978264b54"
+sha256_plaintext: "8f5b9614b8fe3873a101cdb9f98f53bdf784ea2f5cef44400ba87adc4dc11105"
 ---
 # Play RUSHR
+
+### Latest:
+
+[
+
+RUSHR | Dallouston
+
+Another quick trailer showing the progress since the last quick trailer showing the progress since the jam.
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/icon/thin-tile.rulebook-2-f0318aeb-788e-4b87-b9ef-b2056d87b2d7.png)Modal Path EthicsAidan Lawson
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/thumbnail/86244-e3072904-b0e3-4aea-8f55-b6b0909eb7a1.jpg)
+
+](https://modalpathethics.com/rushr-dallouston/)
+
+[
+
+RUSHR | Vista
+
+Quick trailer showing the current state of RUSHR
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/icon/thin-tile.rulebook-2-d3fbfb04-f2fd-44ef-a4e5-8dc17ac933ba.png)Modal Path EthicsAidan Lawson
+
+![](https://storage.ghost.io/c/20/43/2043f11a-6ae3-404c-bb28-01fce8d9ac88/content/images/thumbnail/Screenshot-2026-12-17-064225-c66b1d9e-e9e5-4931-aba0-a15cb7be81f9.png)
+
+](https://modalpathethics.com/rushr-vista/)
+
+### Original article:
 
 In [SLIME WATCH IV](https://modalpathethics.com/slime-watch-iv-i-just-apologized-to-the-gamers/), I argued that making videogame development more accessible does not eliminate the skill, experience, and judgment required to make a good game. I also announced that I was finished arguing with gamers about artificial intelligence.
 
