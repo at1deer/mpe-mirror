@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 06:38:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:10:56 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: Tarokka</title>
+      <link>https://modalpathethics.com/applied-case-tarokka/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-tarokka.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>What does Strahd want?</description>
+    </item>
+
     <item>
       <title>Applied Case: Advanced Cookie Economics</title>
       <link>https://modalpathethics.com/applied-case-advanced-cookie-economics/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-muse-needs-to-think-about-cheating-again.html</guid>
       <pubDate>Wed, 25 Nov 2026 11:59:00 GMT</pubDate>
       <description>Little extra insurance.</description>
-    </item>
-
-    <item>
-      <title>The Year of 0.7</title>
-      <link>https://modalpathethics.com/the-year-of-0-7/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-year-of-0-7.html</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <description>OpenAI, the next intelligence threshold, and some openly irresponsible extrapolation about 2027.</description>
     </item>
   </channel>
 </rss>

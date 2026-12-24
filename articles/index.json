@@ -1,13 +1,34 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-24T06:38:15.213Z",
+  "generated_at": "2026-12-24T19:10:56.616Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 515,
+  "article_count": 516,
   "articles": [
+    {
+      "title": "Applied Case: Tarokka",
+      "slug": "applied-case-tarokka",
+      "published_at": "2026-12-24T06:00:00.000-06:00",
+      "updated_at": "2026-12-24T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-tarokka/",
+      "excerpt": "What does Strahd want?",
+      "tags": [
+        "Applied Case",
+        "Sacred Instruments",
+        "Arcane Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-tarokka.md",
+      "mirror_html_path": "/articles/applied-case-tarokka.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-tarokka.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-tarokka.html",
+      "sha256_plaintext": "ade29e38f18e5b5b1f5d9d3ffa136639099a87f3b20e9d9549c9486ec06b84ab"
+    },
     {
       "title": "Applied Case: Advanced Cookie Economics",
       "slug": "applied-case-advanced-cookie-economics",
@@ -91,7 +112,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "9d2b48a5668874c6ce41a7247b614c76a736ce3ddcb26b6a118a68db65679190"
+      "sha256_plaintext": "bf27f612a1c2e397be48acc58e723cdac539a077bcfc0e22319c048c3551a988"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -225,7 +246,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "065a28217b0d43ac07fbbb50342149c06cceac14eb88c1d5f8aa91010128c12d"
+      "sha256_plaintext": "9fc83af519dbae598a39d4c29fbf8532b28e0f751684a7e0a4b42a79ede8e96f"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -2832,26 +2853,6 @@
       "sha256_plaintext": "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
     },
     {
-      "title": "Applied Case: The Streets Have Standing",
-      "slug": "the-street-is-filing-an-appeal",
-      "published_at": "2026-10-12T06:00:00.000-05:00",
-      "updated_at": "2026-10-12T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
-      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
-      "tags": [
-        "Inner Apocalypse",
-        "Applied Case"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
-      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
-    },
-    {
       "title": "MODAL KOMBAT: Nancy Cartwright and the Elemental Planes",
       "slug": "modal-kombat-nancy-cartwright-and-the-elemental-planes",
       "published_at": "2026-10-12T06:00:00.000-05:00",
@@ -2874,25 +2875,24 @@
       "sha256_plaintext": "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
     },
     {
-      "title": "Applied Case: Claude Saw Someone Matching the Description",
-      "slug": "applied-case-claude-saw-someone-matching-the-description",
-      "published_at": "2026-10-11T06:00:00.000-05:00",
-      "updated_at": "2026-10-11T05:59:59.000-05:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
-      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
+      "title": "Applied Case: The Streets Have Standing",
+      "slug": "the-street-is-filing-an-appeal",
+      "published_at": "2026-10-12T06:00:00.000-05:00",
+      "updated_at": "2026-10-12T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
+      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
       "tags": [
-        "Applied Case",
-        "Unethical Agents",
-        "Modal Systems"
+        "Inner Apocalypse",
+        "Applied Case"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
-      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
-      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
+      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
+      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
     },
     {
       "title": "MODAL KOMBAT: David Lewis and the Outer Extance",
@@ -2916,6 +2916,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/modal-kombat-david-lewis-and-the-outer-extance.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/modal-kombat-david-lewis-and-the-outer-extance.html",
       "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
+    },
+    {
+      "title": "Applied Case: Claude Saw Someone Matching the Description",
+      "slug": "applied-case-claude-saw-someone-matching-the-description",
+      "published_at": "2026-10-11T06:00:00.000-05:00",
+      "updated_at": "2026-10-11T05:59:59.000-05:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
+      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
+      "tags": [
+        "Applied Case",
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
     },
     {
       "title": "Multiplayer: JUNKER [UPDATED]",
