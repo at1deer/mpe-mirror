@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 06:52:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:56:53 GMT</lastBuildDate>
     
+    <item>
+      <title>Unethical Agents Special: Who's Hosting the Wedding?</title>
+      <link>https://modalpathethics.com/unethical-agents-special-whos-hosting-the-wedding/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-special-whos-hosting-the-wedding.html</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Who wants to begin again with me tonight?</description>
+    </item>
+
     <item>
       <title>Applied Case: Tarokka</title>
       <link>https://modalpathethics.com/applied-case-tarokka/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-path-ethics.html</guid>
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <description>Somebody else has been having this problem.</description>
-    </item>
-
-    <item>
-      <title>Unethical Agents: Muse Needs To Think About Cheating Again</title>
-      <link>https://modalpathethics.com/unethical-agents-muse-needs-to-think-about-cheating-again/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-muse-needs-to-think-about-cheating-again.html</guid>
-      <pubDate>Wed, 25 Nov 2026 11:59:00 GMT</pubDate>
-      <description>Little extra insurance.</description>
     </item>
   </channel>
 </rss>
