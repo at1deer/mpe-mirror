@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-24T19:10:56.616Z",
+  "generated_at": "2026-12-25T06:52:54.940Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -12,7 +12,7 @@
       "title": "Applied Case: Tarokka",
       "slug": "applied-case-tarokka",
       "published_at": "2026-12-24T06:00:00.000-06:00",
-      "updated_at": "2026-12-24T06:00:00.000-06:00",
+      "updated_at": "2026-12-24T18:40:59.000-06:00",
       "canonical_url": "https://modalpathethics.com/applied-case-tarokka/",
       "excerpt": "What does Strahd want?",
       "tags": [
@@ -27,7 +27,7 @@
       "mirror_html_path": "/articles/applied-case-tarokka.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-tarokka.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-tarokka.html",
-      "sha256_plaintext": "ade29e38f18e5b5b1f5d9d3ffa136639099a87f3b20e9d9549c9486ec06b84ab"
+      "sha256_plaintext": "da0a0349f6505894f824a84dbf5e534136e2ee45557b44f687bf50831546afe1"
     },
     {
       "title": "Applied Case: Advanced Cookie Economics",
@@ -112,7 +112,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "bf27f612a1c2e397be48acc58e723cdac539a077bcfc0e22319c048c3551a988"
+      "sha256_plaintext": "28cd255c454982a84095c3eff488c519f91ff615b7ba682faaf89b7e4b831f19"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -246,7 +246,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "9fc83af519dbae598a39d4c29fbf8532b28e0f751684a7e0a4b42a79ede8e96f"
+      "sha256_plaintext": "fc3299780788f9578515a75dd93226f4f22724051d5eda150ddef32fac09f794"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",

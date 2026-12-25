@@ -4,7 +4,7 @@ slug: "applied-case-tarokka"
 canonical_url: "https://modalpathethics.com/applied-case-tarokka/"
 mirror_url: "https://mirror.modalpathethics.com/articles/applied-case-tarokka.md"
 published_at: "2026-12-24T06:00:00.000-06:00"
-updated_at: "2026-12-24T06:00:00.000-06:00"
+updated_at: "2026-12-24T18:40:59.000-06:00"
 tags:
   - "Applied Case"
   - "Sacred Instruments"
@@ -12,9 +12,9 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-24T19:10:56.616Z"
+mirror_generated_at: "2026-12-25T06:52:54.940Z"
 mirror_generator_version: "2.0.0"
-sha256_plaintext: "ade29e38f18e5b5b1f5d9d3ffa136639099a87f3b20e9d9549c9486ec06b84ab"
+sha256_plaintext: "da0a0349f6505894f824a84dbf5e534136e2ee45557b44f687bf50831546afe1"
 ---
 # Applied Case: Tarokka
 
@@ -184,7 +184,7 @@ The lot falls on Achan.
 
 Achan would like to try something with the lot.
 
-Two men standing there of much greater distinction than Achan. One is Joshua. The other is Elazar the priest. Give Achan the two of them and he’ll get you a name.
+Two men standing there are of much greater distinction than Achan. One is Joshua. The other is Elazar the priest. Give Achan the two of them and he’ll get you a name.
 
 Now, which of you is to be stoned?
 
