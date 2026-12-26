@@ -1,13 +1,34 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-26T06:33:10.274Z",
+  "generated_at": "2026-12-26T13:39:11.904Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 517,
+  "article_count": 518,
   "articles": [
+    {
+      "title": "Applied Case: The Guardian Has Done It Again",
+      "slug": "applied-case-the-guardian-has-done-it-again",
+      "published_at": "2026-12-26T06:00:00.000-06:00",
+      "updated_at": "2026-12-26T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-guardian-has-done-it-again/",
+      "excerpt": "In defense of empathy, the good life, and Caroline's shrimp.",
+      "tags": [
+        "Applied Case",
+        "Modal Path Ethics",
+        "Multiplayer"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-guardian-has-done-it-again.md",
+      "mirror_html_path": "/articles/applied-case-the-guardian-has-done-it-again.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-guardian-has-done-it-again.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-guardian-has-done-it-again.html",
+      "sha256_plaintext": "ba237ebc391838e9498d67de79b21d8c5035572989a1db279e2186d8c8bd2b4f"
+    },
     {
       "title": "Unethical Agents Special: Who's Hosting the Wedding?",
       "slug": "unethical-agents-special-whos-hosting-the-wedding",
@@ -134,7 +155,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "afeaeafc182320cf43a8e9885c33dce27cbcd8d52c62ee65d284e0b1440cb8d7"
+      "sha256_plaintext": "5d837b18a3e66dbfdc47d8587de1283f5565dd66b60842c03ff5d39aa2223c2c"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -268,7 +289,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "a1dc7c888be4f536b28432bea34e5850006f876f868156908f8c1938f1656d63"
+      "sha256_plaintext": "4f7cff8624f170c75bd2112a82c893999a9cec7531fb8748731a82523a127905"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -2142,27 +2163,6 @@
       "sha256_plaintext": "74ca4f6a361e2cdd85816bea39c893307f9c671424656497b26dd34967ae8852"
     },
     {
-      "title": "Play Cumberland Run",
-      "slug": "the-cumberland-run",
-      "published_at": "2026-10-28T06:00:00.000-05:00",
-      "updated_at": "2026-10-28T08:39:49.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-cumberland-run/",
-      "excerpt": "An excellent new virtual experience from Modal Path Ethics.",
-      "tags": [
-        "Aquatic Curriculum",
-        "Chirality",
-        "News"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-cumberland-run.md",
-      "mirror_html_path": "/articles/the-cumberland-run.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.html",
-      "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
-    },
-    {
       "title": "Applied Case: The Trees Are Still Standing",
       "slug": "applied-case-the-trees-are-still-standing",
       "published_at": "2026-10-28T06:00:00.000-05:00",
@@ -2184,24 +2184,25 @@
       "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
     },
     {
-      "title": "Nathan Fielder Is Technically Allowed to Do This",
-      "slug": "nathan-fielder-is-technically-allowed-to-do-this",
-      "published_at": "2026-10-27T06:00:00.000-05:00",
-      "updated_at": "2026-10-27T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/",
-      "excerpt": "Six ethical audits of Nathan for You",
+      "title": "Play Cumberland Run",
+      "slug": "the-cumberland-run",
+      "published_at": "2026-10-28T06:00:00.000-05:00",
+      "updated_at": "2026-10-28T08:39:49.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-cumberland-run/",
+      "excerpt": "An excellent new virtual experience from Modal Path Ethics.",
       "tags": [
-        "Failed Field Analysts",
-        "Instrument Jurisdiction"
+        "Aquatic Curriculum",
+        "Chirality",
+        "News"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
-      "mirror_html_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
-      "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
+      "mirror_markdown_path": "/articles/the-cumberland-run.md",
+      "mirror_html_path": "/articles/the-cumberland-run.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.html",
+      "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
     },
     {
       "title": "The Blue Wave Has a Coffee Stirrer",
@@ -2222,6 +2223,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
       "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
+    },
+    {
+      "title": "Nathan Fielder Is Technically Allowed to Do This",
+      "slug": "nathan-fielder-is-technically-allowed-to-do-this",
+      "published_at": "2026-10-27T06:00:00.000-05:00",
+      "updated_at": "2026-10-27T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/",
+      "excerpt": "Six ethical audits of Nathan for You",
+      "tags": [
+        "Failed Field Analysts",
+        "Instrument Jurisdiction"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
+      "mirror_html_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
+      "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
     },
     {
       "title": "Unethical Agents: The Answer Key Is Probably in the Chip Factory.",
@@ -2961,26 +2982,6 @@
       "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
     },
     {
-      "title": "The Author Was Never Alone",
-      "slug": "the-author-was-never-alone",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-10-10T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
-      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
-      "tags": [
-        "Modal Path Ethics",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
-      "mirror_html_path": "/articles/the-author-was-never-alone.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
-      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
-    },
-    {
       "title": "Multiplayer: JUNKER [UPDATED]",
       "slug": "multiplayer-junker",
       "published_at": "2026-10-10T06:00:00.000-05:00",
@@ -3001,6 +3002,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
       "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
+    },
+    {
+      "title": "The Author Was Never Alone",
+      "slug": "the-author-was-never-alone",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-10-10T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
+      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
+      "tags": [
+        "Modal Path Ethics",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
+      "mirror_html_path": "/articles/the-author-was-never-alone.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
+      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",

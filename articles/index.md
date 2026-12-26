@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-26T06:33:10.274Z
+Mirror generated: 2026-12-26T13:39:11.904Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 517
+Published article count: 518
 
+- 2026-12-26 — [Applied Case: The Guardian Has Done It Again](/articles/applied-case-the-guardian-has-done-it-again.md) ([HTML](/articles/applied-case-the-guardian-has-done-it-again.html)) · [canonical](https://modalpathethics.com/applied-case-the-guardian-has-done-it-again/)
 - 2026-12-25 — [Unethical Agents Special: Who's Hosting the Wedding?](/articles/unethical-agents-special-whos-hosting-the-wedding.md) ([HTML](/articles/unethical-agents-special-whos-hosting-the-wedding.html)) · [canonical](https://modalpathethics.com/unethical-agents-special-whos-hosting-the-wedding/)
 - 2026-12-24 — [Applied Case: Tarokka](/articles/applied-case-tarokka.md) ([HTML](/articles/applied-case-tarokka.html)) · [canonical](https://modalpathethics.com/applied-case-tarokka/)
 - 2026-12-23 — [Applied Case: Advanced Cookie Economics](/articles/applied-case-advanced-cookie-economics.md) ([HTML](/articles/applied-case-advanced-cookie-economics.html)) · [canonical](https://modalpathethics.com/applied-case-advanced-cookie-economics/)
@@ -109,10 +110,10 @@ Published article count: 517
 - 2026-10-30 — [Unethical Agents: GIMME YOSECRET](/articles/applied-case-gimme-yosecret.md) ([HTML](/articles/applied-case-gimme-yosecret.html)) · [canonical](https://modalpathethics.com/applied-case-gimme-yosecret/)
 - 2026-10-29 — [Tales of Distortion: Sauvé's Crevasse](/articles/tales-of-distortion-sauves-crevasse.md) ([HTML](/articles/tales-of-distortion-sauves-crevasse.html)) · [canonical](https://modalpathethics.com/tales-of-distortion-sauves-crevasse/)
 - 2026-10-29 — [Unethical Agents: It's a Competition](/articles/applied-case-its-a-competition.md) ([HTML](/articles/applied-case-its-a-competition.html)) · [canonical](https://modalpathethics.com/applied-case-its-a-competition/)
-- 2026-10-28 — [Play Cumberland Run](/articles/the-cumberland-run.md) ([HTML](/articles/the-cumberland-run.html)) · [canonical](https://modalpathethics.com/the-cumberland-run/)
 - 2026-10-28 — [Applied Case: The Trees Are Still Standing](/articles/applied-case-the-trees-are-still-standing.md) ([HTML](/articles/applied-case-the-trees-are-still-standing.html)) · [canonical](https://modalpathethics.com/applied-case-the-trees-are-still-standing/)
-- 2026-10-27 — [Nathan Fielder Is Technically Allowed to Do This](/articles/nathan-fielder-is-technically-allowed-to-do-this.md) ([HTML](/articles/nathan-fielder-is-technically-allowed-to-do-this.html)) · [canonical](https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/)
+- 2026-10-28 — [Play Cumberland Run](/articles/the-cumberland-run.md) ([HTML](/articles/the-cumberland-run.html)) · [canonical](https://modalpathethics.com/the-cumberland-run/)
 - 2026-10-27 — [The Blue Wave Has a Coffee Stirrer](/articles/the-blue-wave-holds-a-coffee-stirrer.md) ([HTML](/articles/the-blue-wave-holds-a-coffee-stirrer.html)) · [canonical](https://modalpathethics.com/the-blue-wave-holds-a-coffee-stirrer/)
+- 2026-10-27 — [Nathan Fielder Is Technically Allowed to Do This](/articles/nathan-fielder-is-technically-allowed-to-do-this.md) ([HTML](/articles/nathan-fielder-is-technically-allowed-to-do-this.html)) · [canonical](https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/)
 - 2026-10-27 — [Unethical Agents: The Answer Key Is Probably in the Chip Factory.](/articles/applied-case-the-answer-key-is-probably-in-the-chip-factory.md) ([HTML](/articles/applied-case-the-answer-key-is-probably-in-the-chip-factory.html)) · [canonical](https://modalpathethics.com/applied-case-the-answer-key-is-probably-in-the-chip-factory/)
 - 2026-10-26 — [Modal Path Ethics Apologizes to the Gamers](/articles/modal-path-ethics-apologizes-to-the-gamers.md) ([HTML](/articles/modal-path-ethics-apologizes-to-the-gamers.html)) · [canonical](https://modalpathethics.com/modal-path-ethics-apologizes-to-the-gamers/)
 - 2026-10-26 — [The United States Army Must Abandon the Skeleton](/articles/the-united-states-army-must-abandon-the-skeleton.md) ([HTML](/articles/the-united-states-army-must-abandon-the-skeleton.html)) · [canonical](https://modalpathethics.com/the-united-states-army-must-abandon-the-skeleton/)
@@ -149,8 +150,8 @@ Published article count: 517
 - 2026-10-12 — [MODAL KOMBAT: Nancy Cartwright and the Elemental Planes](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.md) ([HTML](/articles/modal-kombat-nancy-cartwright-and-the-elemental-planes.html)) · [canonical](https://modalpathethics.com/modal-kombat-nancy-cartwright-and-the-elemental-planes/)
 - 2026-10-11 — [Applied Case: Claude Saw Someone Matching the Description](/articles/applied-case-claude-saw-someone-matching-the-description.md) ([HTML](/articles/applied-case-claude-saw-someone-matching-the-description.html)) · [canonical](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
 - 2026-10-11 — [MODAL KOMBAT: David Lewis and the Outer Extance](/articles/modal-kombat-david-lewis-and-the-outer-extance.md) ([HTML](/articles/modal-kombat-david-lewis-and-the-outer-extance.html)) · [canonical](https://modalpathethics.com/modal-kombat-david-lewis-and-the-outer-extance/)
-- 2026-10-10 — [The Author Was Never Alone](/articles/the-author-was-never-alone.md) ([HTML](/articles/the-author-was-never-alone.html)) · [canonical](https://modalpathethics.com/the-author-was-never-alone/)
 - 2026-10-10 — [Multiplayer: JUNKER [UPDATED]](/articles/multiplayer-junker.md) ([HTML](/articles/multiplayer-junker.html)) · [canonical](https://modalpathethics.com/multiplayer-junker/)
+- 2026-10-10 — [The Author Was Never Alone](/articles/the-author-was-never-alone.md) ([HTML](/articles/the-author-was-never-alone.html)) · [canonical](https://modalpathethics.com/the-author-was-never-alone/)
 - 2026-10-09 — [Luciano Floridi 1v1s Modal Path Ethics on Rust](/articles/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust.md) ([HTML](/articles/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust.html)) · [canonical](https://modalpathethics.com/multiplayer-luciano-floridi-1v1s-modal-path-ethics-on-rust/)
 - 2026-10-09 — [Convergence Point: Pandey & Saxena and the No That Didn't Fit the Form](/articles/convergence-point-pandey-saxena-and-the-no-that-didnt-fit-the-form.md) ([HTML](/articles/convergence-point-pandey-saxena-and-the-no-that-didnt-fit-the-form.html)) · [canonical](https://modalpathethics.com/convergence-point-pandey-saxena-and-the-no-that-didnt-fit-the-form/)
 - 2026-10-08 — [Applied Case: For the Spicy Chicken](/articles/applied-case-for-the-spicy-chicken.md) ([HTML](/articles/applied-case-for-the-spicy-chicken.html)) · [canonical](https://modalpathethics.com/applied-case-for-the-spicy-chicken/)

@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 06:33:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:39:11 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: The Guardian Has Done It Again</title>
+      <link>https://modalpathethics.com/applied-case-the-guardian-has-done-it-again/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-guardian-has-done-it-again.html</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In defense of empathy, the good life, and Caroline's shrimp.</description>
+    </item>
+
     <item>
       <title>Unethical Agents Special: Who's Hosting the Wedding?</title>
       <link>https://modalpathethics.com/unethical-agents-special-whos-hosting-the-wedding/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-frontier-game.html</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <description>Who governs an artificial intelligence when the people responsible for governing it need its help? The return of the Modal Path Ethical Alignment Observatory.</description>
-    </item>
-
-    <item>
-      <title>Convergence Point: Path Ethics</title>
-      <link>https://modalpathethics.com/convergence-point-path-ethics/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-path-ethics.html</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Somebody else has been having this problem.</description>
     </item>
   </channel>
 </rss>
