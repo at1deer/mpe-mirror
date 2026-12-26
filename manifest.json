@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-26T13:39:11.904Z",
+  "generated_at": "2026-12-26T22:20:26.810Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -155,7 +155,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "5d837b18a3e66dbfdc47d8587de1283f5565dd66b60842c03ff5d39aa2223c2c"
+      "sha256_plaintext": "b5f32f071945a49544cff56af3b12f194921208ac7989fb82c1a1326084b0c84"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -289,7 +289,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "4f7cff8624f170c75bd2112a82c893999a9cec7531fb8748731a82523a127905"
+      "sha256_plaintext": "27adb8108a1c617d84dcf1301ecdbed55edca2bec16151db6e628598a65b3612"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
