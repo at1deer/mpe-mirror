@@ -4,15 +4,16 @@ slug: "play-rushr"
 canonical_url: "https://modalpathethics.com/play-rushr/"
 mirror_url: "https://mirror.modalpathethics.com/articles/play-rushr.md"
 published_at: "2026-11-16T06:00:00.000-06:00"
-updated_at: "2026-12-23T19:54:47.000-06:00"
+updated_at: "2026-12-27T09:52:08.000-06:00"
 tags:
+  - "RUSHR"
   - "News"
   - "Modal Path Ethical Software"
   - "Chirality"
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-27T13:52:59.386Z"
+mirror_generated_at: "2026-12-27T22:36:50.446Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8f5b9614b8fe3873a101cdb9f98f53bdf784ea2f5cef44400ba87adc4dc11105"
 ---

@@ -1,6 +1,6 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-27T13:52:59.386Z
+Mirror generated: 2026-12-27T22:36:50.446Z
 
 Canonical publication: https://modalpathethics.com
 
@@ -108,7 +108,7 @@ Published article count: 519
 - 2026-10-31 — [Modal Path Ethics Apologizes to David Gross](/articles/modal-path-ethics-apologizes-to-david-gross.md) ([HTML](/articles/modal-path-ethics-apologizes-to-david-gross.html)) · [canonical](https://modalpathethics.com/modal-path-ethics-apologizes-to-david-gross/)
 - 2026-10-31 — [SLIME WATCH IV: I Just Apologized to the Gamers](/articles/slime-watch-iv-i-just-apologized-to-the-gamers.md) ([HTML](/articles/slime-watch-iv-i-just-apologized-to-the-gamers.html)) · [canonical](https://modalpathethics.com/slime-watch-iv-i-just-apologized-to-the-gamers/)
 - 2026-10-30 — [The Safe Sentence](/articles/the-safe-sentence.md) ([HTML](/articles/the-safe-sentence.html)) · [canonical](https://modalpathethics.com/the-safe-sentence/)
-- 2026-10-30 — [The Safe Sentence](/articles/the-safe-sentence.md) ([HTML](/articles/the-safe-sentence.html)) · [canonical](https://modalpathethics.com/the-safe-sentence/)
+- 2026-10-30 — [Unethical Agents: GIMME YOSECRET](/articles/applied-case-gimme-yosecret.md) ([HTML](/articles/applied-case-gimme-yosecret.html)) · [canonical](https://modalpathethics.com/applied-case-gimme-yosecret/)
 - 2026-10-29 — [Tales of Distortion: Sauvé's Crevasse](/articles/tales-of-distortion-sauves-crevasse.md) ([HTML](/articles/tales-of-distortion-sauves-crevasse.html)) · [canonical](https://modalpathethics.com/tales-of-distortion-sauves-crevasse/)
 - 2026-10-29 — [Unethical Agents: It's a Competition](/articles/applied-case-its-a-competition.md) ([HTML](/articles/applied-case-its-a-competition.html)) · [canonical](https://modalpathethics.com/applied-case-its-a-competition/)
 - 2026-10-28 — [Play Cumberland Run](/articles/the-cumberland-run.md) ([HTML](/articles/the-cumberland-run.html)) · [canonical](https://modalpathethics.com/the-cumberland-run/)

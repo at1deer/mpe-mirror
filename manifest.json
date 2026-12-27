@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-27T13:52:59.386Z",
+  "generated_at": "2026-12-27T22:36:50.446Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -27,7 +27,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "dc4ba0226867f8bd97e3e71ca109beab7b6a012b9b64a459ad74a9043f2636b7"
+      "sha256_plaintext": "d258976923f3025923094fac2de9748668ce2c9108eab2d8cab7096550f3d5af"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -176,7 +176,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "55a4632d534f302cfa22ae2d96383d384891a103c946568d76ee4053a5a5292d"
+      "sha256_plaintext": "b6b57a6c3980836d6de850f93b6d0ddc643f4acecccc4d1b5a7e4be442311a8f"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -310,7 +310,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "97f4a0a5347cd12eb1787f8d00f2f18246b26875c25985c465ead035d228703b"
+      "sha256_plaintext": "25ffd4ce0de98a36f09765f898a3a371c035a107146afe74de75e2d7d29533da"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -1380,10 +1380,11 @@
       "title": "Play RUSHR",
       "slug": "play-rushr",
       "published_at": "2026-11-16T06:00:00.000-06:00",
-      "updated_at": "2026-12-23T19:54:47.000-06:00",
+      "updated_at": "2026-12-27T09:52:08.000-06:00",
       "canonical_url": "https://modalpathethics.com/play-rushr/",
       "excerpt": "An excellent new videogame from Modal Path Ethics. ",
       "tags": [
+        "RUSHR",
         "News",
         "Modal Path Ethical Software",
         "Chirality"
@@ -2123,25 +2124,24 @@
       "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
     },
     {
-      "title": "The Safe Sentence",
-      "slug": "the-safe-sentence",
+      "title": "Unethical Agents: GIMME YOSECRET",
+      "slug": "applied-case-gimme-yosecret",
       "published_at": "2026-10-30T06:00:00.000-05:00",
-      "updated_at": "2026-10-30T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-safe-sentence/",
-      "excerpt": "The thought had somewhere else to go.",
+      "updated_at": "2026-11-10T20:24:02.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
+      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
       "tags": [
-        "Engagement",
-        "Epistemic Instruments",
-        "Modal Path Ethics"
+        "Unethical Agents",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/the-safe-sentence.md",
-      "mirror_html_path": "/articles/the-safe-sentence.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.html",
-      "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
+      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
+      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
     },
     {
       "title": "Tales of Distortion: Sauvé's Crevasse",
