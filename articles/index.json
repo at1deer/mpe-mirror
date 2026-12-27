@@ -1,13 +1,34 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-27T06:24:53.103Z",
+  "generated_at": "2026-12-27T13:52:59.386Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 518,
+  "article_count": 519,
   "articles": [
+    {
+      "title": "RUSHR | UMBRA",
+      "slug": "rushr-umbra",
+      "published_at": "2026-12-27T02:42:46.000-06:00",
+      "updated_at": "2026-12-27T03:04:11.000-06:00",
+      "canonical_url": "https://modalpathethics.com/rushr-umbra/",
+      "excerpt": "Scope is for cowards",
+      "tags": [
+        "RUSHR",
+        "Chirality",
+        "News"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/rushr-umbra.md",
+      "mirror_html_path": "/articles/rushr-umbra.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
+      "sha256_plaintext": "dc4ba0226867f8bd97e3e71ca109beab7b6a012b9b64a459ad74a9043f2636b7"
+    },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
       "slug": "applied-case-the-guardian-has-done-it-again",
@@ -155,7 +176,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "7f05d6576f7a2f5f298e93ed58b370431ec71f8ca03d44ade4e3a97b648412ff"
+      "sha256_plaintext": "55a4632d534f302cfa22ae2d96383d384891a103c946568d76ee4053a5a5292d"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -289,7 +310,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "fc0772ae60f494bbbb6ea6f46c9dd0893628ebc6caf67a53f9a170953e99768e"
+      "sha256_plaintext": "97f4a0a5347cd12eb1787f8d00f2f18246b26875c25985c465ead035d228703b"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -2102,24 +2123,25 @@
       "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
     },
     {
-      "title": "Unethical Agents: GIMME YOSECRET",
-      "slug": "applied-case-gimme-yosecret",
+      "title": "The Safe Sentence",
+      "slug": "the-safe-sentence",
       "published_at": "2026-10-30T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:24:02.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-gimme-yosecret/",
-      "excerpt": "I would like to suggest that an unlocked window does not automatically constitute an invitation.",
+      "updated_at": "2026-10-30T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-safe-sentence/",
+      "excerpt": "The thought had somewhere else to go.",
       "tags": [
-        "Unethical Agents",
-        "Modal Systems"
+        "Engagement",
+        "Epistemic Instruments",
+        "Modal Path Ethics"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_path": "/articles/applied-case-gimme-yosecret.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-gimme-yosecret.html",
-      "sha256_plaintext": "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
+      "mirror_markdown_path": "/articles/the-safe-sentence.md",
+      "mirror_html_path": "/articles/the-safe-sentence.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-safe-sentence.html",
+      "sha256_plaintext": "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
     },
     {
       "title": "Tales of Distortion: Sauvé's Crevasse",
@@ -2163,27 +2185,6 @@
       "sha256_plaintext": "74ca4f6a361e2cdd85816bea39c893307f9c671424656497b26dd34967ae8852"
     },
     {
-      "title": "Applied Case: The Trees Are Still Standing",
-      "slug": "applied-case-the-trees-are-still-standing",
-      "published_at": "2026-10-28T06:00:00.000-05:00",
-      "updated_at": "2026-11-01T18:48:33.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-trees-are-still-standing/",
-      "excerpt": "The Chestnut, the Datacenter, and the Speed of the Future",
-      "tags": [
-        "Applied Case",
-        "Biosphere",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-trees-are-still-standing.md",
-      "mirror_html_path": "/articles/applied-case-the-trees-are-still-standing.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.html",
-      "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
-    },
-    {
       "title": "Play Cumberland Run",
       "slug": "the-cumberland-run",
       "published_at": "2026-10-28T06:00:00.000-05:00",
@@ -2205,24 +2206,25 @@
       "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
     },
     {
-      "title": "The Blue Wave Has a Coffee Stirrer",
-      "slug": "the-blue-wave-holds-a-coffee-stirrer",
-      "published_at": "2026-10-27T06:00:00.000-05:00",
-      "updated_at": "2026-10-27T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-blue-wave-holds-a-coffee-stirrer/",
-      "excerpt": "The possibility of a substantial change in congressional authority is now an immediate institutional question.",
+      "title": "Applied Case: The Trees Are Still Standing",
+      "slug": "applied-case-the-trees-are-still-standing",
+      "published_at": "2026-10-28T06:00:00.000-05:00",
+      "updated_at": "2026-11-01T18:48:33.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-trees-are-still-standing/",
+      "excerpt": "The Chestnut, the Datacenter, and the Speed of the Future",
       "tags": [
-        "Inner Apocalypse",
-        "Modal Path Ethics"
+        "Applied Case",
+        "Biosphere",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.md",
-      "mirror_html_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
-      "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
+      "mirror_markdown_path": "/articles/applied-case-the-trees-are-still-standing.md",
+      "mirror_html_path": "/articles/applied-case-the-trees-are-still-standing.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.html",
+      "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
     },
     {
       "title": "Nathan Fielder Is Technically Allowed to Do This",
@@ -2243,6 +2245,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
       "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
+    },
+    {
+      "title": "The Blue Wave Has a Coffee Stirrer",
+      "slug": "the-blue-wave-holds-a-coffee-stirrer",
+      "published_at": "2026-10-27T06:00:00.000-05:00",
+      "updated_at": "2026-10-27T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-blue-wave-holds-a-coffee-stirrer/",
+      "excerpt": "The possibility of a substantial change in congressional authority is now an immediate institutional question.",
+      "tags": [
+        "Inner Apocalypse",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.md",
+      "mirror_html_path": "/articles/the-blue-wave-holds-a-coffee-stirrer.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
+      "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
     },
     {
       "title": "Unethical Agents: The Answer Key Is Probably in the Chip Factory.",
@@ -2896,26 +2918,6 @@
       "sha256_plaintext": "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
     },
     {
-      "title": "Applied Case: The Streets Have Standing",
-      "slug": "the-street-is-filing-an-appeal",
-      "published_at": "2026-10-12T06:00:00.000-05:00",
-      "updated_at": "2026-10-12T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
-      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
-      "tags": [
-        "Inner Apocalypse",
-        "Applied Case"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
-      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
-    },
-    {
       "title": "MODAL KOMBAT: Nancy Cartwright and the Elemental Planes",
       "slug": "modal-kombat-nancy-cartwright-and-the-elemental-planes",
       "published_at": "2026-10-12T06:00:00.000-05:00",
@@ -2938,25 +2940,24 @@
       "sha256_plaintext": "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
     },
     {
-      "title": "Applied Case: Claude Saw Someone Matching the Description",
-      "slug": "applied-case-claude-saw-someone-matching-the-description",
-      "published_at": "2026-10-11T06:00:00.000-05:00",
-      "updated_at": "2026-10-11T05:59:59.000-05:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
-      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
+      "title": "Applied Case: The Streets Have Standing",
+      "slug": "the-street-is-filing-an-appeal",
+      "published_at": "2026-10-12T06:00:00.000-05:00",
+      "updated_at": "2026-10-12T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
+      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
       "tags": [
-        "Applied Case",
-        "Unethical Agents",
-        "Modal Systems"
+        "Inner Apocalypse",
+        "Applied Case"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
-      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
-      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
+      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
+      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
     },
     {
       "title": "MODAL KOMBAT: David Lewis and the Outer Extance",
@@ -2982,26 +2983,25 @@
       "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
     },
     {
-      "title": "Multiplayer: JUNKER [UPDATED]",
-      "slug": "multiplayer-junker",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-12-08T20:22:10.000-06:00",
-      "canonical_url": "https://modalpathethics.com/multiplayer-junker/",
-      "excerpt": "Eliezer Yudkowsky, Nate Soares, and the constitution of stopping artificial intelligence.",
+      "title": "Applied Case: Claude Saw Someone Matching the Description",
+      "slug": "applied-case-claude-saw-someone-matching-the-description",
+      "published_at": "2026-10-11T06:00:00.000-05:00",
+      "updated_at": "2026-10-11T05:59:59.000-05:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
+      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
       "tags": [
-        "Multiplayer",
-        "Modal Systems",
-        "Inner Apocalypse",
-        "Justice"
+        "Applied Case",
+        "Unethical Agents",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/multiplayer-junker.md",
-      "mirror_html_path": "/articles/multiplayer-junker.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
-      "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
+      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
     },
     {
       "title": "The Author Was Never Alone",
@@ -3022,6 +3022,28 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
       "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
+    },
+    {
+      "title": "Multiplayer: JUNKER [UPDATED]",
+      "slug": "multiplayer-junker",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-12-08T20:22:10.000-06:00",
+      "canonical_url": "https://modalpathethics.com/multiplayer-junker/",
+      "excerpt": "Eliezer Yudkowsky, Nate Soares, and the constitution of stopping artificial intelligence.",
+      "tags": [
+        "Multiplayer",
+        "Modal Systems",
+        "Inner Apocalypse",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/multiplayer-junker.md",
+      "mirror_html_path": "/articles/multiplayer-junker.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
+      "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",

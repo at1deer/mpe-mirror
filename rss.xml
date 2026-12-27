@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 06:24:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:52:59 GMT</lastBuildDate>
     
+    <item>
+      <title>RUSHR | UMBRA</title>
+      <link>https://modalpathethics.com/rushr-umbra/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/rushr-umbra.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:42:46 GMT</pubDate>
+      <description>Scope is for cowards</description>
+    </item>
+
     <item>
       <title>Applied Case: The Guardian Has Done It Again</title>
       <link>https://modalpathethics.com/applied-case-the-guardian-has-done-it-again/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-hmm.html</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <description>Hmm.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Frontier Game</title>
-      <link>https://modalpathethics.com/the-frontier-game/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-frontier-game.html</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Who governs an artificial intelligence when the people responsible for governing it need its help? The return of the Modal Path Ethical Alignment Observatory.</description>
     </item>
   </channel>
 </rss>
