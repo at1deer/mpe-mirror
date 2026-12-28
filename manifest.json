@@ -1,13 +1,60 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-28T07:18:31.918Z",
+  "generated_at": "2026-12-28T22:54:59.514Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 519,
+  "article_count": 521,
   "articles": [
+    {
+      "title": "Applied Case: Are We Good Boys Yet?",
+      "slug": "applied-case-are-we-good-boys-yet",
+      "published_at": "2026-12-28T06:22:14.000-06:00",
+      "updated_at": "2026-12-28T06:27:04.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-are-we-good-boys-yet/",
+      "excerpt": "Course 095 to 2027.",
+      "tags": [
+        "Inner Apocalypse",
+        "Modal Path Ethics",
+        "Modal Systems",
+        "Geopolitical Wasteland",
+        "Biosphere",
+        "Applied Case"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-are-we-good-boys-yet.md",
+      "mirror_html_path": "/articles/applied-case-are-we-good-boys-yet.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-are-we-good-boys-yet.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-are-we-good-boys-yet.html",
+      "sha256_plaintext": "97ff838b2173f04c7b4b0025e9ea2b871a1d514ac217555af69263a30e120e4d"
+    },
+    {
+      "title": "The Inner Apocalypse, Second Edition",
+      "slug": "the-inner-apocalypse-second-edition",
+      "published_at": "2026-12-28T06:00:00.000-06:00",
+      "updated_at": "2026-12-28T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/the-inner-apocalypse-second-edition/",
+      "excerpt": "A Post-Sovereign Constitution. Free download.",
+      "tags": [
+        "Books",
+        "Inner Apocalypse",
+        "Justice",
+        "Instrument Jurisdiction",
+        "Political Field"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-inner-apocalypse-second-edition.md",
+      "mirror_html_path": "/articles/the-inner-apocalypse-second-edition.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-inner-apocalypse-second-edition.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-inner-apocalypse-second-edition.html",
+      "sha256_plaintext": "30a0dc19379a4e95a2984816f9fb18aacbb79a64c3067dc0524ec8d6d4aee8c3"
+    },
     {
       "title": "RUSHR | UMBRA",
       "slug": "rushr-umbra",
@@ -27,7 +74,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "72e0469cc90e18f2e9073d7079ade34a2e8b8b0805a7f5909e3908defe6216ad"
+      "sha256_plaintext": "8dbdc495662857df3350882478fb911b7f82c0266d01ac85aa3a40fbf90f2344"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -176,7 +223,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "09e7bfcf1a22040e9bc3b7ebd0e4ba2e605e40f1aea5316bdcf83267fc9b225e"
+      "sha256_plaintext": "ce0020d11948e43e814dfafcc0a09069048331594d0b5f3f6ce9015567e1e24a"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -310,7 +357,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "b800e233c75d1ed0dc1e2e3c1a11cbdde1356684bf19224a5f2e27c12c40b1d2"
+      "sha256_plaintext": "bb2e4ae92ce60e23833500d8e248586b9170bfbaf23f40aaa378ba3fd05fb513"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -2227,26 +2274,6 @@
       "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
     },
     {
-      "title": "Nathan Fielder Is Technically Allowed to Do This",
-      "slug": "nathan-fielder-is-technically-allowed-to-do-this",
-      "published_at": "2026-10-27T06:00:00.000-05:00",
-      "updated_at": "2026-10-27T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/",
-      "excerpt": "Six ethical audits of Nathan for You",
-      "tags": [
-        "Failed Field Analysts",
-        "Instrument Jurisdiction"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
-      "mirror_html_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
-      "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
-    },
-    {
       "title": "The Blue Wave Has a Coffee Stirrer",
       "slug": "the-blue-wave-holds-a-coffee-stirrer",
       "published_at": "2026-10-27T06:00:00.000-05:00",
@@ -2265,6 +2292,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-blue-wave-holds-a-coffee-stirrer.html",
       "sha256_plaintext": "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
+    },
+    {
+      "title": "Nathan Fielder Is Technically Allowed to Do This",
+      "slug": "nathan-fielder-is-technically-allowed-to-do-this",
+      "published_at": "2026-10-27T06:00:00.000-05:00",
+      "updated_at": "2026-10-27T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/",
+      "excerpt": "Six ethical audits of Nathan for You",
+      "tags": [
+        "Failed Field Analysts",
+        "Instrument Jurisdiction"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
+      "mirror_html_path": "/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/nathan-fielder-is-technically-allowed-to-do-this.html",
+      "sha256_plaintext": "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
     },
     {
       "title": "Unethical Agents: The Answer Key Is Probably in the Chip Factory.",

@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 07:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:54:59 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: Are We Good Boys Yet?</title>
+      <link>https://modalpathethics.com/applied-case-are-we-good-boys-yet/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-are-we-good-boys-yet.html</guid>
+      <pubDate>Mon, 28 Dec 2026 12:22:14 GMT</pubDate>
+      <description>Course 095 to 2027.</description>
+    </item>
+
+    <item>
+      <title>The Inner Apocalypse, Second Edition</title>
+      <link>https://modalpathethics.com/the-inner-apocalypse-second-edition/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-inner-apocalypse-second-edition.html</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A Post-Sovereign Constitution. Free download.</description>
+    </item>
+
     <item>
       <title>RUSHR | UMBRA</title>
       <link>https://modalpathethics.com/rushr-umbra/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html</guid>
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <description>We are putting together a team.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Sun is Rising</title>
-      <link>https://modalpathethics.com/applied-case-the-sun-is-rising/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-sun-is-rising.html</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Japan has spent decades building the body. Now comes the brain.</description>
-    </item>
-
-    <item>
-      <title>Unethical Agents: Hmm!!!</title>
-      <link>https://modalpathethics.com/unethical-agents-hmm/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/unethical-agents-hmm.html</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Hmm.</description>
     </item>
   </channel>
 </rss>

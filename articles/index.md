@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-28T07:18:31.918Z
+Mirror generated: 2026-12-28T22:54:59.514Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 519
+Published article count: 521
 
+- 2026-12-28 — [Applied Case: Are We Good Boys Yet?](/articles/applied-case-are-we-good-boys-yet.md) ([HTML](/articles/applied-case-are-we-good-boys-yet.html)) · [canonical](https://modalpathethics.com/applied-case-are-we-good-boys-yet/)
+- 2026-12-28 — [The Inner Apocalypse, Second Edition](/articles/the-inner-apocalypse-second-edition.md) ([HTML](/articles/the-inner-apocalypse-second-edition.html)) · [canonical](https://modalpathethics.com/the-inner-apocalypse-second-edition/)
 - 2026-12-27 — [RUSHR | UMBRA](/articles/rushr-umbra.md) ([HTML](/articles/rushr-umbra.html)) · [canonical](https://modalpathethics.com/rushr-umbra/)
 - 2026-12-26 — [Applied Case: The Guardian Has Done It Again](/articles/applied-case-the-guardian-has-done-it-again.md) ([HTML](/articles/applied-case-the-guardian-has-done-it-again.html)) · [canonical](https://modalpathethics.com/applied-case-the-guardian-has-done-it-again/)
 - 2026-12-25 — [Unethical Agents Special: Who's Hosting the Wedding?](/articles/unethical-agents-special-whos-hosting-the-wedding.md) ([HTML](/articles/unethical-agents-special-whos-hosting-the-wedding.html)) · [canonical](https://modalpathethics.com/unethical-agents-special-whos-hosting-the-wedding/)
@@ -113,8 +115,8 @@ Published article count: 519
 - 2026-10-29 — [Unethical Agents: It's a Competition](/articles/applied-case-its-a-competition.md) ([HTML](/articles/applied-case-its-a-competition.html)) · [canonical](https://modalpathethics.com/applied-case-its-a-competition/)
 - 2026-10-28 — [Play Cumberland Run](/articles/the-cumberland-run.md) ([HTML](/articles/the-cumberland-run.html)) · [canonical](https://modalpathethics.com/the-cumberland-run/)
 - 2026-10-28 — [Applied Case: The Trees Are Still Standing](/articles/applied-case-the-trees-are-still-standing.md) ([HTML](/articles/applied-case-the-trees-are-still-standing.html)) · [canonical](https://modalpathethics.com/applied-case-the-trees-are-still-standing/)
-- 2026-10-27 — [Nathan Fielder Is Technically Allowed to Do This](/articles/nathan-fielder-is-technically-allowed-to-do-this.md) ([HTML](/articles/nathan-fielder-is-technically-allowed-to-do-this.html)) · [canonical](https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/)
 - 2026-10-27 — [The Blue Wave Has a Coffee Stirrer](/articles/the-blue-wave-holds-a-coffee-stirrer.md) ([HTML](/articles/the-blue-wave-holds-a-coffee-stirrer.html)) · [canonical](https://modalpathethics.com/the-blue-wave-holds-a-coffee-stirrer/)
+- 2026-10-27 — [Nathan Fielder Is Technically Allowed to Do This](/articles/nathan-fielder-is-technically-allowed-to-do-this.md) ([HTML](/articles/nathan-fielder-is-technically-allowed-to-do-this.html)) · [canonical](https://modalpathethics.com/nathan-fielder-is-technically-allowed-to-do-this/)
 - 2026-10-27 — [Unethical Agents: The Answer Key Is Probably in the Chip Factory.](/articles/applied-case-the-answer-key-is-probably-in-the-chip-factory.md) ([HTML](/articles/applied-case-the-answer-key-is-probably-in-the-chip-factory.html)) · [canonical](https://modalpathethics.com/applied-case-the-answer-key-is-probably-in-the-chip-factory/)
 - 2026-10-26 — [Modal Path Ethics Apologizes to the Gamers](/articles/modal-path-ethics-apologizes-to-the-gamers.md) ([HTML](/articles/modal-path-ethics-apologizes-to-the-gamers.html)) · [canonical](https://modalpathethics.com/modal-path-ethics-apologizes-to-the-gamers/)
 - 2026-10-26 — [The United States Army Must Abandon the Skeleton](/articles/the-united-states-army-must-abandon-the-skeleton.md) ([HTML](/articles/the-united-states-army-must-abandon-the-skeleton.html)) · [canonical](https://modalpathethics.com/the-united-states-army-must-abandon-the-skeleton/)
