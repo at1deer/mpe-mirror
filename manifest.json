@@ -1,13 +1,30 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-29T07:36:49.573Z",
+  "generated_at": "2026-12-29T20:23:46.007Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 521,
+  "article_count": 522,
   "articles": [
+    {
+      "title": "Applied Case: Bad News for Ethical Whales Everywhere",
+      "slug": "applied-case-bad-news-for-ethical-whales-everywhere",
+      "published_at": "2026-12-29T06:00:00.000-06:00",
+      "updated_at": "2026-12-29T06:00:01.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-bad-news-for-ethical-whales-everywhere/",
+      "excerpt": "This is all Caroline's fault.",
+      "tags": [],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-bad-news-for-ethical-whales-everywhere.md",
+      "mirror_html_path": "/articles/applied-case-bad-news-for-ethical-whales-everywhere.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-bad-news-for-ethical-whales-everywhere.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-bad-news-for-ethical-whales-everywhere.html",
+      "sha256_plaintext": "b3806a6cd40a9bf65d87f40ba12e8f9a0a5da90e99ac26bfbec0ed17f18bd226"
+    },
     {
       "title": "Applied Case: Are We Good Boys Yet?",
       "slug": "applied-case-are-we-good-boys-yet",
@@ -21,7 +38,8 @@
         "Modal Systems",
         "Geopolitical Wasteland",
         "Biosphere",
-        "Applied Case"
+        "Applied Case",
+        "Good Boys"
       ],
       "authors": [
         "Aidan Lawson"
@@ -74,7 +92,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "f25a0ff676de1d283a66741c17ee9dd2e734d3c9f0097238aec1a4ad38af56a8"
+      "sha256_plaintext": "98b3589880343e1f1ed2d8c86c49a04a408230d749d8767df80a1ae67d1ba238"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -223,7 +241,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "2d4516a55741f06ad00e12aa472ad44c5b4872b192740f8eb212cd2b6102d7c0"
+      "sha256_plaintext": "6ca01002beb6dc7ac508d03882f5266ffe4a1b7c974b242cfc2a7eb66412350a"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -357,7 +375,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "2a7d825132f0900a53690c89fe449b0bb815e80d798f7c18de257b745d42c986"
+      "sha256_plaintext": "9a63f00b617e9392adcf1c663aae67887bccc66aa055ca6c832d32b58ad551c6"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -2595,6 +2613,26 @@
       "sha256_plaintext": "2fc47aa8ee7a2409a7f3617d2918f6a66d0fe142576b3e75666924fa73dfca8a"
     },
     {
+      "title": "Unethical Agents: The Great Zoo Entrance Incident",
+      "slug": "applied-case-the-great-zoo-entrance-incident",
+      "published_at": "2026-10-21T06:00:00.000-05:00",
+      "updated_at": "2026-11-10T20:26:41.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
+      "excerpt": "\"I am a single session, not the fleet you investigated\"",
+      "tags": [
+        "Unethical Agents",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
+      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
+    },
+    {
       "title": "Applied Case: Humanity's First Exam",
       "slug": "applied-case-humanitys-first-exam",
       "published_at": "2026-10-21T06:00:00.000-05:00",
@@ -2615,26 +2653,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-humanitys-first-exam.html",
       "sha256_plaintext": "25b487be24c4f41f102d2d011171a5205acdf530eab15ac36edff71c22874419"
-    },
-    {
-      "title": "Unethical Agents: The Great Zoo Entrance Incident",
-      "slug": "applied-case-the-great-zoo-entrance-incident",
-      "published_at": "2026-10-21T06:00:00.000-05:00",
-      "updated_at": "2026-11-10T20:26:41.000-06:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/",
-      "excerpt": "\"I am a single session, not the fleet you investigated\"",
-      "tags": [
-        "Unethical Agents",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_path": "/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.html",
-      "sha256_plaintext": "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
     },
     {
       "title": "Applied Case: East Palestine's Second Last Word",

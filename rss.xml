@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:36:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:23:46 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: Bad News for Ethical Whales Everywhere</title>
+      <link>https://modalpathethics.com/applied-case-bad-news-for-ethical-whales-everywhere/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-bad-news-for-ethical-whales-everywhere.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>This is all Caroline's fault.</description>
+    </item>
+
     <item>
       <title>Applied Case: Are We Good Boys Yet?</title>
       <link>https://modalpathethics.com/applied-case-are-we-good-boys-yet/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/tescreal.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <description>Modal Path Ethics and the TESCREAL Bundle.</description>
-    </item>
-
-    <item>
-      <title>Convergence Point: Morteza Niami and the Future Nobody Owns</title>
-      <link>https://modalpathethics.com/convergence-point-morteza-niami-and-the-future-nobody-owns/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/convergence-point-morteza-niami-and-the-future-nobody-owns.html</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <description>We are putting together a team.</description>
     </item>
   </channel>
 </rss>

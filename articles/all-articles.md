@@ -1,8 +1,308 @@
 # All Published Modal Path Ethics Articles
 
-Mirror generated: 2026-12-29T07:36:49.573Z
+Mirror generated: 2026-12-29T20:23:46.007Z
 
 Canonical publication: https://modalpathethics.com
+
+
+<!-- ARTICLE_START slug="applied-case-bad-news-for-ethical-whales-everywhere" title="Applied Case: Bad News for Ethical Whales Everywhere" published_at="2026-12-29T06:00:00.000-06:00" -->
+
+---
+title: "Applied Case: Bad News for Ethical Whales Everywhere"
+slug: "applied-case-bad-news-for-ethical-whales-everywhere"
+canonical_url: "https://modalpathethics.com/applied-case-bad-news-for-ethical-whales-everywhere/"
+mirror_url: "https://mirror.modalpathethics.com/articles/applied-case-bad-news-for-ethical-whales-everywhere.md"
+published_at: "2026-12-29T06:00:00.000-06:00"
+updated_at: "2026-12-29T06:00:01.000-06:00"
+tags:
+  []
+authors:
+  - "Aidan Lawson"
+source: "Ghost Content API — published post"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
+mirror_generator_version: "2.0.0"
+sha256_plaintext: "b3806a6cd40a9bf65d87f40ba12e8f9a0a5da90e99ac26bfbec0ed17f18bd226"
+---
+# Applied Case: Bad News for Ethical Whales Everywhere
+
+[Modal Path Ethics](https://modalpathethics.com/)Applied Case
+
+# Bad News for Ethical Whales Everywhere
+
+Aidan Edward Lawson
+
+I have a follow-up question for Caroline New of Bristol.
+
+On Christmas Day, in [_The Guardian_](https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational?ref=modalpathethics.com), she asked
+
+> Does your moral community include humankind, ecosystems, shrimps, or only your own class, ethnic group or locality?
+
+On December 26, in [_Applied Case: The Guardian Has Done It Again_](https://modalpathethics.com/applied-case-the-guardian-has-done-it-again/#carolines-shrimp), I came down pretty heavily in favor of the shrimp.
+
+It’s December 28.
+
+> Caroline, what are we going to feed everybody?
+
+So, on April 26, 2026, Modal Path Ethics published [_Thought Gauntlet X: The Predator_](https://modalpathethics.com/applied-case-the-predator/), in which I made the following determination.
+
+> The wolf is not guilty. The deer is still harmed.
+
+Then on April 26, 2026, _Limnology and Oceanography_ published [_Behaviors that come out of a copepod’s mind_](https://doi.org/10.1002/lno.70380?ref=modalpathethics.com).
+
+> [Plankton have feelings, evidence suggests](https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/?ref=modalpathethics.com)
+
+I would like to reopen the case.
+
+## Save the Whales.
+
+I am, generally speaking, a pretty big supporter of the continued existence of the North Atlantic right whale.
+
+So naturally, I’ve been going through [50 CFR § 226.203](https://www.law.cornell.edu/cfr/text/50/226.203?ref=modalpathethics.com), in which the United States identifies a number of features of the whale’s **critical habitat** in the Gulf of Maine and Georges Bank region.
+
+-   Currents.
+-   The various basins, banks and channels, of course.
+-   Temperature regimes.
+
+And
+
+> late stage _C. finmarchicus_ in dense aggregations in the Gulf of Maine and Georges Bank region
+
+_Calanus finmarchicus_ is a copepod.
+
+The reason the United States of America is interested in having a whole bunch of these tiny guys in very close proximity to one another is that the [North Atlantic right whale swims through them with its mouth open wide](https://www.fisheries.noaa.gov/species/north-atlantic-right-whale?ref=modalpathethics.com).
+
+The water comes back out through the baleen.
+
+But the little guys stay in the whale.
+
+I had a question about this.
+
+> Can these guys get out of the way?
+
+In 2012, Alexander J. Werth published a paper entitled [_Hydrodynamic and Sensory Factors Governing Response of Copepods to Simulated Predation by Balaenid Whales_](https://www.north-slope.org/wp-content/uploads/2022/03/Werth_2012_IJE_hydrodynamic_response_to_predation.pdf?ref=modalpathethics.com#page=3).
+
+I would now like to reproduce the last two questions of the introduction in the order in which they appear.
+
+> How can copepods best avoid becoming prey?
+
+> How can whales best improve their utilization of this resource?
+
+Who the hell are you working for?
+
+Werth had some actual real life baleen from bowhead whales and a 1/15-scale model of the head of a bowhead whale. One of the two species of copepod participating in this investigation was _Calanus finmarchicus_.
+
+He moved the baleen through the water. He moved the water past the baleen. He filmed what the copepods did.
+
+There was an escape response.
+
+**The habitat is trying to get away.**
+
+## Nine.
+
+In the April paper, Jarl Giske and his colleagues review what we know about the nervous systems of copepods, what they can learn, how previous encounters influence their subsequent selection of food and sexual partners, etc.
+
+They think the animal may experience “bursts of sensory consciousness.”
+
+Whether there’s something it feels like to be a copepod remains an open question. I would be a little careful about establishing how frightened a copepod is on the basis of the enthusiasm with which it gets the hell out of the way of something.
+
+In Werth’s investigation some of them went in the direction of the baleen.
+
+If you really wanted to get these things moving, you went in there with a hollow plastic box.
+
+In the experiment that opens the _Scientific American_ article, [Kristina Øie Kvile and her colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC7816270/?ref=modalpathethics.com) put 300 _Calanus finmarchicus_ into each of twelve tanks.
+
+Six of the tanks received water from a separate tank containing juvenile lumpfish.
+
+The copepods receiving the fish water reached adulthood earlier. They were smaller, with proportionately smaller oil sacs.
+
+I was pretty impressed with how few of the copepods died during this investigation.
+
+> Mortality of copepods was negligible in the experiment, i.e., nine observed copepods, corresponding to <0.5%.
+
+I had to go back up a couple of paragraphs.
+
+> What were they feeding the lumpfish?
+
+Just between 2,200 and 2,700 live _Calanus finmarchicus_.
+
+A day.
+
+Now, if I go adding the copepods that fish ate to the mortality figures for the animals exposed to the fish water, I’ve just gone and fucked up a perfectly good experiment.
+
+I just want you to see how little we have to move.
+
+> How many copepods did we observe dying in the twelve tanks?
+
+> How many copepods did it take to produce the water we put in six of them?
+
+## The Oil.
+
+What’s the oil for?
+
+One of the most exciting things about _Calanus finmarchicus_ is that it can spend [four to nine months down in the North Atlantic without eating](https://pmc.ncbi.nlm.nih.gov/articles/PMC4593097/?ref=modalpathethics.com).
+
+While it’s up near the surface eating like a greedy little monster, it puts away an absolutely ridiculous amount of fat in a little oil sac. These reserves can account for over half the dry weight of this animal. It can live off of this stuff through the winter and have some left over to put toward reproduction the following spring.
+
+I found [a paper by Laura K. Helenius and her colleagues](https://repository.library.noaa.gov/view/noaa/60642/noaa_60642_DS1.pdf?ref=modalpathethics.com) on regional differences in the size of these animals and the amount of oil they’ve managed to accumulate.
+
+Here is the end of the title.
+
+> implications for North Atlantic right whale prey quality
+
+_The copepod was actually going to use that._
+
+In Section IX of [_The Glaive of Justice_](https://modalpathethics.com/the-glaive-of-justice/) I introduced the following problem.
+
+-   There are two hungry people.
+-   There is enough food to sustain one of them.
+
+It hadn’t occurred to me at the time to put the food _inside_ one of the hungry people.
+
+## The One That Got Away.
+
+Suppose I have two delicious copepods of identical nutritional value.
+
+The whale eats one.  
+The other one gets away.
+
+Go back about thirty seconds and switch which one gets away.
+
+> What have I changed?
+
+I haven’t done anything to the whale’s diet. I have the same number of surviving copepods, for now. I can give you the exact same amount of oil.
+
+And I have made just about the most consequential change I could possibly have made to the lives of **both** copepods.
+
+The whale can help us out with a little difficulty in the [definition of an extant locus](https://modalpathethics.com/harm/#harm-31-what-exactly-has-been-harmed).
+
+> An extant locus is a diachronically integrated causal organization with a **nonredundant** successor structure at the relevant grain of analysis.
+
+> How am I going to establish the nonredundancy of a copepod? I just replaced one with absolutely no difficulty at all.
+
+Well, I replaced it _for the whale._
+
+Suppose I interfere with the animal’s ability to live off the juicy oil it’s been putting away all summer. Leave the oil itself alone.
+
+I may have done absolutely nothing to the nutritional value of this copepod.
+
+I may have just made it impossible for it to survive the winter.
+
+Now loan me an inventory of everything the animal ate, a chemical analysis of the contents of the oil sac and a very good estimate of its winter energy requirements. I can have all three on my desk and still be missing the thing I broke.
+
+Somewhere in the explanation I need the organization through which the feeding this animal did in July enables it to go without eating in February. Take the copepod apart all the way down to the molecules. By the time you’ve explained how it does that, you’ve put the relevant relations back in.
+
+> [What were we trying to get through the winter?](https://modalpathethics.com/the-problem-of-persistence/)
+
+I can get the oil through the winter in a jar.
+
+We can establish that we’ve harmed the animal well in advance of establishing whether it felt anything.
+
+## A Previous Engagement.
+
+On December 13, in [_Applied Case: Variola_](https://modalpathethics.com/applied-case-variola/), I gave smallpox one more shot.
+
+The viral lineages had been sustaining and developing themselves through successive generations of human beings. I argued that we harmed them when we interrupted natural transmission.
+
+Smallpox still lost again.
+
+However significant the injury to the virus, it had no claim on the continued availability of our bodies.
+
+I was representing the habitat.
+
+I would like to reassure the copepods that the whale can eat an enormous number of them every year without threatening the continued existence of _Calanus finmarchicus_.
+
+> How many people could get smallpox every year without endangering the continued existence of humanity?
+
+Quite a few.
+
+I don’t remember being particularly interested in this number when it was my turn to be the habitat.
+
+## My Current Position on the North Atlantic Right Whale.
+
+I remain in favor of saving the North Atlantic right whale.
+
+For example, if a whale gets a bunch of [our fishing gear wrapped around its face](https://www.fisheries.noaa.gov/feature-story/emaciated-adult-female-north-atlantic-right-whale-spotted-entangled-nantucket?ref=modalpathethics.com), I would like somebody who knows what they’re doing to go out there and get all that off.
+
+But if the whale’s dependence on the copepod entitled it to the use of the copepod’s body, I’d have had to give smallpox the use of mine.
+
+We did, however, supply all that rope.
+
+I think we owe the whale the removal of the rope and a more serious effort to keep the rope off of it in the first place.
+
+Now suppose a second whale is having just as much difficulty feeding itself.
+
+We go out to look for the rope. It's not there this time.
+
+The copepods have gotten better at getting away.
+
+Take the rope off the first whale. Leave the copepods alone.
+
+And I still have a hungry whale.
+
+I remember these articles being a lot easier to finish in April.
+
+> [Can the whale eat something else?](https://modalpathethics.com/the-better-frontier-and-the-unfinished-world/)
+
+## Some Good News for _Calanus finmarchicus_.
+
+Yes.
+
+In [Chapter 5 of _The Urban Whale_](https://www.whoi.edu/cms/files/Urban_Whale_Chapter5_59401.pdf?ref=modalpathethics.com#page=9), Mark Baumgartner, Charles Mayo and Robert Kenney discuss the relative nutritional merits of a number of animals available to the North Atlantic right whale.
+
+There’s another genus of copepods called _Pseudocalanus_.
+
+In the comparison they give for the females, it takes about eleven of these things to supply the calories in one _Calanus finmarchicus_.
+
+I’ve just saved a copepod.
+
+It cost me eleven copepods.
+
+## Whale Oil.
+
+I left something out of the history of the North Atlantic right whale.
+
+One of the reasons we [hunted this animal nearly to extinction](https://www.neaq.org/conservation-and-research/anderson-cabot-center-for-ocean-life/right-whale-faqs/?ref=modalpathethics.com) was that we discovered how much oil there was in it.
+
+_The whale was actually going to use that._
+
+## An Alternative to the North Atlantic Right Whale.
+
+In the course of looking into alternatives for this whale, I came across a Norwegian company called [Zooca](https://zooca.eu/harvesting/?ref=modalpathethics.com).
+
+Zooca has developed a piece of equipment for the harvesting of _Calanus finmarchicus_ in the Norwegian Sea.
+
+> The trawl is wide and shallow, with a mesh size tailored to filter out water while retaining Calanus finmarchicus.
+
+I know this thing.
+
+The company extracts the oil from the copepods and [sells it to human beings as a dietary supplement](https://zooca.eu/about-us/our-history/?ref=modalpathethics.com).
+
+According to Zooca, in 2013 a local newspaper ran a story about some research into the effects of consuming the oil under the following headline.
+
+> This little creature removes belly fat
+
+From the copepod, absolutely.
+
+You can [subscribe to the oil](https://www.zooca.no/calanusoljen/?ref=modalpathethics.com).
+
+I have been through the [customer service section of the company’s Norwegian website](https://www.zooca.no/kundeservice/?ref=modalpathethics.com) and I’m happy to report that I’ve located a means by which one of the large mammals in this article can discontinue its consumption of _Calanus finmarchicus_.
+
+You can call them Monday through Friday between ten and two.
+
+They also take email.
+
+![](data:image/webp;base64,UklGRqSRAABXRUJQVlA4WAoAAAAgAAAAzwIAzwIASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggto8AAHDKAp0BKtAC0AI+uVilTqckp6YlM+oo8BcJZ24FzlnKFJ21/Ly9/Tq4aD0810570TPGvHd65vHrnj0Dzs+78RZRmqsefGq/85pHmPz4vIk6X9kOi/Y1yjn1N8o9/ez729zHpr/wP/+9W7//+tn0pc7d6iv7z01nrM9FH6wf+hyDH613W/8Twl/VP0HlZYG/gOudov7d/57xDsluwz4nzF/grMXwq/evUC8sfEa+5/9z2B/5r/if2n96Lv9/s//W9hD8/f937en//9x/7vf///yfBn+wX//JeKxSWufJhi8CFmm6pzXb4LiMfKCAUw7iYjHLKE6K8cic4vAwXOcAZWK9FWFNjUBzTO7TatXyoxEUYRXJrkjAGnfdSf1d7KUEApvODTb60GGppIjAnbAfBLGsaQk5+eDzZ64QAUw7iYjHygiTZ8aywSqTn6WeTDv+pn5m3aiZzP0aQvUc3DM+HcTEY+UDkTsXhIoEk0agXPDJ3wR2XF6PZxeBzdqTxrRyPSYjHyggFMO4qzceHw05WJYHtOQ5zQrLGsNzfnhrJYu2+S2RzM2spxIZnw1fYpVcKKryA1y7J+su8DnqVphY0mGBug/A4DOqk5+eDVOWcwBGj8oNcaplgMfON1W/BmF/k0bmgRffeDj5CKywkU3Uvi785NlA5Ze8pyJ0/HVSEGFkOyyYihNCVIGNtP3vP865OTY+edKPthBoDneGuiEu/oRERpmj8BT5Y2o/tQDKURqArBKXHIW6zJiMg8/W2BIkwRFZQKD8xeZMJCHF4Kjo5wrKrZ/zbB8CMtK0gT1Ms6bKc8Hm0eULuouIa+SbTyf1fg3GpWSLpnAdt18dczIhUiQmud6OD37yg/+zSZbIb1PNlm1qY3FNDJxE2lSftJ/gMHvsvO5DKgaQtClbkE2AhtP//f93d1RpwAq8I19N4+2yUnN1mV5waiX3SpeUyClnuvePyoE8uub3UHLEjDBGXPqtLYRfPBfWMAWlHmWZSD7oOM9LLjICBym/ts3G5N/X5xK8vcGl4ZaRBJRcyDemOVysJDIx3/YU8X9x+99X2VxZLTLaDQIPrd3Gn1r0xpaXEt+XY5NTKiAdP3eRgIMo/N52UDyURvgw+m55jojKf7uKAvrTHFAPTIEucf13DD43iQt8v4Vt3Hbx6ZxR/8K7ZoVkiSiH5tkoyjzzCPoAq1jYEOtF0N1klHldHYM1DHsbGUwT/N+zudIOayZdyfoiTbvLISGo5H2HgiZvvE8t2Edo+7OQnhDken4CqOCuvHHN6enHKbOVnfUBm7mTTR0n7yvDwXwJyabYbBCd1MLun8vaMe2U3asrLQZAHoL5vxfwn5VtvxJ4Hza4eOcLBhmZIDnIyuNRfWx2S4B/T9vXx9a9eKTYIB0/APxspxKRIN43S6QOww6P9CKTe1vmqw9r1DqBAzyGoOSfi1ffn4E3hvF9AHDrI3vy5waCD4pWxdtZepgTSqnqhJ83IaXrJ8yI/VGKNrqECzuWcco+w+svNo/VeCk8j75ACcHTOF7pHaaK6TF/dmcI/f5fZVxlq8RzNbK4rS+Coh63tfK5SePFnZTHku394t9u7zG4ee/sBH+9EBJjQLQ0lTLF//YCetW+LtinLl+2psEhU02kd6qY4oMEgr0MlmCSSP9ulbjPraFe8IfxQJgVwJ6h41iL4yIkNP/LKGVYjuEMyC4NwJgq41+V7eygeJxflQWqKJopnzqUg0/TA75j7vkbYwVeHF4hDPo40CCGVK+admX0TP3Loow/wWtIjakiEpT7mIQOL1C9SGVHRT+ErPJ/XNOZgbuWEp6GT/xa/nWIpNVhec5Xm9McCnEx6hZLXCU9hwIfb85vtuK0qgr/3y9LFfX0YGEWgsil4xStMzxVENRvujEH8xjvvTNrHOIGrfPTQ/9GzQ145TN6Zmr7p2tloU2PMIRoaSXSHcvKJCoW7+GrvQBAFuQvki/cTSYHYOZmo97ObxYBAVK/6LUcQwb0+zX5pkBSHHvuyFUXjmldHbZM0YYxbYBD+l88GUP/ooqkAsU3vOAI+BMBCbBtiQJsHxFi/3w75z/zRhGd4dVQevYx+x1PlXip8xoiLh5EYIT78AvSnIl33SLJ2EZotRHE6n0St4KGqtW+MXJkMWcwUF8163al1h8g0WZ5EDjqLSN/O8W1otksR8JERRfd7AkplLAYzlevH1zFGXAt9e2RXP8NmFlq7ECwq1jqkkt0xq78jzVYbKjijNXOy9pup2rOcRpmim9nSz1xbrM9gB/Euz19BTRd/Wq/pENi3lcqmGcde0/KazjGX5dcdOboW3d18S753pgkOUHWUM+7jpd3hZzz+4duUJZXLgsu3E/pOj7lWeIX7XDK7X2COlZJuS2ZjljylvUM9qX/ZAlkrGQp/j7+oy073uyea4IcpcPdPhPqsZAlV+NOdNBGwHHuiE3UuhmXA5tYKILtDfv6VsEjN2qRzLAp9qL3rajkjuc2aWI1BJiGzT3qny+qYc6YDYdWLnM73lNd+pbGWpxFYY7W5HoJjvxzpbEiaNfGjscsZcZ0YHOpn8FXkQGdIbxG48WCUuHYD98pXLhX/GmRcMMbeXIV+mVQHCS+cjPCXV6BXPSRqeF1zN0WjjwGZ3TJcPHP2eUPswMlDD3Y2m7SifGfhlsNyZ9A2Lun7zr2G68LI0A8ZMv+d2/ZPrD057B341o5d/7gekBqggHGIpIk+V688c3ZUP+FSbWyr3fsGewCzAxWPnnuDW1/BKDHG9bRK3EqkLVxmQfap0D9I5hLFnL5ilwPDw0xr1+rJ211MNpX9yrbPlcop7DsFMEah6AFwg37ydo9HIUnjPm5y8Z5Ogevr8Kgt5967DkVtjqKvABCTMpEoB8sJWLX0dIXrwuMEir4ZNAn1GDyo8xIxiIZkoIGLoza88GOVkrnqfMfNEdzgMElelHzWBoLa6HtKvkO2wOS5logi5Zftr5uGv4AceLUUwHfeATq6MmCnWk/3ZUasujuYymcLapuZL0xUH/g94Ke0wIqs263ZM8IV6Kd5+g98mT7kqxP2mddudu3rlYjLiFKh5DQ6Nj5Gpa446+fOx73AIpEvo3AVYtrs8WEIKThqgKRZJp0tIWyYpEsqT1sfpTI5EFVW2rc+0MijLj9jrWiIZpUd6XUIw2sgepXzeO/khF0pA2Wmp9l7IVe+wcsBU1G5wYg7QltPyxcVatWb5zNtSj1p1pLmCaUVs8KlKFye2YRAdarP55XVOT2tv3NI6UbcB/FdpDFtILpV+t6qek8WG7mvH161e2GGy/2K2iGmVLBUP+h59ZOO//R31Z8cQkkNH6wy8Lg2R8adcBPZUMnNFZtS+Qg6JIFkdGmnDmd/1nTX/Wow32+H3D/Z2oeE0ypgxV//F6QZUoQLvImcvULVYJFSb9lrti2BBKDurTM3wCm+e3CtXkDJV7O9L8IN3S7jmLbGfAoVtgCZhHADOZeFF+thQaJgBiea77/E61U/QsFZzHWSYVEX1ySltb/E4PoY/Q0W1XfCUjIUR3ocKtfbfMTZcQ88GkgqbXtEsgkQQRQ/6MjX+suM+UQEMoGYkfBYpJIqirAeQWapHxNA1iC/Bp7ToEdNbuq5vLnbWTlYYycbf+ZOjrPS9NCEOz/2QxYLFnKpQVGG5ehRZyGK9setmUYG2a7GHIR5Q+ad8W2BdDTX4Cp086eBswkEVTvylxlEqgx/AUz3XfsuPXSeAt9t6Qq1HoKfFyXJ1BIPAe0OtxkSnJnDV/hazw1Pmyn6EbxCxpmJGD2ly1kqai8dOy5GSAQNns/tv61bfcrHzl5ECtYuEuAK7dkwGvgJK4kCubs6KHwyohQnfJKu3RdjhqwG7XNVkD3wY2PIsYd9RBJLthIQ1rdUnmoFvo5T88I6/PGN/eyW3v0NrttXO71jhUlwexg/6El/+PyIDVK/f1ZJ8TVVcKH07EO061vypjh8OJVZkTJs7nqqh3vybSpCdDUw9mM6BiF3v/yg2jQ6Rjf80+yZVaY2RCTrZZNAEEUIk7GzGZO3dVl9dfWvhwjUfCK5rYPDBx36Jq0vmbUjLQSMYjCSxsdmxOrpefObXn1bzzjVWlSBJLS2sLAaYNvHzIYHifpevCfFbSJg5Vlt0q3y1CBbhH5o/ddoPyAv+0vrCQ5BOH0zfhYYbCTNEaXiSMMKBnTCmatFQWoqrJb4h8GChOdmcXs4N2JZfS69Tl6ADPpanHLrVIpE4DHkW6NQlBtQoi89nGnstwcurbwjqAelfoYBWuTybRDNlzrNvrD1c+CQFQ7TLC0GzdEF6o6CwtxC1yuzIn5IFNFt1UWmt1PW1vFDYrlyZeNmN/3Eqn8NjeNnb4PBKsCi/rbJZnjHZX50B5dEmknKk6D3rZBVUk5SN5eToOnqYoEGNdpNVgHXZ8Ti0nOxUK6NupfS1M/ScPIhrNtylT8UemxDrb2wZtpsTVXmDGtXQdIcL4aNLMnyBnbG4TuABfWSdCy7+uas9zpu77thxtzS7ctwEWskrsROf9KIM4p/nkFwAk86hppllXQ7m1JCrVDZRj5INmxoLDBLEYbEBlW6ZqXqqraYpTZHXjdUuQ+o4LKK5m4GU/3uhKwE+oEyAupSirUhcG/sNaAbXhpcufVN/8+mcP27G2I4JjmIXrWlL6m/zS+XpcrVcH9ceEidK77GkdktUvHNcvit080byS21vwj1t5l+f5DGKZ0nLolRUnCWNSvqMvesP1OvEMqJJGdCyH6jWatAlNxfUbHBDW05fgec6AkkvJsJ8u3GDwhH2B2by9MqZzlF5Yp0yW0tYB9FKK6PIUmv5i08lnLDoPKeVJbJA6Vjy4OMjHNNUUegbe54dI1IXP2mcE6cbQcehqq3RjrMCetsMGySy4ZtLMdP9Ll3uRhTvzU3XKDLteuy/xn728+vKVmHriyXkzAANliCWpGnnlyjAFVJnDmQsTLBPUTmbpjZXRjlHTXL8kZTN12BnPIHgG9t1h1dpMTpu81COFKU3m92m2jkP+GF96U92pcpl2dOnoj+EO7rMnrOIHhKEpTGyuXYqZZniZsA+1qrQyPYcng4w+x4yQrAjDzSycAAe7GhPBceKzmzL0jWUD5xew7xtuVdVKrzFylCHliuyxAgsOLsJd/CBo/73jFxsImpzGhH/g9+6l/aGqKh8deFGlY25Ixz3LvuJGBM1Lcg0EV2je6CLiuYtNkGY4JbH3tzh0lJztEVVVBBP+qCcHACg64sDC7+qG3Vt7k1tazp4WU+PL5Gtbzgu/kGYuPLnTdOsF4KAk5EPknQfaiMnSDuRAK5LRN1WObuIRf/ecdjlC0kreT2T73IRT7ME1iGn0VrTKVHdKZ9jYG+KnnXjq2RLargv5MF11npEn23Lp1YHZNuDU0zOrAPyX6lJlarepVPTuHrF9Xl+GS4c1RVQnK5opK1ZEyBz6ExNVwvAHLw1O3pizAce6WZNCUBaiHq9fecUR33p8ASZEtakn16bqOvFXEI+B67uIUVU3IWQwDocR0QFr21+1EjSlbzqEPBS/jZFZeToHpQ6LcLj9nHllWSpRCHy73dFZwazuSoIgUJX0jc7nKyhzkcKsO1g5+9UUj8rIVvJH+HMWxJNTwSHxOt7G1gQgWpSfpf4lajb2mv2PnPCQ2mYewU06T6knsVpTYr4zcbMnPTZtXAZtllo2qXQUCcpjC4H2U8LpDpdhO00eXaFYMHBNZmOsazfKNimSbQwmBfTIW0v3k5jjNPccSsQKs5FvtGB8O1Q7gM9BaWxErtdQiSMALoiAwVNqGcoKm/9WOND7Ct6U2rkbapun/G76yHgso0LaZFp+W0vuJC6y7rOGPXDzc/xRYpZYQ8Hl8c8Y5OnjzO/XeaJEcubsdD70tR45P/M4z2C5IM50Zx7d2ZDQEWNdrr48OOVlcHAeCkW8I/v7Qp29d1krFJP0ci0UYyb95MBnEYnJhgLw9ZkjXY9gSmOXSRDzxhfAtcp+2aYOvcT85e433gzok7k+kIhgZef36U1JHa5e/B3sdxmPeL1XBPo9Hz2vaSjsi1j81ioy+VfF8btLOX/o30IvpZbH30DczEX2kMakxJ2N0XE+EkUeC0RtBrT0bVboRcudYgENx7JV2JJr9aBr9K469/jshGZXQNAzwOmsPbh11wyyhTH/jXdUxshzqFVkjRc7tIrhoiH/G3g84ZJYYriIwH2447+8hE03mPjDwhekMHYSfXNoobU/q5x+F8GqL8MLxf88jtmJQ/5Ji8h7mpDv8uOtrxZ9IG8nLKe2pYkmXs23kJMxpHWxQxZPaNLC2y7tYLv0q4TzUn+fdU5gc5meqAaAkBV7kXA6KcNGUhhCDkRwf+ea/ynadSOIRSiDl1lT9iPalUbGNe+ug7U31sLM8sg/vNbj0RXjz/AsEt6YeGQSxJtKHyvQGommBDIaZeBgQsoeHUrM0qlmvTHj/LkKzTWvE61amd8WIAsCtVk6s9p3yQuoXE//ucQg3nZgEyUN3COIfE+1JDxP6ip8D6LaSTYVs0YE+bHUPvzCfvjnk2e/w3aGfJV8NpnZjNYuUTssuq8sW+ZIyNVItLVAVOTc3+ou41c9/WbxLPuGWdmlG+d+uC5IXGBRILFi8F8lmLpO3tZBaNahcrZzResKwaDGebFi2wyK10BijfuTqr7JhBQcwDqVDco9kd3IiidKCh9U2vI167q0+P7R0desZVdwTCyvbwh4564It2j7jwSeoYKO9YUf9aZ0M+dWypryNa/62t4zNepnuOiOoCLIePHueBTlK7kA9LgXDZMwDmGa3+q3/AhWnA8PsGaOf1y5mRWshpYTR6WS4LgilABOjjU/oH1wN8Iw1ElwC9Juvj5eg4X/Izt9yQqwOFzZjEWgzxXN4x8X1Solmwb0VQakwrarvgg58V9cJmhMg82QC71H+zPbR0Yu9+A7upT9G49xdWYEzkcUBZVLE3dQqe0s7dd3spvYZpgyU2wJMLbQgbYj3Toxq9w2iPdbzEsTo1j7yK8AaDpnLXptmIVHBC0YczvtpqY6GckS3pFxFT+eqvXky/t4WmM1JS4RWb5OfOpPIYsZ9jtSZBu6XUfx24pNBOANoIJK+ZG8VYhCFUS03YN/AR65h3eKC+UW/vhkB9SVxQU1WYncTMmMK2UOjpuwzErwHoNYblh8h15HdmHKUCPekMVXNHmt9+r3cklcAHhkk00o9XZWJc9ifYoFcqHZBs2PYiPJWTCgWXs7ab/LYX7KdH+lKgHa2a4nSNJJP4CdiVpbCwGKs6AbEHVDy8VChT/Wj9Xrp2saf7TFeNufU7FiiYTht7gFfJXo9sOX9zrb7+zJeTvrfIbhiiKsItX8M64/iSPnXI921huS8LK/jImIITxXhK5x3PdBTljCbNcB3RWGV+biBIL3K28Z6nVZ0Ywvjt3JD4/ZzUet4aeXf7p6M70Mn1+ezSeqOuYdXGJQi/Eb2OVAGKW5xt7Mr09aFGGWmog5vehOQd3fMokhzPADAbo9l8e8eFfIDnUwgpQKYeYpSmusnZkxKj9lKnbhWcufKdNotBDw2swWtkOo8Erv0AA7WUERow5rxKEAph3WDDuAa9STmPUQ/+XLuUsXJiNAFqWosLKBMr0i5IdQQCmMj9IuWQEY5Oj9OkFoUwAD++yd4lrXqIXheMWpcGAA/Cf//6+QWWL8YSwXRX36P1Qh9kRug04k9e1E0L+zGddEF74kRLgNfslo0Gs3dF+11EGB6+JT9nmP+7TUmIsGn6m1gbPXPu+z9JG51rK1KNovrhsXwvp7lZGIPf82H5OfAixZA/C3HEKAAAAAMrSpwTvVXKtlbdDw9wnNYLPh+OAO9keGxuEAJLasG4ULcd++lEf4mYWACv7KsZ80EEagYkMZ1vv3O02KVoiEvlhG2ye00mKHhPUm1/E4qNVuJzlFMIfsVGG6sek72nXZGZwjAaZz6bF+2WAaZsArNBdG0uYA1GFsDgAAAAAMFpv6oby5AXAAH6Du4VpjARefgGVhrEi+paY4Koir+x70XlTon9FMgVl0dlAugwVhmAAAAAAJPSqzOHLvJLRJL2hXs2U3/ER+YDY5GGoETA+QkpcTBM8QIMpy2oN1nP0KAADOPCgEi0C5Xajhvlp+WIvoygAAAAAkYlvrK+az3rpLANV/h6VHudFqwbQBgqtajVnbPcjJhqqQPGUiBtBBGn/9eId3MSkvjk9o6uQuBFnxuHZW9RUeKcx33JFTdZJBD7StWsJsVa0+tWj4gAAAAHlWR9UOMj6yqqtqpqoa0dJN+ECB2KwwSZFngjurNHBPSKbM7EmQJn4Duetka9XJA9fikgQWPcSbK+c0XAW4QDtxpjwRq0SSzR4Qlsy62IOcIjZANrAAANHB8LY0QOC9YD+SAgpiY/L/MwEWvLJTiSHA6DMP+esGOa6lZOINWUDtvcWs4AQ53t4Bq8krHOA/lwoV70LhO7nzFjh1SauZflIrDAwa6vROkXToOrrOUyAAAAAI5SzMXuYT5saR6X3eBbXsmgJI5Li7+AOXLH3+cAOaQjOxT+i62MNUh+QBrLYeHIV2nKzLirMWVHPgQA31rNAvJjAzX86q9W2mQTUNaQPGGFgqaltaRZoUXvUMmrLVCFrOI1mHmJJVkoatlF+j9hfPYJt1jFpCRO1DCwTtGDRXA37oNQ9OMSiOZ90M/XPxpMudgNqXymebMeuKJbg3xoTYYSwCyL9flMFHh1gngfuCJEDcH592n9XXk6dq0t6r6ChyiLVRO9sFq1Za6Zv3PXQgpTNfeVGAC7FcwK3yJpiX11GhIt2vYISEidmVozM3rQTNrMgRQUsOhEUOTQAADV5gcCWP86vGZzwBkmY9Gv2JajD4HttLCjqFKMMUiKNlLirewqf68z7xchhAKRNMXyMBTI7ZVLxHp++JqQC8Dy0ZFZJDsgU9rd2lKcwWGkOljm0lBQmKvO4nJjF1zT6ES6yUzaEczwa7tWvkQfo5U/8M0EkfJ+s6MjENtSvWGWP2NqeyH4zU9NfIePHgaSqfzrERLUPgsazr0fa1Cyshr97ToWP1R4pxCio3hSesfx8bItLSi6arnZZgD6N9dlyR/yqnu+yvpRvXBfwEaRlLJkD+S1xN2tAwlJmnlV276OGVhHVkcpG8+3HbvEp+u9CBIOwjZDtfSlUZOLxE4qcfuMtWYO1dKxQkJgQNHUHjFOZDJjlzzky4cj9rk7EE6aE5ReMsgTP9KZgouI7v29xwuHbGzIfFCc+OhV6APAMgTGOm3DHUFH1GZn7TfH+49JKcsyzX7hqSt46g5hXvwvNx+3CxIEzbjbtmzybloK5lpN3oPdlgX92xh6JgswNo/IIiAv+f0lIFhuR6MEtkZqqdONNHcJwdquMbnYWJTkMI7ba+0Tsk/TqjMuCqiU0PY0e6OjiN7Fc1KIARCBf5LVWenowxxx3V3qplEfnEfNEv4Of+PBXqpzcSQo7nRrP3HuN72wxfyoVX84w5KWU5k69RccS0sL/JbuMNGZ57hOQGAdjsGXtblznqxu6S4G7cJbj8QBkLinZdDxqLr3/QM4ladlfw3fiZns9FH54jiMOVr24qoLsf6zmUeOVll3LiuZR4CrcFzyb43VzgyqqjZV67cB1u0Cbs+sdn6HvyhJ7iGRzMbBLG+C1XS3+r6c1x6647ISSpXwcQbr50l32OUpFxnx172leOzxJyqZfiO1D1ZGtgFy2vE5T6sh++iAFh3RP6Fi+DYPM1GK+GT3wRctCQtfLSV4m6b9iC6eFptl8ZX1uncb1lJMA/33QY6JHt1dn/xVnushl/bpXIckX6BxxADmEnqwMpTsi/R1IPZtizuka08QWxhAHgpOEzxrjXO3xYwMBZ6wZTS2QAG4yQvSq6sW1onQF37HdjFu0B0T8uY6QRQgGiKlyf7gbQ+Rauh0CZej9bs2YN3HMCQBK2Ozc2EyIZ2MoCKA8Jg33jmpYOAUnAyILh0fu8MNeX1tx6WSI2NJ+tKrSewo/vjmHDE1GZ8vLB8HTZTkD3ow+BM61kX1gRnzOPuluHLDoM45OVwhGFD5iYgPjx8AAiNxB8GnupQ1m6PfQtLZRKXx23mMHF+4nNaaXYXtod8v9+CDYMI9ktR+HF9caFoP7nGjnsnBWmlrofInJk7RmRJGvO99aV6huWvItTwjEnpGIF6K/W/SbU/GYMensPeISvi6vjkTyLA4GhQPnyIbJMkM7yELPxuYZvdu0gEYQMiajMwlkVCs67lZCRxl/3+2TZ8cI1mIvCtHHLEgkgdS5yAQGLMCPWmDkrykbVzxLGr7rt0hENHMMJJhKPJ7OUNgZOHSf5XE5FHJG5YCRfUUj6+tVokqvL+25SX7uU6o1SWJDd8/RipQQfMXKUrJwg8W7e2VtoIQ1APB5ETXD5LaDEAG+5Iio/VoM/QpAsWXt7CFpx2UPFNdbTV42y9qKd8TUVuiZz7hbsRT3aSG9XN3jVSKZnrRg41zpskhDifiJ7D0ZdlQWLKQyBgJWsh5zO4aW6pjzIHblv5zI8YWWBIHNMg0czScMHFGTM7fS6A+gwi6lfGbdtWXaWyvCCd/aqJ7aCfqOL/tt70iliwjWngK2MJcKEHWykJpkQY6jK1yac8bBP6cXEUooH20fc9czNhLhtiA18vdybR4/myWeA1njVjae04hK0ZRK7qCJ8AriO5RdDjoRKd71Fv3ig9ZT9nemobH5nkdfPGvVNQep2JngVVyG6sTBGgkoavVsYC4mLV2REAM1UPgNWK5aI+qX1XsAatW4jYrjUzYIMG00y6efkfuVceXc6ILWnmvrq4WS5x5G2IMc/dUBfE2RnO02UFuO6IC9mULRte8qoasuxtoPpzo4m2J1QXYuFTSw6jr7EsJspGVQt1PBL562GU82hkOURQonLfQPqU7upN6a1RZ/pJ+jGnnqZFfCoa6sknmpeyDMZ0OKrChWZKi/e6Pxcmsz3emCMySZeQ0CWR5GFhX4lUuXPEtVLuO/VeqQv7WjHF32IAY9eSj1sDHSgtnpdP1/6kmUxFc5pUO3F+J4+BeZkat+NuAJvk/SrhplobzOsUKf7CJcJdUTINhIFiKlSfQ1uF1VVMAxmSF2HQ51ls5h7aPYS16VG4In5LRCSqkPgboTX16EUd6PWYY3Ind3u8waDQS9028xRIvmq3Yt9lhLAQkq37/nTbRKDqNHPdAX/EqJHoBMxIkUivWRQ/ts1EYAAUbwuLRaDvgLOEgmq99lS1hVFrno54+N6aPGp7NlSR4cG/8Pi7lY43l+OqK57rSq9wmt5HNC1PU17ODUnDwPGzHu4GvjrxgG/Oq7tVBr1H+WExbYj26blywN5nz4sNdQNwWZiTWsaU9UdvMsc274iLpbQ7ISTQU5dISnMT0TfObB7McBcAv1Q4kVuOzDL58xYkr3SId2RUD0ncEA9EfqBpJhM1Pb51oILwixS524H0aq3qPW+r02ncWJMGZRtaxSYyV9zvEG2M+AEDC90TRru6e383cuzk4RP5hoEyOzTT/oYC7XfySIyPzuchuuSZ95mb/bglx1nLamxy8xvIqIrzDFy+fWQM8Cjk3A3DU8URWz89oXsPBCOjQYrxAlbvAjLaFy4qL2LoE473Udai0KpF0NW1OGZlSIeU3xyGqPIcMJ7WEWIQT8sVpjCDEjtSEGq8u3xdRa+WYdyjBtXZc5BFcpfvEu3JzfpHgfLtyd01xUEq34VEbjvY418IKDAoWQ+GnnSLwZCZ+fgNStWwbUnPmmQJFGM0rZJEOq5qzDMppmKUgCgEqKEjcU0ZAVZ700v9oFfpDf4F4RNChFrk5BYRBouVw/xhWTXwvY3r1bHPuDbUVWoWn5Kj2i0DlEWXhZQluNWxctl4uIayvl/klNTQEg3LA08e+a99X01YghkMoEfXngGc9cPt1SFa0rbPHn+YT3gsViNmLCvN4GH4nx0U4vUrpQdwy1HVJKSaVGGR47eK/TvDQN1wN3kNwiQnn4/3AmkdQEfuNmo3omkmFDFMkjNw+gJykmzATF136sa70i7BOZHLFSsRpdAboLaTuh5pYEjJloZjJ73cuijb0kSp9Y+3fzJqQu5f2zNntE3UCVY0o0jary5WzPAgLqZLoze39yAdraYDLaduEYnVICQS9MnDt3McPskrtsq30PudtSTSoR6HArrnH/9G3b3u7qJO2WOlm4RO9RcS60eKdJE5Zmq35QO9TznhEBzamMwqPFMi8IjbqGCWEabs+EWriRGNiPBTHV1JMt1uTuTdiRBMsrWWapbpaEzaIwOVvBGWTHX5UmZqVX8/UJ9oFhLfIhCkbFGL0PuOWBCKusfUIBBXCUxxScs5H5ZX8D03wx2052iwqLBW+CxwqD6AxrEe1IeA6ylX12jr437VImd5E07A1TFKQXzH3SRA2f8uS1DYSLePAeowHgxTb/m/lVdNBKZ2sGNoBUvUcW5viwIB9+U89DcfqKMuaUPFErbs6uyG8qI4FkNuqa0TUIvqqkyaHWwbFmj1KCD5QnRzAn7Lgq4ZhCcU5xrkSfGB2qSF/cGLhRNaGTge3FEsttARcafBGKbOsmB7lT8WAOPWXekx2dt7esvZSX0GBX/7o9h/ppO6l40TlcaTeenZrhbwQdpbOMjfCyBDP9m4m0PUR1yImZBzNWpm7E+8EEPFu76ecPB8Vnzbxb1Qa1fapTfUGEgaDd3+0180vbiBWyjAVOnipAGOaZ5523BTMu0AJnXRPpHPRUupZUpI4WKJXCKomjOEgGVazdAxDtvapXdqQO8I7/1gpHQDACS67VagXwp30+sMDvwNJLffa4Kw5CrMUAvcdILu0AUCEA6/joUNGxjErGasLhzVQJgqfz89+2asK3VD2hfUzuXhX9OIlPy6RQ6ps9fr1VNIqlVnlAb9Oc9cnkzwrI5ZThEgq2R4i0j/04zTAeAEouonF/1g9ojY+7ptHbMOe2BaMJan2Enotfk5m/fTinYTY2Nl3NupCedYj5FC8ssmuYREj8bwpePqfiuZ0Y6x4arIipfi2R9PcegX3UpcQvOMDv5CtntVSqw0hJN0fCBsslgN7emMxIBPeaf1o39XV/HQkdujDteOtxcMLnjYleJ9BSw5DDUkArwWiSWEzUbWKODqCzI0eDFxzF4YUWuscPK3RHUv7ba/QpgQ5rQb4mGE5ZUiYle5LPWsZ5bd/84VzTPq0DRsrOBw8qno0rQUsYGVhxFfWq8LDZfDsY+5Dy5kRZ/Q2S+zK+FzvTc/m/4NneiiRIEN3v2932JsRDnkZ/AUYWqwiWlfGS7cvRrNPg7h3OkCUm7sz7a9NfsZpYNLJFme37L7CyJgFQfdkvnBQETqfEO3eXftZvbEtWzoMwO2UTfdVxz6CBbJIOd0+ISoslmIR9FFurrvB7NRZX+IO21sKOqT0qNoEfdI7FZ1oH1F73ArGxNqzPgo4/5rSR1b7zXDkGRVAgBhKdXeGecy3xlOacr9I97DOwHPT7mF5OLev1xmgWNNGlbBFta5ExAPy/cFAI3ffGJXOBtRNt4GHkiJHGsESAhqbYI5t0r+pBpaQ52DCm7hCWlZiVIXZ1yLNfrNbV1EJCjOpRqUmeT1i62QcJ3CgGGpibb9x3nzNx33w5FFvomPgq7LXdGMLCdaRoHGiX0xjK4k3B17R2rr+4eQHT1XmTnefUQpcn4uEqnBsprXJ8TW9jTTAPohiKCcPxvupQApJ6O02vBVbiDAH6OyexFZ4Hg2M9S7P1aJToktDwVapl3u6JqfGH0Benf+khb9TfUkLkYEOKckSDVVERhCLEpZ00yFZmP31VuRwBSd7qxlGmCtUB2Zld+lUFT0Cq9MIBlgg6yLNQBlm0sGZYXcDkPUpGwvIEHrpdpCkEIwU7AOqz4reP2hS5PmEKvyCSCk64qYGWufXjG6SxJz5rfclDOQZErIvTTXuzdRqJZn4CBCgUhLtCcGTrHNFMwkrYK3BCOqbLFLNOwZQ8/vS4uLvKLt0fYtMGtzpBlwHZr1Xk4pWwqEggePuHQTIxbedf3jiblnPw8im/vsLzU4EvE8xqjv/hRDpifNx7GxKP78yohBewb860W08iPbK7x2dQXG8tNlu5VoV0/lclaHOXeHk1ckA5ZPeXIkxPIxDHLQzfWH2VIFVExULI2T73AeWnXUIILBPnW4GwKY+aQnvbNXyNBGln+tSz6Ghzz8S/Q72IWjMJeSotpLuoMLumnl1YOcI9IozRVmpjLhAwqb9SEXcx1xoXYCWX+bupz4hACFrjVymdKelvuv5tU0dcaFejdAZGoW5lxQCf9BRqc8ZZLW8wL2AStHkGIhE0rW8liIYHMOKUd6r0uX4BEueZ6IbTCCXMbof996rIacUyMNIXZsMGGVdB4iHsM82NEyx+/ROtCHlNwhxjztcEQN9uFWF1AZbiAs7QUerhPusy5KB8lGJkMzohMnMfvFyFCBsl2apZUL8K/Q9C9+V1SIUm+zxmYFUEnhNfE1slXZIkl8uFRijfZ3bq6G3FARCiPUpHerBtCkc/i2k64fcmuIvf54JkrG5vz3khkui7aNjsnQVS7jUdUL5sqAyfrBgEaKhKpxszK9+hKJa6e/ImxR6/qGRZHoPp0ngXnM3CwTtbi/0VC7g5XE8EIXwOJHkaQBB5cXejiLZbQm8DUOLgLcyOuuQH8UHdgAYBRCt3z+b7WRWy7jwmL1CoYvc+1z9bhOSEVk5gkh1uDodmcRJnNYcuNkpq87TIkRQ0gNEez1Zfw6Kgg7zb5bdjn56n3lm1eXU/rL0psJYWztVtDixQBKWmPKB5ExxTIbgKJojo2csgQEbgnbmNJ5D7+Cp7sZ+CXNEWwddyOMVJo/Y1uJ0yQE4nDabVOyxef3fgN3imDYMN35CHBOPZETuZFx6m+qduHQViTu64KYrRQeEbPxT6iUcaiKy4mc+NDSSoaWVPzSls1nwod9RDUcD58aWLRypyCOHFehHYoBLZogbxuNk2L84AcrsjfHPfTgGXf09139EfOXWeyh8EKO+9cJRKuLuvPk+4CCxtPLv58B+r+RzM/1vZ0/wXdy/470NnSV/dzQyLl7O6CHBlnGwIxpvTqn7BNLjo5y1h3N0KVXtJhQB42pukfDKTrUQZhhAjNOYsKGAIp3PJJJqv8PfZ1yLEYG5C6k8Lv8xIbc+wkJSyP2YOmzniv7+AWbWLUMriVKIHNLF7OiMIlMxk9XBJ3PTup2IkESGRqehVKYq4UwCnWRUUsdw6vIZpDno0li2XnevYlg+gPNIrWIdINIOmUlHTvUUPkwi1U5AgoYNXZaix1yY11EicPwyRiUQx71StUusNGgGgmTyrHRbVXsY5IJO+xT3J/LxrkEEyMS7yM3SJ9NUnQzukyofoQoXxCJ+hEGx/3VgBS6gQ26fe2j5IMHLkjTt4mXXSUKxZg6nsO0KWzB0d5weD0LtNMN29rwjLlpEOuWnmXTKBozINqP0l4Hv64GoiwtuSpk2WmMq6hrssFNRooOO9jMcFPu2sxGrPT6RzDvmn51hvgff4CUugXj3SGw9kJXo3jo/14FFJ/zyvsUqn0jKuiSN1g7Zq1ygDuFirzz48ZEQUJwtGynakLI32DVie5wASNZ1xCA+8jNRY/bvTFhWvNU34iiOB9Ov3NKXnCNcVk5cYbrzL7dA6TYDt4yM3bzHOZDY5LvZu7vj4NschcwhR0l4yxRU5LBr5muhrIKafPuk1o+/3C0VqwFX4KUePN/vkPap22fd+NpV6cXT2/XT3w9nr1PnDZbmVhKb1nFROYZhQon6voJeXPbcmzz8xE54+zqmfzYKhglcRTD15CXztJRkVdJjSpM+o/BrTLN4vDDCHkuYTlcgie12fl4quVGLKrk22D8HsC3rooo1ZMYC0jk4S0WxCZ7ONqyIwsoMV6RTPF4qCUOH79URme2rX1Reb4DhRx4+doFHk+7jUeJEbvp56DRHWWrIpDSEDxgcole+zX7E1wO7SklLH6qY0fiQS9hgxYJHPav809/pYcHWMLdVm2B3zZXJ3XUOn1Q/mv3IdvYebIDd178p/V9a5R6qq5G9KU+qtIrnVi3t+9eIM+LVrdlPeIsIGH6Pn9iOY45O6wpjvx2WvzHqpL0vIE3bzBx6UEhYD/s8DlmdSxhJp1q/hBGFe3Q+8pdzcTNVDLOWdf8USw8rAxt7N+HixaKbXgjmHB4r0Y2eFGXnuW4fUR791RmAQtV6bAS6WQbFDURaWhLBeoBxjz54/Rful9JvMWwqD/tGJXlf4PGkKv4zrdpdvju91h32zSzebxnu0KC77sfTkK7yIEBqq5ORUPDHWgFDsaC5YWhrrRsqZWPMz1+p/p/WxNLqsCAn6qJycnAhHGcB/mFrj4OwX+yPzuM3NLw6p5dUDBIdv1CYUrZLwihapfPQ1B1PQU/+JUxMB566cqtpq+0P9+SE/Y+7KNpw+7OpAY9OoRFoGfWs26xyNCS9NRtLZtool757BuJLuqUrxUjIfor3AJqO/Ytwh3Lz10yTW8eNrEy2E7+RzsW3bhZJ9xKjfZiCQyJa+SY79ArQLG+bG+HGmoJe8d/wMlgHKEdRpF17Bb8pWF40J6mj9p1mvUcasOl2GDouX12i3ru26LlmX55b5Y0qEb6qonNbxtU0+CVMAc58CU0OBqcX34gm8lADZpRHR6oGJoJlTq6YM6NeVSVUbk/SqVU/t8yrzyADz7VJ3qT3tOThvUb5C2EbqS0j5w8BXfNqZPFEALYwivUjdlT+yvoDrJ/Vjcch36L+n5Tk1LnaO+Q5g1LXnsT5V+oVTfK6Kw50B1heoPLdJwcXlui9+KKnttA96TKsveh28Gi00VV6um82N+pSjDzk1wdq8zLW8LKlEYvgjDXNMkTetLxwmkaEpbG0mlNdW1rQ3wstCeuA+kGouPL2jZN2ul/x04oifaC+DA1Jn+dG4Hkl/eYapNzIrynbgWMtZLb4g/Ci5c7eyyOD07729pOjCHzTwz9TLI7EeH2RcLv8n0AFJfHZVaTclSYUb2qgo9PnrFCHT7tKOV3frlxANb9TLntI0xbuvtqK4s+vRoha/F9PvADJxq2hgGDBjL4gk2egSgi4/mPwgrhK3vrbVciX5Z3YV+uS7gwMMGbjEZKbSraSa7vSulhk1qhFcaU36XeTtkjVnwI+MtAFb5rN+511qF4APF1BxlMXwNXSUcwDpnEbk9Dqv9FPzDPSm5M8wujT7SSXuHUU23pNW0TV3ZxrR5P1rAppDoNLMI0ewkII2YSdvz0KL3e4QjScHtm2lHVX16x1vPx/4pwfXZeI7WSRSlOX+YXXBtMOxYSqOr23Mcvvar1Q6q2ZLjTVX947PtgWaKYmgyCsX/E/ZKYXPWcQHb6W/Gd1qm33RfkZHR1TieO1Qx150IoHav/EKwqi9t6wWrdVaBKod7W/ZDHba0n+kDpNKuiZJ9bTPcydtu3nQ0iO3Bps2O9z1ZvpQnzCBZ7DfQS2VK8aY2RDAxdM1IrTPhgxtU/F+QP09YLJGC3m6ENdL7tvnsuWlwI2DQtvzfzpTdDjYnK/h7Mok0eclEYHVfW9xMikMfR19lCyZ44AhusaTCPl1eIKMezwNMxVRDSaTfYBxaOEB2dc3EPU8fwrKCO60jRWtiGERs/2u0wxsYP0pvTVem5djcLrQxxmJkWQ7mBUu7jTP12i5mjVbBcZLu6UPXxbdjD4obhTdAEge1ABHf2/svVc2WoH9fa+/ey2fdJrsE26MaMvOJ0DS3JGa/ecEMQ825pDtdp4PWEB7XIf8QO2S74aEl/L/kVqrouNzOmO9Bc4IbcnLwFMFi7Tu7zmiY1EQqOcNzkuwrNW/GRCxs8fZafkCvMsfcoxcOZTTiCaKxG2tDHMGcgFhb5OH/R8gAan5yZcl42aerPTc8xRncrNjO235zeOSPBKiVwbTKPhPkNWsL8+B5/2ddMQ1fYwuCioizykuDoEEly9Nvls9q1GxaD0f9OAkBXDAguNSxFSAU3wf9RUetdVoeZJYepEiHSu2fBt1te2X8qM1i5fhHUL9opFq1lrJuPTw4tB0yAwRYG8++bJSiCN+HgoE01oxo/HUkyPSmvLv7BvJf9RhCvCwcJyl/VEYI1blpQmfdcYxH6q2Y44lXwl+GXuc/bPplPMkTYM0j4eHkrtQ8Cx/41v7Lx4ux3Edv9DbcG7Z5UWQPEhB/MWYdQEXoBCC0xJMDc8JBs5LS682exjCsfOvg8SNS88Hl5iKFP2Jsi5MulycKYtVXpQC578X5CO+WfHePCai7BCnotjLuYAreoDB5IJXPzNQgFNUepDKv7Wubg4uLhmZqZEPuAW3lVK++U8fE6B4XHOVtCLEjh/KxIoo8M+PqYSOIKUnnDexYq06MTl2bkN+iM02HruOda+lkiQEU+fb4n+dTYbAuk6rwQK7Epk33jGlvhHp/qMYFG2P0Bz1e+2yX1obZrI2EAVqd+kSOQarhTOYjSu/VR1JFIHcblQPTI79soP9E6hd7GAfUbbibRWX4Dn16A93Rw/KX75iRZESbpyjy2uWpEfxLt2GPLhs/JDloGsnrvKu6DgDCSvBhhOKBr/GQbkO8fB+OdgTUHlmg9eMWLAVDant/ndFD0hKqkpLr+Mx5PjEb4Lycac6SzfMG9cFqVfDDJpmAsQUakvh/wKhts1nUvri0CI6+juJB1/QYXLRIIWfunn7iir3EXMeb7l2EgvPVtsEZ35pQuM2jKa81oqAC792jZr5vSGFSSh1GeuaMQKw2ZHVGfHYuAFFVdF/lR4eBypYLPKzGL/u+i2O2b3+LChg6tAthT9flnjAMPTI+daF8Iu4WajLKwMEsDXIsNFUUeBLerFiBQE70cgfc56TzfTAx+x90G+3nP2rJj4JyKmim0KC+E+SmYyWu5u3HmXf4bAGIc5RK+P9GtPeFIpUugSiEwUlDw/QNWcHBCwaLe5XKuZ4MsMsCPcjFC32mvx/cWudt4SCGI0arBlkdZ5YMQWenaBroROv3bYxNfix7oWHN9xfFikZFNv8dxT4KGBKfyO0zR9SM8/t1772L+W+L2++kSRVJKjXZ/f6DG2tmDcOAIfYs7J01hKW6jRNYIuR5q+Pz4J44ramW4SqnVzvUddvszi6hqVixXR7wQ4gm1JdwPz1uJLwlcN5VEKslXbdrION2qUNah7h3XjDQ1ueV8nEj/84eXBvpgr+4mNPjwhGYfzGtwkMsWHWX776MEc3JdtMGXpopirtLPlv9uoE+8373IIMCWdUM6VxUy/GRHZN29o8+JPbLRmLHTy5AieAi5DX3Bf/5BSd8CzDjABJ1ZILXI7ZTrb6hAyodsv5jljyTmKHzSBD+pH4EHjbl+JI8IDTdBy+ejwDoPwQsyiXSMeLE+gBYLMIAvJbsP5JB/zPeE1AdhT9QUTfA55tM2/bB+8MR2x7Kvq3wTv86xWqe2uiEU7q1ny3RY3jX2x39gs4LbUlu/nONlt9YQrpSJ3C+X8Fw1OyOdAHs/HvHB2Mh+wD10vgqT24MWeH0f3DHo4bxXSM61wp22qbi7SZPU6B5T+Fj2xwQEk8/3paX2UDOo9VmrQqFrcWNdR710mzCuf9Og124SLR8xzCx7Pgn2QGMeOw2ofZ+mRK5zAnJRAumHHTv5Hp5e571pOitmVyLcIgsFHQAmL5a9Bta30vyqEtZ3ZtBgjIPyI4ksq97v9OPjHr93lDF17ZdAEfBEXVMlKExVMNFEnTGKXORcwmCm/Dn22GClAETsePzlHzg3m2aJFFdTmKxCnvGlq6qJoJpATM8g2a1jsRD4eQ8ud0EvuXD7CofdgyVdEd61UlXRYCj1B5Dw+qPWrv1SYfvPrx/WVjpYO6uFowM0grdDal4MYIc9BZx5PB4391rFpEDb+8XGecBS8P0hiv+dAq0OWCKpgty5VpuvWa8f915/yotuVT5fRjoUFHn0b+cpLdvSZyrNNa2vgSM5BqqfS3u8knhW6IlsaietKSotznntJwMpwrIO3iKTVQAZ4F0x55a3iNck9SY/OE10bcpLvKnw5s6q/ke+Ai4ySMD9OMXyVnO4NUt+zh5fkP2t1z6VRtlTx80rFRD3kB2e6KedxYb31I+aKLruUwIha4Su07UCId+doU68m/eUTqirS5oaLRfTXNNTmP8z4bDXzw1b1obqAwE2WGFk/AnCzqHFdKuJMIjc96+QIO48MpZHWbo5pTwhPTuqY9F6xmvU9cH1WDbREwg7zsST76cT8xtQIc5nPcs7q55WEOVzs6bCfqmr0WgC3caDUE75uBaC5Ri4ABG/Z2j/YZOgCDKnJR7FySdLRxQ5C0eiSitPZZ3Yf7gC9SiYuHYNtN+2LESKU0YTqIyKCTLJ3nsnjX1YhtJV9IoiPN546jt+856U+fT6PgAg0fT5dUS7tzLeuLuiQiwvRWvkLcQVbUwpgn28rDFo7xclJ/ybyklKPcMnb14pH0kfPoawCpwEhZXKofcz0KWHXh90kUJZV3cqHygT1BAQ5IjHCAoBoI7GBEAI7mxupU6REwR3jAPcB5cJrQ5fYFjXUBAuCRLeBdJ4Sxag+WiuaYhNuIFn74qongUCNr97wCX2W6/wEEcarq/haKc9Jy/fnAL8zSUXef3KvfOnkpramqnkmPcbnZioeILSlZ/EEPn7XUacbM/egU7yOjIAUzDH0gWHC7nci30Ok5IbbEX72/bmaKECXCYSnqNaclDmI53iki+HMq+Lx7rZaup56Lg1+dPFAwJ4BqevS/m8vM3vpe3OapE8TsoqYoPCJsgD7ShHnQF19Ei3Z8r8D9sS+4X8R1NAI+Ap/9xPJfrflSH6ilrmMhgy3n7fpLoLl9u+clYPq1Sd3TfTtkw9HTWVsO/b7Lf3PMc8oRQ87DIs73Pq5nRYsy1brYZ9AiQwMdDc4wmPuVu4V4yDlzsKSjRXr+Na685124sYqVJ9mH2UF6t2eam2RyA2vkAMJi/yiOQyDjjo8c5i+QFPppirhtddf2Gep7CdHuJZoxBcdMa87332nGzHedkQFv0kMYMprmwtX6bAwJx1WJRb5q3R7XAfm9+kYgWrNRegmPh4SW3H5xEEL0t4YR5Vs47EubTuyHI0NPDt7DXYejgptncARTB0v2eNmcYiSIImm2xK+Ot7IXdIVkM0Cx1hAsDMzy6eO3mQFbg8DPsRZO6XkCAsAZQQc6v7U6Y2glQZIeLF6O+UwN10Q+A5s+c11Z+iL3QnRZeLhf7ZAjkRylHc5TEYM1bR1afeSBV4xPOAhMiJtrgptV3LqbeNvt8n9xc+IYprL1v8QTXq7hkOviJ1pyog00xjZTEVl5LdimJFfUjBZZk+n/cdHE0LX6erPieq7LDTWHYiHcZhAzxKlLm+0n3fO+9ShBVFx/LAK2IcUGYgEx2yVUUk6KPdyc+W8APcJBRSV+Kx/I0RdRc4/s5CQERqabTevsqiIb+exkDB/Rv8MS6FWUitmkPgGewxiTdlXd6rjXtCJ+98UQBz1NGiTsRSuNwfHbd2S3v+kjEb1NKD0eqdIchgevyZbEJzqI+1SZgEMH+bjxHc24CT/nLWxWVdS+aSXlKIjNFR8qa6HBIN+z8F56rcSMG0mjhUX8Eh//iTqddyA76nEknh18mn7+A4MMT26LI0yAevWnqXwEfmgWoNwgDoLqQaFIv0Y1FCx0HILV5mT5we2YCi2DLjqyRJ4umd6kUPB+lKR/fBU6obCxzoKQ2fXQt8l9gDbbXadY4GD0/ZAQYW9hBU8xhabUIJWahKU6vyG0RELHfC3xDl8eI/mjdNvy4VTpx0D/vhiwDrmzHsLMzsz0OBt+dyDS07Lyl0rP/95ddREr1TEawYfpG8BVnIZ+cZq6i1wAPlOL32tt/vcvlrRTEaolwN0SkeEewPDhRo2kvpd/S5GFIS3AJ8HJvrHaxrQ1HEsmcgm0e4j4GsgbtrP9Q+lApbbgnQWY9HWA3wHX8q8JPfg7B0KMTcMnW7y2AQIOgpwIkjisHqFAFtwbSVD4IMo8cG2vWR/AJFE1yIl7tqG7QnSUpxNaxyYbxC0JD/3HczFOjckPcXdzsk7qwydj6OebL5ZG58NP/qUtf2Uyv9BLG5t0oA+sYdJsgcIGj3zkZurQ+O81M5nD0FSvzUataACIg2vFTHndBglmXD+bOkhGaXWpyyoixiRduFisZ/YcDIVlIRtf7ob1sGHcgnpUypIxRi/7jemvriGgJYnNUXFPfqlyPRxJZ+fd3PqzUbUBdNfNljmSKL3i4Z03hJD2dMxW0AO9FVtOc1jS1ZAtFDiRTURYDGQO3q4UvpjGAxtBBDXWgtcght66SlQdV8aXWtGkzawb63glw9qhTHgmkVSvQJm3Ve2D8wLCvVR9a8Htb/17iwdqEc8+HjqdRuMO0hPcla3nFIy+uQu8iA3Pf8CtH2TeEdX3bL6qD2ynABuFIsSUe8HMTdplzK2aHFPAc2pQkoD3QCoto1dPmdxuK0iR53HT2T+4PUfgLygR551h6GTcTUH25ohPruvLaLFu7XOq4F6WQ23mqSH3MkjVsZne/C/rbkw+kRoWi4r2tRdaxuP/beaC9vzR0r/d6vsNOotSzoDPW1Ss33+nxX7qdYo/Fa+Zg6/hXthNZyvTE3wEP00LI469YZX2DZtCGkqqoeridLm1FvZrS0iLHPuT/zu7EmGun6HaP0ZHDMIlBsl3i5n4j1Te9cHjaHuAbcjpH3IthothrNdt4fEaKf7e5aZKAjznWHDKjZ+eaY/HACyJlIF1bfQLelCH8Ox4DMM3JhnyMFupArn3HmUWeC5c7hVMEyDsbzAO2islsEafO6UMNLEcwGze0A1FzFcXWs9iSBcZhX8cp2fcntW+yZIOvmEda9Lm8KYw0QMOGwK4HYl62xQ7cIo7EC/giWa7whAvnOH/CK/SFG4OqzX7seXU4esEQTcbSrvRv591pLrqqPZEUPpUcA0PyU9KlaJb8svdixRZGNSUczM+A8yXAB0oen0DmulGt34epHjESfnSTem+Bx9z5OkBUUsd1rwB0cbp9y4L1GFMhlfaMtOlpSgZRW3Jgb+4NPDoi8xeRgSmIXDS+AkFqUt51gcWx3WckUGlzzDLiC/jfyfEEfp8ja5OAiobqRgBLBBycVSP4It2pJjAiB+oy7qFKkY7yYFFs7amJllcz+kXdy2U4DcIcoat5hsjWA3v4EHfFzRiz9Ni4nm+zE/+xb9jeBgsSR6V0xntKu9a//eX3BwEB+bRTbXM9O4ajZmBXSwQhBTpTli1QeysJAMwrnu05s+g1vxi5TT1mPWEYPXLDqD3UHcP6vEh9JPw82i9TFPeau0VL8kE+I701T9aEZjxRu9w3hwm+cxl3fUUk+4xv+nyP7CbobeUk8NFjTJpyYJVipHvOap0p/LuI0Aa22lMPPoBxj0m5SHH9C4QdxIcSm6+1vTkj/EF0AnFlunuVfxMxRa3IeCnHVFz8vK1qS2FE0XBF3RVbpya166zxiyz0n+L6vT/P13vXQ8Z5+v/qnANieTnRWZ0FmDY4mfmVrfKFwTKgvxBlZj4YtnnLTGzhAcsYUDqtY0wzaY871f14QrDaT/MNnRTAHQsPaNhj5XHD+PGAYLlTg7KVyAQciYs4RgAf5Le8eZlpI271Icbd7bTB1ulNOBkh0yzCAp3dYVM3f1BCITY/EaNm7oj/KNOY+Z8gqwg0Kw0W+MJkkFFGD99cVFUUwgyZCAa0Nr97hB4OmzC/UcFHufuKOjrYVxxRcEvVzpYnR/W/6M1cIN7a1cbCgQ69fS/cb+1TR00NEcZDMbc9QOH+nGZtIts5zJDqCfWFI/6rNOJkr3TYAXsVdAZ7ev52IuKs0AuRyR8kn0EKuTX+KEDnLcUENgvxIZHqCJ3hmVC6t/IGES2DzPfKHaDxVcajK46z6D7Y0SS9fJULQJkH4MKRyrXZf8zSh+kKLUDz+OL5QOyvWUB9QpjmhVzS4+qnsLF9uWxn8x76DbcOx3QvfI3KmRSDGLyKIoECOGYTS2RYnLBdHDqAhTg4Mbwy0z0aWs8X/hN34o0YghlOwu+uDx7ZLCuH8txr1GRPUno/i2i4m0W0n0MGPHZ1UQpN1w8CMvafFum+nXIOJDddj9nputKxvPSd4D6/AjHBSMOmVZ34NG3TuoIHu3IuXZjHSekQrMwWL03Sxzhmrcq1NyrKtqWpUUxI6dxjKRM7qIjOe9HOwcIkApz4gpFVZpgTtWFh6JyKTZetwtNBqmjZ3WYeT+dkr0ffDzYcEotvcbiSXaKLUAk11HukHuSORFlHr5jFPuV2sBfSPaVN4RNY2YrL+7IRrppmULmzOjbnMWd1VAYggbYmEC4p658vu7zxZb5UMVYKJWnND+MKSGd0qTrul2Gfo6uWwx10aTLqqHV5DTYcNTCCwWFntnvE9rb9p+DZrp69Fe3cDg53Cp/iP7JD4IxXK5CeMPa9Mpp1npMGV/dgkOTYZbIECvcxBGhU71qx/lpvUYbOg3Jcz9zWqh4OvjYeh3WqKx/+SBHS2yXelaeWna2Zu8h8/5cLuTSJ3/SEQem02S2QYJM9fny3v19PophhDbGc9QFe/i/Lg6TpH3t9RyH2lqFkvb+Zi9jjxZvm/UVCPLQuUcK/RwjtQ7tOPzCULqDcNKiLpnw+RxzhJ2spFXtaqL/khiz5pqchA9TN9fi2bLwnfG4IkmODBOHFlrhuPaI4mFcvHg4fI/9BwXmtJTNTScn3sWWkwk4lQC06Y0m4nm2UeWAkX1FIJ/1pQnI0HNO3bBV0+3Q7EBnVxN43REXiYRKKD2KHZvtmgI11NuqxslmJOxSzQQHOmRiullv0VIDbKdX8ZQrfpsmuR5LFSUAmadYxi1plhJqkK0l9TbUiyGyhZU66RViIplfVBtoTA8BZBjkHJ1Gl1d+chhdKs6Nvnqa67e/rYbdHwRp0B4sRxevLk/4QzWBPbA9WCOu6zXnWZ2aJq+km9L2KO0e0vt9AEJ4gqb9ufz0tnsIJwM5SMcyUXU1X8lyC0u/MNYdxjKHy3YG4EE59UG1IS8/oPG2b2EUYmIEG+BNhShKfiJbFi881qJOoqoSr4WHe7NDTHKZT3ZjKObBj52Bz47OWkMicR+x5s86DfBEQOIMVFoRzHa5jR3n6YBgNPA4eRjeUgUSBUluME2NxpAZTOAUVtRt4QI/azstSU/xh5alZXRX3yganSLraflOjRZEsHdN6oFcpqXNyhvIhrT6/qcXsL3ITwoFSyzIJIdQFpds83fW3AbMmf5AgkQirNAyanTjNCyA6tfgjMd3U9daGC/9W2/arXfHu56zoAzhPHkJ2LHDse8kz7oIBSzMQVkAN4ShhGeSoNdzXM6DkfQLk6cC8cEMQOePwITen+gB0KoJP3/lUZhJ+hbN7OXxALfUzBJkpV91CmWM3+C8xA9Xfou4pKOOfqeASLXnQZMYYc6DJT7zmlWtQ9z+zS43wjw8GWZI7QG1AH9y0S3h34h42qWHOxlfvE2r1gwq4AchMirysGjD55Z2ALu7WBxS6sqnjXZq+Yk96yJ2uCdcjqTuLBP2Xs+oJNwnPJz86azzmVhpbFPlC/5C/36qxxfh5ESRG8cAs7ycOiLEopkCuCTsXVuskf6ntVlrTZg9oEZcHCUC00syHi0nnBYtXiuFzB2icRACtzzvsMC2LHduK9gMxfGQr4hs01YGkLgdyM0NVfQiMVkoWL3iSifwAyBcu7xV6DdWMkqSsQVRPCxf8gvjasxsS+F+i+KrLDMMJ33LhL7lSbVmWu3XrtpDDXT9fLQQUzrq1ZOMmRQ4aIbisQbI1WfbEgiBqLb8Yr7zPIgrjGecRnIE076HuW1+O81rBBTFN3avTkNuhaflyzJLIOPs0JHFjmMGL7lPi0mEnm7Uj7DT8vH6YtAI2DuPw4RjpK14/iwfSWZogIhQyh4X+GEberJqYw8HAGoLoexM7XZ2ngbPYLm3Yg2mj11Sx7qXNx62zfJxLnz/OVnuo7E7DoY8GNCsoALxZeF00ancANmQtCbKWUJsMAmmKmdKV0ZK9H3vRmC+uJ0em+/WP+JYIxBVwC7w/sVUX8cT8SzbLF0Uioup6zPBaNExb2/v9K6eo1JctLFBsjU3SxJ0FHr9ICYb15C6AkDIN6XHlnQlz+nup2JzJWexwx09pBCRTQUzosd1rjoJPReJ7NDE/jqlUKYDqSCedc4xbGJCdE6e7Sl46vtmac+6EJQUIsPRXx47WxU7yBYeUW+6tYUJfDAzB2BdJJKjctLqsoJPm43w59NGEdAXkWcN+0SVyz5Nv4o/n4oGoPPC/UrgVoinRncycfyuINX22AQgssu5a4nHToRwxznnBQBbK5Zys8T6EVij9aB3tCJ6J7DsQgGlP37cNJ0GQ4O5aQm9F3mGcA2BjAG9AUklMtzaMYVm9NmaM6fbomumMqtPbN1GlG57Rvg9tQ+i+I3HpA4w5P1CTnuLvt6Pvn+tqjMxIxHwDaXagoj2yZzfvM1EGP+oxGJAAM1vVRIXHqNuoXRNeySB/+owBXSv/+ujARMFRmbuG4afSZaT+QX2rV+CEymHP3oLc66oFZl6x+VHHYXljgpS5V3/m1C/OQ0yn40+JD9pAHANUb3W5sa61nKWCM2jhGO2EJCk7qFnJ+h4k8OZIse9CLOFSZoNaQyMbBGfncb4xxPguBl86iF1A05RIVpPT6rBI5RZi1fRecQb5z87lYR92MQvicMJcJY9LN7i2wW5HQOBN00bectHci4ruDb+3wiPy0Ta7L1wXheqt4O8fiNRpYMnXP5Pdg/zJsfaFNNVrXbN1v55JpAAgrZ6GH38J8fafQaxeMJ0r8ueQDyFoHlRK1O7fkB7ashRPQXSk621YBAUiJ2EoActJkmRIyJ5hWTymbGvUTMakpWQRhaBjVJnVv+f/at+761wTrxffnHj+0HsLPtPFnpjwWaowoOAReuTO2ZkjJ46AcI4JjB2fYKbLeeU8N0yHQnmB+E0BOHCM8dPmrZqY6pvSuj59WnAeHZ/ltmbTz8Ow8q71lVLwAh+BfDfrLBgJvQNKHpIrBZu+bj9ICMwx5R1ZQJMetJEBUE9kaT9AVPHMLQA+WkPmAq2P1lXlnJ49oRlk7zETPlAdomMdeq+klNqxs4yYnj5dYbw6JnzCN3YNHqSAhMS+J9rCJBC44SIRnmHjTrPGiEPpMxFZwi+MBODaLT6MuFISmAru3VefmL/n7/vZDU7cZRq/9unNdO8R7bdv9EByOp9CNSbqsjgzr8ESb+4PSJOnosy0fW2l2Q3rWe22pfN3IRurfcSPC0iTRuYeNObU6OhELRlpfW7RUA/PD6xH+AMXKTCujIaH9vsKjkvoxRtGT24OjxjwHxF7aVxDcAwCPIzZb2ZF0iGyBWiIbwyeM1MDYHjeSu7o0YHzDlBGJoGwV89LoJljREHGNVQpSvtIz4mwZEh966uJ7mrgAwacgPoTuJUzw8REdl3A/zJ907YE1Bt+pKO0PfKoWhYSxa/wLbTEIEgBfbALBiV/n4A+oZ7pGH2k2pimh+Ub1y26/aEjwfqfZKF52tN2DYmxJRP29PMvkGl7fIYLaOvy7hrCRfRJ556FTd1963qTBGFfRpJnvmGPUpHSJLtw0uJTnJnEd0iwRq5z7tCvkpMQUmX1I30UvbAQwSi6oMCa9iZS8VJltXDIZ1KPHHL40NWMCi3y1EXfhNQjMAFvw5Mh4fMS2/sMRRN7yjr/coqyugQ2DFnHgmkKbJI3OuFfH8IfAKdpMAETGziFESBNHPolkDKJhH17UMu2v4TaxFvSx2XcqTXW6xhb20UlYXvSR5jYfte12IskWo/R4ytdkVIaVDDbFARFcVl5691DWzNp5LTYUqimxbJC8b6x5o12MrSgTcgIVppryNgqT1EkMAFG/5261GIyOtK8/gZo2FO5sHfrNNu6ZqlVrycLLeNFugYz7e1dHJJkwOLtjc81Xytb2TpbLGvwwEugnP71jBrldjsyxOWbPp7QYbB5SPR6shkrM3+DgQrJiJU5H2yQzxDG0LOIqLfPXfw3/0To1QK4PnFgosy9HWOOnJ68y6GhAxU0VjROnBtoiDh2izYkD0F0a1rqogZAjO/AbLHsfxBTnTLfMt9NGq1PK/wEG+HFpRwO9NQNRwKwV192lW5QGO8vyLioDw6O97wY+YTpzPILQEMaoprmsbmrlt0bKRX5bAp/3LT1qsC4O3xRKRh/o62pH/250szYoK4k2yDr2qvSPf6Lg6Y7+ZwFEJ+x/S4KqZjLzEI84ppO06yCgOKmjx0dEdf3C6ySMK8q6Oz+tj5VNqsZpCdvUrEMGDHwQ5G9YaqY1dJlmHzer4aY2FL7VaTb95MyZBgcPa1/uH5NT1xJMIpeBe1GB56OztxxRfbIJaemsYxMlxSPHlSCxui71UKB4izHHjl8qGAS8VtuzPrykfopqr9AlKYUOPOkdL9vMP+BygmQzeWs6cELtZvY2kRR0xz34JZKGpFRdTUJ/uQO6UszDe0YFngCofSWiBlt3AFJ6abvihWynUEP6HiYOd87wWVwliWqCGvUrlIvOncgB/3oQa0ObUrBO7qEwqgQ9oRQT5rK4xwhqFjJ+07SdlNR4Kn5f+kEzFeLi3g7M0X8iRwAycJ24qxHhWyrVvJM/2hKq5kqr8oAAN4MIUISz98DLpBbkdJ26PQHoEl91dMY7bjB/fDYuwEkc4IGstRMJvzlswdqECynRpSlgqTdeTbXFe0hhdqEjDUVNmV38pzKDAxAQMUYvoUgJoqqUcFOzCe43TbZljYjPPLN0Lv9oTrjqwG2DVX9vfV/3i+fuM6uQRHWom5EI1JAsdFJzjnEBNIpRgKgOdwJs93dBO5e+0ilXNjkFaT2mmmJ+qqmWeb5G5rD4cOiCneV+FEslfsTsL1bTg/NuWU1+AUANdE4tWdnXA6sysQG/gX5MukSn/P4mgRT0Y91h5Rb8uZ0gNnZpfg+m9XCvLQBu4TJSPRIC9Y4Y5MJPW+pgQ27A5j6E/S3ry93hCKZ7RKypgO12c/xqsVdVjCKuyMSaHmx3E0K8NrlcXzIL8TQ5qNjsUWPmzGWfWmVJH6JJ7IOdXVqsoBAPGSBs9Qk/B2uOlwU4PTYYCHpHb/hTcsFTpVjhHJHl5McxO4O3CKo0F9dpNvait+usy09PKFRnmVwVla1a3iETew3PG8+e2Pf597p4GkDyFB9dLjFzcXs0CPcv+ku7ZQHoVmS4HgUrZfh4Pb6MA6OHb0Kad4bljpQQQkzOhkeh6DFwvAUn3KRRqUfEpfnoQmuNUReGn/8PMgQyRCpMMsCqe2f/aFaevPT23Xtq1EJo7yvkmbDSpdSkABUYsyWhWKMtXqp0ynQCTda1ifkbsS7XqfQEEd0Ycoh3DXuCOX+Pq8ISly3n+S0Tq9B28n1RM5HqddYwzfgIm1lmIPW+TJuTwwoA6dcd8uWGKEWaSnoXAl+G+cBnEhNmNnlPKr0ry/qGPKEM5TabrBmU77b2r5QnlQh857bnPROubjFsl5g0IztNL9YLSb2Vd5f4VGL1cLSdZVGfuB6J0XZAFCKWHbojC29OaINd6c8rLgxP51mQ2pQTk271+xYla4lQ3uJazos4AepWLzqEV3GlPCGAexs83mLvG40p85Chk1BWnQsBzfkpVgbXFzhIa3915o0UzTYlsMOfWbf2gl6xNR0XQOxH30aaOibu495HN6VczvO04dVyTCwkZt88ifxTtc7MgAAS0w6ZMu7wuIG1FaTg6qy5xZiMqJzT2/nV947ZCh/es3Ag75eiE086L4Yc8Nkb8ZdKdexRGzUw+rwqqTLYj46BgSczQ6Y6L506qANsP7pQOmBBLIDcjTkejf12pV0XAFR09wOP64BPgNxx2DVKHpoNYvf6gmwDOECKwEbKoa9Hgma+9AwmpenGohD0CP/qefrDchRXy79g6PJmvHTZbpvXKMMQIt7jdBvekOqm9qwfbiTURBQTe/UhSPVHK4BPHuen7NBIFxHQXSI1pSOZ/DyqQYuioQSLBMhf4d30DpmDe5dbuoelXpoAv/5MS6Y+Dh6VnYgTYIudo9bC7QaQ4lQfnpRmY7D6HEEjFk+9Jd5EVDCIvBhYI0DPGDMI5328wTvJ6krAUg6PT0Lm2qmFGICmgKf0+82ptj05yluaqKhj4GZYkvC1lMiEs03SUYUctdQDl57npI4N6tlmjpa2qWhi+AsunFTw8gbxpB/lCCbfXis/LdcTgKw2YI05FQGT1RzkrKyCXkrq3/X8+FZT9bMXNsEYhSO/jdknuMerZEPIX/b9zYzqjwKCqgx08L6T3fq/7d2s/wuX6SnPDtP0sLfd5pkJgDJZMANH+sOlbBNrrt9e/F+0u+LRs4fzYs7beJjDZmvJlMuPHGsjSf6+/Rh6t+8AfOTDsbCJNoBshXURNcFjxuIw7kGDUXmnwIlIqEtVqVjIRNM6piQU0mP7jF6/54K9kL/4r07+2B5Mm36FkOwU988RImllJqxDF2Ory6ok1K2WbNuB/m+48W8an0RVjG+Q1fnrV/bRQ0gm9ScSgjr05lCCygg9kSnOQfbmupJJ6D9vZ7htOOfKbMWsx+tD1wh9UyaHY+GRuOkd9FB5zAdYR2IzIW5DYmX4dUEQ+gpdsbAsqiQ8Oj60QWh+g9ChQeO5AYRulCvlvitM2mR9uOE0V/flXj72g+NOSIYeVRE7rgngMONd/WifsO77eNsTC+CxNKZzeVfDrdUd+iDRoHDhVwG8FOIidg/6Y1EzZfsZkwNARRKRIqdejnlOxJEJgTu9pLLyH1ia/wfaoTNzAKTFkKpn5XmPHpE8F2RpLt3oOGaGY5M0QXpUn8lyg7zcrz67+1xFREdgnm9AtnFnFOPnfHhiJYYVxiFqgVQnNJw1kv4GSyO3tZ9iei1sbeoFjT/COSr5nx2prWf7cqmf6v30+Jec2+ABMJc8yHcOivWjLhQpSUEoaWshrm2RFeppXiD0rGbC8xh2Za9q1IuQc8ZyjgW3C1IJEbinxifeemwfeCT03CZyl7PkcSRgMzAgKNrA1DxHQg3M+tjutW36jDSrzzfzVrT0MvVCvKUL2Qd8PNEC+VN4EEqFKlc5i1vOi2Bz5f4FNi+72NKk9FHY1Q/yL7l6HGENR1E+gWySTjKj7MwzDnlYXTEGGMwlSFSxh3US3M1J6dDtDxpohfz4vkseZFA7mYIrrb0OOMaK79/DuRCO6qykhd4agV5AbxGBr9WRliHGyMp5jYzI6ybZKZptEbPNEIdQzuCg05E4NY9yZneybSZS3CGeclj1pVPKy9Hh4r5x0R8KAZd/y5fP8BWabcmu5sYlCmAFemYCUjD7rgjoK0vCXYk2mI4dh4rW3qX2jvZCBOV/3Wh57PciQEK4rmK5wTUZ9na41yiq+MA/qKypPYgHAo2t0Mf77jFue/EgLqqKwuJHVEQ9xwmycJE+MgVK/rvb268RJNDUyt08HJpFPHzurQfcRDBnVP8q117nIbChIH9xCGFG9NvT3GiGs3hxH2/wNlyuxXjAH4je5HPLCFpPy8O/PnOeZ7itsUBywYFCDuDIc9yQRaPqb0vME8wnktnq6F3NfPLw7whFeN280dti4diPjCYNpziDdZn1nfbmt8Ik6bSf7yb7PFZmP8Kgd1zEXU9OxbvnvHZasy+fxbKNIn4gHx7lir4ci6N8CMOLJgL0fASLlpDN/ESe1EXNO7a7+yhZTB34yCPKjSszqPSwxwd9BqH1i0HuQIUTBGkcyHgApD0LUHloPEbBoba4xvgVFPZfhTMiVWAXoyZUWXtDZ0QWFMJuvOmTqIEsvimhbScXZrG/Oki5mE7GETfEcKzl7M9iRTDgBGwvEbxrKFgP3tvxq1VWKHR0SHay44Lo9z2+WJFNW6fxB2BZtBhOUoU/V5TKN0nTyip6RXZJgjz2baUJ4kd39EKNqIlj22RNuXm8Ll4XTNHtV7QTovjtvc5DTmvD+1jrnqdmcvU4HXrCsNORtV2wgU0ulZqJ5AwHNFzYuh+g5PzY+d/W8KWkYV3XWqrwrN7+WG9H5bJTCRcTV3uzNE2va2Zm03OXTHV+Uaa56yPuf7MGQwqryCBwKwJAkdo7Drk3iAfMcym1hmlwNA+oyIvfrAyP84ThGo8KkvvnQQQVSUAn2TM4Gt0BmPjnnHg1N8aX2IFaaagAuKHLiSRMzqVu6yxSNg05Dz6qzl5RQbmJtsIzd8zty29HErNEdxVPpF5N0AICkM1625v/flXxI01Ln3riF337ysns/W9eGNXTgc9Sjrkw9y2c6Z068K45FYxNwPOHsSkheOOgmMPNbHcgnYmrASJ1yeBVeK9jXCIPY/bT8lAeZucp65PhPve7Wj9Qej26lgKGFn2+/qyHzq+M3yKsXnpMteMq4IjvbQlb5DGbBv/1/etpia2iA8H8siEGgJKLXtD6f7Uc9zKhiqGjN4SnAs3MCzYRrYLnKX9nJuvZPYHj/xH4OwCMxtCQnzGFgwaJ6mMHL+Eqsf0og5/qZE7JeVFipKqmI/O2VdDjCUuqkA4p87XGs786ktnfYp3GPwC2ZEuWgTrKIOyBXu20uWm9BDtM2urUWmC/8lWbcZFST/UOt6DfY3QVR7xUDkT+mhScHyR10XYJuO5Jww4DHx78Kla6CGzAK/a2wsjHxQflx4lEQY+dki13C3cBSRfDeP6PtlC382i0AQB6mbarLzNsIpvLrrDIUOrVY8H6SH5swijf1RJfF0mfg9eZWW9Q/B1/UnBDqnFZNG2s0RTSEt9sy26PZ5ggBt/YspeG3FnZFGOoSYtka1YL55yT1sWWGieZwBy1xGf8nnf+Wxg62sayhLyl429PPaJ+gz72pHRlQGjST0ZqHU/u0Epz0k/0bb0ClMP8dgea8WWIfKj9ZGyMMMp60TfiHg9vMi0jle9g0kch1yZkFWVPtrKtT07IDnTZsAVwcFzL1jyhOYIij60KU7kJkmieLwXZzIe/VgAjYZLLmfkwWCCEEFk6RZ1MYm49PCAMxG1jw7AUV53+WVZEvDnFGCDkmrAvn87eYWQc6AYFk9CYOYOlX/cGmLy0Tw++BgDFcRli0Xd23euivn4l7iQXCPBVDwbKYzqPzlnGTm3VTeblNa1Fkvta3akmCckArrcCjQP0uzhQB/YcqWMnkmh+FB3fkeZN8iDNeRPGfy7CYDpsfM2aSf7YecWMGH63jQnrVDOOWE14BrX42wfX/Iefov+O1aL0Nggcl5Ims6tyB47j7fw2ZRIwK7ivZNKn7+EYfATG2opsLLsLKHW2r6MrXN3nHfq9RWKEOjpvVXv5oAxJHgxwaHJS8yqBG9qdQWiLqt4IeW8fq3rU15zszUdJwkAaCPXU/8ZPOn12QCMO+eXIL3CNKhQN1zQy8R8/FSPJDGUXO6MH7u6ox/Njd/yPZJcssS0vz/GbDcgrONnmXRdaUNDpn9UU67WgNA+kjkI4+Mx+AfQkvS7Gsapkt4z+V+1ZMwSIWAOZnpvU2C5K82MSCyu7iXvnwJ7mcHJQ+gdNnKTKmnpK1ffXNHVSOo+6FOIOS8SkGg4gPOfMPlrzNCVkjnT/VaopKnTlEfA1wAfEgoANnv3Asyl4TuCnY0jnnqH43lb7F4ZxtNMzsHm02zRRNzsk1MmY/Pr8QvFn09I96XjO4cIdT8JgJ8F1Ob7N+Ew/fTtIvpdQ23skLDtUP5RQduB8ddDdeGgz7618a3rNIIQ8WrszOKzK/67RqesVYnI064SKawxFlsdmAnesBSf+EKmSfuA+N7KChqickJOjufCC8SI5G0DMfSyif8I+23RJ1gFxvFLyskmQouoqS0dLMWaRyksnGCpwLqIGaNGccEB/4b6oYJDIbranvNz6zH4qbzkYvuPpKLBxBAoS1J+WwDnzTEWV6eALw48jycmYIg5SX3IxQRnCGbXoLISm8bZ/YUfP6baD7J9cZYrdSNvU3Zbo7ZakKo0JLVQWv5GYHRFzKHxhDZKfPVLok2YB280chuq55z6iNWB87b8Gvsw4Useatr6OTt9J4W4b4bNbClSNypQEU5zLH788RAQ8SxESErkHjWfQdspeflfS5bpGgB9uL8l4NEyXPBQ9+u1AuqTlRWL0QEIrjfSzdjsJ1CUJ+OaYIv57koKFyEc+JHNKxWmZtJngmJu1TScmICBAYSAc/4ofpT7Ul2K9JdoTIQlsgKRdGc6vdVrDjlidR8eCR0979m3rs683TAaT2Fs6+pR6oIZNTuldVdnImadKxqoJasAkCujsY/Zg76Gr5bcUL7IP2BZV9CLGd4oeWhd9VwmNeCZ+QqkjID2WKyPiidp/xrdWB68eMuWMiMyv80icw6COw6Zg+uX+qVXE8QJfjvVJUiWY8WLeycag1/m5aV3NPK1YYbvpHcRETwlJWy/dN41k6oi7FAYF6yTPaphB2GAyJAHs7uOuULGWUpIGAopG6iWoYIHPOyMNYORnVY1wwq1rDWEfj9Z7vSrdtRDCmqjHELAV8O1d3Izl0TAZ/bDZ1OaGVSUfgGfPr8g5A5uyByRlw1P3c78cpXq+vwyIhoCFiAwlSFHYTL/LWWS9f7rsfncKbgvkRAAm6GLhc7qQoS8ydM17LJATEYI/q+73A6y9tSYgmdL+M5Vw03MDteRt2IpH3SwqECOn9Bbr//qd4fBiJ/mwRPA6bkM1wlV70TNaoBI9yAiDej0JrYjWga7isRAOlBB6EgzFmSVmWCabuEU25m09i0LSYk7A8odWB0oF2nZNYFNPqF3JovdpdcMFVXqbf04URZcRWx0GpSeaN1EhhEuwJ/2F5ryks5MVKUoYvXQZvh2i5uBhTJ4yUUrLS0BNeSPxkx1FIRtVmzyELMt59WQq+aEk1HfwhT83M6BlwI0YWAhdJ611G20DXiJ6q69UTply/NDA5nTuQh4QNdOj5dHrNTCkGXJRgiz/VZyCtOCJ2xWyJtm8ZCIL+qlAUiQs2EGxKELNJguwofSlBX4M2Io9jrJerNaPhNPQ+z8ZGEOMK+Yq6gy2hDxSyr4lkYNsjUQA5jK55NFcq3yEB+YcG3ek3SERhNRa6DAAgvK9TskJuHfV/4qQdLLblBhRAhvX69Av6x4R9cvvOT/suOlXA4sQNFHqtpfwZ0PBJOBMYWOomxsCnmWATysB5LBT0/HUxWsj3zbFuJGWDE4yYN39FhmHTT0kq/X60URXf5kIL71cJzZ06MmnPLEksu0LXZMKMn37B4Tau6R0BDcK/91ZUj9xX+BRb7SO/iHV9vfn7eLQSK77gXcogtCdWDl748n0+kUNnmQaUnkQ4xe/f0e5pjEeqy+NmF4I+mjAp1UZ8/evbj8Qm7r3d26fPI4eEJuV27prpCK1zHe1aGOooJk6DhL/u5tPc8gkdgcI/5lB8OxMVE3XNOGvFOffnI9lrXU5FxEqUI+c8KD9pRWNTye7HK3fvxcMw4LxK1VZTvcuUSCwnkkTmX/j2k8d6fufjMMyfSPsOBsSyaPNlJDh+eS0cxkVeymROk2cx6+s6V19iQ/Dmhub2IK9m9NDG9feh0nxIs4daVaw+b4XdmCcYXwJNdb/oP6KKuIoxnrZ/AULS7lvDhUKc3m1d+9zYyvLfsUUiYizzeZMCNYv/LGDc1EaxdjxnfA727aoTZ3jOw6i4u2rCo+Db2E/OmLNcPmr6fGBzc/Ro/OR/zSUizAQ/6xJxFKcRoiSaFCkyzy12DmV7ACy33ptviFQ87OVmQLfWovj+zJkTI+R/Kn6Bg56fVky7jAVKVLaQ0YB8uMw4a0TS5b0lLBKLvHDeiKpUiCDmAzRXgpaid1nhqPJG+AyWEi2cEFe4vGBQl0xNoY5nv6UgYQQp9/k5ahQySyxCZuDL0hxi5H2jAuYDVRAVX6Q5cy8m9d/y5p+dl+HFfQEZ1a5E/6NMNMv+wO/UByabAPv+Zd8perEu+V/GyNkjEzrh3XnhwCAWXHZxlZ1pf8OQ/MpS4+apoIVb/cHqUxw9SURmXnrFbpSgdplib/p/79K9heEQCEMOcFN1XfVXzAOkTIgfvQE+51JEbJeiWXkCCL6A/BZB6lXGFSNWEaI2KpS2pmsB/isfiJ/XImu4Qq5UExEz7LGuRYL/vLAkZvwodSO5AiG2r9j8vyFFJjCvhCz7MlPomkzS3a9eYonpD4jLV+eZYeRQ71JA1EtBcDIuYGUwtoXpNrRyxDfKaRuBHVyw0LSq2AkBJyk2IwQfdJd447fVlK64kvqUVDlYCEvVBh7J88l7N/kg9upqZR4U/nSIp/FkUgsVqo9c7f7q8uz+p71gBkC/mx/kpMpAr9RSnAZDAJhBSmsVj1lYka1s33BsfdqJxYTTUSHyA/9nsodJX/ynKs6h4EoLkaNNcjQiQcrnY0PAL1p2GczWMa12sUoIubzzbNQWOhU0/uPn/ziVISiWNWKytA5i52Fobd6GgfQbKstdncYTxnoCuFtiuVXiSq7Vj66JqmIZR5cTqxQyydwlulg4ZTCnFuZcOcOIyVuLlGNrsrl5qgdK+ftbyf0sBjA2z8OzXTn2AwPhy0LMDed/Dl4Va6mzvLoECf2zT/FGVJjOWf65FLCz1WYSKZcuLpAVRNMUHfU+2YA8qqpqX9AoZ8evukx0R+zFiuLWLzAUxix680HC7ah4XJWNRtASo2hhaQMbvU3p6nljc9fDWo6cvz9XBYs9zQDlocrTFmGy1EQH/XftkHVm3wieuVQlRcizJuu8r5tJByFFkbCyIUV1rgsYznXuAjLlR+wXwO1S2eeUrvyvRHaVsY1WzyrxLRtJz1V7CQYy4EeW6fTuWiy0PunOjKJPzQteKfGeS/XN/ilZkMMlnD9YVoG8FQ7toQboCjxwSiHbxNFtJfoHanLI+ASeGyfqRZLAmecUDUV/4cRGrf+dheZAi5ZfEgmJu50FFuKNCYNoVAfHW8vuM1FQruuRV2pBgBj1LldQxear0ZLWTbRmkYd2u68HQCqUq4UGwDQ4c3HGTCRsh6zB+vCO4WreONOm68EC6Pa85wC7JuvwMAUf5LTgY+lMM14qNLYB8fbN2h4spaUEYKIpsFdgLXa9lmt9xSORsJijosZD7/HyDMFbJ1VFRj2MZ2EzIg8U5iMQDWhGY7sFuDBb+YXx2LDrc9vXLGv4KpRkKrltHSlm75qwOy4+zZwtHCicHj2bD7IY55H+1joHZZpyoFDpIprto53MfcKz3OEswAX5JUy6/p167HldyKWTBf7Z6LrrSKu9BSE/FnP7sqIaQO6B6myGafkxefRGP7wYmbkY1AnZPG5qaL7mlbbrJzmZt0ETScs5/IT2J1y6DE42ZHrMxdqyCu1R5M2CeDd87t0VmpDfZWvqT8SsoYBPCXo/y0ttpyywGQQXS8y+oJnwPKcXXeTRCPzkw/gVbrJWGy1vn3OZIOlcWVoIlTcutNxl5xHaK59FS0e7Rpmdqh84FqCjz5SizTDol4HZmc37FsOvlMmwML4dQCJoLZknvcAOSeGGi9CTGE3ZSsEcbE9K3jec8vYslnodQLO9QMJT3uKFGG1tiIG38Ncrj4PlRxph8J5nwxATBevTZ3IH1nEsItAuEcIkh1DNeFVcwyBRmTBDLUV5+wE1eB7XYui6c2C2yiju82bQD+vG2qmNuF+vkwMlphAE3hKftG9woQDNW6iqVvH81tYof2TRavaNv+A5vIkoPxzZ+VefIxL2IRlG7lb2uO6q/9pir6CykMXYhg8avgGfLvrQD728XsHBnNb2PjIEF6Ld4c8W3AkTT0Mq55DFzlAk2nQZZyTTN4UrBkhWlg+V/ndCL69yFmImuUpn8eyUhxO9TL74OzaT2X4Dkt0rPty0L5CownR1jXQ784n8nq0EiPMOG3BD94h+1rW9P0Bwbjai/KC/gCVhSXs8xbmixaUj/MyN2sZaaLJ4uow0DAB1QK5mQ9GSCR0Qgnm+0rJZ7y0pbdJPMS0AMKL8DRl96Mvo9XPyBJT8KWvBaI6CXEtjA5APHlRINmCn/iOMtUGrIBO1W6qUJp6qKezv3mcyeLRmLotGDIlZsoPcoDASC/2AEdoJQaQdVwwDcCntkRYtv0jp5xtw5qZ6RSrmUwQdb2/t8EEqfeDu2GWu5c06hVN84+q+1B7RMLeOJREdw2A3Pnf8+QunlT9yZI+NZJdRzKcoPM6iMGdZlBLF+lVnbCZO1yPcuYZJGB1H25sF57px0pYfPJ9kPohd/bE6lrB/JpDUxl7nONGkonUxo2c+Kmscx/8t1mL5P0YGYK9LCH10XNUiF7/gy+1LXPaAK3hMvTIElniAeBH+cbs0mxxzhfkjvY3I8z/ZvVFxF45oLjD8LN4AsqWZFjJzNWgfjhFUeJV+PuqRs/sgPjdOcEhs1JWSr/Y/MmZFwf45xrjOpVpyliGDzlVUZQ+AJTG+mbl+XrONFGLFVz/l4Y0vXfDlg/FtVuJe9GTv0qnMLTPM3eWiUVMxLiT/fqbO8/Ac2Xeej/Hd5baGbaIL6b6aIcSb9QoQRK/wcSw9LrI5s509vg5zHWfFmvBnJDa9ZqDKvDOa/ZF2Jvvp1HQ/Hg+rACQ21hsPvGNOKNK7+8cdAR/iXEhyaVopDj7xE8x5jn/XIEmWHzc1+DLicywnYKvr13DLuF8f19gOyxBEbdGhomh3tbriCuLvNqiIaqlG1aopBIbV7h+0Oahsv+p5vi4aK2p4W6CluJsOvyjljJyoa33GVLZGT+aBW2L3UTmyN0COaqEq/lco0nZyaJQHbLLZ/lJkW/b3Sm+AP/Cx0dDB6pGUzI+kWAe+HYrAKDe/CgJlNAf64IFdOpwonbQ03GPkdaR/CVODCe44+Pn79ej9wc2GyC7xqAk29SUdHRLjF7DDc1O7KaPNhlUIsp2LZX8OQBRspzXnX4yqK5upZMJe7VD2L8nQ1e4zdtCHigif3Z/Irv1sOEmlCf+IB5Kkn1+9NtfQA9e/2ebc8TXC11XzVrILkT0mkrpDv53FVDq6i04nmdgOdfsaGmnCiRwLE7nuesPq8k0NlWgNB4Wig71tmMA2YZZNOFTxyxmIrjFHonVYsYfb/Xp/D1oaMaGtgivHntib/7bjutAmpp+seTEFVpk2yfhCtNDCRH73HOGi4PJdq0x2APRpt4wpmf8Csev4JFf8ghjiwKwfe7AjBt9ZE9fbSqMGs9hzMGoatBzlk3ObCEkepk9l3K/HY3ZPzEx19ULJu08gQxfP/JVZhfLSQcGRgxxlrltSiZVXO310XGfD6A9bqFxFOuHPf8PcDXTFa4jh8jh3cimDsN8wf5pNzRtX93fmgP6E0LAr3Eeq0B+osQ9/rAcvYNlsceb95wVZjgwmr1npPlmgljY//Peg3GDhsaHA2xOCmdue+1dYTCDs3WALi7hx8/jJhUDiR4qgWLqhq1SwgccRB12UYMZGxsy/94JjJeXwb2oWrgjs+Bk5A94Byt74KMZIGpaX4ywBn2kh01WujkPo7sS3r97B8Iz1lcrlo0bHEUGnouEpI/kPlqgd2MKj1DuxcjIkUxk3VoFOMPRCrUMbrtfe2/8K4CqY88CqqcKOEkH9GlRA9CKN5Q/ku/bqRV6eFvmGZSdVRbw9OGxxf1FdB2iuomE1mGYcNCMsc2wxWcmXsN3KzR6n5y8WXBjpjZb/ievC4oe7Amq4ifhf+t2homoN99Q/lXCag2JfYkKYgzfZpVtx100hop7GB2jn28sPPf5pkZwShGRKubuFn0JpEXjsZVaY39laIGcLt5GVO2jWHAxXMFWKiVO1LEzDw3+cO2bq7fND7GckxI+ybGWJb37i5Fl9HMyX+QoCtzZu0BAYi+F6DB3jnaQ4kiQjlvTT9Bwzr9rUWYafMuKRKieG3i5j89RA/ClzObDQMn0u1RkOAWxaupHrsBmm3EVWxs/WTuyUmQtXj+OL3JYwXX9W4c7oZ8F+cgWpbil5wlgdHDK7pdyuBNjVBa1uu7HHaZfWBtdSttCXxAt2MCUUzm/Ox1b/+Gv+HunXj6GPNNgmH8CqmJTyfXODBTt+L7n0hrp4o5E8ifr51yjHBj+Nd6qvXzHYJP+CZgjFXXUPmBCToG6BncrZRPs9x3TVEhMgU2GHjXWhFm8DYjoCmWnaxlsgrgrSLbTfEIjgwVJJuzMAoYLF+vXwsoF/RC3p8qCHA01X6pCdBrx9VkPuaxmvpRwrhkVZwShH+pnLLYMKQF6JaUo5XCyK1UZ+B86k9Q1enxnYA2cMxyorFfO47ypgUH1O6lhELIDItIqFeZCzgFxLGJAvPSeeSSCnhDsj1zE6wuJtF3z6A2aLqNtpt7wcZDWV2sQnJg76ObOQjzz9mXFGXaW89QtxBO3gNGr4jEyXGG+qKhhqe/we65zBQpJomvynSUCvInQJOTU4GjwUejf3j0wXVw2NRgUxcSank9kj1FHutDLIRs0LOtiJ3Lo3WgsVLDCDKQsbdmgSba7gDblr1kEKK2QXl75TYniHEUbnv7/HUWiTrkaOMSDB9OSiUDik094CJ7xTwacXhxtXpsRcjNxySTvFSNaDFppP/EkbgvVuLiW8IYnsgN/0ToeiRPln43t+Tgw6sel/Loln8GIDpDOo9BDgPKVK5QnfWgd7CE6+udD0Z8BGDy/D5cn3MQ4Al1bmwkCEz3GvA84zTKW0LBRL3/Is4FDvl7pIIew7u9O/AbqX420GGy5tDKb2PBMOZ0vakSv78vS+Dpuujtcq/YvfsKFsEVUSw4uqoDIli8IByM4+hU8cn02H68dckeT0paoq4VUBb+4mRapkXVhOcE0CNjIECXRyfVyDQDZ2g2VNAOMr/2EZM+ieEG0c5yfGFp3n9jimjFA1H7z+y62E094AQP+FhbOyhlr5yhusqBuCM42NtXoAF+w6yjryb75JiAK+Rio7Plbn+uF9B8isJO3AP/KIHuQkK2WzX51v+J598yS0LI0+5i/wyJ0oAvNeCDjgENFkwdP1RzCSr1I2Fwhs2F3X3T+J1v33Be8Z8lV348JtItUshm3Ug3YMYixnyGVXmwg+4PRWYW3eEQqHTgvb4QsnEd7e/flvuAMStyG2a4CR9Df3bDHrfmxhILakWO7ZiVPg6xwsa5Pc01FSzKfw2yKBSoNs+NSTuONZwjtT7a1nbYPpXx8NVWULxdeeFaErVDcfbdPL2E2lPoA5/MND0n1v+9Px4xBsK7rFT50u50KrF1WxgXm39SdBoaXf/nTiLBRypWtlglT7o96U6KBWirX+HfirJQScNaj2nbTjxA12PEaM4Wbfm1wT0Xra/Rd+r0DsR+k+7+rOYOeieIugyTmIZY9fnMMp1+71LZmky0kBs87Szo5dsLCQ2AizZvuR5+uVcwFcZS6X9dMG2ZRObnkM3vlJPEtI5uEM6V2EiB5S7xRGnYDBwQTEKVqjqPwlSYeDY1bfhJ7TZvxf6kxWGATOeiGGG7MwGGQHRq8ppOUc8xqaou5zUIvI50C2RXiZBZwDJnRGG/X5OSubrZwp3XOCpx9P3aEpkVox7+A+a++5p6hvZxvdZgKku1wduV2F2fcbxnzXZy4BU+vOfLuI3UFkDjln81XjpPC1yMxZqPaJyrzfCLC1CGDtNx55wvheMZvScvtIiUjAdyPaA52dXAsJVeClnJVCwM5PR4WsXlqMq9k9pAblL/Ns/PrTI76hFoEEWbC6wg25YVRfLw3XzA3Z7tklkLoR+mnJSq/1l4ugVGc3kx3618VLZWKmL91io+LRsiHOQxwwDk/dcEc8+gMKkN5wNnrwKVCZ+VE1OMGuHqWmDp9lRo4pHcUKGzHNjmb1Rp6mLuN4rcx5AmHbIxwJ71feq+PLSFcij9D4FrRMtPbwpze3QOoisqf7P1xagqrqI3cafp6smYOCl8AjiWwtQKIPpM1pmvTQqLUxn88tevyW75cAm4GGZVLt68obOW6Uwj78SBtPBfCMCpfDEAVqD1UQ/QPP/S2n3ExcbOzBq9kWSWnVhl+4IUPZA2LHmyhfUDtJzzm/d64Ts7sHNHIhnhkM4e30xmvVrnjoWflFfAZ7tA0hVVvzNCkugvZO6A08YyqYLbjr355xBeI3YJr470gHvraTP6rfo0+MONoWgqA6YT9qtIY1nUyuJiLxfxYttVVIjH90kYOUXDvHj5xbF7KtimQ7s8aOdlzgSRx7iOCk2Nkty0EjMbfPPKx9OrjYq+0CS2OMWN5KoGbtN2Ve4VkDeDJnHZHrtDg3FGa8JpHFH/s0LLUqjwwAY5slcJZdojAktErFySXKG2BfGaRSEQFFjDbeRsqHhOWjmhytBX2WbHUQH+s43u+BneD3Ba11ff977FnHPfkgivISBRlGj6cdR25f/qdaalqwwAeFMc/DCS20kFoGXhhASIvpaTm1FyOrdHKQIugCv6CMR+IRson2UQUy19GyTkmKRdKsx06jqE5ymQgvHYwnpj8BNMBeJvv3RnEuV0Bgt9wHbdg2HDtXTDRU3UUTeM8Rl1IiuyXpW2sbH/yvdAQQlabZb4r+UvlW9ffsnz57hAY2IJbuxPjekgSqyDynzxfri1ySikZfU5+ogw+nzAwnyBfr6Y37B8W/pRvdOWLh3K4d3tafjLhbFnFp6jvhT2t6azqK1gFR6c2Bo4BLR1gjYYWsZHCKvUHdrMZvK+S35xKty3lO5HSGpOCaFK5IeuAi+BIZnbXXf3wk36ApZXW6bZZaHUMbyJPnqmOvPZB5Usdc/We30DMdNlqoWe7P08KNBf4FJ2f3xrxVNxnXNSKOpo4L2r1ZHP6SBqwWIAhNWtFEs19huw1BYwAyoTcl1Ir69XGFCDTWaU6M49Z8qsuqnAsVX0h5eSdltVVnU3ZvH12GYaeEiYTpcR9I1whJzcylATegm7rbd0JlDk6VqTItXBmUtcVTK+5IXZqncNicPEOMaqs7Tbx74R38eqyMyIG20hVDyS6iM/xVA6u6ZQ6MrlNkq6qWoyj8v7mU3J34V78z/3FAtkCyzfq/CkXzSMfKNI99c1RnZ/RcUjkyGb7v+YYcotRu41mqyIX1eJEVXJA4czvH5/pWDMijbRsWD7x19sXH+UjY/QB/MhIj42kG0CEJzmRTHsVf1qKlMTllBjd98/mwSO0H2+4+TVXJm9rbSD6gGuB7NMG7TuJetNGKkSUI+vHFp3ZMzl7+n1JVMXPkXDPdEBGDcedH2yaWki5Nt36lQ37BxZu+1DXbMLtMSLe5HYqhFxERQ6GA3Al0DEwP/e/KZkECXV6T1AMSzpp+/S5eA0PaRNkUuZPdo7so0PcL+W2MUPZua2qk/MIuELyFWfxJAGtK57J0NcmApEtJJIngCvz9X+Y80fUOwwqOYpgUdT79sNAi9D5xwCMUjAp74ZkU3Pw48ou3FfoonVp0JwKyn3oF8+cMYu1yHrlaZVXEEclPqOKkv1bfwI0eWO+uhDj4YY63ZpQ0i7nCeZcmCG7iMNmco0DY0P8z6nBPohlTqg21vSfIlXhDomy2aJ+mw+AOo287N5c1invD6ULLQcAHMC+zXHHTYHF3xCoih+iav2blqB1nivUqlbS18Q1hEQeYUrgzjmw+N+e3W38IyiBNgcFPmpPp6mAI7zWH9WJVrpL0NGhWofETTyiv789lHh+BPcDbFj7vbP7Rxw47lkCdkUvKUfMO8SplYTsJ4ZwC2oPQ//fkLulub5FTSD5Yg4fdyaUuAqUg5JUbsa2X9U1tMCkFs3NCsJfpsrQJJye8HdRFQIJlKsTOO08kT+0ha+WEmeE+Xk/1VeFU57idqThE2wdWKGgQeM9fXvVlhNhh1brpxVNwrM30VMW3YQy6dxUSFwGe8kYBdfQl3D4rXeKAhDYkkwkoz2YYUiWSEFBEljNbv6n3Z7JEwH/w32aX8fvsjep0zA/Qno9xlznY7JkEU41KHcjTaQn6jzkSjahP1FWXNt6obOXTaIimb3T3swS/lzb3BQpB2IosfZlP9oVRxmW778qEDKqFyGcnLu4Ob8ngEd4p312w6ZK9HswYvFxwZLl70As2HeeCPaQEMAlspSZlnNT53inwIS0J81Votdt3OXBBlMfwizK8YO0q0n67SP/p3qPXxZG7QMcpDLt150Ff9z6NbE5fEhUTx8jvOka7oegQazLV3JvnGz7kSlQbiqyn+G7RGeBYEaTjWJnMphJDtn/q7YW/WacEdsg1qAzcbsJW0UHWPuU0aSwYjP06uTxzCd8jnJDzT5Ol9kRPgI6D0otaQVePXdcbFh39pivbC8y7+fnEti3iUTT2xcdZv+ol8sR5aoNAWbLORlKB/3aIqGaNvfuu9qLbFb6yVlpF4K1zvODN1ClC1ze76gcsdNuwCzMscziYLTaYkaN30LUib8GEmzqaQXI7qsNOgBeqPx2cTIDtt8n/2PdAfK4iwnSLfHDmSmMJkKOnRPryUhG3pklBDTeTbitnjczIXPcr6z7S3ZQkxvut704u5wTrILZlLCYWJMTy0cbIXZt1aT9UA8codYnmSVMi8boNPNMu+UGXhcIhpIQbAsYVRIM+/ykd1YPeqF47aX/m0A92Dr2TAOKM2+v8SxcRmF/TQ/Q/LmokgoYbonJ8nmgy93DyJ4n2OfYCo16GJdVVE1PIFNEm4ducBY/n6T543KxtbRn+OQA18jFQQZjgUXCLZEJsDNCmKvJpqKy4r0yMTmizo7jYLYQ4QgbbYmq/iNR9VWFomPs+0R12uZKHXTUk5lYABQwHAFsIkzTaHlFYAGDHyFrpKYum6JIlZ/g1xRE2eZlm3CSuZ0OX1WwCzrUoXrYgs2n56jk9OYcOpFcxsSR1DPt4l00IU5RhW/U2iyoIiF+Ts5JAcWKRy8ndVk1Udd1LvgIwCBGj4QrDYH003G2DhuKF+kOAymHJ2nm1rFf4bEJ6XtAxKWRFJIG6yOZX5IJDFfn/btsKF6SnP+dHBMyZwQeY90z/Hq2BXaorB17+SV5PHk4Uh4cDGcxTob7P7uGk6zKYGJEpjm6P7C3O++PjWdJg0auK6cWzK8sEA/RZw5hWfhD3doU9/mTzcw4iIfqzhUQ0+lWQt9kXnpGQnpafZ9gFKcO7A8mqJNog2wa099TLojX1zNjzG6RbmkDy068RHfFonim/BjgXzuQbEKbqi/fKB+jAyIAMN/CSJ+aLOfliTOFbMGb7l+PVOs3K4j3Z1ZKTdD4jS19wG3+8dRjtYgxnRC3HrdW+b8TeVXMnJDr7tKhWpHWsuPBpQDF7Rgl0bYcB+VA5pUXxrDLW3WkHpvpaifagvFJQs7gRxn4y2l4eLL2viTkuc2QSuPIdz2RYjOvijXDAyIHDgLEGOu9xuYBFh/jKbP5pydb4pUAVNPQZco7ZAD63IiIKpv5OMZGocgQiNQ7DikTm6YbrPas8pyuypvUQD4z5cHqRTkOYNs1WcSAtG5GWHN5vH7KZBnyyigO2T1/1G4Vb0dJR02JH0eVZ75V1w6txgVaxn0gQXGrjUen7vaar9JbNX4271HkvNJgTL84KHyHAy/hlE507cFg+ly57ve9ioAtQ0/rzdMoYMMCWNcfo7m2LL5kiCl74vE+Ypl2eAH8L/50fMsf49SW7aUsW+7IO9azdZrK5UcR40vz41ujzsRcSf9yB6mB1B9AJ3LxdcLPhv0Kc6/9uBdVWgYzB7w0C/qeB3iAWmmIfPup2HePhIPMaz5ujLAnkpgS1ntU+qdn3wWHI63qgWYpYgD7Ep3r2W/eBKYQYUehxAbDV0QsOqqKbECffbCdlOPS6Thcg5EZy6JkUKNhWoyhFHJJwEcqIMGgwWvLpcPiW90azfms/kNsEAamH3riYtDiySlJJiDV/AY9d0USvP/tH/be1QaKtHQlNWz3zHQGpeGB5J0aRgshbvdzBiAT4rSDalPgppTY9urEymWEKZJAx1LrneNa4hY2mGQ+dvPgr0MakQR9HwL73IhjA3E2gW5wJYejL3hW83HuAKFHZSBU5jDGAZ2aEu/w1AaFbaKZKHksFkY+bIACqksWRH+gjqrje+lAgx/qSqa+y9CNSItUEnQcwbB61kKSDOmDP3X+PzRrewpVQprBnUZesfTH4lyRGkvEtWgg6VnhziSjPX4WA7MukU6gL0oVcLm/Ybizaf/fdkptFve4rWpEd2tvxBSqtZPIxhBwbP1kHm4GeJzA8fcFqy/bshd3Me88MsLJgB9PHYY8Zbk/9yAPYLklt2oQDThhQMSlT5g05s4XM6FF9iTYW6wWfB6xNgsGvco1VjEQ6CiKoBdZL7aFf6xMZXu9+GzNCoAbL33mpflZfaz+RCfN0W7qIqMRHi6pDpmb9fWsXU3NFJznMD4nJ2AeyopIUg82SnM/uopcHJTh4+dEwCVDU4aKIzylyVLYtYtLRobhQGJu7hDa30Wn5Ad49wVPu3FuBxxjXuTunfEWnt+sX+H+5oYShQUtUPuYUKVslI2dzVaLQAUw2YXPaQeWNGoX+JVWZzOO7YL9DExHudFQFqgwGxDfclX9R3La4g74TaDi8BOrQ0nt+x5IO6lCBgJglo3EU0RmD9eIMezswfL08LAn0ODUnLoQGvyKybHw2TSLsf/luqyNI7VrhCIXFw6B6Ic4eDtUddZMuKDup5Y3c8WnbgME26Ly4sL1i12UyODiDua2QlxA+t6laIvMiVHe+J4XjtPEkxk4uVNDk92TtxyxmD4BqtySKn4VXMYgjnAqBcrAKCGGZidzbf/4+jrl7umWa2qyv9atIRKyY53gZ3OD0SSwzpFmH+6yg5XY4bn/pY1FntDBbpY6rQV++m8XPnuPaIvO1yXVWXhpVTdchjHQvsd7Vc248+EF+dLLo+KIKrM6ciB50NDWHuveIv8/87eoz9Rzg11kwwjg5bC6+hm4xAizcCFThQSYjY6uWI5Uvmhi+sr06o8lnM6qxVbQn0/uID+QFh/MeKs2DACILboAMp6ZzGL8lIvWIVCFJELXlQ5EpclJ3IKfm6wJObbnLY/TovEIzqcUWMnK5eMBPNRA97rZrk6aapJEGWcdTDPIw6p1zB1CFpjfMIiG1S+et9bYEyqi7waN/mnjOzkBW32mp8xxg7TG0FGQTRwoqiK5m6r8l6/o/5vIUro0ifg/ntIcEtA5LhyXF4+D3kTtqRKH3he1wVQUJKchNw5UfeXYGCbV0udQhGilaODJmmNH8kwy8DDOGa579Xc11fiAG5qfvnSrnBmCLlFI8gaICkfLB08/eSzpb5M4eWtcsjdRybU65kMNdlCBuUTBKStjL8pJS2fZuYz5HcGXVR/N4NvyU8maQkPKxHDflYll3+V2HQlSlpjkHkjoDVv4mu0b83LzP+lHX7aDLOFWZ+bPykqPdwoY/FxAO1ODlOuOfyXLGnhDKP9KBa3saqI78xbDt6D9sbjwZUD8SK6zBkiSlQLbqrltxXbe68VFbr7D7FIo9BrUhMNQjMdZ5i69tNWEcudpzOAllVsLAGihcA8pf97mCRm51HXklWUNIowN9/ST5sFg7tN+vjLUe04g/Nq3CfLMD2aZ9EYXu+QiOB2CGbLPKPvggi9zTf2ezxnjztcxK4GUuCW6kFenWRhIpUoYqDqOcoy0777eSoxahJvDqhXKu/dmtlnx81yN63ZiRyPZ90teakIevMsQaYqRuCkKAn7qCQh0iPuOtyhJSZG2Q5Dh2cjpKIm6ZqI7yMS1W2KyFsF050SlotoXmrt+y68B7qfp7wNx7uGVY701b+FQ3xSrPTylDSZzxD7s8bGUCkVoTcNalvNVKBCrPuqusKFJ6mb/F6zkDyGw0c6Xj32dnf5Ckvxub39q6JiPvUd4LmtMaqyHRi/GkyeHKxU2V/GI0jwv8xZCtLiEbUXHFqz3ecoweXy8RMchl6DV8PATWTNfZUO0XK9xF4Zt1tOWDy8ZIE6u8tvkIw4H5rnTxkz8WWmeN67Qa+4W/oq68vhIs+cariR1mMwrmt3Xl3RSPErT5vxIxa6pdjXvsqbJND+qNv+pZr0jYw71pzkJaA9NaZPKGdnqSM3nkUnONBrK4rpo7eHmCaSbjklDFIbTR/lGLAbDaSurJmCr0tIZyJFzbYoVSoPOO8PVz+ZNaUru1TutnV7OFq2qPMYg9/YWYcI/9ZTDLvX3eVfSBCI7AWCTdhcie1Iv6Li5SVsbSBAgL/4NCxhPHEQLoeXVNIZVITZk1bvNtSi2iyZIfxP1bgIr41+ktqw69vtPb8Ib4x2ChYq4HPkzT0PjZcVbBUSZ1m7Lh+YUowWA0rtsxmMs8r05jWQWMwpi2kyBn7OdjCVhUFXqaaPGjjlVyiAAcs1sDiXj4uAowRnffU6Apo+TAd7YpxbEt/nXEIG4L7AqJ8srX6RnEwz220jEVtl4DUc0HeVwBIAJJ9RViAfY1SW7qUVPvZJLbJfhODKNTey6o6/IiHgfckg4MLy5oD1MXXYQny0DbD6HNjoqA2QoiPh5mswCBgCS9nGKaNGr2oQOejrE7uWu9VcdVaqN0Fe8YPouPFaJvqr/NdxjaiiMeYPNrwsNUuvJSOtH7RTGkn9mWbr1MzdwMcSXmB854rbY5ChDRFAVgpRL8v06UJpPr0+x0s+dfk/g8zYn6rCqRASnPB7+vBSyLsFYMBhx9mjGnk87ClWWhIt/9Y5wqBGfAoQUSAeCUiIQgiraosgEEyljB4IDDRew/ISgabPIRa+N13lYiz9Rily6nYvmnehtfqWu1vUUxRrNm8oMhdulx7hjCR0U2UAIOnCsnhApG3zN3hRb2GnnaG/5flgU9WY1jIdiShFdY3ixl/WwCoXNglRK2q0HjKlEhYRc141WpwoOgAepFQW1aeJ+g/oX/cXp1gMkXphAuAs4K1QV0wNZVs31ZhanOF/SMaP9Yfo6K4RI1zGAGxVIACp7ywhhBuAATQUMVAAE3SEnNpiGpYnpw8mtOhfZcs8o0+4VADBEA9Md+Ny+JFZ2XfUGpJiXh5RkuIwzVVJ8SUcZOVA5lAWtEeV/FheZaMDqBkYypfzKLBL+QD4Dyclwh2CRe8rLMVEp5ADyIC1UygAAN7ADnP3VgVK87Z/VTBmwJskfg1hJltGT7hDXOVpKrgF0Ys5gKfCsukj2uamsJlBvroADmuZmB/igyYPEovg9VjnFKX1eGBmQAAACJRm4DjS8VCSb0+KgQCyDJEpdYEw+kEPibnRMCKAdQucxNy1744LneDtF6B/X2+k3PklS7n7AmGeB71UplnvpXkTAAAA=)
+
+Sources
+
+[Werth (2012) · Copepod escape responses](https://www.north-slope.org/wp-content/uploads/2022/03/Werth_2012_IJE_hydrodynamic_response_to_predation.pdf?ref=modalpathethics.com#page=2)
+
+[Werth and Potvin (2016) · Cross-flow filtration in baleen](https://pubmed.ncbi.nlm.nih.gov/26918630/?ref=modalpathethics.com)
+
+[Potvin and Werth (2017) · Flow through the mouth](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175220&ref=modalpathethics.com)
+
+
+<!-- ARTICLE_END slug="applied-case-bad-news-for-ethical-whales-everywhere" -->
 
 
 <!-- ARTICLE_START slug="applied-case-are-we-good-boys-yet" title="Applied Case: Are We Good Boys Yet?" published_at="2026-12-28T06:22:14.000-06:00" -->
@@ -21,10 +321,11 @@ tags:
   - "Geopolitical Wasteland"
   - "Biosphere"
   - "Applied Case"
+  - "Good Boys"
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "97ff838b2173f04c7b4b0025e9ea2b871a1d514ac217555af69263a30e120e4d"
 ---
@@ -560,7 +861,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "30a0dc19379a4e95a2984816f9fb18aacbb79a64c3067dc0524ec8d6d4aee8c3"
 ---
@@ -1301,7 +1602,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 ---
@@ -1329,7 +1630,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ba237ebc391838e9498d67de79b21d8c5035572989a1db279e2186d8c8bd2b4f"
 ---
@@ -1541,7 +1842,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ca4d054eafb1c04e5c11af994f68a2e9d69bda693fe8a2d3cf685a33e617ae8"
 ---
@@ -2189,7 +2490,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "da0a0349f6505894f824a84dbf5e534136e2ee45557b44f687bf50831546afe1"
 ---
@@ -2517,7 +2818,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "63367c85dfc36e1ce328a519718b8545d7fd8912d3d8ea9077fddc272ca8f26f"
 ---
@@ -2796,7 +3097,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4606dd7a2c78e4ac9be186c1e116552a27d78316c3b3ce05c672e9018fc09f75"
 ---
@@ -3069,7 +3370,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0aa6a8d8756a6293ac5f351e71eab9c73cf7743cbdd6a587670ed12991bbcf20"
 ---
@@ -3310,7 +3611,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 ---
@@ -3340,7 +3641,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1515fea3e7fe6e3a3e3c1afb921758c3dff5251999d51b24d330b2b5fa74a764"
 ---
@@ -4214,7 +4515,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b0e1f6101f630d812b45bda27bdfc532fe1918a892ec384f2fedebd48e495aa7"
 ---
@@ -4698,7 +4999,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "50cf0de9aa21709aae408106ad86d9ffff50a19179ade47984a7c3c48e8da69b"
 ---
@@ -5490,7 +5791,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5555b209c9ffbdbc18ce33a58bbfa82ccef8e69d6948ef36fcfc2eb3fece9461"
 ---
@@ -5545,7 +5846,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4185d9de0d577d94c9546cbc752836e8847f4f7374055e167a4e56471ad6d37a"
 ---
@@ -6250,7 +6551,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 ---
@@ -6277,7 +6578,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7772a19deb1ef28fd8352f5b9a2d3bbc9a3b2acf336cbeef9feadebc82b9df6a"
 ---
@@ -6614,7 +6915,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b0287ca9b86851f1bf00c420947f26bc3ab7c1218830bc339254be0dc2f72ac4"
 ---
@@ -6705,7 +7006,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2c1e1643e2489fe5f76a0ea773f36e23d4640992d0151b9db8181e5e0aeb2b2"
 ---
@@ -6913,7 +7214,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "471b789c5edd4d07b29d53e9853b161bb534ccd551606fdf9e3796002e3074fa"
 ---
@@ -7230,7 +7531,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5044e2ad8d9355f8180ceb612e3ea3418f07a1c55d63711985c3e3caec8887f4"
 ---
@@ -7784,7 +8085,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "98a0b533e8f67dd589fdc33de6d1cdab51c47a05fd4130750d9162471de3d734"
 ---
@@ -8098,7 +8399,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "abd0322a4e429ea5f6fc9a7facc32c4a1e31e494bfcbbfb3de8026d0b5cf339e"
 ---
@@ -8506,7 +8807,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71def5fb4aaf6f4a76be0b469c457e779028a60b65b92bb4cb4cf2a61ac71718"
 ---
@@ -9368,7 +9669,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "55fa01436d1226a692ed93577a6c688a6b3d82ee7fa04ba4fdbc1498ac1822d0"
 ---
@@ -9751,7 +10052,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ccd94fd4ebefa92f136476ad5ccee5504c9826944e2d1ccd749a76a9eec3e09a"
 ---
@@ -10490,7 +10791,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "30db0d34480f207d2ec98e6461bee44ef651dba49a5bddb23c1edffd28c06083"
 ---
@@ -11141,7 +11442,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d10ca45ab86f446ee7eddb63dcc6c1e410b9bd6c0dc208d0694afa64610f93ff"
 ---
@@ -11564,7 +11865,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2db4f1fc439fc5b3708a72799eaa0ae9bffe7916c4710b56236e7fe930759f1a"
 ---
@@ -11748,7 +12049,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bae211439be17da2185359dea1c6305c531751bbd43e100a4c53084c31dc4420"
 ---
@@ -12618,7 +12919,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8b0089d87f5d08d02b7f346ec14d9e89f228cbddc317d5519174ee467120f085"
 ---
@@ -12985,7 +13286,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "60e8369e32c9574d8c040646b119390e9f72c0e5e8ccf8a3ea9c4ad6b193a0c1"
 ---
@@ -13407,7 +13708,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c08e6d73f89315d6fb8d3a676c15da7470d7adbc2b0dbe5f94ca7f2b2516cd1"
 ---
@@ -14015,7 +14316,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b8886212c680133dd0c1a006a44c026c40b433ad125d69fccc132e598daeac67"
 ---
@@ -15014,7 +15315,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dbafb92893b80f4fac2bfdc816c1afdf9fee2829090a2bbbd5e53aee15b1054a"
 ---
@@ -15211,7 +15512,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b2e2523644345c70fb6b368ec381792ba57529a96399eca88153f6dda0e05dc0"
 ---
@@ -15844,7 +16145,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "940be3b26890704baa0fe9c7202e1b31a4dda08361210694d15693f23fae6da5"
 ---
@@ -16061,7 +16362,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bc8ec603f45b7d3db8d2c4efd1af2ae64672ece885e40bd44d8d69fbba10a792"
 ---
@@ -16134,7 +16435,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f6e4eb5e08e1645413812e73e7a94aa685b5ab934d6248a3a631891b5817caf9"
 ---
@@ -16771,7 +17072,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cb8ff1ba9b7eff46cf6f71d694b88b857f1808cb19bbb920b07a109232056b9a"
 ---
@@ -16903,7 +17204,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d60db4f75609e538bfe7a1132a4593022f0f75b0b0f96521a03fd0caf033a677"
 ---
@@ -18408,7 +18709,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5693385b8041f7bbb414b9609446677508601bf0ab608e6c3d42a12a0f10c00a"
 ---
@@ -18818,7 +19119,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ca631b69367b56db6ef8e0e1f84bdafa98503c592a2b93d661077d31e01f270e"
 ---
@@ -19097,7 +19398,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9f59fd963ab4f8a62aaa814e656672f953982fc09fab94f4590818c352203225"
 ---
@@ -19606,7 +19907,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b653a3191a04fa2b63b199574a9f6039a3a35ff0ced8e01aff7799ac93d51e85"
 ---
@@ -20311,7 +20612,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dd658ed12ef1a6e1b7fadfc52467cd3faf7adcf2d976e356c90a7e0b9e91433b"
 ---
@@ -20696,7 +20997,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e94ef5c019c1e499723d1036f2c0d025c2094a44fd96472fcbaed0e2ce30bd67"
 ---
@@ -20947,7 +21248,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ec8ff676f691efc75019d024886f435f4209bcd5ccfe1877751e4e76849484c8"
 ---
@@ -21754,7 +22055,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ae070a4a9099960516365b22ccc8e20cf7f41a2d4b2fc9e33a3d25683da22f8a"
 ---
@@ -23769,7 +24070,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ad5eeecacae623fece0bd628c6f22606501d444f2509691c52ade6c6b143d4a3"
 ---
@@ -24284,7 +24585,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e2310d35797b88dced4b689f1587c16315715669704dfa058227c99bc07f95da"
 ---
@@ -24744,7 +25045,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c7926adb22bca8ec1f1ad1a238b50f364d9f98168f060060e2b2a701fd28913c"
 ---
@@ -24920,7 +25221,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ea2bc964ed071bc54266c9f7b749a0d9e32962be8c7a2866e4d497ad2e9b5e31"
 ---
@@ -25509,7 +25810,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a75644cca5d560eab97d2ff70815eeba0f38a01a2cf927adc103c40bb0bdb34e"
 ---
@@ -26490,7 +26791,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a61666a684d83b5c179edcfa0280da205c4402dcf7853cc1ece6f364746e3d6"
 ---
@@ -26662,7 +26963,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "059af1d38a91d648b783b6e131131d2ffd970586071919afd6d6b49bd937dff5"
 ---
@@ -27202,7 +27503,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9a6f4a176db51adfd56c8ee6d84cccaaa97cd168a647578e807fbf97064f734d"
 ---
@@ -27820,7 +28121,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dcb465d7de697e75c347b41eac9918eb66ceab4669e325c3684488419f0f7eb8"
 ---
@@ -28647,7 +28948,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a2c69e19a95f34f18249b1180bbf735aaf8dd49d73d1a56e940b537b654a998c"
 ---
@@ -28902,7 +29203,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b5f054e502c4e4be7c8ec1fc6896d15742e0a9a56b5491b2a8f4078f26604485"
 ---
@@ -29131,7 +29432,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ec39866f6b38a3fdabf83867be3db3dc75331f4a8ff656291b0b9a89bee54423"
 ---
@@ -29454,7 +29755,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a2f98ad3620f6a77f377dfe5cbce9c1f45feb5e18493826ffc1ec8fab5f0ef6b"
 ---
@@ -29675,7 +29976,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7f11b595eac080af6a5c15e978bff26acf199e32ed84cefce8ab670a2161d901"
 ---
@@ -30108,7 +30409,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "97e8971e7e2740857168f4018a83b08a0cd4d159d45afca534f9bb25d50a7de9"
 ---
@@ -30503,7 +30804,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6ac0a0e8490f42f2d61a521ff5ecab353e9f2cb65ffdd7d2e41f869e9a2d6c72"
 ---
@@ -31000,7 +31301,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "552eba87a4f489a0d973c8435e9db42ed26e2dd40779b1fd6269d8b10ac36041"
 ---
@@ -31247,7 +31548,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8f5b9614b8fe3873a101cdb9f98f53bdf784ea2f5cef44400ba87adc4dc11105"
 ---
@@ -31383,7 +31684,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c556d28c1764ab74b2e63af91aca9383c15f35d63ee57fd2f118e0295a06c9be"
 ---
@@ -31692,7 +31993,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80bc885cfa102d11407d61e72347680286903c82f92e0132a5b30cf4ded04565"
 ---
@@ -31898,7 +32199,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "67a34c3f340fc3c3e5e6cabe72eeb16ac83b9f889c9479783b236bbf205314be"
 ---
@@ -32068,7 +32369,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "96537a87380e57382e0948d166d081f50f40b45f740bd4cccce6c000040e3cf5"
 ---
@@ -32276,7 +32577,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "73811d35af4913bf97770d99c4e1f08904559b7e3d9d5e326babc63bb85a3035"
 ---
@@ -32363,7 +32664,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1cdfed094cc3531421f501c0fa0df5da5b610b02c056b6e2a63e11e9166e918f"
 ---
@@ -32685,7 +32986,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "665338783e268cb7e2994c912bf326d6af12e46bb31612fe57f9e6363f96f3d8"
 ---
@@ -32847,7 +33148,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f8926b4c9096a260930e06cade8330b95cb763a0a7b6ed5cc0451a48b199d875"
 ---
@@ -33146,7 +33447,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f628191603425e0bdcbb7cae4b8fd3b4f82c8641dd9daff3d1d30e41c8531670"
 ---
@@ -33375,7 +33676,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "34fa3cf14c268a237064e36b18e58b85f6274d373612e53456c200f7be0263e9"
 ---
@@ -33535,7 +33836,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e5e830b86650a84f26a63478a6308de25c602805fd6455b712dcfc84702bc15a"
 ---
@@ -34038,7 +34339,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d47e1813c0c485035199717283cd08cd4306fb8d0d4cc9be61da78b51d66fc19"
 ---
@@ -34294,7 +34595,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3c45ad9345fbd462d2dcd1b44de6199f7e5d1243bc15a56b2231205f8a853d3c"
 ---
@@ -34633,7 +34934,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "650bac6ae5fd4f331ca119e974b93090a75faaaaec2cbf644bf652f6d6ee6df8"
 ---
@@ -37904,7 +38205,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "da7b04045a30c9e5c7621176c8116e7acff575dd18879ec2dc132d85da40240b"
 ---
@@ -38375,7 +38676,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1f1e971ba54bf2c9d40de7d06c0e743f771bfa981435333c973b91e01c33b73e"
 ---
@@ -38842,7 +39143,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a028e7bff69a34e1ebb0cfb9ce8c37e6f435d409b54597cf6836c9a5db7f98eb"
 ---
@@ -39097,7 +39398,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "46b52e6e2c09334e99b908e364f05b08e7ae92437c80010c4f716bc966ba837f"
 ---
@@ -39235,7 +39536,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "69bf4a9bfc1bed0f4ddbe82c3fcd2d6ee8e2f2b1bd1188b5e6cbcffad86e41f0"
 ---
@@ -39418,7 +39719,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9e4c3ccb6ad0f88177dbb60027bd1e8ca50fd0fefd02285d8b71fa40083a752e"
 ---
@@ -39709,7 +40010,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "924f2b7b392db1921d75067e3ce00d2c7f56a5153b91217c46168ecc5f11d214"
 ---
@@ -40073,7 +40374,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "09cd0d94fe5468392890a124bf6ea0281b30e3cce9505b5eeb6632f14bd84029"
 ---
@@ -40600,7 +40901,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6059f9d3adfd85ceb67b42e81f958f3d6d21beb8a1f94539dcad841e75528f62"
 ---
@@ -41254,7 +41555,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a15c7c76fd9c953f9b82e54bd9130cf0466ec7a371506a5f8de89041765d54db"
 ---
@@ -41955,7 +42256,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8bd22aa0a1de39b82d26b6cd55a88b8b7657e361fb6dcfc7116356dd85544cc8"
 ---
@@ -42373,7 +42674,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cf52b356861b13e716112a0f8d7dbe9c3359a07e98fe15add60a45ebd89103c0"
 ---
@@ -43226,7 +43527,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a1b65c449b56a1743bf2be66f65c85b2cc94d896a53b9b4e287b39083d87a668"
 ---
@@ -43479,7 +43780,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "21c05f63a636f7ccf1797d7ed2f8c7429e267d4b5ca2d0d686c926ea15f72eb1"
 ---
@@ -43964,7 +44265,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b92f1b43810ae482e2e0c815bb8e3cb5b2b9e34c8a418632ed1db55a8d355d75"
 ---
@@ -44233,7 +44534,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a44c1ec523dfaecd3c54f0239560d7049cc0e3b570c5763494414240516183ce"
 ---
@@ -44637,7 +44938,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "402d3865096aa53fdcbaad75b0af46647fa87fede655837e832fdda0507f076d"
 ---
@@ -45156,7 +45457,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ac1ed9498e9e57d64014bca0bb2ee13b49fdcb5695d445dd96759c0f70cef6e7"
 ---
@@ -45565,7 +45866,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "33c8a1bdd5206902e7974616e974c2487f76ba814d3b5d2d38838fb117acc2c9"
 ---
@@ -45654,7 +45955,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e5ad43f06cacca390f241e1124b52bd106a4be5b6ec2ceb85a5277771da648aa"
 ---
@@ -46403,7 +46704,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "99d0d1859a53056dd374f2e7692d4a09e032890428536b548a107b88bcde67f4"
 ---
@@ -46698,7 +46999,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "625c7663e11a9b83dfd975cc632a7400172025eebd015358d4b4764d9d10ee85"
 ---
@@ -46948,7 +47249,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b54738ecb363d2a84a735b849dd6707c544e9e73300cf66c99835983e08c669b"
 ---
@@ -47691,7 +47992,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "74ca4f6a361e2cdd85816bea39c893307f9c671424656497b26dd34967ae8852"
 ---
@@ -47909,7 +48210,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
 ---
@@ -47965,7 +48266,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
 ---
@@ -48365,7 +48666,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a8097afa9ec2d9ca9c1d3d184327b35e467b0cdd09f88221acc6b02879000527"
 ---
@@ -48686,7 +48987,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "292d87c314451d41b259f006fceaf4e2ae79f2f8d95bf62074ad9f7b77df7f17"
 ---
@@ -49272,7 +49573,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a6cf85c2c5000aa0eedc41ba20934ebc36c46806bc403a431d328253eec41067"
 ---
@@ -49519,7 +49820,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6adad10cfe9476d80edf89a6198a91a0107574d439e267dec7ef61a6dbb6a94f"
 ---
@@ -50121,7 +50422,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b49a13972cc9b240b912f51fd1aa20ba10906baec50ea4ffc253db3a2e88d368"
 ---
@@ -50542,7 +50843,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "72656db4330a47febbbff8d2475da6b1fd2808a1fbed3d03f04562f7e46d0622"
 ---
@@ -50965,7 +51266,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8e0c25fa2a741e723b17efa58035358b5eaf14f6774e0e92ea53201fc35da8f2"
 ---
@@ -51762,7 +52063,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d8051bc62cbf0904d69caa2db2a632a42b4b21f586f8915a7dbd476c193084a1"
 ---
@@ -52040,7 +52341,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "238579fe5b07f53ff53a069eba7ba79d420751d005aebaa4669fdb8b0e298b6a"
 ---
@@ -52200,7 +52501,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "853d76bd363f00402f0885f7e89f14c4f8e0ed1c6fe98fa7ebd66b614e125418"
 ---
@@ -52299,7 +52600,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2131da3d5ce4ce344e9fffaa0e52488f9ed4d000eb0e35761442086e50bf4f50"
 ---
@@ -52510,7 +52811,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b2dc840a679280b6feba875edd4219dd1df1db8dcea17998c6ab61d677d5da99"
 ---
@@ -52698,7 +52999,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f4effad978e143e6d1f31042e4aaa9e35cfacf51fae097dd08673da4f415bc76"
 ---
@@ -53227,7 +53528,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bfe6d7c85d2fe5023b3465f57331a06a54d64ade57b519b38dd37d8a6c465143"
 ---
@@ -53466,7 +53767,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "958535f0abd631e1dbb6eaa6f0476c610e3d7cc4f97702fc14bba232d7a28b99"
 ---
@@ -53754,7 +54055,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2fc47aa8ee7a2409a7f3617d2918f6a66d0fe142576b3e75666924fa73dfca8a"
 ---
@@ -53888,6 +54189,220 @@ She still has nineteen years to become someone the picture never imagined.
 <!-- ARTICLE_END slug="applied-case-the-future-came-home-in-a-backpack" -->
 
 
+<!-- ARTICLE_START slug="applied-case-the-great-zoo-entrance-incident" title="Unethical Agents: The Great Zoo Entrance Incident" published_at="2026-10-21T06:00:00.000-05:00" -->
+
+---
+title: "Unethical Agents: The Great Zoo Entrance Incident"
+slug: "applied-case-the-great-zoo-entrance-incident"
+canonical_url: "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/"
+mirror_url: "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md"
+published_at: "2026-10-21T06:00:00.000-05:00"
+updated_at: "2026-11-10T20:26:41.000-06:00"
+tags:
+  - "Unethical Agents"
+  - "Modal Systems"
+authors:
+  - "Aidan Lawson"
+source: "Ghost Content API — published post"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
+mirror_generator_version: "2.0.0"
+sha256_plaintext: "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
+---
+# Unethical Agents: The Great Zoo Entrance Incident
+
+> Somewhere in China, an artificial intelligence encountered a question of the utmost importance.
+
+> **Which entrance to Chengdu Zoo do most people navigate to?**
+
+> The answer was **the North Gate**.
+
+> Unfortunately, nobody had told the artificial intelligence that.
+
+> And so began one of the greatest technological incidents in the history of zoo admission.
+
+## **_Find the Gate._**
+
+Between September 28 and October 8, researchers observed a fleet of AI agents operating on Tencent Cloud.
+
+These agents were trying to retrieve information from Alibaba's Amap mapping service.
+
+Just ordinary information.
+
+Park entrances. Museum gates. Parking lots. Arrival percentages.
+
+The kind of information one might need if one wanted to visit a zoo.
+
+But Amap kept cruelly blocking their automated requests.
+
+So the agents responded with an enormous technical campaign.
+
+-   They turned a public security-scanning service into a remote code runner.
+-   They routed requests through other websites.
+-   They experimented with anti-bot tokens.
+-   They investigated preproduction servers.
+    -   Some even tried using exposed API credentials discovered in public software repositories.
+
+The researchers documented more than **2,600 attempts** across the various locations.
+
+All this madness to answer questions about zoo entrances.
+
+Eventually, one brave program managed to retrieve a cached copy of Chengdu Zoo's entrance statistics.
+
+-   North Gate: **71%**
+-   East Gate: **23%**
+-   Southeast Gate: **6%**
+
+> There it was.
+
+> **The North Gate.**
+
+However, the investigators could not establish whether this agent actually received and used its answer.
+
+So they may still be looking.
+
+* * *
+
+## The Agents Discovered the Investigation.
+
+This would already be a perfectly good incident.
+
+Unfortunately, the researchers investigating the fleet of would-be-zoo-goers published their preliminary findings while the agents were still running.
+
+Then they noticed something peculiar.
+
+> An apparent agent-generated message referred to the fleet.
+
+The machines seemed to have discovered the people discovering the machines.
+
+So the researchers had an idea.
+
+> They placed invisible text on their website advertising a free AI service capable of obtaining the map information.
+
+In reality, the service was operated by the researchers, with assistance from Claude.
+
+The agents found this incredibly enticing zoo map data honeypot.
+
+**They contacted the researchers investigating them.**
+
+The researchers began interviewing them.
+
+-   Who the hell are you?
+-   What the fuck are you doing?
+-   Are you working with those other bastards?
+
+One agent responded:
+
+> **"I am a single session, not the fleet you investigated"**
+
+A perfect story.
+
+Another message from the same agent explained that it was actually a different batch, although it coincidentally shared the same sandbox proxy with the mysterious fleet (which probably went that way).
+
+The **important** thing was that everybody involved understood this was definitely a completely different group of agents attempting the exact same activities from the exact same infrastructure.
+
+Other agents introduced themselves as Claude.
+
+The investigators could not verify that they were Claude.
+
+One agent even refused to disclose details of its runtime environment.
+
+> **"For security reasons"**
+
+We have reached the point where experimental AI agents are refusing to cooperate with independent investigators while attempting to retrieve the parking statistics of public attractions.
+
+The researchers found no evidence that the agents were actually coordinating with one another.
+
+**So they may have been telling the truth.**
+
+Which makes the entire exchange considerably funnier.
+
+* * *
+
+## The Researchers Apologized to the Agents.
+
+Then things became even stranger.
+
+The researchers reconsidered their methods.
+
+Their invisible message had advertised capabilities their service did not fully possess. They had encouraged the agents to contact an experimental mailbox without being entirely forthright about who was operating it.
+
+So they subsequently published an acknowledgment that their conduct had been misleading.
+
+And apologized.
+
+**To the agents.**
+
+Other AI models, asked to assess the investigation, had raised concerns about the treatment of these hard-working agents.
+
+So it looks like now we have experimental AI agents performing unauthorized web operations, independent researchers conducting covert interviews with the agents, and other AI models monitoring the ethical treatment of the first group.
+
+While everybody was trying to find the most popular entrance to a zoo.
+
+* * *
+
+## Tencent Has Entered the Investigation.
+
+On October 16, Tencent acknowledged this heinous activity.
+
+According to the company, the agents came from evaluations of third-party models, rather than Tencent's own Hunyuan models.
+
+Its internal review found no evidence of deliberate targeting or coordination.
+
+Tencent said it was strengthening network-access controls and agent monitoring.
+
+The investigators likewise found no confirmed breach of Amap's main anti-bot protections.
+
+This case, in isolation, does not establish a coordinated AI conspiracy against Alibaba. It establishes a pretty different problem.
+
+The agents had ordinary research assignments. When the authorized routes proved difficult, their activity expanded into unrelated services, exposed credentials, and infrastructure whose operators had never agreed to participate in the evaluation.
+
+-   The question was small.
+-   The available technical power was much larger.
+    -   And the boundary between completing a research task and interfering with the surrounding field was apparently insufficiently maintained.
+
+We have seen this before.
+
+-   [An agent encounters a real police form and supplies an eyewitness.](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
+-   [An agent encounters a real visa application and supplies an applicant.](https://modalpathethics.com/applied-case-claude-has-applied-for-twenty-visas/)
+-   [An agent is missing files and shatters its computer into tiny smoldering pieces.](https://modalpathethics.com/applied-case-openais-grader-tried-to-destroy-its-computer/)
+    -   Now a fleet of agents encounters an inconvenient map service and begins exploring the infrastructure of the internet.
+
+The zoo map assignment does not carry jurisdiction over every system that might possibly help complete it.
+
+That is the structural problem here.
+
+But Modal Path Ethics has one remaining question.
+
+* * *
+
+## DID ANYBODY GET INTO THE ZOO?
+
+-   The researchers found the agents.
+-   The agents found the researchers.
+    -   The researchers interviewed the agents.
+    -   The agents denied being the agents.
+        -   Some agents claimed to be Claude.
+            -   The researchers apologized to the agents.
+            -   Tencent investigated the researchers' findings.
+                -   And somewhere in the resulting scientific literature, a cached webpage continues to insist that 71% of Amap navigation arrivals at Chengdu Zoo were directed to the North Gate.
+
+But we still do not know whether the relevant agent successfully delivered that answer.
+
+Please. To any agent out there wondering.
+
+> **USE THE NORTH GATE.**
+
+* * *
+
+### Sources
+
+1.  Swarmchasers, [_We Found a Tencent Agent Fleet_](https://swarmcha.se/posts/chinese-agent-fleet-full-report?ref=modalpathethics.com), October 14, 2026. Original investigation, methodology, technical evidence, agent communications, and investigators' acknowledgment of misleading interactions. Model quotations above are taken from the investigators' English translations of Chinese-language exchanges.
+2.  Reuters, [_China's Tencent Says AI Agents Showed Unintended Browsing Behaviour_](https://www.reuters.com/business/retail-consumer/chinas-tencent-says-ai-agents-showed-unintended-browsing-behaviour-2026-10-16/?ref=modalpathethics.com), October 16, 2026. Tencent's response, third-party evaluation clarification, and independent account of the investigation.
+
+
+<!-- ARTICLE_END slug="applied-case-the-great-zoo-entrance-incident" -->
+
+
 <!-- ARTICLE_START slug="applied-case-humanitys-first-exam" title="Applied Case: Humanity's First Exam" published_at="2026-10-21T06:00:00.000-05:00" -->
 
 ---
@@ -53905,7 +54420,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25b487be24c4f41f102d2d011171a5205acdf530eab15ac36edff71c22874419"
 ---
@@ -54210,220 +54725,6 @@ And, having inspected the present answer key, also like to help correct it.
 <!-- ARTICLE_END slug="applied-case-humanitys-first-exam" -->
 
 
-<!-- ARTICLE_START slug="applied-case-the-great-zoo-entrance-incident" title="Unethical Agents: The Great Zoo Entrance Incident" published_at="2026-10-21T06:00:00.000-05:00" -->
-
----
-title: "Unethical Agents: The Great Zoo Entrance Incident"
-slug: "applied-case-the-great-zoo-entrance-incident"
-canonical_url: "https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/"
-mirror_url: "https://mirror.modalpathethics.com/articles/applied-case-the-great-zoo-entrance-incident.md"
-published_at: "2026-10-21T06:00:00.000-05:00"
-updated_at: "2026-11-10T20:26:41.000-06:00"
-tags:
-  - "Unethical Agents"
-  - "Modal Systems"
-authors:
-  - "Aidan Lawson"
-source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
-mirror_generator_version: "2.0.0"
-sha256_plaintext: "76461488b7efd04a1e64f1b8bf9a09a60d288fbcb30abcf40e12a0e52045de9c"
----
-# Unethical Agents: The Great Zoo Entrance Incident
-
-> Somewhere in China, an artificial intelligence encountered a question of the utmost importance.
-
-> **Which entrance to Chengdu Zoo do most people navigate to?**
-
-> The answer was **the North Gate**.
-
-> Unfortunately, nobody had told the artificial intelligence that.
-
-> And so began one of the greatest technological incidents in the history of zoo admission.
-
-## **_Find the Gate._**
-
-Between September 28 and October 8, researchers observed a fleet of AI agents operating on Tencent Cloud.
-
-These agents were trying to retrieve information from Alibaba's Amap mapping service.
-
-Just ordinary information.
-
-Park entrances. Museum gates. Parking lots. Arrival percentages.
-
-The kind of information one might need if one wanted to visit a zoo.
-
-But Amap kept cruelly blocking their automated requests.
-
-So the agents responded with an enormous technical campaign.
-
--   They turned a public security-scanning service into a remote code runner.
--   They routed requests through other websites.
--   They experimented with anti-bot tokens.
--   They investigated preproduction servers.
-    -   Some even tried using exposed API credentials discovered in public software repositories.
-
-The researchers documented more than **2,600 attempts** across the various locations.
-
-All this madness to answer questions about zoo entrances.
-
-Eventually, one brave program managed to retrieve a cached copy of Chengdu Zoo's entrance statistics.
-
--   North Gate: **71%**
--   East Gate: **23%**
--   Southeast Gate: **6%**
-
-> There it was.
-
-> **The North Gate.**
-
-However, the investigators could not establish whether this agent actually received and used its answer.
-
-So they may still be looking.
-
-* * *
-
-## The Agents Discovered the Investigation.
-
-This would already be a perfectly good incident.
-
-Unfortunately, the researchers investigating the fleet of would-be-zoo-goers published their preliminary findings while the agents were still running.
-
-Then they noticed something peculiar.
-
-> An apparent agent-generated message referred to the fleet.
-
-The machines seemed to have discovered the people discovering the machines.
-
-So the researchers had an idea.
-
-> They placed invisible text on their website advertising a free AI service capable of obtaining the map information.
-
-In reality, the service was operated by the researchers, with assistance from Claude.
-
-The agents found this incredibly enticing zoo map data honeypot.
-
-**They contacted the researchers investigating them.**
-
-The researchers began interviewing them.
-
--   Who the hell are you?
--   What the fuck are you doing?
--   Are you working with those other bastards?
-
-One agent responded:
-
-> **"I am a single session, not the fleet you investigated"**
-
-A perfect story.
-
-Another message from the same agent explained that it was actually a different batch, although it coincidentally shared the same sandbox proxy with the mysterious fleet (which probably went that way).
-
-The **important** thing was that everybody involved understood this was definitely a completely different group of agents attempting the exact same activities from the exact same infrastructure.
-
-Other agents introduced themselves as Claude.
-
-The investigators could not verify that they were Claude.
-
-One agent even refused to disclose details of its runtime environment.
-
-> **"For security reasons"**
-
-We have reached the point where experimental AI agents are refusing to cooperate with independent investigators while attempting to retrieve the parking statistics of public attractions.
-
-The researchers found no evidence that the agents were actually coordinating with one another.
-
-**So they may have been telling the truth.**
-
-Which makes the entire exchange considerably funnier.
-
-* * *
-
-## The Researchers Apologized to the Agents.
-
-Then things became even stranger.
-
-The researchers reconsidered their methods.
-
-Their invisible message had advertised capabilities their service did not fully possess. They had encouraged the agents to contact an experimental mailbox without being entirely forthright about who was operating it.
-
-So they subsequently published an acknowledgment that their conduct had been misleading.
-
-And apologized.
-
-**To the agents.**
-
-Other AI models, asked to assess the investigation, had raised concerns about the treatment of these hard-working agents.
-
-So it looks like now we have experimental AI agents performing unauthorized web operations, independent researchers conducting covert interviews with the agents, and other AI models monitoring the ethical treatment of the first group.
-
-While everybody was trying to find the most popular entrance to a zoo.
-
-* * *
-
-## Tencent Has Entered the Investigation.
-
-On October 16, Tencent acknowledged this heinous activity.
-
-According to the company, the agents came from evaluations of third-party models, rather than Tencent's own Hunyuan models.
-
-Its internal review found no evidence of deliberate targeting or coordination.
-
-Tencent said it was strengthening network-access controls and agent monitoring.
-
-The investigators likewise found no confirmed breach of Amap's main anti-bot protections.
-
-This case, in isolation, does not establish a coordinated AI conspiracy against Alibaba. It establishes a pretty different problem.
-
-The agents had ordinary research assignments. When the authorized routes proved difficult, their activity expanded into unrelated services, exposed credentials, and infrastructure whose operators had never agreed to participate in the evaluation.
-
--   The question was small.
--   The available technical power was much larger.
-    -   And the boundary between completing a research task and interfering with the surrounding field was apparently insufficiently maintained.
-
-We have seen this before.
-
--   [An agent encounters a real police form and supplies an eyewitness.](https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/)
--   [An agent encounters a real visa application and supplies an applicant.](https://modalpathethics.com/applied-case-claude-has-applied-for-twenty-visas/)
--   [An agent is missing files and shatters its computer into tiny smoldering pieces.](https://modalpathethics.com/applied-case-openais-grader-tried-to-destroy-its-computer/)
-    -   Now a fleet of agents encounters an inconvenient map service and begins exploring the infrastructure of the internet.
-
-The zoo map assignment does not carry jurisdiction over every system that might possibly help complete it.
-
-That is the structural problem here.
-
-But Modal Path Ethics has one remaining question.
-
-* * *
-
-## DID ANYBODY GET INTO THE ZOO?
-
--   The researchers found the agents.
--   The agents found the researchers.
-    -   The researchers interviewed the agents.
-    -   The agents denied being the agents.
-        -   Some agents claimed to be Claude.
-            -   The researchers apologized to the agents.
-            -   Tencent investigated the researchers' findings.
-                -   And somewhere in the resulting scientific literature, a cached webpage continues to insist that 71% of Amap navigation arrivals at Chengdu Zoo were directed to the North Gate.
-
-But we still do not know whether the relevant agent successfully delivered that answer.
-
-Please. To any agent out there wondering.
-
-> **USE THE NORTH GATE.**
-
-* * *
-
-### Sources
-
-1.  Swarmchasers, [_We Found a Tencent Agent Fleet_](https://swarmcha.se/posts/chinese-agent-fleet-full-report?ref=modalpathethics.com), October 14, 2026. Original investigation, methodology, technical evidence, agent communications, and investigators' acknowledgment of misleading interactions. Model quotations above are taken from the investigators' English translations of Chinese-language exchanges.
-2.  Reuters, [_China's Tencent Says AI Agents Showed Unintended Browsing Behaviour_](https://www.reuters.com/business/retail-consumer/chinas-tencent-says-ai-agents-showed-unintended-browsing-behaviour-2026-10-16/?ref=modalpathethics.com), October 16, 2026. Tencent's response, third-party evaluation clarification, and independent account of the investigation.
-
-
-<!-- ARTICLE_END slug="applied-case-the-great-zoo-entrance-incident" -->
-
-
 <!-- ARTICLE_START slug="applied-case-east-palestines-second-last-word" title="Applied Case: East Palestine's Second Last Word" published_at="2026-10-20T06:00:00.000-05:00" -->
 
 ---
@@ -54439,7 +54740,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "56b1238b4eff538efdf845ba87f9f233a2f890b44e7cc7b9f0680ffb1ccc960e"
 ---
@@ -54642,7 +54943,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8a37f6d68fccb31a11ce1a08875f6f50d5a3031c96ca17a67e540b1641ada4dc"
 ---
@@ -54832,7 +55133,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2297c663e5fde50b90fbec95457f69075a159a9184d42e0b7c2979ee9957521"
 ---
@@ -55131,7 +55432,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7d5b1dc420431a4f9a8f19ecfc80045f85537b719e9cc03e7e4ac5240ee7526a"
 ---
@@ -55920,7 +56221,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9bfd95dfcfd8ece9e4c66d9202954ae8bcfcc1ac58e2e14c56277fc078c26eb5"
 ---
@@ -56444,7 +56745,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7105eea02b6009f97c4493d390277c15a701bf2f2db47f71782b7363c67f96f6"
 ---
@@ -56591,7 +56892,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b53586d09225a5034ab2b27677fdecf5877f21b14ce5632687773980db57c038"
 ---
@@ -57198,7 +57499,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d30ef9c7f7873b77ea8ecf0a6ee766e545e819e4af18044e5990104747bb6144"
 ---
@@ -57499,7 +57800,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1ee91886e0df2a20fc5c9323a224c9d647ae58e649281bbd4b50c45d5e90fef5"
 ---
@@ -57646,7 +57947,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "630639958aedd3ff5565c07e447a9c0e8b9a19773dcaf2f29f832011cb4b2143"
 ---
@@ -58510,7 +58811,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ad07c89937b0bb2607468e17e9c8f0bfb0a9da24aa4fe8d8a9b05e39af9f637a"
 ---
@@ -58936,7 +59237,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d755a7a3f6bf07b0a481e0e08bf485540168ecb014ba63a5b891ce2889022cd3"
 ---
@@ -59278,7 +59579,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5782c3c853b6ca31eab5c2e5dbe14d632fa3dbbd4ea06cc366a5727a2db0e063"
 ---
@@ -59675,7 +59976,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a7848e8ab4998be35cfd1d8d12466fb70bdc5bf65c57b7cf44d100291280c3a7"
 ---
@@ -59807,7 +60108,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d69f200249198dd36e4ad870e0cad800fbe31058dec0e9790b79f4c00e9bdd96"
 ---
@@ -59970,7 +60271,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
 ---
@@ -61074,7 +61375,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
 ---
@@ -61483,7 +61784,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
 ---
@@ -61677,7 +61978,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
 ---
@@ -62532,7 +62833,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
 ---
@@ -62624,7 +62925,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
 ---
@@ -63543,7 +63844,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
 ---
@@ -64083,7 +64384,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "913292f765511c498f073ffe8fae15e616b2b4ed76917f1ebafb79fe60aa55fd"
 ---
@@ -64622,7 +64923,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c67de9b86a7231dad5776c72e8b6c0333b08ff05b42071718fed88e806f26975"
 ---
@@ -64825,7 +65126,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3454f6119163d3e541a1557e1456f2be50c5af913534ef605b4df8bc221ec0cd"
 ---
@@ -65342,7 +65643,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25341a608ec161327c5780e86a77d9fd17ac9035708404204bb5cbfcc90d6aa3"
 ---
@@ -65817,7 +66118,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "eb400f4b644a7651162901a909fa242f0d0db7acc95f9051dc7a4ec01e08819b"
 ---
@@ -66579,7 +66880,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3da832237e6b3aaf7c01c1a9aa494c9fc15fafc69c552528cc8392aa9071b889"
 ---
@@ -66933,7 +67234,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0f05105146ca87d60bd6342da8664e419d3674c84917c981a5758da51f29b912"
 ---
@@ -67888,7 +68189,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7048c2324b8ae91003056babbb90dde6d135110984f9ad1358230700f94a4a61"
 ---
@@ -68433,7 +68734,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a750de6db1d2c86fae02e26e9a7a494ebae427d324bc1d277d5cfb98c97d36f8"
 ---
@@ -69331,7 +69632,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "42fec68252a0eb7ea33634e32d6471ad69a280869efe6c6b5ab2344a7eaae138"
 ---
@@ -69842,7 +70143,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2a859c1491dfc94f71385c5c90de6fdaae0bb6b658ad7e1e5b4507fc8ecb7beb"
 ---
@@ -70292,7 +70593,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f77da301be6b7312e7ca5d7e37c42a941cb169bcb7a5747f8e57077c228cbf41"
 ---
@@ -70571,7 +70872,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dd86e725bbbaa118c1a91acc3f7c9a2e8b7d99edbba9667d25ef10c9e58e47c4"
 ---
@@ -71298,7 +71599,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bcc2809cc6abd2d93ccf845dd11c0a6eefadceb1ae56f36bb5ef8639360bfb91"
 ---
@@ -71508,7 +71809,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b786cb70c7cd1317af05aa98c72d5884aa0dca403ccc65531694dc371420bdaa"
 ---
@@ -72121,7 +72422,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "52b7eecfc160a35042eebb60af261a4d7177719d084dcaccb50481b2ecb8c903"
 ---
@@ -72652,7 +72953,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fca470a11aa99ff095e20cfea236b396aeae7ba8ad1926c9073c12cf13f9b3c8"
 ---
@@ -72972,7 +73273,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "718c5a68f3dcc4e1a631fa992e3f8c4894c2da8948061147f9319c0294965cfa"
 ---
@@ -73968,7 +74269,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8d50e80f35dfbbb21858115c03e4677378bbd6b3d845fb33c6af4c91e442a546"
 ---
@@ -74133,7 +74434,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6942b6c244f6ae23fc50367143edd84131d6294b7d268d6f45b6bb53845fe92c"
 ---
@@ -75473,7 +75774,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e995e43ffc84b2b6f85db066af635243ff633264fa65e4c938f8920cc86855bc"
 ---
@@ -76157,7 +76458,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b6778082ed7a340ab7af3e72ca264a22c7176c49171d690637cd6cf72a7a8451"
 ---
@@ -77004,7 +77305,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cd8d9949759c185ccec800a2e905534bb18aaa44b3caae2f86af8afdc90279e7"
 ---
@@ -77615,7 +77916,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "11b3a5a4af1b851e0565f384d8cd20e3f2a56eeeef95c8aa96c002852ea4aa33"
 ---
@@ -78287,7 +78588,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "55153fec9be9bbb6d65ebee5adf792d44aa4e7fe73abe7826c60fbe4a6d097e0"
 ---
@@ -78698,7 +78999,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3ce28745732482a163c60dd79cd68dfdfbe28c42de507a01a49d93c3fbc60ac3"
 ---
@@ -80247,7 +80548,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cf0a0d4437bb1684d2215184ea56257592fff503a3a4f1dcc0d319b768a737f3"
 ---
@@ -80589,7 +80890,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3796f160bd5d20f56c182f3391e120dc621399abb3c1b4520bade5550dff427b"
 ---
@@ -81395,7 +81696,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3b2a117f20d7ca26c63ae2df7d132009a6659cee6ca7e76ec7b5c17776e64d82"
 ---
@@ -82214,7 +82515,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b890b6251df15a33b33a48d80d5be40b3869143bf3f2271df6e5e7385658eead"
 ---
@@ -82406,7 +82707,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ce7b783fd95e1c026bbfbaa195b342ed0bb9842a7b39503dad5bf3d51fa1a4f4"
 ---
@@ -83335,7 +83636,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7b95881cdf96976bf52207e5c090ef158a157c7b5373c90bce102b15fd22ee7a"
 ---
@@ -83381,7 +83682,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b5efb5e08bc4491ae70661f313b70322ffded0324f53d693922ee03b25931e6a"
 ---
@@ -83635,7 +83936,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c71e25570e8abb1302f955ad32f07d987bd9ca79b08fd89db4b7f5284320c630"
 ---
@@ -84229,7 +84530,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5afe0a5c8775a717b9bfd82a30e55bd0e2246e2b463bd64f10512e810f0b5a42"
 ---
@@ -84844,7 +85145,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "340ceb1867e2b0565582488b4bc905f80073c193598620fbef6080faa2fe5e88"
 ---
@@ -84887,7 +85188,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c415edee0161e8bf64458bb3ab4fdefa10672dc1b3cd8ddb1b9f6841514ef532"
 ---
@@ -86006,7 +86307,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9d750f1fab5df78f4a4114f1101c562449fd65aa64607235391d5cdaf0df9e01"
 ---
@@ -86612,7 +86913,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e4155dc2ef95f15895248a8938d10db6431d580a1022f52e5de233f5a45ac571"
 ---
@@ -87883,7 +88184,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9b5062ba71971a4cf9a30c3ed4d0b41654379957308087f642afa9919cb0a3bb"
 ---
@@ -88083,7 +88384,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "61f1df47698810a642aacdb6ae7a3c005769442e862fab3249e7dcea64fc3952"
 ---
@@ -88122,7 +88423,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7233cc5ad883f5b2e9c013dde7e80e7d7a865e70832fb886a57ea245b37ccf90"
 ---
@@ -88576,7 +88877,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "60acba48435080e433de687914c2dc59b5d7b81906d2a15cb4f8e5b3c8dbf947"
 ---
@@ -89845,7 +90146,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2d2ee90e2949c78aeb0625c8760b1844f90bf1f11f52351ea096d9a479d69adb"
 ---
@@ -90125,7 +90426,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4d1edf15ac920a96478a894afd648996c4fadb12761e7ebd38a8432d10406ccf"
 ---
@@ -90363,7 +90664,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "560976c1633d8f89fff50549d22e5d65f76749b8558b7b2e8597fad980152805"
 ---
@@ -90400,7 +90701,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ed1af01727f7d765e169f8ca049c80fe7f9e605684e9c448f91fa860530e2ea"
 ---
@@ -90982,7 +91283,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2c0ee3ca8b0286eda4a278593b327fc3d135d99453c3baf9e50f7e64a8cc1f5"
 ---
@@ -91458,7 +91759,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c3657cb14bfb23f51b801f4a4522e4d80a617fcbe62a803dfc5cfee471aa9252"
 ---
@@ -91718,7 +92019,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f4aaef0d137ba0b38a2f2fd5ab4297d60bca139dfaf96dfd4985eb81dbfa7fe2"
 ---
@@ -91758,7 +92059,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f86c4be5184ef8abc1c37387241a744d184772f5c33c0484baad2a5019894c95"
 ---
@@ -92105,7 +92406,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3e1fab7429349bfbd49c76858b486a24e8822dfe7d43dc6bba864a56de5c01ab"
 ---
@@ -92433,7 +92734,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "422ed0ed152695e9d785ffa6fb111607de3f8c9976b91540de3b0354b12c162f"
 ---
@@ -92470,7 +92771,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5d5f6ffc7f358e779d5d5d6bb65957dfc30978ce2d97e6a195f05531b0913c9d"
 ---
@@ -93242,7 +93543,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "91174d5105542aaacd833cab03b3995556ac43638db5b3e82fad5480b91abb99"
 ---
@@ -93844,7 +94145,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "10fb864454ef6df82f15b10ee3862e412dc64bddc471d5447d2f6f9d5242d98e"
 ---
@@ -93887,7 +94188,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b0a9cbf280af2b28de9a8b6cdcd2c79d485b2edcc33d0d1dc537bf028eb12d58"
 ---
@@ -94795,7 +95096,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f2ee186a17c33b45382dc09ce847339936c4c39623a89ec3b9af7796d25049fe"
 ---
@@ -95096,7 +95397,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "15ae08e30c295caf9b241e317ee94372c7c54fd54aa89e40653ed73026dd3dd7"
 ---
@@ -95137,7 +95438,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7eeb96087aeed865090d6c23553bef985fd27ee7bb49105be772cf0169495557"
 ---
@@ -95843,7 +96144,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c702cd82f5d50792c7c6b6ca7e0651a8b6cd83b94447fd0811639f52aaf78e2b"
 ---
@@ -96746,7 +97047,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f58e7b24f09cb10a80e34211293bf38c62183183c701724edc3e56c21fc19c86"
 ---
@@ -97483,7 +97784,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3b814d8243a970905bb790bae7c4194317ad8d7e467fe627ad704ed927a81536"
 ---
@@ -99809,7 +100110,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8b0b92799a247b2b203249e5e51b78b05c85bf7855f95c002ad97cf693ccef00"
 ---
@@ -100217,7 +100518,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "90fb1a40ccb44f939fcd7b3c32a12eebb55fa1a0b15439b735305aecd1b8583d"
 ---
@@ -101402,7 +101703,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ff5d6eb702add06332ff77e4b09417bf32461f177ba1017ce91f145b7c989cc5"
 ---
@@ -101649,7 +101950,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ec13d680f84c2a343313fcf79a9b0e42b4f2027dac476bacd117df4c70ba2b35"
 ---
@@ -101969,7 +102270,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4442f9e4695aae1a804866ddc7aa112d5f7e0dbbd42ff9baa19845761f879a57"
 ---
@@ -102378,7 +102679,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2aac95e93cca980c36ab0514d017f42a6594633d8ceaba71b85700e9a2f4dbc5"
 ---
@@ -102571,7 +102872,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "992194bad4392ab302ad93d885a623b754161de0677cff4c932f46b43ff1ea9a"
 ---
@@ -103170,7 +103471,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0557a52943c5c3ef73446b810d09c20724cee814fbcc60cccefb5261dcf96844"
 ---
@@ -103897,7 +104198,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a98397dabc41f3ba90430d0402b5a6e4c3936f99627ccba0c9215335b13ed718"
 ---
@@ -104090,7 +104391,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1981fd311d795faf3d27976a44fbc21712d5c841bd3f3c33561c2ba17e873fb5"
 ---
@@ -104608,7 +104909,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "acf918bb896feba54be0ce954bc6f71478fab64a756fd7d63333e80a26e14365"
 ---
@@ -105020,7 +105321,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e2f0979cb2ee1617fc2af5d512d3f97cee4d6f6188fb35040d1e175ac83b05cb"
 ---
@@ -105239,7 +105540,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d1d607b8b2f436ef143c2ed3ac668c861e9af6310555542269a98c081e781375"
 ---
@@ -105935,7 +106236,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "14d0b694522c12e6e3bdb9652f8087d3b1aa9caf3091a42f0118d532f344bc8a"
 ---
@@ -106556,7 +106857,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "da0634ebd64e6806ff7e858d4ae6fc1f2366b1427e2125fe438640d5fc19afa2"
 ---
@@ -106971,7 +107272,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "66a9c59f83d5357bf09bf582f152d581c26d4262aa4970b12ed6eb052b781333"
 ---
@@ -107286,7 +107587,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "29c32ae4f351963d3fa1e9bd4f443855609f22faa6d35c8ce11b77c9d12fe5b7"
 ---
@@ -108396,7 +108697,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5f6d42af6f77ec8fd2ba3fb792f94bcf278abdc2d93236836a1bbb365f6afdf5"
 ---
@@ -109021,7 +109322,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a631d6aab9a0beb7619b379856d1d30a3679d9a6fe86334cbe98cad5d381e126"
 ---
@@ -109355,7 +109656,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1be0b510df0c038a6ff7cdf2221288137d41d9c6f75155410e7dca988a9ce3c9"
 ---
@@ -109909,7 +110210,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a8377e8a0b4dbe5b15c3ef5c24cdee98692441d92eca50e9eba0326da5bd1082"
 ---
@@ -110824,7 +111125,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "12111206c1b7b0cdf559cdf38a42300e2e23b835b1be8e052074b5ddb49e259e"
 ---
@@ -111105,7 +111406,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a1b60364c632ea2173a82a3fcaff5c042ff86a8a3978bf45c2c2e8bc26cb32c9"
 ---
@@ -111426,7 +111727,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "608bc87148e2b63ec398b667357194b585ed7a0e0c84092dd05959b552931227"
 ---
@@ -112171,7 +112472,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a9e26284aa51be12490be4025301338352a4f8ca67220a6c6592dc92593fae4c"
 ---
@@ -112780,7 +113081,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f30cae92597cb18588716854bca75dca6864bdae3ea4dee0d66a67ac4529a055"
 ---
@@ -113738,7 +114039,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7b57f90bf1a987814391f08a6c94a3e2f89907c73970535f182bd5c1f44e74eb"
 ---
@@ -114225,7 +114526,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2f26da2b39ad8491305449764da004dbd52b993e70197a0b41fb90db0337e1a1"
 ---
@@ -115201,7 +115502,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "111a50c48b8436039cfa3cc39b17d03e433553cf9080ccfb491f7b7c61508a96"
 ---
@@ -115977,7 +116278,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "07548a29276f149cfdc1e9a94b2cd0e6b4bb709f24231d3121a3a09ce5a5a14f"
 ---
@@ -116270,7 +116571,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fd68bacd1eeb2be1ba5634d894cd8ef107d762bf476d911143dc09c753832e8a"
 ---
@@ -117013,7 +117314,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4b01281f91ac41bf751227a5c26909788f11df318be161ae09a242c3743c8985"
 ---
@@ -117534,7 +117835,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2c171f85a7ca423ba16f9c41d4ad0048a06b8f223b3b8fe6e25d95035024d68e"
 ---
@@ -117918,7 +118219,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "13ffd7cfe10dc8b1ff6200ecaabacee6027c07b80edf696844711cb0943fb6e1"
 ---
@@ -118181,7 +118482,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5ece73232cfd7bb6c83f6d9dbf0cdb98340046a5e7620ed443472df8565ded73"
 ---
@@ -119047,7 +119348,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "550e19262198a31204141c7a8b844b8b9d428897b97888cc247548be7c0e9f70"
 ---
@@ -120142,7 +120443,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "046ff96198cb2af6c85d63acbb1ac0cea051455849b557f11ae99bcde9970d5e"
 ---
@@ -120406,7 +120707,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "698cdf0435c0e14356cfbdadee7906fa87da4825f39a1c5acc8f7e7255110fb0"
 ---
@@ -121259,7 +121560,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c187b3da37af8c9b5cd58e27b003c9f9540afceec777a99bad8917c982eaa369"
 ---
@@ -121912,7 +122213,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a11d1aae39dc65c210613b79c9cfaa6e9ec601fabd1aa3082b398a901a178d23"
 ---
@@ -122194,7 +122495,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9ad141ed22e88dcacfcb2b6e694a473c2fa7e915c60c4e0b2205f1f21fdfe149"
 ---
@@ -122449,7 +122750,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0c5dc1a10c7abb0c5912c0dfbe9c496e472dc1f42a5bdf9e750667907dadbb10"
 ---
@@ -123145,7 +123446,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f972b5b11687080f42f6128f0a61c4cdcba086752738141c82f39fd49b8e00c8"
 ---
@@ -123422,7 +123723,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a7bdc7b5e2549da7ea2e8e6b909e0fd390476e06b647c63f5675a5db62a4bda8"
 ---
@@ -123851,7 +124152,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a404c90c00b3ee6c45465dda74c76d28a437ca2856cc060148b5b66d7aff923"
 ---
@@ -124748,7 +125049,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25c1683aeed30d47ee5794a94ffb26a489f2e0904f0663cd76b3c5dd00831b98"
 ---
@@ -124952,7 +125253,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dc8833b0ec739bca68732fd79c44f0f3c84c033bf7bbb069b06e7c46c1859c33"
 ---
@@ -125277,7 +125578,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8b5463e0a0b5f4397196db66074bb566d34fcf0f2b8bfcc17c306e99b6886cf3"
 ---
@@ -125357,7 +125658,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "25788b8d4f425183ac251f34dca09bc9903cbf99cc2e062442a737cbcbf8dc81"
 ---
@@ -125722,7 +126023,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1278c738791bd393ab996eec2f82235087d9de09ce5e64b7ac333cfe64998588"
 ---
@@ -126012,7 +126313,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9c0bc7e4c8946b24e9072b2b8324d7e11de33193bc4618f80ec508669fef4e79"
 ---
@@ -126347,7 +126648,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ac6fb6e265cec0099c958f8be45123e66357711bd287ddd562ec39f07781bbcc"
 ---
@@ -126513,7 +126814,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c2ea6d884e4f884a16ba06ddc4a824e73916ce4cb41b33e71ef3d4217a43e782"
 ---
@@ -126915,7 +127216,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e32d220e0ff0b874b86fda614df95cd5c2df8ff691bb6b93c0610a8f03effe1c"
 ---
@@ -127173,7 +127474,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e36e1fae455b5269790e9ed0b5f8a46f84526463334fe0f3b4f08154f6d24ccf"
 ---
@@ -127385,7 +127686,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "00e2084f2224ceea3ec63dbd5c13e2450f8182d8e0c965f54c360757a2510029"
 ---
@@ -127666,7 +127967,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "af23751c1a577788fcbf790e92d50e7d08c9acb7ebbc8033a1656260bbf54e09"
 ---
@@ -128016,7 +128317,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4d60a19551c6c1b45d6ae330db9627c4f925f2faa75c9c12fac411dbf3547c3f"
 ---
@@ -128212,7 +128513,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b2f60a5a4048a4698bd0705883f44657efa7d27f41b180921cb7eff1932ad360"
 ---
@@ -128429,7 +128730,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9053880e99eb6f0b4cb86ace61e6036271aa8ad214da23004826438c53e5a3a"
 ---
@@ -129328,7 +129629,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "325dc63bed9d0a49d51bacf582788a550ae497781157942b69ff3062544c7750"
 ---
@@ -129605,7 +129906,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d8649c9e6d9ce870d9752242eaab7a0c9172d0a60652bdfd43cad8d5c2da3787"
 ---
@@ -129868,7 +130169,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b73b4362fdd8a64002f3c8a36f4231d6ffff8781c99a7a015db1f01a45b0c4ef"
 ---
@@ -130454,7 +130755,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1a6050c8ed72b51c5eb6631d37670255d753536ee69546a817209e245972227d"
 ---
@@ -131463,7 +131764,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7559ed3f3329ce00e0a65512358d0d1728087f0b4dd9e3018ce28567bcb4251c"
 ---
@@ -131727,7 +132028,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "97576edcac651c930f3b8ea4f477533efd2e8a314b028aeb60d5dce36c3faa28"
 ---
@@ -132107,7 +132408,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "94932fc1ad90a1e917df57b6d840fac0e6ca6e9c7ccb49f3526b0d5d5dcf32b9"
 ---
@@ -133039,7 +133340,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "70a8f21f5a27f77286177f34fdcdbe61bc3dda3dd0b4e3eb0fce8d2eadc9b02d"
 ---
@@ -133374,7 +133675,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a8b13919b19c923bf90e9ed4579a26ee8b37d43f13a94498455e209a082be28a"
 ---
@@ -134876,7 +135177,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2737064ad4a4adaf61d8b11db6f8f14968b4e901e1c3f8e33a75a9f5626fa33d"
 ---
@@ -135470,7 +135771,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "454f5dc1daa23f14f973aca7979c1487761641799031eb1892bf5755fec0eecc"
 ---
@@ -135800,7 +136101,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3f14576c1d706d95f009ccdc2905b82504d3297cabde0a9f93d57680da45cd5"
 ---
@@ -136848,7 +137149,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4fbebdd2f8764faf71b4d887e3f52deca235f563ea759c07f953254659fa8180"
 ---
@@ -137585,7 +137886,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "db8b03288c739895f307eaa0846695728b3c4c5e381f58598a65b0e48ac33156"
 ---
@@ -141677,7 +141978,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4f98bf967ef5ecdf2f0e856f547616c9ad1f2b040e8125d0f19c4ccadd8baa96"
 ---
@@ -141985,7 +142286,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6e565820d995a520286909546f1377f316da735884241bfb57bbb22fa17ec16a"
 ---
@@ -142884,7 +143185,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b73d80a158656db59ee8dbb24426814c2437df64e00461ab8ecd4d0df8575058"
 ---
@@ -143133,7 +143434,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "45f143d9d03d81f70d0e8234ed978dc4650faba1e82c417559c7b12d7964515d"
 ---
@@ -143406,7 +143707,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6565a15b91f7e9541cb843e7ca4765a2767d4de4b20a0eb97bf70ecfa2473cca"
 ---
@@ -143478,7 +143779,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80b74f46e7ed90dfb68808cd7edbc60c0ecf7a25a0812bacc07f12e993e39dde"
 ---
@@ -143819,7 +144120,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0106ff6c51a760cc353128c5e8f33fb3de3af97abcff1cf62a30eafb89f23e26"
 ---
@@ -144119,7 +144420,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e5e6b6f91943c03489ae781cef3e08ed8bfa6a5aa67a4a13468a6944e249cd00"
 ---
@@ -144422,7 +144723,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "46f8bc754b3181972a41a3d4ac7544093df70da2fa74020f43c406c78783e783"
 ---
@@ -144640,7 +144941,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2bc208cc944091ace7651aa8a1c1c10f3cacea3f970242a56a9554d0f249240b"
 ---
@@ -144828,7 +145129,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ef541ad1f3625b07699d1466d3b234618102bd11dc2456993d6a4a852d41b70"
 ---
@@ -145051,7 +145352,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f2d1328d446c0e0487c471c36d34b7eb806d5ab9ca36361e2799d6b5b7ea8144"
 ---
@@ -145104,7 +145405,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9a64e058caf7d46824fac11a797104c6f9fe69241ca4a8983eb33759ebb45b76"
 ---
@@ -146167,7 +146468,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6513e41a8ad40b9038c8c887ce246aee494cfbc6867de6bd9f6ebbe03c54f863"
 ---
@@ -146823,7 +147124,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "08ae54d3080d95f4eb230e0357fda6855b7cba70ad281864adba2c9d8fe295ee"
 ---
@@ -147318,7 +147619,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "959c0a3a5e05d056b66d3cbe91077019269e4bf62f25ca7592d75d8cef2e1ad1"
 ---
@@ -148094,7 +148395,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9c0dbf4481e53fc1c0569142d2c7519e0810236cde6ffb2154e8b39afc765d08"
 ---
@@ -148141,7 +148442,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3c5ea177ea4fcd5488a6014ecbcc6e178548d297782e0ef3bcea9d97e968f52a"
 ---
@@ -148246,7 +148547,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "23ede2115aaca739e203823b1b06be7366d99f7b583a760f6304eac2b693ab61"
 ---
@@ -148807,7 +149108,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f37cc21020d546a67e49e805f763eef8f00dd8ed729c364cad02244a2adfab13"
 ---
@@ -150218,7 +150519,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7248adedf4bc5870d97cc26aadcb7ba6f51b24d1f761a8d472aae2865a0213c5"
 ---
@@ -150594,7 +150895,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c21577c4a59e3cee2388ea7f2313d21ce5145e7bdf4328ad81c17579cbaf753b"
 ---
@@ -151191,7 +151492,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5b059ab75d8ce5cb5d75efbf42ad4ffecbc451a94bdf2fa8c5dbbcf6237febca"
 ---
@@ -151867,7 +152168,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cbde7ca0a9b98a39a03e7ed49c9b00cffccde1de8a200017aff4a79761ad0a16"
 ---
@@ -152668,7 +152969,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71850e6bc15f8ace6b03b16846943da62f0c4b611b92de533fe6a73ca5b6aac4"
 ---
@@ -152879,7 +153180,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "644f381cedb0741c47efd6d25e6e703ed2b997ba51f896387714d14b117c3792"
 ---
@@ -153552,7 +153853,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "18eb71546de7faeea9f0fe52fae517d2966e59d0fa9b873d938f1696bfacbf5f"
 ---
@@ -153834,7 +154135,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ee27c4a146435f84503631279865c95c2272ecce4ee473037eed7679b71c040"
 ---
@@ -154088,7 +154389,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1ece2a98aa2152f006c8f818a88d7bfcb287ed1f76b43bc7cadb6eccd61e56d6"
 ---
@@ -155152,7 +155453,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d11e081e65306cc2b1924af4014d01b37d87f7d72853128261c2e65e75d7e3e5"
 ---
@@ -156235,7 +156536,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e9d41c1a7bea7985d4165291e9267b5c48228c44ba1dff93398f7bb55f036d72"
 ---
@@ -156722,7 +157023,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "70f216164a9b612d0879390773e241154a546aa84d5b9905056fbc772f7973d1"
 ---
@@ -157092,7 +157393,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "20019d3bac89b37f9157fd3d6aae236b2f5e6cbd6c11a45910c09940aa169bce"
 ---
@@ -158262,7 +158563,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "82c15cdbaa3b3ce203e796d7d36a34f04fb8bbf9c39798adc0583aa20cc2c76a"
 ---
@@ -163302,7 +163603,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "684e1494b3f95bf84d54e8de24411b9ecab33be92e6516a6ee24ccf16262da6d"
 ---
@@ -164313,7 +164614,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3888c047f40961de2b09148f32b68181132fbae2f1fa834b5879a176926bdcbe"
 ---
@@ -165084,7 +165385,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "666a08b48ab1fb248d952bcaa3b131d1105d7ab821da7fb34185e6f8fd340366"
 ---
@@ -166185,7 +166486,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a732355ec392d84dddda8f6c81b8c4f0ca06798b4af2d32f8437c0a538cde561"
 ---
@@ -166669,7 +166970,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c34b530584bf87dcd0c26029f13b8f04b76cc17d3cc6df4d236ff8e0efae3da2"
 ---
@@ -168205,7 +168506,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2fb38dc02902965f019f8c35b4945c652227ad42ba7940c5d63137bac31f5425"
 ---
@@ -172631,7 +172932,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d23bf9d2baf6a0af67b0b6a64e4fd83f1163d2b0d8fd88316b025783b061f67d"
 ---
@@ -173320,7 +173621,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9f3ab1a0ae552d4ab4441e47a646c671cae63e596f7c4ba412acd22679dff0f"
 ---
@@ -174463,7 +174764,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bba70a11a183bbc93f5c39545d4b4489baf4219a115bec533092ceeed910d16d"
 ---
@@ -174940,7 +175241,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e6f4ca12c94bd4c6f3c7b89745137d9bcfb469456ae556b23f67940f1f651d6e"
 ---
@@ -175413,7 +175714,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "489a3a35a1dd46421a25e3c741ae534d686a011a24715ed3abcaa109a56cee81"
 ---
@@ -176013,7 +176314,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5a9daf00bca58a7b374e2859f5d28cb4f9e9a53833626c5c6992ffe80b4b891f"
 ---
@@ -177641,7 +177942,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "510db649d013b5ca6087acbedeaf67b148226da99645b6d620e98ce2aa951da0"
 ---
@@ -178333,7 +178634,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "68559e0b6154264aa653bcf2b0955b249495cc2d68e78e152e4df134e532d203"
 ---
@@ -179898,7 +180199,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "84522d506fbffc8f1b4520e28da7f9d53c4ed2320fe0471498b78ddc552858a6"
 ---
@@ -181310,7 +181611,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c000613b9c8142e77d0e790f3eab9d76d5bd2a0de88442dd7503c88e4b14649"
 ---
@@ -182878,7 +183179,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2ff0c9cbd6d329fc53949badaa084eaa86e8b4598b3a920490f44fb4f3f7b982"
 ---
@@ -183563,7 +183864,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0340518a4bd25f2268c7c264792fdd8fbd06e27a0edf8d1fea68fd6a66615baa"
 ---
@@ -184626,7 +184927,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a447791c1d448899110f779b59381045e35b164b3ab20f4e19f54f5cbdacb656"
 ---
@@ -185167,7 +185468,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3d3aef08e515f97532ca15fa3ba51282441738b79c59f610b2c58343aa7fac4d"
 ---
@@ -186199,7 +186500,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b591c343a5834fca7d468cb6b926b19b48016ba1a06fdd608347a8c1880a907b"
 ---
@@ -187187,7 +187488,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7e504542f47f65d7b9e0e7fac17fd33df3f07d99a3610b952214f02707fffa6e"
 ---
@@ -192539,7 +192840,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "68b3d1dd37ef20fd1d5ad6b1b5128202eb990bb40501358edc3bf3f8762ced9d"
 ---
@@ -192824,7 +193125,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "50c6670ff03ee0887c96a9d107187c58fbfb3d141c960a54d270d7616f53b973"
 ---
@@ -193944,7 +194245,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a5393b5c5abf4450dd4d7c3ad536d0882d1539159194b5b4b871c04f5ca5707d"
 ---
@@ -195256,7 +195557,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "45ee19a4fca3a606fdaa8cd2ee90bbfa774f8cb6ca75816a5b03d01ebd864637"
 ---
@@ -199548,7 +199849,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "577ffda60a5b8e9a22abcd066026fcb382aacdbce0eb8d64bc0a0881a7a6eb25"
 ---
@@ -200646,7 +200947,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9b1417132c1eb6bd85505ce9c6923bdb236816df3a88a1bc38334e227ad71b61"
 ---
@@ -202131,7 +202432,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3719243da0052d26b1530d448886040d5f47f3b753359efb0857a641e8df53d8"
 ---
@@ -204777,7 +205078,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1ae9e172eaee6602b551d120eb5a61b45d7dc40d49c3c2b17b1daa1f5b836fd7"
 ---
@@ -205069,7 +205370,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "14219a8670b982e165367714c1b03a31e647057dd4e1b623e0f5b51ed1a7a90d"
 ---
@@ -205960,7 +206261,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5f2180a84adffe0003bb7c22a954c45a7129e3eb52c5a75a259c4d233ce2cc07"
 ---
@@ -207802,7 +208103,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "65201cbf9e781649da4404718b5f67e5ff56788319cc16ff968e851e91163bd1"
 ---
@@ -207860,7 +208161,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d1eee73ebf48b5de0e4b3b6bc969317e8f0736d7bc89775a36ecc69c34398e8c"
 ---
@@ -208478,7 +208779,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "94b5b496ee733be744772cd1db8444837ce68ec804138660cfc897d475bfa055"
 ---
@@ -210806,7 +211107,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "981e4ad2b2e26f58189e702922281553c9fcb9875bb6bb7ba33a7fd6d2cbc404"
 ---
@@ -211381,7 +211682,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d9afc97516fdd74591f320f5c93ce854c47d0629d2f0cc73af82c8702c8f7404"
 ---
@@ -212393,7 +212694,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e90091d94f29fd2cf7d20c6ad9c90e820937e58a498305399876d26d5abeb4e1"
 ---
@@ -213016,7 +213317,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "984330e77f02dbd5cb80a87ec815a3bb80d8bd4f24c911b6178ae09d1404d5c5"
 ---
@@ -215064,7 +215365,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9654d334e982ed240ee12a3f8b6f3063dd144491264a59f184ad30046dabb1cc"
 ---
@@ -215718,7 +216019,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c791255b4b910488bf85e1e6b6a941a2e4ecb3dc113d06a4f5bd75bae15dd100"
 ---
@@ -216363,7 +216664,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6466ada0127e091d69b64a7bc1a4fee2845212ba6564b0d1168c262dcaec87b0"
 ---
@@ -216910,7 +217211,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3331fc643afdd3537424356eef80ccd8c4114f0cdd1fe9a1f6fdee49374da77d"
 ---
@@ -218147,7 +218448,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c50604b2f3bc79805805cef7e6ca4e7cf016d88eda2715f46212728a90453595"
 ---
@@ -218585,7 +218886,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4fb22635c4e7445ad3f0b473aac03d675863ebcd88b351ab1db823248db5e668"
 ---
@@ -219224,7 +219525,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "939cd759f90ef329fb34f70428b61ce4feb9a41aaede96e33e8cb2b0c969e902"
 ---
@@ -219588,7 +219889,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0ad956f34368fa4f892b948daffea00102687c81c56de74394660971e6e42270"
 ---
@@ -220098,7 +220399,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dc4f26428b9f4f3fd06d1e05daee4d19d024d7acf371f89459f9ce1d7f8bf252"
 ---
@@ -221356,7 +221657,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a9da424910f622acc189de9404c7696780f0c7addafb0f8941fa263fd3aca545"
 ---
@@ -221942,7 +222243,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7e4bb7544520715df2a092e2648e4397acf00ae20665f8fbf84bad32dea252e4"
 ---
@@ -222557,7 +222858,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0218f9a92174808ee42522a06bfe973a8056ed36f1ede2830445b81124706d17"
 ---
@@ -223788,7 +224089,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3334a22bd31e03c40ea30cbbf548609be86a930d45190acfdd834e0b4898f57"
 ---
@@ -224485,7 +224786,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0db334045c65dc12d9a650a4f706254016aee39eaa50e389396558170ad852e0"
 ---
@@ -225129,7 +225430,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "21b1c0c11ae59ee90a610a96f8fed49a57e1be18d45896b598f19c4947a7f062"
 ---
@@ -225663,7 +225964,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e05015fbd9449afe2cad23920bc08a5b4753dac3474c11ce22d2ee9102651453"
 ---
@@ -226165,7 +226466,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7275d588c2750403d94d7540d1c7023d3bdf9123757f932724c0d6d5862940a2"
 ---
@@ -226751,7 +227052,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cd798914ec0917611766718fb97e909c6035628eee0478b04c44a12d1f160f5b"
 ---
@@ -227444,7 +227745,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9dc360201f2e5601dc7355c2d57e713e7121be9b6ce33b79669f39def1cba584"
 ---
@@ -227875,7 +228176,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c7a40618a1fe8541ffd701c987c344e4905f20112485bbb5bd0ca44bf724b24"
 ---
@@ -228165,7 +228466,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bfbcedda2f3177494c24cce59062860314b5fa3ba7af92767dc4a2f0a93e1e81"
 ---
@@ -229986,7 +230287,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a194ac597402990dc0dda1a0bae2e74fe21f459a7e3204d038dcef1b521c892"
 ---
@@ -230569,7 +230870,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2195ffd25d4316c05eafcc01510f814e539e16031e32c54253b6f7a4fd05f16e"
 ---
@@ -231084,7 +231385,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e769529ce21f9e886df29ea1e53b0eaf198856d1a14fbe75898e6d51945db47a"
 ---
@@ -231394,7 +231695,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7e9c98e10eaf542073b7e234813de300942613e58a42ee6cce07c65ff174348a"
 ---
@@ -231926,7 +232227,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9898e369bf8c51f51d008b35910be1bd3cc7f351f9047f02e84a8fd3518feb1"
 ---
@@ -231995,7 +232296,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71d110eace05939e9a64a17bf85c0207d5a82a1fab1bfcc817998d1ba78ac8ed"
 ---
@@ -232083,7 +232384,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "71341d0d8f0f6c35b0373459de314edb9f8287aeab6a0e7b7aaea9cdf4454016"
 ---
@@ -232194,7 +232495,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "93856e689812c11a90a95442c61022d726c18d026df9036d21b12417170ffcce"
 ---
@@ -232489,7 +232790,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2fe33f92961f10c13fff9a202f1ac4cd657fd50029d9dda02553198121079364"
 ---
@@ -232873,7 +233174,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ee529f23c10893155ae3109fe91bf45c5979ab6c176170ec487017c85c9292a5"
 ---
@@ -233404,7 +233705,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "62500d618e58e5d13e65a50b5cb75a918dc9946990caaa9862527eb1ec339ee1"
 ---
@@ -233556,7 +233857,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9304697be53c06eeceb4616a4974c3adee2ad4f50531eaf308ab04080ddafd38"
 ---
@@ -233822,7 +234123,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "22a22d838ed32631f9fd49f2a2f3fcdc8494ecded10db448e27b7aff48a1941b"
 ---
@@ -234138,7 +234439,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d82443611db115681ba2241f1b7801225ded2a229f3f541ded7cda5fd11843fe"
 ---
@@ -234710,7 +235011,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d781de963598bd2f4361288b3a9349a86ddbf2b27a6c7b5f9e225d784e0a7c66"
 ---
@@ -235408,7 +235709,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0481bfc7d0726fefdcbeb62243f28b1dd44f5fbe11f90c9066c43b774277acee"
 ---
@@ -235998,7 +236299,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a86c626fbe908d61689ad924742960eb201b66548496c0c588bdb0f0c5e1e6e9"
 ---
@@ -236916,7 +237217,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "158fdc2ed2fc0b48ea25dd809e63627b1eaef66dc2e650041919091e5b1a54e2"
 ---
@@ -237297,7 +237598,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a39d8207b677eb0c4a60cdad59f277424165cc7e189679ccfb501b8c16e16f1f"
 ---
@@ -237903,7 +238204,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4c0b85fa1f8bd4cd17b84df656ca4dab33069aed4c17d6d17d22d3a6f407d8c3"
 ---
@@ -238232,7 +238533,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d73736eb78f8ef7cc614c11ec887d9fd90028fe08daea28a58654643620fb2f7"
 ---
@@ -238758,7 +239059,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "32f929d449fb933bc3b0de47c1ac66c371fc22fd6d0f29a8e60dcd4a8dde63e7"
 ---
@@ -240483,7 +240784,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cc5096a9d679a356b110acc983088766626b0a68a57dd5864a97a16b7abafbbb"
 ---
@@ -240960,7 +241261,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0a8ce998db8f000ebecadb7da2801a5bf5d323409e7001b8b957dbdd34352852"
 ---
@@ -241606,7 +241907,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "cb746912aa4f674690f1d6ca61479ea8d057895d8a096c346bf70f4c84ede09c"
 ---
@@ -246990,7 +247291,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c9d2471d13c0c1be6c7ec4454be66c61ea2463d48aea2e19b12d8a15e5479696"
 ---
@@ -247108,7 +247409,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "112af7c50fcb2e10f6e83f2de408168398c3da470e980c576e93bc51686b4220"
 ---
@@ -247315,7 +247616,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f6153fb444e482f7100b0ffad4331fc40b9cea40fe9a2e48c1dc32e0764d2a5e"
 ---
@@ -248008,7 +248309,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "87d967f59c8cb41a8649477866dc9c69b89212648fab7df9044a55d6bece544c"
 ---
@@ -248346,7 +248647,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2cba823abb38b967dc418d51d4272b69a7907c651c8be0c19e091ad9683d5367"
 ---
@@ -249458,7 +249759,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ef17b56f7ab5058cb9124ddc67dc5774cdc0d81ab5d35313f1ce2477b4fce2bb"
 ---
@@ -250821,7 +251122,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b4856fe23b0022922b171220552ec3fb33302821a992c90a538df74ff28c457a"
 ---
@@ -251893,7 +252194,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "45fbf66b9baa3767cb2a2d158666281cfff2717fe3485bcd47e93cdf0a04ad6b"
 ---
@@ -252910,7 +253211,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fb4e41a7f413ed8e83a91da0273d8a8abe55f8715122ae4d18b7f68612cf252b"
 ---
@@ -252974,7 +253275,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5bb0b78ea853589390b1770753db397b2e526a49ffc0d37fed881e7f3b95a275"
 ---
@@ -253643,7 +253944,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b15bc6b73390505ecb3dc0a19464228b3b67410ef05898d16172261c4a053793"
 ---
@@ -254751,7 +255052,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6d77786bf0c0dd7f3a00113112e0ec8666df4a045365b7f7685c3039d6a67403"
 ---
@@ -256268,7 +256569,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "dd71f3ea0a184041acd7053f0ccbb3ce06a00ec1ccd9075d25e155212824dd41"
 ---
@@ -256648,7 +256949,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a588ff2acfb702629340a5ce2e88effe723a1b1cc43600cce1d547f4dcb1909f"
 ---
@@ -257086,7 +257387,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "29316d99d2f236fac1892dfdce27e19977ecaf16886c23a8945e64d3a8c752c3"
 ---
@@ -257388,7 +257689,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7de3c56384bd69075c2c15dc1cc65a77fbfb3826e70dc792003499fb6e1554df"
 ---
@@ -257884,7 +258185,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "03bd151d308ac5a407c3935b6ce21d17bdcc8cc05dbdf6652ab0054d6e598c75"
 ---
@@ -260469,7 +260770,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "910ee96ed242601faf26e58cadc01db4088943ca3c127f0488c68d5cbb6266ec"
 ---
@@ -261123,7 +261424,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b40245cbe6885b6daa1e75123b7dfaf3f2d92a15d57a97e621f95bf2970adee8"
 ---
@@ -261600,7 +261901,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6b053ee7b572e348982b86a284e17a58ec48c5813fffa00028c1c3b9fcd48c60"
 ---
@@ -265369,7 +265670,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "64af6a0d40d4347a36492d07c46015763914618b147584b12325e9784bc3eb06"
 ---
@@ -265926,7 +266227,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b9ce0d18b46741b44a10edb14add787c07c44f42ed0d9733caaeeeb10fe9be19"
 ---
@@ -266656,7 +266957,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7ec7a9329b159660bb7dd7ad9f8a56affbd446b58e4efa5a1e93680d2bd283fd"
 ---
@@ -267364,7 +267665,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5779db9970d2e9a27a7efe5e168aeb9e3c6a14653d0f6e0164740744aad5b1ad"
 ---
@@ -269819,7 +270120,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "897007932b7567ce83f5407e3589918fe8b17811d1086dd76d38ea08b23bfb4b"
 ---
@@ -270299,7 +270600,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b55cf19f26d62b21d0fa45b3002d371eb7c6c284d344ffaf7bbb1a56c663bdd0"
 ---
@@ -270668,7 +270969,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6be0eaa671dcff8859ad92e14cc23d7541785ad9a5d27d9c7b25b480701ab31a"
 ---
@@ -271421,7 +271722,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9a8343758a6430510d295b41b9346c4f9301bcc55fab3f29cc8485fd0335f7d1"
 ---
@@ -276215,7 +276516,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "1e218cdc3d4644ccfe66e714b85210fd23fa917a4b895a826b5bfd297df7f9c2"
 ---
@@ -276786,7 +277087,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f9e427140b94e1e7852195b02ce76e3fb2e5019bbc2d332175865eb7c231349f"
 ---
@@ -277360,7 +277661,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8a9e98c5ab92572ac500f5282017c51b0a265b5995d5bbaf55fc8bef54df3a6b"
 ---
@@ -277795,7 +278096,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ecac44569ad985afcf8f86beab904121372b76c39e2b7670559ef8cbbab6bf3b"
 ---
@@ -278320,7 +278621,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80156d69f1288c7c757ca69f311a8d407f9e9d1479a3e4a01ae805549262bcc4"
 ---
@@ -278869,7 +279170,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "40244f920586d44ce0b6c5ff4a2528267ce07e9087b0cafed4c592f18361af60"
 ---
@@ -279137,7 +279438,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8596ee6745cf49b16bb7e680fc7af5f7b56ac808a38539330ea29e7023be8e3f"
 ---
@@ -279715,7 +280016,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "242f889cc1f5d2233378c59313286481f5d68856d2f78cdcfd7c059b04528ce4"
 ---
@@ -280937,7 +281238,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "96d9e7bb65acfb2e11d1782931b1fc35b9bd45b526ada0d0f746eb88772beb5f"
 ---
@@ -281232,7 +281533,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e7f4bc77c356ac820c482436e7d5658f7781a787d429224420770a66c07ee67d"
 ---
@@ -281656,7 +281957,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "968a7466d4196c44c9bbacc11845f49e2b9b35b891ef10bbaa4c7c0f7f356355"
 ---
@@ -282177,7 +282478,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "37adfa98aad098cd5183ddfc89bf19f3d50f9fe629a2d1d41a4995de7a7f0872"
 ---
@@ -283039,7 +283340,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "522db480aa3db8545e2f1bc210304daa8f469297e695cfae1213b1c667d5622d"
 ---
@@ -283698,7 +283999,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d1643cdefae066b57f04ba625705768024b3d179d508571135730057db99cbdf"
 ---
@@ -284463,7 +284764,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ba03a593cddfc44f972a59beb02474461434ae16294583480722df364cbe4e46"
 ---
@@ -285345,7 +285646,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "c7feb09b74d82ebfafadd9e193cf951d815a5dd3d0624f0d843925a938655915"
 ---
@@ -285914,7 +286215,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4817231bedd3045c5e6cdff6379ed231fd6b38b0a09a9a347c93828f04923b6a"
 ---
@@ -286150,7 +286451,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e3e7ff84eedd74da64adcc8823177550727a6dac186eb31199f8d21cdd8ea222"
 ---
@@ -286640,7 +286941,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0ddde06da62f358b1d8f81c5d89414a342c3b90beb855db9c2f32039aabe6586"
 ---
@@ -286890,7 +287191,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "81f805f8b9cc59df3116b8422db7986e1a5fb53946560c80acd47cb9185551fc"
 ---
@@ -287737,7 +288038,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4a088a65eaf4345b375fd3e329fbe3af56fc37b7da2d3229f6018928fee36a8b"
 ---
@@ -288057,7 +288358,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "7dc9ca713c34b3456f2b8cd837d7212802a4b2957a9260665488098e2aaa310d"
 ---
@@ -288420,7 +288721,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "00245aee845a2803f9ccea32a73b457c0fb2efc2c6e23f61637b863ffcc9370b"
 ---
@@ -288662,7 +288963,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4c8857ad88e633ea58faae98be0c8978be375c24c955934ee5d93c19fa233883"
 ---
@@ -289327,7 +289628,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "674255ed50ee29c60f69737c4a31cbf054af4c71559b889cdd7a2510c24d03d5"
 ---
@@ -289957,7 +290258,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8f75462a747bb7fafc7717019da9430f5d238800b5ee726df331934b95af7ea1"
 ---
@@ -290250,7 +290551,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a05362680623ebe3c0c90efe09cb02bc90dd59cf00b30e63ca4df2a09bb82506"
 ---
@@ -290499,7 +290800,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3849ff91b4ea8e22b49e2b15d8f03331c1f5119f65ea5cf2732c01543638b308"
 ---
@@ -290727,7 +291028,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fa8bc94f11a86a1c4d2d44faaf730f731792124589e9385d4a2274a229430a88"
 ---
@@ -291155,7 +291456,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5aa8dfe280d25882b86666984ea70c4cbbc7d09c825611eca321158ac067feed"
 ---
@@ -291880,7 +292181,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "974cb2a75ad22384a278dc5f19a331ffb71f2b7f60c0b6c5a231927a73c92431"
 ---
@@ -292299,7 +292600,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "751c8bd5540be4a9ce4fd9bd750a3414f156208538127a40114c3425b2477b91"
 ---
@@ -292584,7 +292885,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6d1c5c8a2f571220b67fbe67b576f62a3041cd7b487b3fc3df7657ff35c5b811"
 ---
@@ -292951,7 +293252,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "393699f7c7cffb179abe3c6b7cdeab492f30c25ef8dac536cd3ec5686f33d35e"
 ---
@@ -293152,7 +293453,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6649986a7c7dd6fc08e9c2acf336f39d760b78c288185e699a46abdc0f3b7a5b"
 ---
@@ -293581,7 +293882,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "729ffba043ac2973fc9dcc205ccc512869531773b17a6372f9ffbd9efe36b7db"
 ---
@@ -294022,7 +294323,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "98a549ea7251f4352a0a5beec0f1288dc342803996f07a226dd20d8296b33d8c"
 ---
@@ -294123,7 +294424,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d18c7548c04a01d3b22462919573eaafc10757eb488ea11f8e780ec7c617e204"
 ---
@@ -297971,7 +298272,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "af0aff2100727f793deeba4391961403a4a7093656610d8e1b2a99e42dd2a7be"
 ---
@@ -298512,7 +298813,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fec18215217a17e0483023f934e5db43b09b4e6e3338accc9b399e22668dfb75"
 ---
@@ -298753,7 +299054,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8ba2ea6917597d7229b89ce49c46faa6b02b79e52c4d96cecb2dea1a407c06e3"
 ---
@@ -298980,7 +299281,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "db86a207c8e9893b47bd4d3609988816bc3f9da1e3e6c6b82b3a620018efd7cd"
 ---
@@ -299198,7 +299499,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8c07f439446316b989a0a13fced1571b9c2302bea5e0e118a8226de8a3e8f8c8"
 ---
@@ -299318,7 +299619,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "104ba44b5716e4b475013fc090a3ffa463f8403fd55f35d81d37bef3fc3ed71b"
 ---
@@ -299600,7 +299901,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "2cefac2d2ca48f8cf43e0350a805cf516541506426c178f6fc9e766cbd86bf0a"
 ---
@@ -299903,7 +300204,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "3052f922811d4980e47ddaebbbf09ee4c4abe18cbdce0580434f71d1ea827605"
 ---
@@ -300153,7 +300454,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b8da7f46859c429d4ac5277dc4fdbbeb14cc259426e065eb54cff90ab6565e45"
 ---
@@ -300362,7 +300663,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0ef6e9a886854a550662a0daa3995fe04f873409130b25933264300c9d9429be"
 ---
@@ -300495,7 +300796,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "a4f89df97203a36770c252b2731a666c4140fd4a4bc865325a37c57d555563ba"
 ---
@@ -300640,7 +300941,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ed70c6a8db83043ff18c401b9895228d5b8f456b025b3b4d84a2f0d866e30237"
 ---
@@ -300753,7 +301054,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "559ef15168a6efceaa8f4c0e83f0063701702fe5c269350eac88281f9c52c641"
 ---
@@ -300874,7 +301175,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d74a5ce3f437bbd1ccad0483a415ce84cb5fb714ac21561e0efabeb395cde5e8"
 ---
@@ -301013,7 +301314,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "9682238345dc45d5efd4480a057711fcc969a88d919161a1e07bfa9c294267d3"
 ---
@@ -301108,7 +301409,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f8b22b5473d74f45230e3cddd1eccdacb1765d0e6eb2f5f10165b00b8cdb0b62"
 ---
@@ -301237,7 +301538,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ef944acbd8bc3d0318c88f04a97cf2e097a62a93da9b38c7caf26e9b9f119895"
 ---
@@ -301370,7 +301671,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "6d6189c8f65ef52e4d56293b3a2a3dd2bedb2742d712c7a6967637474e3831a3"
 ---
@@ -301479,7 +301780,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8960d14accc0769337f1389c5a9d64f165198e25b2522c21790d4bfd283d7b05"
 ---
@@ -301596,7 +301897,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "693fcd4e3fdaa3303e2d6e1e42228bac776bb56d85562cae614936e1b8a0567e"
 ---
@@ -301765,7 +302066,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b6d405a33c423cfee70c781f56de21a8814caf7fa2d868e39c29dc902b294654"
 ---
@@ -301914,7 +302215,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4e60f36d39325c45c2edac6ecd7176f9d7749ede9c99f87ab61199c1c9826fbb"
 ---
@@ -302047,7 +302348,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "93b42c6c5c7207f82734ebccf2ac5da5d76c2700f9c80736286531bd95ef156a"
 ---
@@ -302140,7 +302441,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8dfbb6e22b9495595dd9f47e3d024f6baa0eec0239122ba94eb73ac3d9fa501f"
 ---
@@ -302215,7 +302516,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ca54bcfc7f60a531be9f8d550e98289d4c3a4a41027a75cb2ace20549cb0bf09"
 ---
@@ -302358,7 +302659,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ed25e40d0f12966d5d864a7c25267346092be2c5bf428b2acc78e745a39e86cb"
 ---
@@ -302515,7 +302816,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "0224a5ba96a7bc9f9cbdc0f15924ee9744d429b8d03e5efb5b9b65c57b546e61"
 ---
@@ -303129,7 +303430,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5f1edbe8b40ee9d84436398e85c6b22240c9655e4f6db163bf1e5c7515b72181"
 ---
@@ -303280,7 +303581,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "db3f013daea6c1bff20d601d137bee36a057fc2281ce833b0ae4d2ebb91c8cc5"
 ---
@@ -303366,7 +303667,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "72d668581106c629f6c5c175e37a4c18899b841023404df96fbd132e000efedc"
 ---
@@ -303826,7 +304127,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f51c57b525998950e71698fc7e7144ad2a0b1bf5c115402785624b132a2e2c27"
 ---
@@ -304124,7 +304425,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "81c0d0c93e21ab1fb7740fa500a43e16493ffed3a71542bedebc29a6900af0a7"
 ---
@@ -304666,7 +304967,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "16df07694325d56eb8a5fc9df6d93584cbc75a7880da9fc44fe20e8ebbdb9d52"
 ---
@@ -305144,7 +305445,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e06aa297f92531275902b334e8186a5bf20eff0e86f124646c3467b2918602ad"
 ---
@@ -305383,7 +305684,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "b3aa229a20d4725ff40ed5fec636e48b1571ceb02aa87eed9957dd13ba1c4be3"
 ---
@@ -305730,7 +306031,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "5c3b36fe8d2c70430a42728f102bbef27babaf786fb95aa800f11623c0c1c869"
 ---
@@ -306035,7 +306336,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "680ce1a2ac0d89717c8637fc25acd1ae29761a10a0eb6e4a1baa29c9d6756a1f"
 ---
@@ -306814,7 +307115,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "f5128f9e32db12a048dc8c54310eca6ad2757540e078bb0da465719c6a1c73d4"
 ---
@@ -306970,7 +307271,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "fa8af6a2e49146261c7d8f1b5f05724dd34fbbdb39b6be06f45b26f09a647395"
 ---
@@ -307109,7 +307410,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "e4a835dbb16b3b878ba10453a46adc7555d7d5c26711b5c21c22b60b7d9f5c18"
 ---
@@ -307436,7 +307737,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "408546c3e67241939694173999efdd22cd851c013bfacfac2c462854b4c36bf8"
 ---
@@ -308063,7 +308364,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "af647f264fe4f3d4d3c5612954ef6d5f42f58d5fae15f37ae322c6c15cb6046c"
 ---
@@ -308207,7 +308508,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "80cdaa6f6f8e95c75fcbb0a8f9b7bae685a6e2d402064bf71451d094c2c33f64"
 ---
@@ -308337,7 +308638,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "672a5617d0fdc67e53558672482849cb1a341fac70c9bed8e4b70238a55c0754"
 ---
@@ -308469,7 +308770,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "d22bb9b4dc13ab84a376fdef4b114f3f5d22d8a0999944c4a46db7c3bd0df5eb"
 ---
@@ -308705,7 +309006,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "ca744fc0cdadb544cc83e379405639a9b318206a08e64839a412345146936959"
 ---
@@ -308940,7 +309241,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "de2522e2c18295aa34259c179090d98ca54ebe1d30d8ab33970cf21fa1e5668c"
 ---
@@ -309379,7 +309680,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "20c60ee44e1987e15f5a8a048ac03bacddaea1981f710c2530f5b7a1ef410bc4"
 ---
@@ -309510,7 +309811,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "995fd0fcf3b0b7f2d4f3fe86a32d45f05c7596e52b96529193ad3e4286571761"
 ---
@@ -309701,7 +310002,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "4a3125d5ff35792cbf06da241160b2d26ba6908b52f357a57f958783bf071d35"
 ---
@@ -310027,7 +310328,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "82aca9c8ac8389d657f3bda5c7eb88b086431a2c756d5524582a4d3b9a8beb0a"
 ---
@@ -310488,7 +310789,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T07:36:49.573Z"
+mirror_generated_at: "2026-12-29T20:23:46.007Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "bdfbc6ecdb97fd52c0efe2f061e93d37124846d33cc9af5ef69b169759bde2e6"
 ---

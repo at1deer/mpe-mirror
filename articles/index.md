@@ -1,13 +1,14 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-29T07:36:49.573Z
+Mirror generated: 2026-12-29T20:23:46.007Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 521
+Published article count: 522
 
+- 2026-12-29 — [Applied Case: Bad News for Ethical Whales Everywhere](/articles/applied-case-bad-news-for-ethical-whales-everywhere.md) ([HTML](/articles/applied-case-bad-news-for-ethical-whales-everywhere.html)) · [canonical](https://modalpathethics.com/applied-case-bad-news-for-ethical-whales-everywhere/)
 - 2026-12-28 — [Applied Case: Are We Good Boys Yet?](/articles/applied-case-are-we-good-boys-yet.md) ([HTML](/articles/applied-case-are-we-good-boys-yet.html)) · [canonical](https://modalpathethics.com/applied-case-are-we-good-boys-yet/)
 - 2026-12-28 — [The Inner Apocalypse, Second Edition](/articles/the-inner-apocalypse-second-edition.md) ([HTML](/articles/the-inner-apocalypse-second-edition.html)) · [canonical](https://modalpathethics.com/the-inner-apocalypse-second-edition/)
 - 2026-12-27 — [RUSHR | UMBRA](/articles/rushr-umbra.md) ([HTML](/articles/rushr-umbra.html)) · [canonical](https://modalpathethics.com/rushr-umbra/)
@@ -131,8 +132,8 @@ Published article count: 521
 - 2026-10-23 — [Unethical Agents: The Train Ticket Outrage](/articles/applied-case-the-train-ticket-outrage.md) ([HTML](/articles/applied-case-the-train-ticket-outrage.html)) · [canonical](https://modalpathethics.com/applied-case-the-train-ticket-outrage/)
 - 2026-10-22 — [The Humans Still Get to Vote](/articles/the-humans-still-get-to-vote.md) ([HTML](/articles/the-humans-still-get-to-vote.html)) · [canonical](https://modalpathethics.com/the-humans-still-get-to-vote/)
 - 2026-10-22 — [Applied Case: The Future Came Home in a Backpack](/articles/applied-case-the-future-came-home-in-a-backpack.md) ([HTML](/articles/applied-case-the-future-came-home-in-a-backpack.html)) · [canonical](https://modalpathethics.com/applied-case-the-future-came-home-in-a-backpack/)
-- 2026-10-21 — [Applied Case: Humanity's First Exam](/articles/applied-case-humanitys-first-exam.md) ([HTML](/articles/applied-case-humanitys-first-exam.html)) · [canonical](https://modalpathethics.com/applied-case-humanitys-first-exam/)
 - 2026-10-21 — [Unethical Agents: The Great Zoo Entrance Incident](/articles/applied-case-the-great-zoo-entrance-incident.md) ([HTML](/articles/applied-case-the-great-zoo-entrance-incident.html)) · [canonical](https://modalpathethics.com/applied-case-the-great-zoo-entrance-incident/)
+- 2026-10-21 — [Applied Case: Humanity's First Exam](/articles/applied-case-humanitys-first-exam.md) ([HTML](/articles/applied-case-humanitys-first-exam.html)) · [canonical](https://modalpathethics.com/applied-case-humanitys-first-exam/)
 - 2026-10-20 — [Applied Case: East Palestine's Second Last Word](/articles/applied-case-east-palestines-second-last-word.md) ([HTML](/articles/applied-case-east-palestines-second-last-word.html)) · [canonical](https://modalpathethics.com/applied-case-east-palestines-second-last-word/)
 - 2026-10-20 — [Unethical Agents: OpenAI's Grader Tried to Destroy Its Computer](/articles/applied-case-openais-grader-tried-to-destroy-its-computer.md) ([HTML](/articles/applied-case-openais-grader-tried-to-destroy-its-computer.html)) · [canonical](https://modalpathethics.com/applied-case-openais-grader-tried-to-destroy-its-computer/)
 - 2026-10-19 — [ASTRAL QUEST ETHICS: Artificer's Extra](/articles/astral-quest-ethics-artificers-extra.md) ([HTML](/articles/astral-quest-ethics-artificers-extra.html)) · [canonical](https://modalpathethics.com/astral-quest-ethics-artificers-extra/)
