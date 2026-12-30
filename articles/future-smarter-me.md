@@ -12,7 +12,7 @@ tags:
 authors:
   - "Aidan Lawson"
 source: "Ghost Content API — published post"
-mirror_generated_at: "2026-12-29T20:23:46.007Z"
+mirror_generated_at: "2026-12-30T07:08:12.823Z"
 mirror_generator_version: "2.0.0"
 sha256_plaintext: "8b0089d87f5d08d02b7f346ec14d9e89f228cbddc317d5519174ee467120f085"
 ---

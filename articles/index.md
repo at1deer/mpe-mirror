@@ -1,6 +1,6 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-29T20:23:46.007Z
+Mirror generated: 2026-12-30T07:08:12.823Z
 
 Canonical publication: https://modalpathethics.com
 
