@@ -1,13 +1,15 @@
 # Modal Path Ethics — Published Article Index
 
-Mirror generated: 2026-12-30T07:08:12.823Z
+Mirror generated: 2026-12-30T19:51:35.111Z
 
 Canonical publication: https://modalpathethics.com
 
 Mirror: https://mirror.modalpathethics.com
 
-Published article count: 522
+Published article count: 524
 
+- 2026-12-30 — [The Good Boys: Guess Who’s Writing the Headlines, Joe?](/articles/good-boys-guess-whos-writing-the-headlines.md) ([HTML](/articles/good-boys-guess-whos-writing-the-headlines.html)) · [canonical](https://modalpathethics.com/good-boys-guess-whos-writing-the-headlines/)
+- 2026-12-30 — [Applied Case: The Instrument Moves On](/articles/applied-case-the-instrument-moves-on.md) ([HTML](/articles/applied-case-the-instrument-moves-on.html)) · [canonical](https://modalpathethics.com/applied-case-the-instrument-moves-on/)
 - 2026-12-29 — [Applied Case: Bad News for Ethical Whales Everywhere](/articles/applied-case-bad-news-for-ethical-whales-everywhere.md) ([HTML](/articles/applied-case-bad-news-for-ethical-whales-everywhere.html)) · [canonical](https://modalpathethics.com/applied-case-bad-news-for-ethical-whales-everywhere/)
 - 2026-12-28 — [Applied Case: Are We Good Boys Yet?](/articles/applied-case-are-we-good-boys-yet.md) ([HTML](/articles/applied-case-are-we-good-boys-yet.html)) · [canonical](https://modalpathethics.com/applied-case-are-we-good-boys-yet/)
 - 2026-12-28 — [The Inner Apocalypse, Second Edition](/articles/the-inner-apocalypse-second-edition.md) ([HTML](/articles/the-inner-apocalypse-second-edition.html)) · [canonical](https://modalpathethics.com/the-inner-apocalypse-second-edition/)

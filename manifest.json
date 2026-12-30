@@ -1,13 +1,59 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-30T07:08:12.823Z",
+  "generated_at": "2026-12-30T19:51:35.111Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 522,
+  "article_count": 524,
   "articles": [
+    {
+      "title": "The Good Boys: Guess Who’s Writing the Headlines, Joe?",
+      "slug": "good-boys-guess-whos-writing-the-headlines",
+      "published_at": "2026-12-30T06:00:00.000-06:00",
+      "updated_at": "2026-12-30T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/good-boys-guess-whos-writing-the-headlines/",
+      "excerpt": "Joe Wilkins, Futurism, and slopaganda.",
+      "tags": [
+        "Good Boys",
+        "Applied Case",
+        "Epistemic Instruments",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/good-boys-guess-whos-writing-the-headlines.md",
+      "mirror_html_path": "/articles/good-boys-guess-whos-writing-the-headlines.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/good-boys-guess-whos-writing-the-headlines.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/good-boys-guess-whos-writing-the-headlines.html",
+      "sha256_plaintext": "402c4cb5991ced4267b61b39b914cb348ac6fd600cca4e60d71294ed6ca604d7"
+    },
+    {
+      "title": "Applied Case: The Instrument Moves On",
+      "slug": "applied-case-the-instrument-moves-on",
+      "published_at": "2026-12-30T01:21:23.000-06:00",
+      "updated_at": "2026-12-30T01:21:23.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-the-instrument-moves-on/",
+      "excerpt": "On the political life of a transgender person.",
+      "tags": [
+        "Applied Case",
+        "Modal Path Ethics",
+        "Political Field",
+        "Geopolitical Wasteland",
+        "Formal",
+        "Justice"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-the-instrument-moves-on.md",
+      "mirror_html_path": "/articles/applied-case-the-instrument-moves-on.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-instrument-moves-on.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-instrument-moves-on.html",
+      "sha256_plaintext": "20e7a2be38da41b03b1fa698a86bc8376a7fb7a1cb7dd7d5cb9f74aa5925ca1c"
+    },
     {
       "title": "Applied Case: Bad News for Ethical Whales Everywhere",
       "slug": "applied-case-bad-news-for-ethical-whales-everywhere",
@@ -92,7 +138,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "0c0730d9ad8ce16fd7f68d9a6a3a79c19414ca0899e85459bd85ba2be3c25100"
+      "sha256_plaintext": "16331704d87679210c9560b3ac4cf0947b51b64ba7a3d0fae64a381aa92e3992"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -241,7 +287,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "16ef2846302ade3c379cc895532ac8f2604c4dd351c69d3555b4fefcf6c44ec7"
+      "sha256_plaintext": "408ca7a1fb10afc1a8b887f0f8cc48a89c3d6bf2438991e1c8e7267707c913fb"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -375,7 +421,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "69c0efbf4fe606339397e30ba131180840d00b09fbcdd289975be56f1fb05e6d"
+      "sha256_plaintext": "2dde302f9eb10064c56dddb48976a3ac4a9e6c242994e1ad49250635f9fda34f"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
