@@ -1,13 +1,59 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2026-12-31T07:11:26.106Z",
+  "generated_at": "2026-12-31T20:08:39.498Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 524,
+  "article_count": 526,
   "articles": [
+    {
+      "title": "Applied Case: But The People Are...",
+      "slug": "applied-case-but-the-people-are-retarded",
+      "published_at": "2026-12-31T06:00:00.000-06:00",
+      "updated_at": "2026-12-31T05:59:59.000-06:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-but-the-people-are-retarded/",
+      "excerpt": "Alexandr Wang, Mark Zuckerburg, and the value of hypocrisy.",
+      "tags": [
+        "Applied Case",
+        "Justice",
+        "Modal Systems",
+        "Political Field",
+        "Geopolitical Wasteland",
+        "Business"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/applied-case-but-the-people-are-retarded.md",
+      "mirror_html_path": "/articles/applied-case-but-the-people-are-retarded.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-but-the-people-are-retarded.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-but-the-people-are-retarded.html",
+      "sha256_plaintext": "504aec297e0aab8f9d358766f2168f93813fa35c0cd6dd383c746b45c76d8f93"
+    },
+    {
+      "title": "Bad Ethics: More Comfort for the Stigmatizer",
+      "slug": "bad-ethics-finding-comfort-for-the-stigmatizer",
+      "published_at": "2026-12-31T01:19:51.000-06:00",
+      "updated_at": "2026-12-31T02:21:43.000-06:00",
+      "canonical_url": "https://modalpathethics.com/bad-ethics-finding-comfort-for-the-stigmatizer/",
+      "excerpt": "Dr Matilda Carter. Philosophy & Public Affairs, Volume 54, Issue 1.",
+      "tags": [
+        "Bad Ethics",
+        "The Book Club",
+        "Engagement",
+        "Modal Path Ethics"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/bad-ethics-finding-comfort-for-the-stigmatizer.md",
+      "mirror_html_path": "/articles/bad-ethics-finding-comfort-for-the-stigmatizer.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/bad-ethics-finding-comfort-for-the-stigmatizer.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/bad-ethics-finding-comfort-for-the-stigmatizer.html",
+      "sha256_plaintext": "e35dc9e4cc666cc2caed18173c6c93f18fbb8165b735bcb32a42efd73cc9ccea"
+    },
     {
       "title": "The Good Boys: Guess Who’s Writing the Headlines, Joe?",
       "slug": "good-boys-guess-whos-writing-the-headlines",
@@ -138,7 +184,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "9aba85652ec1596dceca6b8e423985b24b79bc1bb614ee94967b8ff9025d3ac8"
+      "sha256_plaintext": "ffe844278de30599bb49378c0ffa0e97982b2ac94cedcb5eac9345f0a2b98be9"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -287,7 +333,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "d927ef41dbead01c81d798caac2a911f64e08ba2946b05874faf99d46e98ecda"
+      "sha256_plaintext": "1eaa83b49e82105b33a95d56f0417a44fa2b7b7b144b830ebf977ba2112d57c9"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -421,7 +467,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "855f0be1350d17f6fd8c53ebcbdea0b78b7c3087ae7f9911d94a47335d7a0351"
+      "sha256_plaintext": "2b81dd1381ab5c474514c5189cc3f1462ad7daed89a4432d42a05f8a7a983387"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -2296,27 +2342,6 @@
       "sha256_plaintext": "74ca4f6a361e2cdd85816bea39c893307f9c671424656497b26dd34967ae8852"
     },
     {
-      "title": "Play Cumberland Run",
-      "slug": "the-cumberland-run",
-      "published_at": "2026-10-28T06:00:00.000-05:00",
-      "updated_at": "2026-10-28T08:39:49.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-cumberland-run/",
-      "excerpt": "An excellent new virtual experience from Modal Path Ethics.",
-      "tags": [
-        "Aquatic Curriculum",
-        "Chirality",
-        "News"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-cumberland-run.md",
-      "mirror_html_path": "/articles/the-cumberland-run.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.html",
-      "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
-    },
-    {
       "title": "Applied Case: The Trees Are Still Standing",
       "slug": "applied-case-the-trees-are-still-standing",
       "published_at": "2026-10-28T06:00:00.000-05:00",
@@ -2336,6 +2361,27 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-the-trees-are-still-standing.html",
       "sha256_plaintext": "df800be26130471cae270e20b20efd98940e8f0b0f504b7058d645d6a63336d0"
+    },
+    {
+      "title": "Play Cumberland Run",
+      "slug": "the-cumberland-run",
+      "published_at": "2026-10-28T06:00:00.000-05:00",
+      "updated_at": "2026-10-28T08:39:49.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-cumberland-run/",
+      "excerpt": "An excellent new virtual experience from Modal Path Ethics.",
+      "tags": [
+        "Aquatic Curriculum",
+        "Chirality",
+        "News"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-cumberland-run.md",
+      "mirror_html_path": "/articles/the-cumberland-run.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-cumberland-run.html",
+      "sha256_plaintext": "951334f8a60f3ff1c2180a3fc5bfbcf6dd351a61a8f370a210a91590e033af74"
     },
     {
       "title": "The Blue Wave Has a Coffee Stirrer",
@@ -3115,26 +3161,6 @@
       "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
     },
     {
-      "title": "The Author Was Never Alone",
-      "slug": "the-author-was-never-alone",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-10-10T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
-      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
-      "tags": [
-        "Modal Path Ethics",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
-      "mirror_html_path": "/articles/the-author-was-never-alone.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
-      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
-    },
-    {
       "title": "Multiplayer: JUNKER [UPDATED]",
       "slug": "multiplayer-junker",
       "published_at": "2026-10-10T06:00:00.000-05:00",
@@ -3155,6 +3181,26 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
       "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
+    },
+    {
+      "title": "The Author Was Never Alone",
+      "slug": "the-author-was-never-alone",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-10-10T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
+      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
+      "tags": [
+        "Modal Path Ethics",
+        "Modal Systems"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
+      "mirror_html_path": "/articles/the-author-was-never-alone.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
+      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",

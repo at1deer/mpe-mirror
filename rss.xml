@@ -4,8 +4,24 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 07:11:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:08:39 GMT</lastBuildDate>
     
+    <item>
+      <title>Applied Case: But The People Are...</title>
+      <link>https://modalpathethics.com/applied-case-but-the-people-are-retarded/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-but-the-people-are-retarded.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Alexandr Wang, Mark Zuckerburg, and the value of hypocrisy.</description>
+    </item>
+
+    <item>
+      <title>Bad Ethics: More Comfort for the Stigmatizer</title>
+      <link>https://modalpathethics.com/bad-ethics-finding-comfort-for-the-stigmatizer/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/bad-ethics-finding-comfort-for-the-stigmatizer.html</guid>
+      <pubDate>Thu, 31 Dec 2026 07:19:51 GMT</pubDate>
+      <description>Dr Matilda Carter. Philosophy &amp; Public Affairs, Volume 54, Issue 1.</description>
+    </item>
+
     <item>
       <title>The Good Boys: Guess Who’s Writing the Headlines, Joe?</title>
       <link>https://modalpathethics.com/good-boys-guess-whos-writing-the-headlines/</link>
@@ -391,22 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-conceptual-dam.html</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <description>Meaning needs infrastructure. Infrastructure needs foundations.</description>
-    </item>
-
-    <item>
-      <title>Applied Case: The Guardian Accidentally Manifests Modal Path Ethics</title>
-      <link>https://modalpathethics.com/applied-case-the-guardian-accidentally-manifests-modal-path-ethics/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/applied-case-the-guardian-accidentally-manifests-modal-path-ethics.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Seventeen readers attempt to explain manifestation. One of them constructs a building. Another dismantles the entire metaphysical apparatus.</description>
-    </item>
-
-    <item>
-      <title>THOUGHT GAUNTLET: REMATCH</title>
-      <link>https://modalpathethics.com/thought-gauntlet-rematch/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/thought-gauntlet-rematch.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <description>New Game Plus.</description>
     </item>
   </channel>
 </rss>
