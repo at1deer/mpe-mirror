@@ -4,8 +4,16 @@
     <title>Modal Path Ethics — Static Mirror</title>
     <link>https://modalpathethics.com</link>
     <description>Machine-readable mirror feed for published Modal Path Ethics articles.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 10:50:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:23:13 GMT</lastBuildDate>
     
+    <item>
+      <title>The Good Boys: Juice in the Machine</title>
+      <link>https://modalpathethics.com/the-good-boys-brian-merchant-takes-the-census-2/</link>
+      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-good-boys-brian-merchant-takes-the-census-2.html</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>I found a friend of Joe's. </description>
+    </item>
+
     <item>
       <title>Applied Case: But The People Are...</title>
       <link>https://modalpathethics.com/applied-case-but-the-people-are-retarded/</link>
@@ -399,14 +407,6 @@ The verdict was in the title.</description>
       <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/modal-kombat-thomas-aquinas-and-the-unbundling-of-the-good.html</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>The world never promised another Thursday.</description>
-    </item>
-
-    <item>
-      <title>The Conceptual Dam</title>
-      <link>https://modalpathethics.com/the-conceptual-dam/</link>
-      <guid isPermaLink="false">https://mirror.modalpathethics.com/articles/the-conceptual-dam.html</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Meaning needs infrastructure. Infrastructure needs foundations.</description>
     </item>
   </channel>
 </rss>

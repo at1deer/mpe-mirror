@@ -1,13 +1,36 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2027-01-01T10:50:26.073Z",
+  "generated_at": "2027-01-01T20:23:13.055Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
   "corpus_scope": "published Ghost posts only",
-  "article_count": 526,
+  "article_count": 527,
   "articles": [
+    {
+      "title": "The Good Boys: Juice in the Machine",
+      "slug": "the-good-boys-brian-merchant-takes-the-census-2",
+      "published_at": "2027-01-01T06:00:00.000-06:00",
+      "updated_at": "2027-01-01T06:00:00.000-06:00",
+      "canonical_url": "https://modalpathethics.com/the-good-boys-brian-merchant-takes-the-census-2/",
+      "excerpt": "I found a friend of Joe's. ",
+      "tags": [
+        "Good Boys",
+        "Inner Apocalypse",
+        "Modal Systems",
+        "Modal Path Ethics",
+        "Epistemic Instruments"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-good-boys-brian-merchant-takes-the-census-2.md",
+      "mirror_html_path": "/articles/the-good-boys-brian-merchant-takes-the-census-2.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-good-boys-brian-merchant-takes-the-census-2.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-good-boys-brian-merchant-takes-the-census-2.html",
+      "sha256_plaintext": "876471fe2d204e7231bd8d4fd9d60f0ac1d9cea7eafc43b1a0b26092dcd222dc"
+    },
     {
       "title": "Applied Case: But The People Are...",
       "slug": "applied-case-but-the-people-are-retarded",
@@ -184,7 +207,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "58099a8f3fcce50d12ee06ba7f1bc45afc42a8585ff6042efed65443f1f9ddd7"
+      "sha256_plaintext": "10feaf1169760d7cad14d7fc6b6a8b29c61897bd676ca5221301d7e92b659f6c"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -333,7 +356,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "626f6b4766853a7c2c05bad8de0c41f17c97e384511232e15c4dfff1f4d55351"
+      "sha256_plaintext": "870a46e5955388637ab4016b098df0b371b6311ee648b5745305496bb4069603"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -467,7 +490,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "c4c311fad80ae913d4b4ce82bbf356bf4914cd9662645f03026002bc6259b593"
+      "sha256_plaintext": "a82490c51958dcf813ec855d8c693857231585cfbc31ee755fac7397047983c1"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
@@ -3075,6 +3098,26 @@
       "sha256_plaintext": "5ccdfb8a9d8c4131e85a0d9003853a7d301492fdb76ef244e18fd49e6e31c343"
     },
     {
+      "title": "Applied Case: The Streets Have Standing",
+      "slug": "the-street-is-filing-an-appeal",
+      "published_at": "2026-10-12T06:00:00.000-05:00",
+      "updated_at": "2026-10-12T06:00:01.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
+      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
+      "tags": [
+        "Inner Apocalypse",
+        "Applied Case"
+      ],
+      "authors": [
+        "Aidan Lawson"
+      ],
+      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
+      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
+    },
+    {
       "title": "MODAL KOMBAT: Nancy Cartwright and the Elemental Planes",
       "slug": "modal-kombat-nancy-cartwright-and-the-elemental-planes",
       "published_at": "2026-10-12T06:00:00.000-05:00",
@@ -3097,24 +3140,25 @@
       "sha256_plaintext": "8afd707df292b0585396cb7836ff84b04fbf21abc8c40ae2cc2b0b0600a125ef"
     },
     {
-      "title": "Applied Case: The Streets Have Standing",
-      "slug": "the-street-is-filing-an-appeal",
-      "published_at": "2026-10-12T06:00:00.000-05:00",
-      "updated_at": "2026-10-12T06:00:01.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-street-is-filing-an-appeal/",
-      "excerpt": "India, France, Spain, Serbia, and the Democratic Republic of the Congo are confronting different failures and disputes in public authority. The question connecting them is what an answer from the public can still make an institution do.",
+      "title": "Applied Case: Claude Saw Someone Matching the Description",
+      "slug": "applied-case-claude-saw-someone-matching-the-description",
+      "published_at": "2026-10-11T06:00:00.000-05:00",
+      "updated_at": "2026-10-11T05:59:59.000-05:00",
+      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
+      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
       "tags": [
-        "Inner Apocalypse",
-        "Applied Case"
+        "Applied Case",
+        "Unethical Agents",
+        "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_path": "/articles/the-street-is-filing-an-appeal.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-street-is-filing-an-appeal.html",
-      "sha256_plaintext": "72fff717c7008c59da5f4b2b6ada81e83993303b302a2c40d3ee0658920f6b85"
+      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
+      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
     },
     {
       "title": "MODAL KOMBAT: David Lewis and the Outer Extance",
@@ -3140,25 +3184,24 @@
       "sha256_plaintext": "12b1537171e3149c86c3a458de02f632a8500d880112c61ec0cd7250a9c8d887"
     },
     {
-      "title": "Applied Case: Claude Saw Someone Matching the Description",
-      "slug": "applied-case-claude-saw-someone-matching-the-description",
-      "published_at": "2026-10-11T06:00:00.000-05:00",
-      "updated_at": "2026-10-11T05:59:59.000-05:00",
-      "canonical_url": "https://modalpathethics.com/applied-case-claude-saw-someone-matching-the-description/",
-      "excerpt": "Anthropic has produced an eyewitness to an unsolved murder in Philadelphia.\nUnfortunately, the eyewitness is Claude.",
+      "title": "The Author Was Never Alone",
+      "slug": "the-author-was-never-alone",
+      "published_at": "2026-10-10T06:00:00.000-05:00",
+      "updated_at": "2026-10-10T06:00:00.000-05:00",
+      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
+      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
       "tags": [
-        "Applied Case",
-        "Unethical Agents",
+        "Modal Path Ethics",
         "Modal Systems"
       ],
       "authors": [
         "Aidan Lawson"
       ],
-      "mirror_markdown_path": "/articles/applied-case-claude-saw-someone-matching-the-description.md",
-      "mirror_html_path": "/articles/applied-case-claude-saw-someone-matching-the-description.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/applied-case-claude-saw-someone-matching-the-description.html",
-      "sha256_plaintext": "7c4f6281a1f8e672fd561af8ac8215276ea045204b115c990e06e84313a3ddbe"
+      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
+      "mirror_html_path": "/articles/the-author-was-never-alone.html",
+      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
+      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
+      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
     },
     {
       "title": "Multiplayer: JUNKER [UPDATED]",
@@ -3181,26 +3224,6 @@
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/multiplayer-junker.html",
       "sha256_plaintext": "ae9a6e484c14b71fcb74cf0c90d0423a9c83ced2ca1a40fe0667ea74fe242e31"
-    },
-    {
-      "title": "The Author Was Never Alone",
-      "slug": "the-author-was-never-alone",
-      "published_at": "2026-10-10T06:00:00.000-05:00",
-      "updated_at": "2026-10-10T06:00:00.000-05:00",
-      "canonical_url": "https://modalpathethics.com/the-author-was-never-alone/",
-      "excerpt": "AI disclosure, provenance, and the impossible pure sentence",
-      "tags": [
-        "Modal Path Ethics",
-        "Modal Systems"
-      ],
-      "authors": [
-        "Aidan Lawson"
-      ],
-      "mirror_markdown_path": "/articles/the-author-was-never-alone.md",
-      "mirror_html_path": "/articles/the-author-was-never-alone.html",
-      "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.md",
-      "mirror_html_url": "https://mirror.modalpathethics.com/articles/the-author-was-never-alone.html",
-      "sha256_plaintext": "78133e2e22089bc7797f0d3533fa45d249070f8dc74eaf23cab56348196142f7"
     },
     {
       "title": "Luciano Floridi 1v1s Modal Path Ethics on Rust",
