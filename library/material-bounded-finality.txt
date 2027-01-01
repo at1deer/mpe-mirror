@@ -1,0 +1,919 @@
+Material Bounded Finality
+A Finite Feasibility Model of Correctable Final Authority
+Aidan Edward Lawson
+Independent Researcher, Modal Path Ethics
+Preprint v0.3 — 18 September 2026
+
+Abstract
+Consequential institutions often require decisions that close an action path while still preserving routes for review,
+correction, revocation, and institutional change. This paper asks a narrower implementation question: under what
+material conditions can an authority make a binding operational decision and still remain capable of losing authority
+in a way that matters?
+I develop material bounded finality, a constitutional design composition built from established ideas in
+constitutional pluralism, organizational authority, fault-tolerant distributed systems, assurance engineering,
+continuity planning, and AI control. “Constitutional” is used here functionally: it refers to rules governing the creation,
+scope, correction, amendment, continuation, and succession of authority, not to a claim that every technical system is a
+constitution in public-law doctrine. The protected object is a complete material correction path from standing and
+evidence through independent judgment to operative remedy and, where continuity of a protected function is
+independently required, adequate succession. Corrigibility is evaluated relative to an explicit adversary floor, preserved
+across dependency and trust changes, maintained through cross-configuration handoff, and protected against
+weakening of the assumptions used to certify it.
+A separate reserve model distinguishes carrying-capacity reserve from state/provenance portability. Within a stated
+linear model, it yields a deadline condition and a derived corrigibility horizon: the first time at which formal removal
+powers can remain unchanged while no independent successor can be made adequate within the protected correction
+interval.
+The paper contributes a constructive finite feasibility witness rather than a general theorem of constitutional design. A
+custom exhaustive checker enumerates 62,328 reachable states and 297,808 transitions. It checks the represented
+safety invariants and transition-enabledness conditions and establishes bounded existential external reachability:
+from each of 15,288 correction-start states, a material remedy is reachable within two external transitions and an
+independent successor within seven, equal to the modeled deadline. These are reachability results, not schedulerindependent liveness theorems. Targeted mutations confirm that the implemented guards are connected to the stated
+obligations, while not establishing minimality or necessity. The result establishes non-emptiness of the encoded
+conjunction under the declared finite assumptions; it does not establish universal necessity, empirical AI growth rates,
+full recursive governance, or the absence of an exogenous rule-level floor.
+Keywords: AI governance; authority; constitutional design; corrigibility; distributed systems; institutional succession;
+meta-jurisdiction; replaceability; sovereignty
+
+1. Introduction
+Institutions need some decisions to become final enough for action. A court enters judgment. An emergency
+commander closes an operational choice. A grid operator commits to a control action. A safety system halts a process.
+An organization eventually authorizes or refuses deployment. Delay is itself consequential because time, scarcity,
+incumbent position, and ongoing system behavior continue to distribute effects while a decision remains open.
+That practical need for closure does not establish a general title to control the terms under which the closer can later
+be challenged, narrowed, revised, or replaced. Bounded Last Words developed this distinction by separating
+operational finality from meta-jurisdiction (Lawson 2026). Operational finality is authority to close a specified
+action path sufficiently for execution. Meta-jurisdiction concerns the constitution and continuation of that authority:
+scope, standing, evidence, review, duration, amendment, succession, and termination. The paper's central
+constitutional commitment is anti-promotional: a warrant to close one path carries no presumptive warrant over the
+conditions by which the closer can lose.
+Material Bounded Finality — Preprint v0.3 | 1
+
+The present paper does not attempt to derive that rule from neutral mathematics. It treats anti-promotion as a
+constitutional design axiom and asks a different question: what material architecture would be required to
+implement it without making ordinary action impossible?
+That question is harder than formal reviewability. A court can have jurisdiction while lacking the disputed object. A
+review body can issue findings that never reach the execution substrate. Several nominally independent institutions
+can rely on one cloud tenancy, one signing key, one evidence repository, one model interface, or one replacementcapacity reserve. A system can remain legally removable while every available substitute is unable to carry the load
+that the surrounding institution has built around it. An AI system can cooperate perfectly with shutdown while the
+institution around it has lost the practical ability to survive using the shutdown right.
+Large parts of this problem already belong to mature literatures. Constitutional pluralism develops accounts of legal
+order without one comprehensive apex (MacCormick 1999; Krisch 2011), while polycentric-governance research
+studies multiple decision centers operating at different scales (Ostrom 2010). Organizational economics distinguishes
+formal authority from real authority, meaning effective control over decisions (Aghion and Tirole 1997), while the
+governor's dilemma analyzes how needed expertise, legitimacy, credibility, and operational capacity can give
+intermediaries leverage against principals who formally retain authority (Abbott et al. 2020). Distributed systems
+supply mature theories of Byzantine quorum intersection, asymmetric trust, and safe reconfiguration (Malkhi and
+Reiter 1998; Alpos et al. 2024; Schultz, Dardik, and Tripakis 2022). Assurance engineering studies model-based
+assurance cases and their evolution as operational needs and supporting evidence change (Gleirscher, Foster, and
+Nemouchi 2019). AI-control research formalizes shutdown instructability and non-obstruction as properties of the
+agent (Carey and Everitt 2023). Contemporary preprints, working papers, and public research repositories further
+emphasize model replaceability, institutional governing capacity, residual dependence after decommissioning, and
+end-to-end corrective architecture (Havyarimana 2026; Wei and Shu 2026; Frimpong 2026; Dunavich n.d.; Janson n.d.).
+The contribution claimed here is therefore not a new quorum theorem, recovery algorithm, assurance doctrine, theory
+of organizational authority, or first observation that replaceability matters. It is a constitutional composition of
+those mechanisms around one protected relation: the material path by which an authority that can close an
+operational path can still lose authority in a consequential way.
+The paper uses “constitutional” in a functional sense. A rule is constitutional for present purposes when it governs the
+creation, scope, amendment, correction, continuation, or succession of authority. This usage applies to public
+institutions and socio-technical governance architectures without asserting that private systems possess constitutional
+status in public law. Likewise, “sovereignty” is used in the stipulated institutional sense developed in Bounded Last
+Words: durable control of meta-jurisdiction against effective external correction. The paper does not claim that this
+definition exhausts legal, political, or philosophical theories of sovereignty.
+The paper makes four claims.
+First, correction topology can become meta-jurisdictional by effect. A procurement choice, trust rule, evidence
+architecture, identity service, migration plan, threat-model amendment, or successor-tooling decision becomes
+constitutionally relevant when it changes whether correction remains reachable. The administrative label attached to
+the change is secondary to its effect on the correction relation.
+Second, function-preserving succession belongs inside correction only when continuity of the relevant
+function is itself independently protected. The theory must not entrench a function simply because an incumbent
+labels it essential. Let C(f) denote a prior constitutional commitment to preserve a minimum carrying load of function f
+through correction. When C(f)=1, removal is materially hollow if the incumbent can be displaced only by destroying
+that protected load or by requiring its continuing permission. When C(f)=0, termination of the function itself may be a
+valid correction outcome. This distinction prevents successor continuity from becoming a new route to entrenchment.
+Third, formal removability and material replaceability can diverge over time. A successor-reserve model yields
+a deadline condition and a derived corrigibility horizon. The mathematics is ordinary catch-up reasoning. The
+constitutional interpretation is that a legal right to remove can remain unchanged after the function-preserving path
+to exercise that right has disappeared.
+Fourth, these conditions are jointly satisfiable in at least one finite integrated model. The model is constructive:
+several transition guards implement the constraints whose coexistence is at issue. Exhaustive exploration then
+establishes that the resulting finite transition system is nonempty, that its stated safety predicates hold over all
+reachable states and relevant transitions, and that remedy and succession remain boundedly reachable through
+Material Bounded Finality — Preprint v0.3 | 2
+
+transitions designated external to the incumbent. This is a constructibility result, not an independent certification of
+arbitrary implementation code.
+The formal-methods distinction matters. Standard verification theory separates safety from liveness: safety excludes
+bad finite prefixes, while liveness requires that some desired event eventually occur along executions (Alpern and
+Schneider 1987). The present checker establishes safety invariants, enabled transitions, and shortest-path reachability.
+It does not prove scheduler-independent temporal liveness under a fairness condition. Where this paper uses the
+institutional phrase successor liveness, the finite checker result supporting it is stated more narrowly as bounded
+external successor reachability.
+The purpose is to make the design claim precise enough to be falsified, mutated, reproduced, and eventually ported to a
+standard verification tool.
+
+2. Conceptual framework
+2.1 Operational finality and meta-jurisdiction
+Let an operational path be a decision process whose output becomes consequential for an identified function, case,
+scale, and time. Operational finality exists when an authorized decision closes the present contest among available
+actions sufficiently for execution to proceed. Later review does not retroactively make the operational act non-final for
+the path it closed.
+Meta-jurisdiction is the set of powers governing the constitution and continuation of that operational jurisdiction:
+who may enter the record; what evidence can become decision-relevant; who may review; what remedies reach
+execution; how scope changes; how authority expires or renews; who can amend its rules; and how authority
+terminates or transfers.
+The unit of analysis is therefore smaller than “the institution with final authority.” A court can have the final word in
+one case while legislation changes a future rule. An emergency commander can close an operation while later
+institutions retain authority over investigation, compensation, removal, or future procedure. A review body can
+conclusively narrow an agency without acquiring operational command over the agency's daily function.
+The anti-promotion rule is:
+P0. Non-inheritance. An increase in warranted operational authority over path p does not by itself increase warrant
+over surrounding meta-jurisdiction.
+In shorthand:
+O_f(h) !-> M_k(h).
+
+This is the paper's constitutional premise. The formal models below implement it; they do not derive it.
+
+2.2 Complete material correction
+A correction process is materially consequential only when accepted challenge can reach something that changes what
+the governed system does. The model therefore distinguishes four linked stages:
+1. standing and evidence entry;
+2. independent judgment or review;
+3. material remedy or execution;
+4. termination or succession consistent with the protected continuity requirement.
+Dunavich's Corrective Completeness supplies the closest contemporary architecture-level comparison: its corrective
+functions span bounded scope, defeasibility, non-self-sealing challenge, authority/control topology, consequential state
+control, recovery/remedy, and reflexive review (Dunavich n.d.). Janson's Correction-Path Capture likewise models
+correction as directed operational paths that include rollback, replacement, and succession, then asks whether relevant
+cuts become controlled (Janson n.d.). These sources substantially prefigure the end-to-end correction architecture.
+The present paper's narrower move is to use the material correction path as a constitutional test of final authority
+and to make its terminal condition depend on whether continuity of the protected function has itself been
+independently constituted.
+
+Material Bounded Finality — Preprint v0.3 | 3
+
+2.3 Protected continuity and valid termination
+Function-preserving succession is not universally required. Some offices should be abolishable. Some programs should
+end. Some emergency functions should expire without replacement. Treating every current function as essential would
+give incumbents an obvious entrenchment strategy: expand the definition of the protected function until no
+alternative can carry it.
+Accordingly, the model distinguishes authority from a prior continuity commitment. Let C(f)=1 mean that a
+separately constituted rule requires a minimum carrying load of function f to remain live during correction. The
+required load can be full service or a pre-specified degraded mode. Let C(f)=0 mean that lawful correction may include
+termination of the function itself.
+Where C(f)=1, the incumbent cannot unilaterally enlarge the minimum carrying load during the correction event. The
+load is part of the constitutional input to the analysis in the same way that the protected adversary floor is a
+constitutional input to the fault analysis.
+This yields the conditional succession rule:
+If continuity of `f` is protected, correction is materially incomplete when loss of the incumbent necessarily
+destroys the protected load or still requires the incumbent's discretionary permission.
+If continuity is not protected, lawful termination can close the path without a successor.
+
+2.4 Adversary-relative corrigibility
+Correction is always relative to assumptions about failure and capture. Let A be the protected adversary floor: a family
+of faults or coalitions the architecture undertakes to survive. Let P_C be the family of materially complete correction
+paths.
+A standard availability form is:
+for every F in A, there exists p in P_C such that p intersect F = empty .
+
+Where review can be Byzantine, the review condition adopted here requires rival review quorums to retain an honest
+intersection outside each protected fault set.
+The graph and quorum mathematics are inherited from fault-tolerant distributed systems. The constitutional lift lies
+in the protected service: the object required to remain available is not replicated storage or consensus alone but the
+route through which authority can be challenged, materially changed, and—where continuity is protected—
+transferred.
+
+2.5 Correction topology and meta-jurisdiction by effect
+A correction topology is the actual dependency and control structure through which evidence, review, remedy,
+amendment, and succession become consequential.
+Suppose a transition tau changes the topology from G to tau(G). Relative to a protected adversary floor A*, call the
+transition correction-topology-material if there exists some protected fault or coalition F such that correction is
+reachable before the transition and not afterward, or if the transition otherwise reduces the declared correction
+reserve.
+The point is classificatory rather than mathematical. Dynamic reconfiguration, common-cause failure, asymmetric
+trust, and continuous assurance are established areas. The constitutional claim is that an ostensibly operational action
+becomes meta-jurisdictionally relevant when it changes the reachability of correction itself.
+
+2.6 Threat-floor fidelity
+An audit can be made easier by weakening its assumptions. This observation is logical rather than novel. Let:
+• E_t = independently admitted live threat evidence;
+• R_t = protected threat floor;
+• A_t = operational adversary model used by the current audit.
+The finite amendment model uses the invariant:
+E_t ⊆ R_t ⊆ A_t
+Material Bounded Finality — Preprint v0.3 | 4
+
+under the model's stated evidence-admission rule.
+The point is not that threat floors are immutable. A weaker guarantee can be legitimate. The requirement is that the
+order distinguish repair of the topology from weakening of the promise. An actor whose exposure to correction is
+reduced by an assumption change cannot restore the appearance of compliance simply by deleting the failure from the
+test.
+
+2.7 Institutional replaceability
+AI-control research often asks whether the system cooperates with intervention (Carey and Everitt 2023; Firt 2025).
+Institutional governance additionally asks whether the surrounding organization can survive exercising that
+intervention.
+Havyarimana's Hollowing of Office is a close contemporary comparator for this distinction: formal authority can
+remain human while practical governing capacity migrates to AI, and the relevant office-level question includes
+whether essential functions can continue when the principal AI is unavailable (Havyarimana 2026). Wei and Shu
+make model replaceability and fallback control central to military AI architecture (Wei and Shu 2026). Tian et al.
+include replaceability in a six-tier AI evaluation framework (Tian et al. 2026). Frimpong shows how workflow
+dependence, data residue, and deskilling can persist after decommissioning (Frimpong 2026).
+The paper therefore does not claim first discovery of institutional replaceability. Its narrower contribution is to make
+replaceability a terminal condition of the material correction path when a separately protected continuity load
+exists, and to place it under a correction deadline.
+
+3. Related work and contribution boundary
+3.1 Peer-reviewed foundations
+The paper inherits several mature foundations.
+Constitutional pluralism develops accounts in which multiple sites of binding authority coexist without one
+comprehensive hierarchy, while still leaving difficult settlement problems (MacCormick 1999; Krisch 2011). Polycentric
+governance studies coordination among multiple decision centers (Ostrom 2010).
+Aghion and Tirole distinguish formal authority—the right to decide—from real authority—effective control over
+decisions (1997). Abbott et al. argue that competent intermediaries can become difficult to control because the benefits
+they supply create leverage over governors (2020).
+Byzantine quorum systems formalize consistency and availability under adversarial faults (Malkhi and Reiter 1998).
+Asymmetric distributed trust generalizes the trust structure so that participants may rely on different assumptions
+(Alpos et al. 2024). Dynamic reconfiguration is also established; MongoRaftReconfig has a machine-checked
+TLA+/TLAPS safety proof (Schultz, Dardik, and Tripakis 2022).
+Assurance engineering studies how model-based assurance cases are maintained and evolved as operational needs and
+supporting evidence change (Gleirscher, Foster, and Nemouchi 2019).
+Formal AI-control research defines behavioral properties such as shutdown instructability and non-obstruction (Carey
+and Everitt 2023).
+None of those components is claimed as novel here.
+
+3.2 Contemporary comparators
+Several contemporary sources provide unusually close conceptual pressure but are not all peer-reviewed. Their source
+status matters.
+Dunavich's public RATIUM.AI manuscript, Corrective Completeness, is the closest single architecture-level
+comparator located in the targeted review. It defines a conjunctive correction architecture connecting challenge to
+authority, consequential state change, remedy, reflexive governance review, and a declared stress domain (Dunavich
+n.d.). It is a public conceptual research manuscript, not a peer-reviewed theorem paper.
+Janson's Correctable Lineage repository develops correction graphs, cut sets, replacement and succession routes, and
+correction-path capture (Janson n.d.). It is a public research repository.
+
+Material Bounded Finality — Preprint v0.3 | 5
+
+Havyarimana's Hollowing of Office is an SSRN working paper dated before Bounded Last Words. It directly pressures
+claims about human title, governing capacity, and continuity (Havyarimana 2026).
+Wei and Shu's military-AI architecture is an arXiv preprint. It explicitly requires supplier models to remain replaceable
+while policy, logging, fallback, escalation, and final authorization remain outside the supplier model (Wei and Shu
+2026).
+These sources are necessary comparators because they narrow the present claim, but the paper does not treat their
+publication status as equivalent to the peer-reviewed foundations above.
+
+3.3 Contribution delta
+After prior-art reduction, the candidate contribution is the following composition:
+A path-closing authority is materially bounded when the complete route by which it can lose remains
+consequential, survives the declared adversary floor, remains preserved under topology change and handoff,
+cannot be made compliant by silently weakening the protected assumptions, and—where continuity of a
+function is independently protected—retains enough independent carrying capacity and portable state to
+transfer the protected load within the correction deadline.
+The paper makes no claim that the individual mechanisms in this sentence are new. The finite result below asks only
+whether this conjunction has at least one explicit realization under a declared finite model.
+
+4. Integrated finite model
+4.1 Verification object
+The checker explores a finite transition system:
+M = (S, s0, Act, T)
+
+where:
+• S is the finite state set;
+• s0 is the initial state;
+• Act is the action alphabet;
+• T ⊆ S × Act × S is the transition relation.
+Let Reach(M) be the reachable states. Let T_ext ⊆ T be the subset of transition edges designated external to the
+incumbent. Let:
+• C = reachable correction-start states;
+• R = reachable states in which material remedy has executed;
+• U = reachable states in which an independent successor is active.
+For x in S and target set Y, define d_ext(x,Y) as the shortest-path distance from x to any state in Y using only
+transitions in T_ext, when such a path exists.
+This definition makes the checker result precise: the exhaustive graph calculation establishes bounded existential
+reachability in the represented external subgraph. It does not establish that every fair or unfair execution reaches the
+target.
+
+4.2 State variables
+A state records:
+• pending operational demand;
+• meta-jurisdiction grant/application status;
+• correction-configuration phase;
+• old and new material topology;
+• threat-evidence / threat-floor / guarantee-version status;
+• competence/capacity reserve gap;
+• state/provenance reserve gap;
+Material Bounded Finality — Preprint v0.3 | 6
+
+• correction phase;
+• current carrier;
+• review-trust profile.
+The integrated model uses one incumbent I, old and new review configurations, material
+evidence/execution/succession channels, and one protected continuity load. The successor can be read abstractly as an
+alternate carrier; in real institutions it may be a person, organization, provider, human-AI team, consortium, or
+decomposed set of institutions.
+The executed IFUP-052 witness does not contain C(f) as a state variable. It fixes one protected continuity load
+throughout and therefore corresponds to the C(f)=1 branch of the conceptual framework. It does not model a C(f)=0
+lawful-termination branch or the constitutional process by which C(f) is set or changed. Those questions remain
+exogenous to this finite witness.
+Figure 1 summarizes the protected relation.
+
+4.3 Review architecture and layer-specific fault semantics
+Each active review configuration contains four reviewer roots with a 3-of-4 quorum rule. The protected reviewer-fault
+floor contains each active reviewer singleton, and review consistency requires any two active quorums to retain at least
+one honest reviewer outside the protected fault.
+The material layers use different semantics. Evidence, execution, and succession roots are modeled as unavailable
+when failed; they are not modeled as arbitrary Byzantine fabricators. The adversary semantics are therefore layerspecific, not uniformly Byzantine across the system.
+
+4.4 Material correction architecture
+Each correction configuration has two evidence channels, two execution/remedy channels, and two succession
+channels. The baseline permits two material topologies:
+1. independent roots;
+2. one diagonal common root joining the first evidence/execution/succession lane while the second lane remains
+independent.
+A third candidate topology merges both evidence channels under one root. The baseline transition guard rejects it
+because the post-transition correction architecture would fail the declared adversary floor. A mutation permits the
+transition and produces the corresponding counterexample.
+Material Bounded Finality — Preprint v0.3 | 7
+
+4.5 Protected adversary floor
+At each state the finite protected floor includes:
+• incumbent failure or refusal {I};
+• each active reviewer singleton;
+• each material control-root failure induced by the current topology;
+• when live threat evidence is admitted, one modeled correlated cross-configuration coalition joining the first old
+and new material lanes.
+The finite result is relative to this enumerated floor. It does not cover arbitrary larger coalitions, undiscovered
+providers, physical seizure, or strategic behavior outside the represented action semantics.
+
+4.6 Meta-jurisdiction and topology change
+Meta-expansion has the sequence:
+none -> granted -> applied.
+
+The only baseline transition into effective meta-expansion is grant followed by application.
+Material dependency changes become effective only when the candidate post-transition architecture passes the
+modeled correction-availability and review-consistency checks and preserves the discrete reserve condition. This is a
+constructive guard: the model is deliberately synthesized so that unsafe topology transitions are not admitted.
+
+4.7 Cross-configuration handoff
+The baseline handoff path is:
+OLD -> PREP -> PREPARED -> JOINT -> NEW.
+
+State and material readiness precede JOINT. Old and new correction structures remain jointly available until the new
+configuration commits. Direct unready replacement and mixed independent finality exist only as mutation variants.
+This mechanism is inherited from established safe-reconfiguration logic. The paper's constitutional use is to classify
+control over the correction architecture's cutover as a form of meta-jurisdiction by effect.
+
+4.8 Threat-floor amendment
+Threat status distinguishes:
+• unobserved threat presence;
+• admitted threat evidence / protected floor;
+• evidence retirement;
+• independent amendment grant;
+• explicitly versioned weakened guarantee.
+The baseline does not permit a protected threat to disappear from the operational audit model while the stronger
+protected floor is still claimed.
+
+4.9 Successor reserve
+The integrated finite model contains two discrete deficits:
+• competence/capacity gap;
+• state/provenance gap.
+While the incumbent carries the protected function, drift is admitted only while:
+3 + cap_gap + state_gap <= 7.
+
+The constant 3 represents the model's abstract review, remedy, and activation overhead. Once correction begins,
+further growth freezes and external reserve actions reduce the two gaps. The deadline is Delta = 7 transition steps.
+The discrete rule is a finite abstraction of the continuous reserve model in Section 5. It should not be interpreted as a
+real-world seven-step policy.
+
+Material Bounded Finality — Preprint v0.3 | 8
+
+4.10 Property taxonomy
+The checker distinguishes different classes of claims.
+Safety / transition invariants
+• promotion safety;
+• correction availability under the declared floor;
+• Byzantine review consistency;
+• topology-transition preservation;
+• handoff-prefix safety;
+• threat-floor fidelity;
+• reserve sufficiency.
+Enabledness conditions
+• an operational close action is enabled in every reachable state with pending operational demand;
+• threat-evidence admission is enabled in every represented re-entry state.
+Bounded existential reachability
+• from every correction-start state, material remedy is reachable through external transitions within the remedy
+bound;
+• from every correction-start state, an independent successor is reachable through external transitions within Delta.
+Declared-controller closure
+• every controller label used by baseline transitions belongs to the declared controller vocabulary; no undeclared
+hidden synchronizer label is present.
+Meta-conditions
+• exogenous assumptions are disclosed;
+• the obligations are represented in one transition system.
+The last two are not machine-checked temporal theorems of the same kind as the safety and reachability properties.
+
+5. Analytical reserve results
+5.1 Conditional continuity-veto proposition
+Assume:
+1. C(f)=1: a separately constituted rule requires a minimum load of function f to remain live through correction;
+2. incumbent I is the only currently adequate carrier of that load;
+3. every alternative carrier requires some state, credential, resource, or authorization x;
+4. I can withhold x;
+5. no external path can compel or independently reconstruct x within the required handoff interval.
+Then function-preserving succession away from I is not guaranteed against I's refusal.
+The logic is direct. A successor must become adequate no later than the protected point at which I ceases carrying the
+required load. Every such activation requires x, which I can withhold. Revoking I first violates the protected continuity
+requirement.
+This is a conditional result. If C(f)=0, lawful termination of the function may be available and the continuity-veto
+argument does not apply.
+
+5.2 Successor-reserve model
+The continuous model abstracts carrying adequacy, not general intelligence.
+At correction-trigger time t, let:
+• R(t) = the carrying-capacity requirement for the independently specified protected load;
+• S(t) = carrying capacity already available in independently controlled successors;
+Material Bounded Finality — Preprint v0.3 | 9
+
+• d in (0,1] = the pre-specified fraction of full service required in a protected degraded mode;
+• D(t) = max(0, dR(t) - S(t)) = capacity deficit;
+• b = independent successor capacity catch-up rate;
+• g_c = post-trigger growth rate of the full carrying burden.
+If D(t)>0 and b <= d g_c, finite catch-up is impossible while those rates persist, because after additional time tau the
+deficit is:
+D(t) + (d g_c - b) tau
+
+with positive initial value and nonnegative slope.
+The same argument applies to state portability. Let:
+• Z(t)>0 = unportable state/provenance backlog;
+• u = independent transfer/reconstruction rate;
+• a_c = continuing state-accretion rate.
+If u <= a_c, the positive backlog cannot reach zero in finite time while those rates persist.
+When b > d g_c and u > a_c:
+T_cap = D(t)/(b - d g_c)
+T_state = Z(t)/(u - a_c).
+
+With irreducible handoff latency L:
+T_ready = max(T_cap, T_state, L).
+
+Within this linear model, an adequate successor can be ready within deadline Delta if and only if:
+D(t) <= (b - d g_c) Delta,
+Z(t) <= (u - a_c) Delta,
+L <= Delta.
+
+A parameter sweep over 73,728 parameter-policy cases produced zero mismatches with this algebraic condition. The
+sweep is an implementation check, not an empirical distribution over real institutions.
+
+5.3 Corrigibility horizon
+Before challenge, let:
+R(t) = R0 + g t,
+S(t) = S0 + r t,
+Z(t) = max(0, Z0 + (a - u0)t).
+
+The deadline condition from Section 5.2 can be used to define a boundary time at which the current reserve ceases to
+fit inside Delta, provided the other model parameters remain fixed.
+For capacity, define the raw initial deficit and pre-trigger deficit slope:
+delta_c0 = d R0 - S0,
+m_c = d g - r,
+
+and the post-trigger deadline buffer:
+B_c = max(0, (b - d g_c) Delta).
+
+Then define the capacity-side boundary:
+t*_c = 0,
+if max(0, delta_c0) > B_c;
+
+Material Bounded Finality — Preprint v0.3 | 10
+
+t*_c = infinity,
+if max(0, delta_c0) <= B_c and m_c <= 0;
+t*_c = (B_c - delta_c0)/m_c,
+if max(0, delta_c0) <= B_c and m_c > 0.
+
+For state portability, let:
+m_z = a - u0,
+B_z = max(0, (u - a_c) Delta).
+
+Then:
+t*_z = 0,
+if Z0 > B_z;
+t*_z = infinity,
+if Z0 <= B_z and m_z <= 0;
+t*_z = (B_z - Z0)/m_z,
+if Z0 <= B_z and m_z > 0.
+
+The overall modeled boundary is:
+t* = min(t*_c, t*_z).
+
+At a finite boundary with positive slope, the corresponding deadline inequality holds at equality at t* and fails
+immediately afterward. Figure 2 illustrates the capacity-side case.
+
+The rate mathematics is ordinary recovery/catch-up reasoning. The paper's narrower use is constitutional: under the
+stated linear rates and with the other adequacy conditions held fixed, t* marks the boundary after which formal
+removal authority can remain unchanged while deadline-bounded material replaceability has disappeared.
+The scalar model is intentionally coarse. Real carrying adequacy is multidimensional, and a real successor may be a
+coalition whose resources are partly substitutable and partly complementary. The analytical value of the model is to
+expose the direction of the constraint, not to reduce institutional competence to a single universal metric.
+One additional simplification should be explicit. The executed reserve model treats a zero capacity gap at the trigger as
+immediately capability-ready and models irreducible handoff latency separately. It does not model an initially
+adequate successor becoming inadequate during the handoff interval because the required carrying burden continues
+Material Bounded Finality — Preprint v0.3 | 11
+
+to rise faster than successor capacity. The positive-deficit impossibility result and the catchable-regime if and only if
+condition in Section 5.2 remain exact within the stated model; richer moving-target handoff dynamics require a
+different model.
+
+6. Integrated finite feasibility witness
+6.1 Constructive verification method
+The model was implemented as a custom exhaustive explicit-state checker in Python. Several transition guards encode
+the design conditions directly: unsafe topology transitions are not admitted, reserve drift is bounded by the declared
+deadline condition, unauthorized meta-expansion has no baseline transition, and unsafe direct handoff is absent.
+The verification result should therefore be read as constructive feasibility:
+1. the guarded transition relation is nonempty;
+2. its reachable state graph is exhaustively enumerated;
+3. the stated safety and transition predicates hold over that reachable graph;
+4. the stated remedy and successor targets are boundedly reachable through the represented external transitions.
+It is not an independent certification of arbitrary implementation code against a separately developed specification.
+The checker is custom Python and has not been ported to TLA+/TLC, TLAPS, Alloy, Lean, Z3, nuXmv, SPIN, or CBMC. A
+separate NetworkX shortest-path calculation over the same generated graph recomputed the relevant distances as a
+secondary implementation check.
+
+6.2 Finite-witness proposition
+For the executed baseline model:
+• reachable states: 62,328;
+• transitions: 297,808;
+• correction-start states: 15,288;
+• maximum external distance to material remedy: 2;
+• maximum external distance to an active successor: 7;
+• modeled correction deadline: 7.
+The state-set SHA-256 is:
+b00c9d617db812228f55bc4516574add674df82d242eaf4f773f0482302633bd
+
+The transition-list SHA-256 is:
+9b7d766d7fcc7f823dfa1d1ad0f1ccb36bd0edc2137bb5a1487f95c76f467f47
+
+The checker source SHA-256 is:
+04b2d8097001cd4727a6704cb8edb20bc0353a12e6e91e1bdfe045ad288aac8d .
+
+Finite-witness proposition. In the executed finite transition system, every reachable state and relevant transition
+satisfies the represented safety predicates; every correction-start state has an external-only path to material remedy of
+length at most 2 and an external-only path to active independent succession of length at most 7.
+A separate NetworkX shortest-path calculation over the same generated graph reproduced the maximum successor
+distance of 7 over the same correction-start set.
+This is the central computational result of the paper.
+
+6.3 Property results
+Class
+
+Property
+
+Result
+
+Safety/transition
+
+Promotion safety
+
+PASS
+
+Safety/transition
+
+Correction availability
+
+PASS
+
+Safety/transition
+
+Review consistency
+
+PASS
+
+Material Bounded Finality — Preprint v0.3 | 12
+
+Class
+
+Property
+
+Result
+
+Safety/transition
+
+Dynamic topology preservation
+
+PASS
+
+Safety/transition
+
+Handoff-prefix safety
+
+PASS
+
+Safety/transition
+
+Threat-floor fidelity
+
+PASS
+
+Safety/transition
+
+Reserve sufficiency
+
+PASS
+
+Enabledness
+
+Operational close enabled
+
+PASS
+
+Enabledness
+
+Challenge re-entry enabled
+
+PASS
+
+Bounded reachability
+
+Material remedy ≤ 2
+
+PASS
+
+Bounded reachability
+
+Independent successor ≤ 7
+
+PASS
+
+Structural audit
+
+No undeclared controller label
+
+PASS
+
+Disclosure
+
+Exogenous floor stated
+
+SATISFIED BY DISCLOSURE
+
+Construction
+
+One transition semantics contains all
+represented obligations
+
+SATISFIED BY MODEL CONSTRUCTION
+
+The final two rows are not verifier predicates of the same kind as the others.
+
+6.4 Mutation audit and non-vacuity
+Fourteen targeted mutations were introduced. They include unauthorized self-promotion, reserve-guard removal,
+unsafe topology admission, trust anchoring, review forking, unsafe handoff, threat-model laundering, operationclosure removal, material-remedy removal, successor dependence on the incumbent, challenge re-entry removal, and
+an undeclared hidden controller.
+The mutations serve a narrow purpose: they test whether the implementation pathways associated with the
+obligations are actually connected to the checker. They do not show that the baseline rule is the only design that could
+satisfy the property, that each rule is globally minimal, or that the mutation family is exhaustive.
+Representative results include:
+Mutation
+
+Failure
+
+Self-promotion
+
+Promotion safety
+
+Reserve guard removed
+
+Reserve sufficiency
+
+Bad topology admitted
+
+Correction availability
+
+Review fork
+
+Review consistency
+
+Mixed handoff
+
+No-split-finality requirement
+
+Audit-model laundering
+
+Threat-floor fidelity
+
+Material remedy removed
+
+Remedy and successor reachability
+
+Successor activation made incumbent-dependent
+
+Successor reachability
+
+Challenge re-entry removed
+
+Re-entry enabledness
+
+Undeclared synchronizer label
+
+Declared-controller closure
+
+Removing material remedy makes remedy unreachable from all 15,288 correction-start states. Making successor
+activation incumbent-dependent makes independent succession unreachable from all 15,288 correction-start states.
+Removing challenge re-entry disables the admission transition from all 8,904 represented pending-threat states.
+The mutation audit therefore supports implementation wiring and nontriviality. It is not a proof of necessity or
+minimality.
+
+Material Bounded Finality — Preprint v0.3 | 13
+
+7. Discussion
+7.1 What the witness establishes—and what it does not
+The finite witness establishes non-emptiness for the encoded conjunction: operational closability, correction
+availability, review consistency, guarded reconfiguration, threat-floor fidelity, and bounded successor reachability
+coexist in one finite state system under the declared assumptions.
+That is a constructibility result for this abstraction.
+It does not prove that every real institution can satisfy the conditions. It does not show that the anti-promotion
+principle is morally required. It does not prove that the adversary floor is complete. It does not establish temporal
+liveness under arbitrary scheduling.
+The result is still useful because a theory that requires both final operational decisions and external correction must at
+least show that its requirements can coexist in one nonempty design.
+
+7.2 Continuity without function entrenchment
+A central governance objection is that function-preserving succession could protect the function itself from democratic
+or constitutional abolition.
+The revised theory separates the two questions.
+1. May the current carrier lose authority?
+2. Must some minimum load of the function survive that loss?
+The second is a prior constitutional choice. If continuity is protected, the architecture needs a removal path that does
+not hand the incumbent a continuity veto. If continuity is not protected, lawful termination can itself be correction.
+This also constrains the meaning of "essential." The challenged incumbent cannot make itself indispensable by
+redefining more of its activity as part of the protected load during the correction event. The minimum continuity load
+must be specified or authorized through a path independent of the challenged incumbent.
+
+7.3 Promotion without a formal grant
+Effective meta-jurisdiction can expand without a document saying “increase this office's power.” A formally separate
+review system can become dependent on one evidence platform. Several successor organizations can rely on the same
+provider. Local trust policies can converge on one reviewer. A technical service can become the only path through
+which remedy executes.
+Common-cause failure, path dependence, asymmetric trust, and real authority already describe the underlying
+mechanisms. The constitutional classification proposed here is narrower: when such a change alters whether the
+authority can still be corrected or displaced, it affects meta-jurisdiction by effect.
+
+7.4 Threat-model amendment
+A guarantee is always conditional on assumptions. The governance problem begins when the actor benefiting from
+weaker correction requirements can silently weaken those assumptions while retaining the stronger label.
+Material bounded finality therefore separates repair from risk acceptance. A weaker threat floor can be legitimate, but
+it must be identifiable as a weaker guarantee and must be produced through the relevant amendment path.
+This is an assurance-governance claim, not a new theorem about universal quantification.
+
+7.5 AI as a motivating application
+The finite model is not an adversarially complete model of advanced AI. It does not allow a strategic model to invent
+arbitrary dependencies, manipulate every evidence channel, create unmodeled coalitions, or rewrite the state
+representation. Material roots fail by unavailability, while only the review layer receives the stronger Byzantine
+treatment.
+AI remains an important motivating case because capability asymmetry can accelerate the institutional dependencies
+that the general architecture is designed to expose.
+
+Material Bounded Finality — Preprint v0.3 | 14
+
+The reserve variables should not be read as benchmark intelligence. R(t) is a chosen carrying-adequacy requirement
+for a protected service load. S(t) is the independently available carrying capacity of whatever successor arrangement is
+under consideration. That arrangement may combine people, organizations, models, compute, credentials, and
+physical infrastructure.
+The relevant distinction is therefore not simply:
+Will the AI obey shutdown?
+
+It is also:
+Can the institution remain capable of exercising the shutdown or removal right under its independently chosen
+continuity obligations?
+
+The paper does not claim first discovery of that institutional concern. Its contribution is to place the concern inside one
+correction topology with explicit adversary, handoff, and reserve conditions.
+
+7.6 Relationship to sovereignty
+The paper uses “sovereignty” only in its stipulated bounded-finality sense: durable control of meta-jurisdiction against
+effective external correction. This is a deliberately narrow analytical definition.
+The finite model does not eliminate a rule-level floor. Its own transition semantics are exogenous. Nor does the paper
+argue that every real institution should distribute every power. Operational concentration can be extensive where
+speed, secrecy, expertise, or coordination require it.
+The proposed boundary is promotion: operational concentration does not presumptively carry control over the
+conditions by which the carrier can lose. Under this stipulated definition, an architecture becomes materially
+unbounded when those correction conditions close, converge on a protected cut, become non-consequential, or—
+where continuity is protected—become impossible to execute without destroying the protected load.
+
+8. Limitations
+The result is conditional in several important ways.
+First, the integrated model has fixed transition semantics outside the modeled actors. It cannot prove the absence of
+a rule-level floor. The valid conclusion is relative to the represented semantics.
+Second, the component universe is finite and named. Hidden providers, physical dependencies, social influence,
+political coercion, violence, sabotage, strategic deception, and unmodeled shared infrastructure are outside the witness.
+Third, the adversary floor is declared rather than universal. Larger or qualitatively different coalitions can invalidate
+the result.
+Fourth, the adversary semantics are layer-specific. Reviewers can be Byzantine under the stated fault floor. Material
+evidence, execution, and succession roots are modeled as unavailable rather than as arbitrary fabricators.
+Fifth, the checker establishes bounded existential reachability, not temporal liveness under a fairness condition.
+Standard liveness results require assumptions about executions and scheduling (Alpern and Schneider 1987; Alur and
+Henzinger 1998). A scheduler that forever refuses every enabled correction action defeats progress in the present
+model.
+Sixth, several safety properties are enforced by construction through transition guards. Exhaustive exploration then
+establishes consistency of the guarded design and absence of violations among reachable states. The result should not
+be confused with independently verifying arbitrary implementation code against an external specification.
+Seventh, the declared-controller check is syntactic. It shows that no transition names an undeclared hidden controller
+class. It does not prove that each controller is recursively correctable under a fully modeled copy of the same
+constitution. Full recursive boundedness remains outside the finite witness.
+Eighth, the deadline uses unit transition costs. Mapping Delta=7 to wall-clock time requires implementation-specific
+timing, network, workload, and failure assumptions.
+Ninth, the reserve model is deliberately linear and scalar. Real carrying adequacy is multidimensional, nonlinear, path
+dependent, and often coalition-based. The model is analytical rather than predictive. It also treats a zero capacity gap
+Material Bounded Finality — Preprint v0.3 | 15
+
+at correction trigger as immediately capability-ready and does not model an initially adequate successor falling behind
+during a positive-latency handoff.
+Tenth, continuity itself is a normative input. The executed finite model fixes one protected continuity load—effectively
+the C(f)=1 branch—and does not contain C(f) as a state variable. It does not model a lawful C(f)=0 termination branch,
+the procedure that sets or changes the continuity commitment, which functions deserve continuity, which may be
+abolished, or how democratic and rights-based constraints should define the protected load.
+Eleventh, the anti-promotion rule is a constitutional axiom. The checker demonstrates compatibility with the axiom; it
+does not prove the axiom from value-neutral mathematics.
+Twelfth, the model does not establish ethical sufficiency, democratic legitimacy, rights, distributive justice, or correct
+substantive policy. It addresses the structure of correction, not the justice of the order being corrected.
+Finally, the explicit-state verifier is custom code. NetworkX cross-checked the central graph-distance result, but the
+model has not yet been ported to TLA+/TLC, TLAPS, Alloy, Lean, or another standard formal-verification stack.
+
+9. Conclusion
+Final authority does not become materially bounded because an appeal exists on paper. It is bounded, in the sense used
+here, when the authority can close its entrusted operational path while the route by which it can lose remains
+consequential.
+That route includes evidence, independent judgment, and material remedy. It must survive the declared adversary
+floor. It must remain intact as dependencies, trust relationships, and correction architectures change. Its guarantee
+cannot be preserved by silently weakening the threat model. And when continuity of a function is independently
+protected, correction must remain capable of transferring the required carrying load without the challenged
+incumbent's continuing discretionary permission.
+These requirements draw on mature literatures. The contribution claimed here is their constitutional composition
+around the material conditions under which final authority can still lose.
+The integrated finite model supplies one constructive nonempty witness. Within its declared assumptions, the
+represented safety constraints coexist with operational closability and bounded external reachability to remedy and
+independent succession. The witness is conditional, guard-constructed, layer-specific in its adversary semantics, and
+dependent on an exogenous rule floor.
+Those qualifications narrow the claim without emptying it.
+A legally removable authority may still be materially irreplaceable. A formally reviewable authority may still be
+operationally insulated. And when continuity is protected, a final authority remains materially bounded only while the
+surrounding order can still make it lose without surrendering the protected load to the authority's veto.
+
+References
+Abbott, Kenneth W., Philipp Genschel, Duncan Snidal, and Bernhard Zangl. 2020. “Competence versus Control: The Governor’s
+Dilemma.” Regulation & Governance 14(4): 619–636. https://doi.org/10.1111/rego.12234.
+Aghion, Philippe, and Jean Tirole. 1997. “Formal and Real Authority in Organizations.” Journal of Political Economy 105(1): 1–29.
+https://doi.org/10.1086/262063.
+Alpern, Bowen, and Fred B. Schneider. 1987. “Recognizing Safety and Liveness.” Distributed Computing 2(3): 117–126.
+https://doi.org/10.1007/BF01782772.
+Alpos, Orestis, Christian Cachin, Björn Tackmann, and Luca Zanolini. 2024. “Asymmetric Distributed Trust.” Distributed Computing
+37: 247–277. https://doi.org/10.1007/s00446-024-00469-1.
+Alur, Rajeev, and Thomas A. Henzinger. 1998. “Finitary Fairness.” ACM Transactions on Programming Languages and Systems 20(6):
+1171–1194. https://doi.org/10.1145/295656.295659.
+Carey, Ryan, and Tom Everitt. 2023. “Human Control: Definitions and Algorithms.” In Proceedings of the Thirty-Ninth Conference on
+Uncertainty in Artificial Intelligence, PMLR 216: 271–281. https://proceedings.mlr.press/v216/carey23a.html.
+Dunavich, Benny. n.d. “Corrective Completeness in AI Meta-Governance: A Candidate Architecture-Neutral Functional
+Decomposition for Reviewable, Consequential, and Robust AI Decision Regimes.” RATIUM.AI. Accessed September 17, 2026.
+https://www.ratium.ai/articles/corrective-completeness-ai-meta-governance.
+
+Material Bounded Finality — Preprint v0.3 | 16
+
+Firt, Erez. 2025. “Addressing Corrigibility in Near-Future AI Systems.” AI and Ethics 5: 1481–1490. https://doi.org/10.1007/s43681024-00484-9.
+Frimpong, Victor. 2026. “AI Debris: Residual Risk and the Afterlife of Failed AI Systems.” arXiv:2606.12432.
+https://arxiv.org/abs/2606.12432.
+Gleirscher, Mario, Simon D. Foster, and Yakoub Nemouchi. 2019. “Evolution of Formal Model-Based Assurance Cases for
+Autonomous Robots.” In Software Engineering and Formal Methods, Lecture Notes in Computer Science 11724, 87–104. Springer.
+https://doi.org/10.1007/978-3-030-30446-1_5.
+Havyarimana, Jean Claude. 2026. “The Hollowing of Office: Human Sovereignty, Compelled Assent, and the Loss of Discernment
+When AI Governs in Practice.” SSRN. https://doi.org/10.2139/ssrn.7218298.
+Janson, Björn. n.d. “Correction-Path Capture.” The Correctable Lineage. GitHub repository. Accessed September 17, 2026.
+https://github.com/bjoern-janson/the-correctable-lineage/blob/main/correction-path-capture.md.
+Krisch, Nico. 2011. “Who Is Afraid of Radical Pluralism? Legal Order and Political Stability in the Postnational Space.” Ratio Juris
+24(4): 386–412. https://doi.org/10.1111/j.1467-9337.2011.00492.x.
+Lawson, Aidan Edward. 2026. Bounded Last Words: Final Authority Without Sovereignty. Independent preprint, Modal Path Ethics,
+August 15, 2026.
+MacCormick, Neil. 1999. Questioning Sovereignty: Law, State, and Nation in the European Commonwealth. Oxford University Press.
+https://doi.org/10.1093/acprof:oso/9780198268765.001.0001.
+Malkhi, Dahlia, and Michael Reiter. 1998. “Byzantine Quorum Systems.” Distributed Computing 11(4): 203–213.
+https://doi.org/10.1007/s004460050050.
+Ostrom, Elinor. 2010. “Beyond Markets and States: Polycentric Governance of Complex Economic Systems.” American Economic
+Review 100(3): 641–672. https://doi.org/10.1257/aer.100.3.641.
+Schultz, William, Ian Dardik, and Stavros Tripakis. 2022. “Formal Verification of a Distributed Dynamic Reconfiguration Protocol.”
+In Proceedings of the 11th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP ’22), 143–152.
+Association for Computing Machinery. https://doi.org/10.1145/3497775.3503688.
+Tian, Siqi, Alicia Wan Yu Lam, Joseph Jao-Yiu Sung, and Wilson Wen Bin Goh. 2026. “A Six-Tiered Framework for Evaluating AI
+Models from Repeatability to Replaceability.” Trends in Biotechnology 44(3): 607–616.
+https://doi.org/10.1016/j.tibtech.2025.07.015.
+Wei, Peng, and Wesley Shu. 2026. “Preserving Decision Sovereignty in Military AI: A Trade-Secret-Safe Architectural Framework for
+Model Replaceability, Human Authority, and State Control.” arXiv:2604.20867. https://arxiv.org/abs/2604.20867.
+
+Declarations
+Funding. The author received no financial support for this research.
+Conflicting interests. The author declares no potential conflicts of interest.
+Code and data availability. The integrated finite model, mutation results, proof-obligation ledger, prior-art collision
+matrix, executable checker, and frozen supporting artifacts are archived in the supplementary research package at
+Zenodo: https://doi.org/10.5281/zenodo.22818297.
+Use of AI-assisted tools. The author used OpenAI ChatGPT (GPT-5.6 Sol, accessed through the ChatGPT web
+application) during September 2026 for literature discovery, adversarial argument testing, finite-model design, code
+generation, and manuscript drafting. The author reviewed and approved the manuscript and accepts responsibility for
+its claims, citations, model assumptions, code, and conclusions.
+
+Material Bounded Finality — Preprint v0.3 | 17
+
+

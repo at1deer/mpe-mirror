@@ -1,0 +1,877 @@
+Harm as Contraction of Reachable
+Continuation
+Reachability, Resistance, and the Structure of Moral Damage
+Aidan Edward Lawson
+Independent Researcher
+Franklin, Tennessee, United States
+ORCID: 0009-0007-1839-4801
+Corresponding author: contact@modalpathethics.com
+Preprint - Version 1.2 - 19 September 2026
+This manuscript has not yet been peer reviewed.
+
+Abstract
+Accounts of harm often begin with welfare, counterfactual comparison, or harmful events. Those
+approaches explain central cases while leaving a further question: what is damaged when an actual
+transition degrades the field through which a bearer can continue, before final deprivation and even where
+the bearer is not a person? I propose an account of harm as contraction of reachable continuation. An
+actual transition harms a bearer insofar as it nontrivially degrades a structurally significant continuation or
+enabling structure genuinely reachable from that bearer. The proposal makes the bearer-transitioncontinuation relation primary, rather than beginning with an overall welfare comparison or a list of
+functionings. It distinguishes possibility from field-relative reachability, temporal specification from
+contraction, and harm-tokens from transition profiles and overall verdicts. Contraction occurs through
+foreclosure, resistance thickening, or damage to continuation-generating structure. A locus diagnostic
+identifies historically integrated organizations without requiring self-sufficiency or metaphysical
+irreducibility. The normative bridge is explicit: qualifying damage to organized continuability constitutes
+pro tanto harm. The account explains familiar person-harm while extending to integrated non-person
+bearers without equating causal organization, moral status, and a claim to preservation.
+Keywords: harm; reachability; resistance; capabilities; locushood; moral status; repair
+
+1. The Road That Opened by Closing
+In 1967, residents of North Nashville asked a federal court to stop a 3.6-mile segment of Interstate 40.
+The planned route passed through the city's principal Black business and educational district. The Sixth
+Circuit acknowledged that the project would cause "heavy damage," that Jefferson Street's business
+section would be "gravely affected," that a public park would be destroyed, and that many Black-owned
+businesses would have to relocate or close. It also recorded the pressure the route would place on Fisk
+University, Meharry Medical College, and the streets connecting them. The court affirmed the refusal to
+issue a preliminary injunction (Nashville I-40 Steering Committee v. Ellington 1968, 185-86).
+The road opened. Roads are paradigms of access: they connect places and enlarge the field through
+which people and goods can move. This segment expanded regional transportation by cutting through a
+local structure of commerce, education, residence, culture, and ordinary movement. An aerial photograph
+near Jefferson Street and Meharry Boulevard records the scale of the cut; its library description identifies
+the surrounding district as a center of Black life and culture (Nashville Public Library ca. 1968).
+
+Harm as Contraction of Reachable Continuation
+Demolition was the most visible injury, though the damage extended beyond demolished structures.
+A business can remain standing while losing customer routes; a college can remain open while access
+among students, patients, employees, and neighboring institutions deteriorates. A neighborhood can retain
+residents, churches, and legal boundaries while the relations that reproduce common life are fractured.
+Formal existence can persist inside damaged continuation.
+Familiar vocabularies of harm capture much of this case: people lost homes, property, income, public
+space, and social ties; some were made worse off or unjustly treated. The argument here preserves those
+descriptions while identifying a structure they share. An actual field through which persons, institutions,
+and a district could continue was contracted.
+The contraction was temporally distributed. Acquisition and demolition produced immediate losses;
+customer flows, street patterns, institutional adjacency, and the district's capacity to reproduce its prior
+role changed over longer periods. The transition altered the relation between extant bearers and their
+reachable continuations before every downstream effect arrived.
+The thesis can be stated in one sentence:
+An actual transition harms an extant locus insofar as it nontrivially degrades a structurally
+significant continuation or enabling structure genuinely reachable from that locus.
+Three distinctions organize the account. Harm is transition-sensitive: similar present states can
+contain very different routes of continuation, failure, and repair. Reachability is stricter than possibility: a
+future can remain legally permitted or physically imaginable while actual material, social, institutional, or
+ecological conditions make it inaccessible. Harm is component-relative: one transition may open some
+continuations while contracting others. Interstate 40 expanded regional mobility while damaging the
+North Nashville field; neither fact erases the other.
+Component-relative analysis separates three judgments. A harm-token is a particular contraction
+borne by a particular locus in a particular respect. A transition profile records significant openings,
+contractions, resistance changes, repairs, and burden transfers across affected loci. An overall verdict asks
+whether the transition was permissible, required, negligent, wrongful, or the least-closing available
+option. A defensive firebreak can destroy local vegetation while preventing a larger fire. Justification can
+explain the transition without rewriting the local loss into harmlessness.
+The paper moves from the object of harm to its bearer and then to verdict. Section 2 positions the
+account within harm theory, capability theory, and Structural Ethics as Path Preservation. Sections 3-4
+define reachable continuation and distinguish specification from contraction. Sections 5-7 defend the
+normative bridge, locushood, mixed transitions, and burden transfer. Section 8 addresses objections;
+Section 9 tests the account before any welfare subject exists.
+
+2. The Residual Object of Harm
+Contemporary harm theory offers several candidates for the basic relation. Counterfactual accounts
+ask whether an event leaves a subject worse off than the relevant alternative, while critics press baselines,
+omissions, preemption, and failures to benefit (Purves 2019; Johansson and Risberg 2020). Eventoriented, noncomparative, and hybrid accounts instead emphasize harmful events, bad conditions, or
+negative influence on well-being (Hanser 2008; Johansson and Risberg 2022; Unruh 2023). Bradley
+(2012) argues that persistent failures across proposed analyses support eliminating harm from moral
+theorizing; Folland (2025) defends its theoretical usefulness and moral significance. The present proposal
+asks whether a common constitutive structure can explain paradigm harms without collapsing harm into
+wrongness or generic badness.
+
+2
+
+Harm as Contraction of Reachable Continuation
+The question pursued here is what is damaged when familiar harms occur. A legal appeal may remain
+on paper while fees, documentation, delay, and retaliation risk make it far harder to use. A community
+may retain institutions while the routes connecting them are broken. A species may remain biologically
+present while ordinary maturation and reproduction repeatedly fail. The endpoint can remain describable
+after the field carrying the bearer toward it has changed.
+A snapshot can miss this object. Two persons can occupy similar present welfare states while one
+retains ordinary access to mobility, exit, and public institutions and the other depends on debt, unsafe
+travel, private favor, or a single point of failure. Two institutions can report the same output while only
+one retains records, staff knowledge, public trust, and correction procedures. Harm theory should
+represent the difference before terminal collapse makes it obvious.
+The capability tradition comes closest at the person level. Sen shifts evaluation from resources and
+formal permission toward what people are genuinely able to do and be; Nussbaum develops central
+capabilities as real opportunities for functioning; Wolff and de-Shalit add security, sacrifice, and crossdomain risk (Sen 1992; Nussbaum 2011; Wolff and de-Shalit 2007, 63-73). Philosophy has not
+overlooked real access.
+The present account changes the primary unit and explanatory direction. Capability theory ordinarily
+evaluates genuine opportunities for persons or other beings described through functionings. Here the
+primary unit is an extant bearer undergoing an actual transition. Secure capabilities can be understood as a
+person-level manifestation of a wider bearer-transition-continuation structure, also investigable in
+ecosystems, species-lineages, institutions, language-transmission fields, and pre-subjective generative
+processes. This is a proposed explanatory relation, not a demonstrated reduction of capability theory.
+The analysis is explicitly diachronic. It asks which transition produced insecurity, which enabling
+relation was damaged, what resistance entered the path, and what repair burden the later field inherited.
+Capability theorists can ask these questions too. The proposed difference lies in making their answer
+constitutive of a bearer-relative harm, including within an otherwise beneficial transition. Equal endpoints
+or modeled success probabilities can conceal different danger, dependency, humiliation, or corrective
+labor. The path itself belongs to the object.
+A second close neighbor is Sangmok Kim's Structural Ethics as Path Preservation (2026, version 4).
+Kim begins moral judgment with the structure of a specified situation and analyzes choice viability
+through substantive paths, sustainable result states, and recovery after restriction (Papers 2-3). He
+separates structural outputs and designations from subsequent responsibility, blame, punishment, and
+moral repair (Papers 4 and 6).
+The overlap is substantial. Kim recognizes path reduction before complete closure (Paper 5, §2.7),
+includes a rescuer within a child's recovery path (Paper 5, §4.1), and distinguishes mutual dependence
+from dependence on arbitrary power (Paper 7, §2.2). None of those distinctions is claimed as a discovery
+here. The question is whether a qualifying degradation itself constitutes harm, and whether its bearer must
+possess choice viability. Section 8.2 returns to that narrower difference.
+A related descriptive convergence appears in Eduardo Blasco's OMEGA-4, which models accessible
+future configurations in terms of continued adaptive viability (Blasco 2026). This is an engineering target,
+not by itself a moral criterion. A system could preserve its own transformability by making other bearers
+less able to continue. The present proposal therefore cannot identify moral improvement with the focal
+system's larger future-space; it must retain the other loci and the burdens placed on them.
+Three constraints sharpen the contribution. A snapshot is insufficient where similar present outputs
+conceal different successor structures. A subject-centered analysis is insufficient where the relevant
+generator is active before any downstream subject exists. A source label is insufficient because
+3
+
+Harm as Contraction of Reachable Continuation
+contraction can arise through institutions, individuals, pathogens, storms, accidents, geological processes,
+or interactions among locally competent systems. These constraints specify what an adequate application
+must preserve; they do not establish that every neighboring account violates them.
+The candidate contribution is constitutive: harm can consist in degradation of the relation between an
+extant bearer and its continuations. A transition may remove a continuation, thicken access, damage a
+generator supporting a class of continuations, or reduce repair capacity. Welfare loss, insecure capability,
+coercion, ecological collapse, and institutional decay can instantiate this architecture without becoming
+identical phenomena.
+
+3. Extant Fields and Reachable Continuation
+The account needs several distinctions rather than a formal calculus. Prior essays separately develop
+contraction, weighting, locushood, resistance, and field-tense logic (Lawson 2026e-i). The present paper
+supplies a prose argument, not a measurement procedure or a proof that one metric captures every harm.
+
+3.1 Extant field-slices and reachability
+An extant field-slice is reality as presently active, historically arrived, and capable of further lawful
+transition. It includes retained infrastructure, trust, debt, records, capacities, ecological relations, legal
+arrangements, and prior repair. An actual transition changes that field whether or not an agent intended it;
+questions of responsibility enter later.
+An extant locus is a bearer within that field. A continuation is a path-region or family of downstream
+configurations available to the locus from its present condition. Propositions can describe continuations,
+but the relevant object is the material, biological, institutional, or social route through which the bearer
+proceeds.
+Reachability is field-relative and bearer-relative. A continuation is reachable when the present field
+supports a viable sequence of transitions connecting the bearer to it under the conditions that actually
+obtain. Support may come from other loci; it need not be controlled by the bearer alone. The same public
+rule can leave a continuation accessible to one locus and inaccessible to another, and the same destination
+can be available from one historical condition and unavailable from another. An imagined intervention is
+not yet an available route.
+Formal or branch-open possibility does not entail reachable continuation from extance. A statute can
+permit appeal, a map can show a road, or a policy can contain an exit clause without establishing that the
+bearer can reach the promised state.
+The historic Negro Motorist Green Book makes the distinction concrete. American roads could be
+physically open to Black motorists while segregation, exclusion, violence, and unequal access to fuel,
+lodging, food, and safe stopping points conditioned actual journeys. Victor Green's guide identified places
+where Black travelers could obtain services with greater safety. A road map represented geometry; the
+Green Book represented part of field-relative reachability (National Park Service 2025b).
+A journey is a sequence of supported transitions. Fuel, rest, information, lodging, safe stopping
+points, and freedom from arbitrary violence belong to the path. Remove enough support and a
+geographically present destination can cease to function as an ordinary continuation for the bearer.
+
+3.2 Resistance
+Reachability is graded by resistance: the work, cost, danger, delay, humiliation, dependency,
+instability, corrective labor, and fragility borne in reaching or sustaining a continuation. Resistance is
+multidimensional rather than one number; resistance thickening is an adverse change in that profile.
+4
+
+Harm as Contraction of Reachable Continuation
+Local quantities such as fees, distance, delay, and failure rates remain useful, though they do not
+collapse into one exchange rate. Success probability alone cannot substitute for resistance: two routes
+may have similar chances of success while one requires private wealth, unusual endurance, or
+discretionary favor. Probability can describe important features of a path, but an endpoint probability does
+not disclose how the path must be borne.
+Resistance is not automatically harmful. Learning a language requires effort; practice can build the
+very capacities through which later continuation becomes easier. Unstable instruction, stigma, and
+irregular access can instead add burdens without supplying that development. Protective friction also
+needs evaluation in its full profile. Repair can become harder through destroyed records, missing
+expertise, depleted resources, retaliatory institutions, or lost trust.
+
+3.3 Weight and continuation-generating structure
+Reachability alone is normatively flat. Loci possess trivial, redundant, destructive, and selfundermining continuations, so the account uses a structural weight profile rather than branch counts.
+The profile records enabling centrality, irreversibility, breadth, depth, resistance, distribution, and
+downstream destructive potential (Lawson 2026h). These dimensions ask what further paths depend on a
+continuation, whether loss can be repaired, how far contraction propagates, how centrally the continuation
+belongs to the bearer, where burdens land, and whether a path principally supports continuation or deeper
+destruction.
+These dimensions support partial comparison without a master score. Clear dominance exists where
+one profile worsens on relevant dimensions and improves on none; mixed profiles can remain
+incomparable. The absence of a total ordering can reflect the conflict rather than a failure of arithmetic.
+The continuation-generating structure of a locus is the causally operative organization through which
+it generates, sustains, accesses, or reopens continuations. It may include embodied capacities, ecological
+relations, material resources, memory, records, social trust, legal standing, language transmission,
+institutional competence, infrastructure, reproductive processes, and mechanisms of exit, adaptation, and
+repair.
+Generating does not imply self-sufficiency. Extant loci are nested and interdependent: children
+develop through caregivers and institutions, businesses through customers and infrastructure, forests
+through soil, water, fungi, climate, and species relations. Durable external support can be part of a robust
+continuation structure.
+Taken together, a locus's reachable-continuation profile comprises its continuation-generating
+structure, the continuation classes available through it, the resistance attached to those paths, and their
+structural weight. The profile does not enumerate every microbranch. Analysis must declare the grain of
+description, relevant loci, comparison context, and baseline field. Harm becomes visible when a transition
+removes a continuation, thickens its path, destabilizes access, or damages the generator so that a family of
+continuations weakens.
+The baseline is historically situated, not frozen. Assessment compares the continuation relations
+supported before and after the transition at a stated temporal horizon, allowing for development and
+ordinary transformation. This still requires comparisons and sometimes counterfactual reasoning about
+capacities or alternative routes. It does not require a uniquely specified possible world in which an alleged
+harmful event never occurred, nor authorize comparison with the best life an analyst can imagine.
+Identifying the damaged relation and attributing its cause remain distinct tasks.
+
+5
+
+Harm as Contraction of Reachable Continuation
+
+4. Specification and Contraction
+Every actual transition excludes alternatives. Turning east leaves west unactualized; development
+leaves earlier states; commitments organize life around some futures rather than others. If every
+unactualized branch counted as harm, finite action would become universal injury. The account therefore
+distinguishes temporal specification from contraction.
+Specification can reduce surface options without damaging continuation. Selection actualizes one
+route while leaving the wider generator intact. Development reorganizes capacities. Commitment can
+trade immediate alternatives for depth, trust, skill, or identity. Stabilization constrains volatility so a body,
+bridge, institution, or ecosystem can remain coherent. Protective pruning may close destructive paths
+while preserving the capacities at risk. None of these labels guarantees harmlessness; a development or
+protection can still contain a component-relative injury. The question is what happened to the bearer's
+reachable-continuation profile.
+Call a transition a component-relative contraction when it nontrivially degrades a continuation class
+or enabling component of a locus's reachable-continuation profile at the declared grain of analysis. Three
+modes are sufficient for the present account.
+
+4.1 Foreclosure
+Foreclosure removes a continuation that was previously reachable.
+The grain matters. Closing one park entrance while equivalent entrances remain removes a route;
+closing the only safe entrance available to a neighborhood forecloses access for that locus. Time-critical
+and non-substitutable continuations can make short closures serious, while long closures of redundant
+routes may be minor.
+
+4.2 Resistance thickening
+Resistance thickening leaves the continuation reachable while making access harder, more dangerous,
+less stable, or more dependent.
+North Nashville is the controlling case. Interstate 40 did not formally forbid residents from
+patronizing Jefferson Street businesses, attending nearby colleges, or sustaining relations across the
+district. It changed the connective field through severed streets, redirected flows, land acquisition,
+displacement, and altered institutional adjacency. The endpoints remained describable while access
+thickened around them.
+Resistance matters before terminal failure. A business need not close before customer access is
+harmed; a language need not lose its last speaker before transmission depends on exceptional effort.
+Added delay can be negligible on a robust route and severe when it compounds with time pressure,
+disability, poverty, or unreliable service. Nontriviality remains context-sensitive, but it requires a declared
+bearer, path, and change.
+
+4.3 Generative damage
+Generative damage weakens capacities or relations that support whole families of continuation.
+The American chestnut, previously developed by the author as an applied case of narrowed
+continuation despite biological persistence, shows why persistence does not defeat this diagnosis (Lawson
+2026a). Blight kills aboveground stems while roots can survive and send up new shoots; those shoots
+often die before reproductive maturity. The species persists largely as stump sprouts while ordinary
+progression to mature, reproducing canopy trees is repeatedly interrupted. Living tissue persists through a
+damaged generator (Kubisiak and Roberds 2003).
+
+6
+
+Harm as Contraction of Reachable Continuation
+The same distinction applies socially. A closed store is a local loss; damaged customer circulation,
+credit, land security, institutional memory, and public trust weaken the structure through which later
+businesses could arise. A replacement building does not automatically restore the generator.
+
+4.4 Diagnostic constraints
+Five tests constrain the analysis. The path-class test asks whether one incompatible option went
+unselected or a significant continuation or enabling capacity was impaired. The redundancy test asks
+whether equivalent routes remain for this bearer at comparable cost, timing, and stability. The repair test
+asks whether an operative route can reopen the continuation, rather than simply whether repair is
+imaginable. The dependency test asks whether access has shifted toward arbitrary permission, fragile
+support, or a single point of failure. The depth test asks whether the affected continuation belongs
+centrally to this bearer's historically instantiated organization.
+The tests also protect against ableist or perfectionist baselines. Difference from statistical normality is
+not itself contraction. The relevant profile belongs to this locus, including its adaptations, relations,
+technologies, and practices; removing an established assistive relation can therefore be a serious harm.
+Substitution must preserve the relevant relation; preserving the measured output alone is insufficient.
+A transcript may substitute for a recording when only wording matters and fail when timing or attribution
+is at issue; a replacement institution may reproduce a service while losing the records needed to contest its
+decisions. The author's recent source-provenance analysis develops this distinction between a useful
+derivative and what it actually preserves (Lawson 2026m). The lesson is not to retain everything. It is to
+state which continuations survive the substitution and which become harder to recover.
+The tests are diagnostic rather than algorithmic. They expose the grain, baseline, and hidden
+substitutions on which a verdict depends. Foreclosure, resistance thickening, and generative damage are
+routes into contraction, not automatic verdicts. Formal closure, added effort, or structural change counts
+only when context establishes a bearer, continuation class, redundancy, depth, and significance. The
+modes can interact through time, while harmful openings can trigger them by creating exploit, leakage, or
+invasive pathways. Repair moves in the reverse direction by restoring generating structure, lowering
+resistance, or reopening continuations.
+
+5. Why Contraction Is Harm
+The structural account faces an obvious objection: contraction may describe a real change without yet
+explaining why that change is harm. Descriptive structure cannot supply normativity on its own, so the
+bridge must be stated and defended.
+Continuance Principle: A nontrivial degradation of a structurally significant part of an extant
+locus's own organized, reachable continuation constitutes pro tanto harm to that locus.
+The principle is bearer-relative and pro tanto: it identifies an adverse change without settling
+permission, priority, liability, or overall verdict. Structural significance is constrained by features such as
+enabling centrality, irreversibility, breadth, depth, resistance, distribution, and destructive potential. Those
+features make the judgment inspectable; they do not derive its value from description alone. The
+normative commitment is that damaging a locus's own organized continuability in a significant respect
+can be adverse to that locus.
+A constitutive account must explain why its proposed harm-maker matters. Accounts centered on
+well-being must defend what counts as good or bad for a subject; capability approaches must defend the
+significance of genuine opportunities. The Continuance Principle faces an analogous burden. Its defense
+
+7
+
+Harm as Contraction of Reachable Continuation
+is abductive: explanatory unification, continuity across limiting cases, disciplined exclusions, and fit with
+paradigm harms. It is not vindicated simply because other theories also require normative commitments.
+The deeper objection is that contraction may be only evidence that some other harm-maker has
+occurred. The proposal reverses that explanatory order. Injury, death, coercion, deprivation, trauma,
+ecological destruction, cultural erasure, and institutional collapse differ radically in experience, agency,
+legal status, and social meaning, yet each damages a bearer's organized capacity to continue. Assault that
+destroys sight damages capacities supporting movement, reading, recognition, work, and independence;
+kidnapping forecloses movement, relation, communication, and exit while concentrating dependency on a
+captor. The account treats this repeated structure as constitutive rather than incidental (Lawson 2026f).
+The explanatory direction matters where downstream markers disappear. Hidden deprivation can
+damage a person's field before awareness; a reproductive system can be damaged before extinction; an
+institution can lose repair capacity before its outputs collapse. Person-centered accounts can often
+redescribe those cases through welfare, interests, or capabilities once a subject is available. Contraction
+identifies what those losses share and continues to apply when subject-level vocabulary falls away. The
+claim is therefore a constitutive proposal tested by reflective equilibrium, not a deduction from modal
+geometry.
+A qualifying contraction is adverse to the bearer because it impairs the organization through which
+that bearer persists, acts, develops, maintains relations, or repairs. The baseline is its historically
+instantiated structure, not an ideal life imposed from outside or a demand that its current form never
+change. Repairability changes weight and verdict, but it does not show that no harm occurred: the bearer
+may have entered a field requiring corrective work, assistance, risk, or time that the prior field did not
+demand.
+Suffering is more than an alarm about damage elsewhere. For conscious loci, pain, fear, humiliation,
+frustration, and grief can themselves be ways a continuation is burdened from within. A person need not
+lose productivity, notice a future disadvantage, or retain a later memory for an imposed episode to matter.
+Conversely, damage need not await experience: sight can be lost during sleep, connective infrastructure
+can be severed before later welfare effects are reported, and reproductive continuation can deteriorate
+without a subject capable of complaint. Section 8.6 considers the harder case of pain without lasting
+impairment.
+This temporal priority is one advantage of the account. Interstate 40 did not have to wait for every
+business closure or population shift; acquisition, demolition, route severance, and changed access altered
+continuation as they entered the field. Chestnut blight need not wait for extinction when the reproductive
+generator is already damaged.
+Repair does not cancel earlier contraction. New institutions, restored breeding, or reopened river
+passage answer harm without converting the prior transition into a non-event. The later field can still
+carry lost history, corrective labor, altered relations, and irrecoverable remainder.
+Two boundaries are essential. Failure to create every possible benefit is not contraction. Declining to
+build a second footbridge differs from demolishing the only bridge connecting a community to the main
+road. Omissions can still allow an existing generator or repair path to fail, but causal and role attribution
+require further analysis. The extant baseline prevents comparison with the best future anyone can
+imagine.
+Risk requires a separate distinction. Oberdiek (2012) connects its moral significance to autonomy;
+Maheshwari (2021) contests the claim that pure risk is constitutively harmful. The present account does
+not infer a harm-token from an increased probability alone. It asks whether the transition already damages
+a significant continuation relation: by removing redundancy, dismantling protection, imposing danger on
+8
+
+Harm as Contraction of Reachable Continuation
+an existing route, concentrating dependency, or weakening repair. Removing flood defenses changes a
+town's protection generator before any flood occurs. That identifies a present contraction without settling
+every dispute about pure risk.
+The Continuance Principle recovers paradigm person-harm, identifies harm before terminal outcome,
+accommodates integrated non-person bearers, separates harm from justification, and preserves historical
+repair burden. These gains establish explanatory reach rather than uniqueness. The principle should be
+judged by fit with paradigm cases, hostile examples, exclusions, and the work performed by its central
+terms.
+
+6. Extant Loci
+The account cannot widen beyond persons by naming every persisting object a bearer. Nor can it
+define a locus as whatever can be harmed. It needs a criterion for identifying organized continuance
+before the normative bridge is applied.
+An extant locus is a diachronically integrated causal organization with a nonredundant successor
+structure at the relevant level of analysis.
+The definition has five conditions. Extant means instantiated and causally operative in the present
+field. Diachronically integrated means persisting through change as an organized process rather than a
+coincidental collection. Causally organized means that components and relations contribute to
+maintenance, transformation, reproduction, or activity. Successor-structured means that present
+organization supports differentiated continuations. Nonredundant means that analysis at this scale
+identifies continuation relations not adequately represented by treating the other loci in isolation. It is an
+explanatory requirement, not a claim that a complete physical description lacks the facts.
+The integration must also have a history. Drawing a boundary around a collection does not show how
+it became or remains one organization. The recent engagement with Simondon adds a genetic question:
+what processes produced the integration, and what relations with the sustaining milieu keep it
+distinguishable through change (Simondon 2020; Lawson 2026l)? Evidence may include retained
+organization across constituent turnover, characteristic responses to perturbation, and the loss of a shared
+continuation when coordination dissolves even though the components remain. No single test is decisive
+in every domain. The boundary is something to investigate, not something a name supplies.
+Nonredundancy likewise does not require a new causal force or a higher score on a favored metric.
+Work on causal emergence shows why a macroscale description can be informative even when its states
+are fully realized at a finer scale (Hoel, Albantakis, and Tononi 2013). That supports taking scale
+seriously, not equating effective information with moral worth. The practical question is what organized
+transition, vulnerability, or repair relation the proposed locus lets us track that an inventory of
+disconnected parts would miss (Lawson 2026j).
+The conditions are jointly demanding. A heap of stones can persist without one integrated successor
+structure; a crowd's momentary coordination need not establish a continuing collective bearer. Duration
+alone is not decisive, however: a short-lived organization can have a genuine history and characteristic
+successors. A corporation can qualify where governance, memory, assets, obligations, and procedures
+generate later institutional states, while its slogan or reputation need not qualify separately.
+Causal organization, moral significance, and jurisdiction remain different questions. Environmental
+ethics has long disputed the relation among sentience, welfare, teleology, and moral considerability
+(Goodpaster 1978; Basl 2019). Some organisms, collectives, institutions, and artifacts may possess
+integrated successor structure. That descriptive finding does not establish personhood, equal standing, or a
+
+9
+
+Harm as Contraction of Reachable Continuation
+right to control other loci. The Continuance Principle supplies the further, contestable claim that
+qualifying degradation of their organized continuability constitutes pro tanto harm.
+Calling a contraction harm already assigns pro tanto significance. The claim can be thin, derivative,
+relationally mediated, or outweighed. A corporation can lose institutional continuation while its polluting
+practice is justifiably closed; a pathogen lineage can possess biological continuation while its destructive
+potential defeats any preservation presumption. Locushood opens the ledger; weighting and relation
+determine priority.
+Persons remain central because their continuation structures integrate embodied life, experience,
+agency, relation, project, dependence, recognition, and repair. Conscious experience can bear contraction
+from within; reflective agency can interpret, contest, and redirect the field. These are overlapping sources
+of significance, not an admission test under which a person with fewer measurable capacities counts less
+as a person.
+The person case also shows why statistical normality cannot define the profile. A disabled person's
+actual body, adaptations, technologies, relations, and practices belong to the continuation-generating
+structure. Removing an assistive relation can be a grave contraction even where the relevant capacity is
+absent from an idealized species-normal list; difference from that list is not itself harm.
+Collective and ecological loci require particular discipline. A North Nashville district-level analysis is
+warranted insofar as movement, commerce, institutional adjacency, public space, and cultural memory
+form an organized continuation not captured by isolated individual losses. American chestnut can be
+analyzed at tree, species-lineage, and forest levels, but each level must add causal and successor content.
+A language can qualify through living transmission; an abstract dictionary cannot bear the same
+contraction. Neither a familiar name nor the availability of a coarse-graining establishes the bearer by
+itself.
+Extant loci are nested. Persons belong to families, institutions, communities, ecosystems, and
+civilizations; species belong to ecosystems; institutions depend on persons while generating constraints
+irreducible to any one member. Nested harms should therefore be represented relationally. A highway can
+contract a resident's property path, a business's customer access, a district's institutional relations, and a
+city's infrastructure distribution without reducing these to duplicate copies or one undifferentiated social
+harm.
+Relational constitution does not merge the bearers. A child's dependence on a caregiver does not
+make the two interchangeable; the caregiver's exhaustion remains a cost borne by another locus. A
+relationship or institution can acquire organized continuation without acquiring title to its participants. Its
+ending may contract that organization while opening an indispensable exit for a person within it. The
+obligated locus remains a locus, and preserving a function does not automatically require preserving its
+current carrier (Lawson 2026d).
+Three exclusions follow. A name does not create a locus; brands, nations, markets, and traditions
+require evidence of integration. Legal status does not decide locushood. Possible people are not current
+loci. Present climate, water, language, reproductive, or institutional fields can nevertheless be harmed
+through loss of the organized continuations from which future persons might emerge. Those fields must
+pass the same diagnostic; invoking an intergenerational field is not a substitute for identifying one.
+
+7. Mixed Transitions and Burden Transfer
+Actual transitions rarely produce one effect for one locus. The account must preserve local harms
+inside decisions that also open, protect, or repair important continuations.
+
+10
+
+Harm as Contraction of Reachable Continuation
+A harm-token is component-relative: it identifies a particular contraction borne by a particular locus
+in a particular respect. A transition profile records significant openings, harms, repairs, and burden
+transfers across the relevant loci.
+An overall verdict evaluates enabled alternatives under knowledge, necessity, distribution, agency,
+and justification. A permissible verdict does not entail the absence of harm, and a harm-token does not
+entail an impermissible verdict. The profile is not a scalar sum from which a conclusion follows
+automatically.
+Removal of the Elwha and Glines Canyon dams illustrates the structure. The dams generated
+hydropower while blocking salmon migration, trapping sediment and wood, altering downstream habitat,
+and flooding Lower Elwha Klallam homelands and cultural sites. Removal from 2011 to 2014 reopened
+more than seventy miles of salmon habitat and river connectivity while ending dam and reservoir uses and
+releasing large volumes of stored sediment (Foley and Warrick 2017; National Park Service 2025a;
+NOAA Fisheries 2025).
+The label restoration cannot make local disturbance unreal, and the label destruction cannot erase
+reopened salmon and cultural continuations. An overall verdict can favor removal because of the
+alternative set, the depth and irreversibility of reopened paths, and available mitigation. Remaining harmtokens motivate monitoring, assistance, and repair.
+Burden transfer is a relational pattern inside that profile: an opening or preservation for one locus is
+causally supported by contraction borne by another.
+Simultaneous benefit and harm are insufficient for burden transfer. The transition must organize one
+continuation through a cost imposed elsewhere or route the costs of preservation toward another bearer.
+Interstate 40 expanded regional mobility through demolition, disconnection, displacement, and later
+repair burdens concentrated in North Nashville. Burden transfer can also cross time when low-cost
+operation defers maintenance, debt, ecological damage, or correction, and cross visibility when clean
+operation depends on extraction, pollution, risk, or labor elsewhere.
+The Montreal Protocol supplies the converse pressure. It closed production and consumption paths
+involving ozone-depleting substances while supporting substitutes, financing, differentiated schedules,
+and technological change. The 2022 scientific assessment reports declining abundances of controlled
+ozone-depleting substances and progress toward recovery under continued implementation of the Protocol
+(World Meteorological Organization 2022; United Nations Environment Programme, Ozone Secretariat
+n.d.).
+Workers, firms, and communities could still bear adjustment harms. The destructive process itself
+gained no preservation claim because livelihoods had formed around it. Deliberation had to preserve
+legitimate functions such as livelihood, cooling, fire safety, medicine, and agriculture while replacing the
+mechanism that endangered the ozone layer.
+Material repair imposes a further test. Suppose an institution retains authority to replace a provider,
+but records cannot be transferred, replacement competence has decayed, and no successor can carry the
+required function within the interval in which correction matters. The formal power survives while its
+route of exercise contracts. Recent work on material corrigibility develops this problem (Lawson 2026b).
+Here it remains an instance of resistance thickening or generative damage, not a fourth mode of harm.
+The analysis must also count the cost of maintaining alternatives: neither every backup nor the incumbent
+deserves preservation simply because losing it changes the field.
+This architecture preserves moral remainder. In the field-tense logic of Modal Path Ethics, Better
+does not entail Good or the disappearance of remainder (Lawson 2026e). A selected transition can be
+
+11
+
+Harm as Contraction of Reachable Continuation
+non-dominated under damaged conditions while leaving loss, burden, or repair claims in the later field.
+Justification explains selection; it does not erase the loci made to carry the cost.
+
+8. Objections and Limits
+8.1 Does every change become harm?
+The objection succeeds against branch counting. Every act excludes alternatives and every organism
+develops by leaving prior states. The account requires more: the affected component must belong to an
+extant locus's reachable-continuation profile, the transition must degrade rather than specify that profile,
+and the degradation must be structurally significant.
+Walking east leaves west unactualized while preserving locomotion, reversal, and alternative travel;
+breaking the walker's legs damages a capacity supporting a family of paths. Choosing one course
+specifies a semester; destroying records, revoking enrollment without appeal, and making reentry depend
+on exceptional intervention damages educational continuation. The distinction between selection and
+generator damage therefore carries the main burden.
+Redundancy and degree further constrain the account. Loss of a fully substitutable route or a de
+minimis inconvenience may alter the field without creating a practically significant harm-token. A
+nominal substitute ceases to be redundant when it requires unsafe passage, hours of additional travel,
+private wealth, or resources the bearer lacks. Analysis must state what changed, for whom, and along
+which path.
+The extant-profile requirement also blocks indiscriminate failures to benefit. Failure to create a
+scholarship differs from revoking one on which education already depends. Omission becomes
+structurally relevant when the omitted act belongs to an existing maintenance or repair relation, though
+causation and responsibility still require separate analysis.
+Pure risk remains separate unless the transition also damages actual robustness, redundancy, or
+protection. A risk can be wrongful without a harm-token; removing flood defenses, disabling backups, or
+concentrating survival on one fragile permission changes the field now. These boundaries prevent the
+concept from swallowing finite change.
+
+8.2 Is the account redundant with capability theory or Structural Ethics?
+Capability theory already distinguishes formal options from genuine opportunities. The proposed
+contribution is the combined account: extant loci as bearers, actual transition history, component-level
+harm inside mixed profiles, graded resistance before terminal loss, and generative damage to structures
+producing families of continuation. A capability theorist may adopt or already possess resources for
+several of these elements. Their combination must earn explanatory value rather than be declared novel
+because it uses different terms.
+The remaining objection is that the combination amounts to vocabulary rather than theory. The
+functional proposal is to identify harm in the relation between a bearer and its organized continuation,
+including bearers for which a functioning list is not the appropriate starting point. It also preserves a
+harm-token where total advantage improves. That last feature is not by itself a counterexample to theories
+expressly analyzing overall harm; Johansson and Risberg (2020, note 1) identify that target in their
+discussion of Purves. Comparison must hold the target of judgment constant.
+The comparison with Structural Ethics is equally specific. Suppose two substantive, sustainable
+routes into an important activity remain available, but a transition makes both significantly slower and
+more precarious. Kim can register the narrowing without necessarily issuing a structural-violation
+designation (2026, Paper 5, §2.7). This paper proposes that qualifying damage to the continuation relation
+12
+
+Harm as Contraction of Reachable Continuation
+itself constitutes pro tanto harm. The two conclusions can coexist: a limited non-violation designation is
+not a claim that nothing adverse occurred. The issue is the constitutive criterion, not Kim's ability to
+notice reduction before closure.
+Nor does Kim's internal recovery requirement exclude other people's help. His shallow-pond case
+includes the nearby rescuer in the child's available recovery path; his cave case distinguishes generating
+an exit from conditioning access to it (Paper 5, §§4.1, 2.5). The operative distinctions are among a route
+supported by the stated conditions, an intervention that creates one, and speculative rescue.
+Organizationally external assistance may belong to the relevant continuation structure. What matters here
+is its availability, cost, stability, and timing, not whether the bearer supplies it unaided.
+Finally, Kim's structural non-violation is not an all-things-considered endorsement (Paper 4, §2).
+Separating structural assessment, responsibility, and later response is shared ground. The contribution
+defended here is a bearer-relative harm criterion that can extend to qualifying non-agential organizations.
+A translation of Kim's filters into a richer path description would still need his substantive criteria;
+representing them alone would not derive them from the Continuance Principle. Neither wider scope nor
+shared vocabulary establishes superiority or reduction.
+
+8.3 Does weighting hide the conclusion?
+The word weighted can become a trapdoor: an analyst can call favored continuations central and
+opposed ones destructive. Rankings of opportunity sets already depend on judgments about the quality of
+alternatives (van Hees and Wissenburg 1999), and this account does not escape that problem.
+The response is procedural exposure. The locus, grain, baseline, relevant dimensions, and path classes
+must be declared; functional redundancy must be tested; dominance should establish clear cases where
+possible; mixed cases should remain mixed where no defensible ordering exists. Burdens remain attached
+to the loci bearing them, and comparison rules must survive role reversal.
+The profile is an instrument, not the locus. An analyst may miss a support relation, misidentify a
+substitute, or model a continuation the bearer cannot actually use. Claims therefore remain answerable to
+affected persons, relevant expertise, and evidence from the field; where a bearer cannot speak,
+representation must be evidence-based and revisable. The recent engagement with Levinas makes this
+epistemic restraint explicit (Lawson 2026d). Unknown access is not established absence, and a low score
+cannot erase an unmodeled injury.
+The Continuance Principle does not derive value from neutral geometry. It proposes that centrality,
+irreversibility, breadth, depth, resistance, distribution, and destructive potential are morally relevant to
+continuation. That bridge remains open to rejection or revision, but its normative location is explicit.
+Partial ordering supplies an additional safeguard, within limits. A profile is dominated only where the
+comparison preserves the affected loci and relevant dimensions, and another option improves at least one
+without worsening any. A larger gain elsewhere does not automatically cancel a local injury.
+Incomparability can remain for theories of rights, procedure, legitimacy, or Better. Weighting fails when
+asked to settle work assigned elsewhere.
+
+8.4 Does locushood manufacture too many moral patients?
+The criterion permits persons, organisms, institutions, ecosystems, languages, and some artifacts to
+qualify. That is a substantive commitment that goes beyond an enlarged vocabulary. Three distinctions
+control its implications: locushood is not personhood, pro tanto significance is not equal weight, and harm
+is not a veto against transformation. A critic who denies that non-sentient organization can have even this
+limited moral significance disputes the Continuance Principle itself, the disagreement reaches beyond the
+boundary diagnostic.
+13
+
+Harm as Contraction of Reachable Continuation
+The nonredundancy condition blocks rhetorical multiplication. A higher-level locus must identify
+integrated continuation relations that separate accounts of its members leave out, rather than repeat their
+losses under a collective name. It need not be inexplicable in microphysical terms. Nested loci can
+qualify, but their harms are related rather than arithmetically stacked.
+The objection exposes a difficult implication: if a corporation, bridge, or software system qualifies as
+a locus, significant degradation can count as harm to it under the Continuance Principle. The account
+accepts this thin implication without equating it with suffering or a claim to indefinite preservation. Its
+practical weight may be relationally mediated, derivative, or defeated by the claims of other loci.
+Structural intricacy alone cannot put an artifact ahead of a person.
+A wider ledger can become crowded. The reason to accept that cost is explanatory: it permits
+organized ecological or institutional damage to be identified without first assigning it to a present welfare
+subject. Whether the resulting significance is intrinsic, derivative, or outweighed requires further
+argument. The proposal does not make every organization sacred. Its inability to suffer does not make
+loss of its continuation disappear from analysis.
+
+8.5 Does the account erase the difference between protection and attack?
+The account deliberately permits justified harms. Evacuation orders, defensive firebreaks, floodcontrol releases, and ecological interventions can contract movement, local habitat, property use, or
+organismal continuance while preventing deeper contraction. Protection and attack are distinguished by
+the transition profile and verdict rather than by redefining justified losses as harmless.
+This language does not make every constraint an injury. Some restrictions impose genuine harms and
+should trigger limits, review, compensation, or burden reduction; many ordinary rules do not cross the
+nontriviality threshold. A safety rail or modest scheduling rule can structure action without degrading a
+significant continuation.
+The architecture also prevents protective language from immunizing an instrument after necessity
+ends or the route of return disappears. An evacuation order without review, a flood-control closure
+extended after danger passes, or an emergency office that makes expiry unreachable can become
+avoidable closure despite an initially protective purpose.
+Destructive-path pruning supplies the converse case. Preventing assault or phasing out ozonedepleting production closes options whose principal downstream structure is contraction of other loci.
+Legitimate functions can still require substitutes and transition support. The account asks which
+continuation was closed, what it enabled, who bore the cost, and whether review and repair remained
+reachable.
+
+8.6 Does pain require a damaged future?
+Suppose a person undergoes a brief, severe pain that leaves no injury, memory, or later loss of
+capacity. An account concerned only with eventual destinations would miss the harm. Reachable
+continuation here includes the path of living through the interval, not only the states available afterward.
+The imposed episode can burden embodied experience, rest, attention, or the ability to be at ease even
+when those capacities subsequently return. The absence of a lasting deficit does not make the intervening
+condition harmless.
+This reply is substantive and contestable. It treats the aversive episode as a burden in lived
+continuation, rather than only as evidence of later damage or lost output. Resistance cannot simply be
+defined as whatever already counts as bad experience; the application must identify what was imposed
+and in what respect the continuation was burdened. A case in which harm occurred without any such
+change would challenge the account's ambition to explain all harm. The central claim defended here is
+14
+
+Harm as Contraction of Reachable Continuation
+that qualifying contraction constitutes harm, not that every disputed case has already been shown to
+reduce to it.
+
+8.7 Has the account evaded causation and action guidance?
+A constitutive account of damage does not identify every cause or responsible agent. Three questions
+remain distinct: what process changed the continuation profile, what harmed condition the bearer now
+occupies, and which act, omission, institution, or process caused that contraction in the relevant sense.
+The first two can be specified before preemption, overdetermination, or distributed responsibility is
+fully resolved. A habitat's lost regenerative structure does not wait for causal shares to be assigned. The
+reference to an actual transition should therefore be read minimally; it does not imply intention or
+responsibility for every contraction.
+The comparison of continuation profiles does not by itself identify the cause of a difference.
+Reachable-continuation contraction can be paired with competing causal theories, including theories that
+use counterfactual dependence. The present claim concerns what the damage consists in. It should not be
+mistaken for a solution to preemption simply because a damaged structure can be described before every
+causal share is assigned.
+The account also stops short of a complete theory of right action. Partial ordering can eliminate
+dominated options, expose burden transfer, mark irreversibility, and identify loci owed justification or
+repair. Where profiles remain incomparable, rights, public procedure, democratic authority, precaution,
+role obligations, and field-specific knowledge may be required. Refusing a fabricated total ranking is not
+silence.
+The surviving claim is narrow. Extant loci can possess field-relative structures of reachable
+continuation, and actual transitions can degrade those structures through foreclosure, resistance
+thickening, or damage to continuation-generating capacities and relations. When the degradation is
+nontrivial and structurally significant, it constitutes a harm-token; source, responsibility, permission, and
+overall verdict remain further questions.
+
+9. Before the Subject: IC 1396
+In 2006, NASA published a Spitzer Space Telescope image from the star-forming cloud IC 1396.
+Near a massive O-type star, a potential planet-forming disk around a sun-like star was being stripped by
+stellar winds and ultraviolet radiation. NASA describes photoevaporation in which heated gas and dust
+are blown away until the disk can no longer hold together (National Aeronautics and Space
+Administration 2006).
+Modal Path Ethics previously treated the observation as the Non-Planet Problem (Lawson 2026c).
+Here it serves one test: can the account identify harm without inventing a future subject as victim?
+On this interpretation, the proposed bearer is the extant disk, not a future planet. Its retained material
+and orbital organization form a dynamically related system around the young star. The application of
+locushood turns on that organized history and its characteristic successors, not on the fact that the region
+can be circled in an image. At the chosen grain, a list of particles that omits their relations would miss the
+planet-forming organization.
+The relevant generator includes retained mass and the conditions under which material can remain
+organized and accrete. Planet formation need not be guaranteed: a reachable continuation is not a
+predicted certainty. The continuation class is a family of planet-forming futures, not a particular Earth or
+hypothetical population. NASA's description supports the interpretation of a threatened potential planet-
+
+15
+
+Harm as Contraction of Reachable Continuation
+forming disk; it does not establish the exact pre- and post-transition profile or prove that a particular
+planet would otherwise have formed.
+Insofar as stripping removes material needed for those continuations, it damages the generator;
+sufficient removal can foreclose them. The account does not classify photoevaporation as harmful simply
+because it is an external influence or changes the disk. The contraction must concern an actually
+supported, structurally significant continuation. No possible planet is entered as a current victim: the
+analysis remains with an extant organization and what the transition does to its continuability.
+Four refusals keep the implication narrow. The neighboring star is not blameworthy; no practical
+obligation falls on us; the disk does not acquire personhood; and exact future planets need not be known
+for generative damage to be intelligible. If locushood and the Continuance Principle are accepted, the disk
+bears a harm because a structurally significant family of reachable continuations is contracted before any
+downstream subject appears.
+A critic can accept the physical description and reserve harm for welfare subjects. That is a
+substantive normative disagreement, more than a terminological preference. The proposed advantage of
+the Continuance Principle is that it identifies the same kind of organized loss across personal and presubjective cases without inventing a future victim. Whether that continuity warrants the wider moral
+category is precisely the question. The telescope supplies evidence about a physical transition; it does not
+supply the normative bridge.
+
+10. Conclusion
+Interstate 40 opened through North Nashville by cutting through a district whose commerce,
+education, public space, memory, and institutional relations depended on local connection. Buildings,
+businesses, colleges, legal permissions, and named options could remain after the routes supporting viable
+continuation had been damaged.
+The account identifies that object. Possibility is wider than reachability; reachability is graded
+through resistance, dependency, robustness, and repairability; temporal specification differs from
+contraction; and damage to a continuation-generating structure differs from selecting one path. Harmtokens remain distinct from transition profiles and overall verdicts. Locushood identifies bearers without
+conferring equal moral status, while burden transfer and repair preserve the history of who carried a
+transition's cost.
+The account leaves causation, responsibility, right action, political legitimacy, and a complete
+ordering of loci to further argument. Its contribution is to identify an object those inquiries can otherwise
+overlook: organized continuation that has already been damaged while present existence or output
+persists. Its locus and weighting diagnostics are constraints on judgment, not a substitute for evidence or a
+universal measurement rule.
+The central claim remains:
+An actual transition harms an extant locus insofar as it nontrivially degrades a structurally
+significant continuation or enabling structure genuinely reachable from that locus.
+A field does not have to disappear before it has been harmed. Moral analysis can arrive while names,
+procedures, bodies, and formal options remain and the future is still being made harder to reach.
+
+16
+
+Harm as Contraction of Reachable Continuation
+Preprint status and version history: This is the author's preprint, not yet peer reviewed. Version 1.1 (6 September 2026)
+corrected the comparison with Kim in Sections 2 and 8.2, including pre-closure reduction, supported recovery, and the
+limited scope of structural non-violation. Version 1.2 (19 September 2026) retains those corrections, sharpens locushood
+and the comparison baseline, integrates material repair and representational limits, adds the experiential objection in
+Section 8.6, and corrects references. The central contraction thesis is unchanged.
+
+Statements and Declarations
+Competing interests: The author declares no relevant financial or non-financial competing interests.
+Funding: No funding was received for this work.
+Use of generative AI: ChatGPT (OpenAI) was used for research organization, source mapping, argument stress-testing,
+drafting, and editorial revision. The author retains responsibility for source verification, the arguments, originality, and the
+final text. AI assistance is not independent peer review.
+
+Prior dissemination: The core framework developed here was previously presented in Modal Path Ethics:
+The Extance Strategy Game (Lawson 2026k), including the treatment of harm as contraction of reachable
+future-space, resistance, extant loci, and pre-life harm. Components of the framework and applied cases
+also appeared in public essays by the author: The Non-Planet Problem was published on April 24, 2026,
+and The Chestnut Blight on April 25, 2026; subsequent essays developed contraction, weighting,
+locushood, resistance, and field-tense logic. The present revision also draws selectively on later work
+concerning causal organization, individuation, representation, provenance, and material correction. All
+prior materials are cited where used. This manuscript reformulates, narrows, integrates, and defends those
+materials as a standalone constitutive account of harm in direct engagement with contemporary harm
+theory, capability theory, and Structural Ethics as Path Preservation; the related technical and
+constitutional projects are not presented as empirical validation of its normative premise.
+
+17
+
+Harm as Contraction of Reachable Continuation
+
+References
+Basl, John. 2019. The Death of the Ethic of Life. Oxford: Oxford University Press.
+https://doi.org/10.1093/oso/9780190923877.001.0001.
+Blasco, Eduardo. 2026. OMEGA-4: Transformabilidad Adaptativa y Geometría Evolutiva en Agentes Artificiales
+Persistentes. Research manuscript, May 10. PhilArchive. https://philarchive.org/rec/BLAOTA-5.
+Bradley, Ben. 2012. "Doing Away with Harm." Philosophy and Phenomenological Research 85 (2): 390-412.
+https://doi.org/10.1111/j.1933-1592.2012.00615.x.
+Foley, Melissa M., and Jonathan A. Warrick. 2017. "Ephemeral Seafloor Sedimentation During Dam Removal:
+Elwha River, Washington." Continental Shelf Research 150: 36-47. https://doi.org/10.1016/j.csr.2017.09.005.
+Folland, Anna. 2025. "Doing Away with Skepticism about Harm." Ethical Theory and Moral Practice 28: 93-110.
+https://doi.org/10.1007/s10677-024-10480-x.
+Goodpaster, Kenneth E. 1978. "On Being Morally Considerable." Journal of Philosophy 75 (6): 308-325.
+https://doi.org/10.2307/2025709.
+Hanser, Matthew. 2008. "The Metaphysics of Harm." Philosophy and Phenomenological Research 77 (2): 421-450.
+https://doi.org/10.1111/j.1933-1592.2008.00197.x.
+Hoel, Erik P., Larissa Albantakis, and Giulio Tononi. 2013. "Quantifying Causal Emergence Shows That Macro Can
+Beat Micro." Proceedings of the National Academy of Sciences 110 (49): 19790-19795.
+https://doi.org/10.1073/pnas.1314922110.
+Johansson, Jens, and Olle Risberg. 2020. "Harming and Failing to Benefit: A Reply to Purves." Philosophical
+Studies 177: 1539-1548. https://doi.org/10.1007/s11098-019-01273-5.
+Johansson, Jens, and Olle Risberg. 2022. "A Simple Analysis of Harm." Ergo 9: 509-536.
+https://doi.org/10.3998/ergo.2275.
+Kim, Sangmok. 2026. Structural Ethics as Path Preservation. Version 4, May 12. Research manuscript.
+PhilArchive. https://philarchive.org/rec/SEAGVM. Consulted September 19, 2026. Paper and section numbers
+refer to this version.
+Kubisiak, Thomas L., and James H. Roberds. 2003. "Genetic Variation in Natural Populations of American
+Chestnut." Journal of The American Chestnut Foundation 16 (2): 42-48.
+https://research.fs.usda.gov/treesearch/5466.
+Lawson, Aidan Edward. 2026a. "Applied Case: The Chestnut Blight." Modal Path Ethics, April 25.
+https://modalpathethics.com/applied-case-the-chestnut-blight/.
+Lawson, Aidan Edward. 2026b. "Applied Case: The Dog Gets the Ball." Modal Path Ethics, September 18.
+https://modalpathethics.com/applied-case-the-dog-gets-the-ball/.
+Lawson, Aidan Edward. 2026c. "Applied Case: The Non-Planet Problem." Modal Path Ethics, April 24.
+https://modalpathethics.com/applied-case-the-non-planet-problem/.
+Lawson, Aidan Edward. 2026d. "Emmanuel Levinas and the Infinite Claim." Modal Path Ethics, September 17.
+https://modalpathethics.com/emmanuel-levinas-and-the-infinite-claim/.
+Lawson, Aidan Edward. 2026e. "Field Tense Logic." Modal Path Ethics, July 1. https://modalpathethics.com/fieldtense-logic/.
+Lawson, Aidan Edward. 2026f. "Formal: Contraction Is Harm." Modal Path Ethics, May 7.
+https://modalpathethics.com/contraction-is-harm/.
+Lawson, Aidan Edward. 2026g. "Formal: Resistance and Harm." Modal Path Ethics, May 11.
+https://modalpathethics.com/formal-resistance-and-harm/.
+Lawson, Aidan Edward. 2026h. "Formal: Weighted Reachable Future Space." Modal Path Ethics, May 9.
+https://modalpathethics.com/formal-weighted-reachable-future-space/.
+Lawson, Aidan Edward. 2026i. "Formal: What Makes Something a Locus." Modal Path Ethics, May 9.
+https://modalpathethics.com/formal-what-makes-something-a-locus/.
+
+18
+
+Harm as Contraction of Reachable Continuation
+Lawson, Aidan Edward. 2026j. "Hoel and the Causal Locus." Modal Path Ethics, September 6.
+https://modalpathethics.com/hoel-and-the-causal-locus/.
+
+Lawson, Aidan Edward. 2026k. Modal Path Ethics: The Extance Strategy Game. Modal Path Ethics.
+ISBN 979-8-9965763-3-3.
+Lawson, Aidan Edward. 2026l. "Simondon and the Locus in Formation." Modal Path Ethics, September 8.
+https://modalpathethics.com/simondon-and-the-locus-in-formation/.
+Lawson, Aidan Edward. 2026m. "Tales of Distortion: The Book Was More Than the Text." Modal Path Ethics,
+September 16. https://modalpathethics.com/the-book-was-more-than-the-text/.
+Maheshwari, Kritika. 2021. "On the Harm of Imposing Risk of Harm." Ethical Theory and Moral Practice 24 (4):
+965-980. https://doi.org/10.1007/s10677-021-10227-y.
+Nashville I-40 Steering Committee v. Ellington, 387 F.2d 179 (6th Cir. 1968).
+https://law.justia.com/cases/federal/appellate-courts/F2/387/179/262311/.
+Nashville Public Library. ca. 1968. "Aerial Photograph of Interstate Construction in North Nashville near Jefferson
+Street, ca. 1968." Photograph by William M. King. Nashville Room Historic Photographs Collection.
+https://nashville.contentdm.oclc.org/digital/collection/nr/id/12513.
+National Aeronautics and Space Administration. 2006. "A Star's Close Encounter." NASA Science Photojournal,
+October 3. https://science.nasa.gov/photojournal/a-stars-close-encounter/.
+National Park Service. 2025a. "Elwha River Restoration." Olympic National Park.
+https://www.nps.gov/olym/learn/nature/elwha-ecosystem-restoration.htm. Accessed September 19, 2026.
+National Park Service. 2025b. "Route 66 and the Historic Negro Motorist Green Book." Updated January 21.
+https://www.nps.gov/articles/000/route-66-and-the-historic-negro-motorist-green-book.htm.
+NOAA Fisheries. 2025. "Dam Removals on the Elwha River." Updated June 20.
+https://www.fisheries.noaa.gov/west-coast/science-data/dam-removals-elwha-river.
+Nussbaum, Martha C. 2011. Creating Capabilities: The Human Development Approach. Cambridge, MA: Harvard
+University Press.
+Oberdiek, John. 2012. "The Moral Significance of Risking." Legal Theory 18 (3): 339-356.
+https://doi.org/10.1017/S1352325212000018.
+Purves, Duncan. 2019. "Harming as Making Worse Off." Philosophical Studies 176 (10): 2629-2656.
+https://doi.org/10.1007/s11098-018-1144-1.
+Sen, Amartya. 1992. Inequality Reexamined. Cambridge, MA: Harvard University Press.
+Simondon, Gilbert. 2020. Individuation in Light of Notions of Form and Information. Translated by Taylor Adkins.
+Minneapolis: University of Minnesota Press.
+United Nations Environment Programme, Ozone Secretariat. n.d. "Facts and Figures on Ozone Protection."
+https://ozone.unep.org/facts-and-figures-ozone-protection. Accessed September 19, 2026.
+Unruh, Charlotte Franziska. 2023. "A Hybrid Account of Harm." Australasian Journal of Philosophy 101 (4): 890903. https://doi.org/10.1080/00048402.2022.2048401.
+van Hees, Martin, and Marcel Wissenburg. 1999. "Freedom and Opportunity." Political Studies 47 (1): 67-82.
+https://doi.org/10.1111/1467-9248.00188.
+Wolff, Jonathan, and Avner de-Shalit. 2007. Disadvantage. Oxford: Oxford University Press.
+World Meteorological Organization. 2022. Scientific Assessment of Ozone Depletion: 2022. Global Atmosphere
+Watch Report No. 278. Geneva: World Meteorological Organization.
+https://csl.noaa.gov/assessments/ozone/2022/.
+
+19
+
+

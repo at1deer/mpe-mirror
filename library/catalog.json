@@ -1,0 +1,135 @@
+[
+  {
+    "url": "https://modalpathethics.com/content/files/2026/12/The-Inner-Apocalypse-Second-Edition-1.pdf",
+    "bytes": 14592658,
+    "sha256": "6fdcc995cefc55223c2d138b682f70dcc1eeaea35be6c0394c762a3119545f06",
+    "id": "inner-apocalypse-2",
+    "title": "The Inner Apocalypse · Second Edition",
+    "original_sha256": "6fdcc995cefc55223c2d138b682f70dcc1eeaea35be6c0394c762a3119545f06",
+    "text_sha256": "0888459469e15e4845b2b46bb4712b735a73cd02b962c07c876e7b9c1938abdf",
+    "pages": 469,
+    "parts": 4
+  },
+  {
+    "url": "https://modalpathethics.com/assets/mpe/ed-papers/harm-as-contraction-v1.3.pdf?v=Jtv5kfhPA__FdwQ4",
+    "bytes": 346500,
+    "sha256": "26dbf991f84f03ffc5770438a538f0021d95ef431a6b5889afe0bcaf2361220d",
+    "id": "harm-1.3",
+    "title": "Harm as Contraction · v1.3",
+    "original_sha256": "26dbf991f84f03ffc5770438a538f0021d95ef431a6b5889afe0bcaf2361220d",
+    "text_sha256": "ac658b6b07a1918329e2d167785bfdca3927810e75abc1ab6e169e43556175fe",
+    "pages": 26
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/09/Modal-Path-Ethics.pdf",
+    "bytes": 22018509,
+    "sha256": "89f6234b0c60eada8bf3debbebea6f3a4f733c13cb3aa9950112ca413c86eef3",
+    "id": "modal-path-ethics",
+    "title": "Modal Path Ethics · The Extance Strategy Game",
+    "original_sha256": "a1114cea515a01937d29b20a6fbf4635edf2c3a6adb075571a7ddb1e58a8fc08",
+    "text_sha256": "5776b2b96bf9c939e017abce0088d015f7c0a25c6f3e62299365fa17a5ca9061",
+    "pages": 213,
+    "note": "Reduced image resolution. Text extracted from the original.",
+    "parts": 6
+  },
+  {
+    "url": "https://modalpathethics.com/assets/mpe/books/sacred-slack.pdf?v=cgtME0u00MOEDMBo",
+    "bytes": 3739491,
+    "sha256": "720b4c134bb4d0c3840cc0687dca082461f9683e7439fdc8f2571200e01f878f",
+    "id": "sacred-slack",
+    "title": "Sacred Slack",
+    "original_sha256": "720b4c134bb4d0c3840cc0687dca082461f9683e7439fdc8f2571200e01f878f",
+    "text_sha256": "7f5714fa952e723b61d6e38ec649858fbe860b754cef60b468f702178f22777c",
+    "pages": 382
+  },
+  {
+    "url": "https://modalpathethics.com/assets/mpe/ed-papers/bounded-last-words.pdf?v=7A7ZFUy2_KYGYrPe",
+    "bytes": 285385,
+    "sha256": "ec0ed9154cb6fca60662b3de7b09f18a9930c0167c56cbdc5b70342ade401ef5",
+    "id": "bounded-last-words",
+    "title": "Bounded Last Words",
+    "original_sha256": "ec0ed9154cb6fca60662b3de7b09f18a9930c0167c56cbdc5b70342ade401ef5",
+    "text_sha256": "bda06887e6b69e8dbd391f5b0fbfdf10a24553454a8051cc1228e13b4b8add74",
+    "pages": 33
+  },
+  {
+    "url": "https://modalpathethics.com/assets/mpe/ed-papers/material-bounded-finality.pdf?v=fS8Sqawuz8Ag2mMa",
+    "bytes": 532856,
+    "sha256": "7d2f12a9ac2ecfc020da631a32cb7c35affc7ba5673977ef861b2da151f1f10f",
+    "id": "material-bounded-finality",
+    "title": "Material Bounded Finality",
+    "original_sha256": "7d2f12a9ac2ecfc020da631a32cb7c35affc7ba5673977ef861b2da151f1f10f",
+    "text_sha256": "a16a06eb010a940042c3bd014c31072a0e7b43f375e7df072df375ab6884ce5a",
+    "pages": 17
+  },
+  {
+    "url": "https://modalpathethics.com/assets/mpe/ed-papers/when-explanations-write-back.pdf?v=LynvEAC94cREVMVk",
+    "bytes": 730808,
+    "sha256": "2f29ef1000bde1c44454c564ef7416b5bad856c4ea5b9cfd3c9fc756811b2ce7",
+    "id": "when-explanations-write-back",
+    "title": "When Explanations Write Back",
+    "original_sha256": "2f29ef1000bde1c44454c564ef7416b5bad856c4ea5b9cfd3c9fc756811b2ce7",
+    "text_sha256": "79858dc593ae74e8b695402769872442f1e35cd34d1663a677bf87ebe43e05f1",
+    "pages": 49
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/09/conjecture-8-1.pdf",
+    "bytes": 111706,
+    "sha256": "2700ecd35eaf7b030936a696c64d1e66b453236e4f7655b35b018f6d188b5c40",
+    "id": "conjecture-8",
+    "title": "Conjecture 8 · Candidate Proof",
+    "original_sha256": "2700ecd35eaf7b030936a696c64d1e66b453236e4f7655b35b018f6d188b5c40",
+    "text_sha256": "6d53e93628f6638d1841be8246ec5a8e219d253477332cf83a28729c9a60a4fd",
+    "pages": 6
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/12/AI_Safety_at_Home_and_Abroad_IA.pdf",
+    "bytes": 122599,
+    "sha256": "923272f616c306921bde021f847dc5b243421cf8f653d2899a120ba1a71cc811",
+    "id": "ai-safety",
+    "title": "AI Safety at Home and Abroad",
+    "original_sha256": "923272f616c306921bde021f847dc5b243421cf8f653d2899a120ba1a71cc811",
+    "text_sha256": "7a91fb4fa1debeecab9910fc1c6f13f544f8b1cfb057f2c0bd87ab248e7bbf06",
+    "pages": 2
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/09/The-Inner-Apocalypse.pdf",
+    "bytes": 2317363,
+    "sha256": "c1bd9bfe7a991a0deefaf3b41f78471e2af23ebfb1b5df87aa1d706f6724a5d4",
+    "id": "inner-apocalypse-1",
+    "title": "The Inner Apocalypse · First Edition",
+    "original_sha256": "c1bd9bfe7a991a0deefaf3b41f78471e2af23ebfb1b5df87aa1d706f6724a5d4",
+    "text_sha256": "fb25bc5842f31a20c0ada698e1a0943954759446251f493390c832920ca8cf02",
+    "pages": 300
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/09/Appendices-A-to-E.pdf",
+    "bytes": 628792,
+    "sha256": "efe2cc9f335392e48a39a551e179f24abb22cd3bb0fc8a47f13f66a3ad635033",
+    "id": "appendices-a-e",
+    "title": "Appendices A–E · First Edition",
+    "original_sha256": "efe2cc9f335392e48a39a551e179f24abb22cd3bb0fc8a47f13f66a3ad635033",
+    "text_sha256": "97bff605ac6a842e745590d53b4c853bcf2a67053dd8f54b2269eb1a37bf69a0",
+    "pages": 137
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/09/Appendix-C-Constitution-and-Implementing-Acts.pdf",
+    "bytes": 403364,
+    "sha256": "a1bb4da824875684634574a84967d615350427f21b123baf4a9a26d297574846",
+    "id": "appendix-c",
+    "title": "Appendix C · First Edition",
+    "original_sha256": "a1bb4da824875684634574a84967d615350427f21b123baf4a9a26d297574846",
+    "text_sha256": "f65bac1b7ab79f2310caa95c8ac7e166ceacd474a544e4611bc3ed35427f8962",
+    "pages": 92
+  },
+  {
+    "url": "https://modalpathethics.com/content/files/2026/09/Lawson_Harm_as_Contraction_Preprint_v1_2.pdf",
+    "bytes": 207456,
+    "sha256": "9fd9c1716ef1c2a6da1f6ad5d501dd33a5b6d545f9758955dd4668a4241db42a",
+    "id": "harm-1.2",
+    "title": "Harm as Contraction · v1.2",
+    "original_sha256": "9fd9c1716ef1c2a6da1f6ad5d501dd33a5b6d545f9758955dd4668a4241db42a",
+    "text_sha256": "d0344fb509e13ead4fe1801552d80e44bfc340bc60b619a47429c080d4b3434c",
+    "pages": 19
+  }
+]

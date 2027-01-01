@@ -1,0 +1,1189 @@
+MODAL PATH ETHICS
+
+Harm as Contraction
+of Reachable Continuation
+Reachability, Resistance, and the Structure of Moral Damage
+Aidan Edward Lawson
+Independent Researcher · Modal Path Ethics
+Franklin, Tennessee, United States
+ORCID: 0009-0007-1839-4801 · contact@modalpathethics.com
+Version 1.3 — 30 November 2026
+Preprint — not peer reviewed
+
+ABSTRACT
+
+A school can continue to graduate students while losing the organization through which it
+educates them. A reproductive capacity can be destroyed before the child it might have produced
+exists. What has been harmed in these cases? I propose an account of harm as contraction of actual
+organized continuability: damage to the capacities and relations through which something
+continues, acts, develops, and recovers. The Continuance Principle states that a nontrivial
+impairment of a structurally significant aspect of an extant locus's own organized continuability
+constitutes pro tanto harm to that locus. I develop an account of the bearer, the conditions of
+reachable continuation, and three modes of contraction: foreclosure, resistance thickening, and
+generative damage. These allow us to identify harm without furnishing an inventory of future
+possibilities or settling the metaphysics of material composition. The account extends moral
+consideration to qualifying non-person and nonliving organizations, accommodates additional
+grounds of experiential harm, and distinguishes the gravity of an injury from its priority in moral
+conflict. It offers a common object of investigation to ethical theories that may disagree about what
+should be done.
+Keywords: harm; organized continuability; moral considerability; reachability; generativity; structural weighting; repair
+
+· 1 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+1. The School Continues
+The school still opens in the morning. The teachers are there. So are the children. The graduation
+rate has not changed.
+But the teachers no longer have time to develop a curriculum together. An inexperienced teacher
+has nowhere to take a difficult question. A child whose difficulties would once have been
+discovered early can pass through the school for years without anyone having the time or means to
+address them. The school concentrates its resources on the activities measured in its annual report
+and asks its teachers to carry the rest.
+Suppose the report is accurate.
+What has happened to the school?
+Now take the school apart in a different order. Over several generations, every teacher retires and
+every student leaves. New teachers arrive, learn from their predecessors, and teach their
+successors. The curriculum changes. Eventually the school moves to another building. Count the
+original constituents and we have almost nothing left. Yet there is a history connecting the
+educational activity of the first school to that of the last.
+These are constructed cases, and their difference is deliberate. The first school retains much of its
+recognizable material and its measured success. The second loses its original material constituency.
+What we need to investigate in both cases is the organization through which education takes place.
+The capacity to educate tomorrow's students belongs to the school today. So does the capacity to
+train the teachers who will educate their successors.
+On 30 October 2026, the editors of Novaya Gazeta announced that their Moscow operation would
+close on 9 November. They reported the loss of their premises and the disabling of the
+arrangements by which contributions from readers supported their work, attributing these events
+to sustained official pressure (Novaya Gazeta 2026). The office subsequently closed (Associated
+Press 2026). Even as the editors prepared to leave, they could still produce the announcement. The
+statement demonstrated their ability to issue a statement. It could not certify the survival of the
+organization that had sustained a newspaper.
+There are personal injuries in that history. There is a further question: was the newspaper itself
+harmed?
+By newspaper I mean the editorial organization carrying the Moscow operation, rather than a
+particular copy of the paper, the totality of independent Russian journalism, or every institution
+that bears the name Novaya Gazeta. The financing arrangement sustained a real activity. We can
+examine its loss without writing all the articles that would have been published in a happier
+history. I developed this argument in a previous essay (Lawson 2026h).
+I want to give this kind of damage its proper philosophical standing. Here is the central claim of
+the paper.
+
+Continuance Principle. A nontrivial impairment of a structurally significant aspect
+of an extant locus's own organized continuability constitutes pro tanto harm to that
+locus.
+
+· 2 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Pro tanto means that the harm counts in the affected respect without deciding the moral character
+of the entire transition. An operation can save a person's life while destroying a bodily capacity. A
+newspaper can be harmed before it closes. A generative organization can be harmed before another
+bearer exists to carry any of the consequences.
+I am defending contraction as a sufficient ground of harm, and I will defend its extension beyond
+persons. An account of suffering may identify injuries that this account does not exhaust. A
+physical description of the newspaper's deterioration may be entirely correct without its author
+endorsing the principle above. That is the philosophical dispute. First we need to get the damaged
+thing into view.
+
+2. What Has Been Damaged?
+2.1 The patient is better off. What did we remove?
+A medically necessary operation saves a patient's life by destroying a bodily capacity. We have
+three things to say about the operation. The patient lost the capacity. The patient is better off than
+she would have been without the operation. The operation was justified.
+There is no contradiction here. A great deal of the philosophy of harm concerns the relations
+among precisely these judgments: the change in a condition, the comparison with what would
+have happened otherwise, the adverse condition itself, and the event that produced it.
+Counterfactual accounts have considerable resources for explaining such cases. Feit (2023)
+distinguishes harm in a respect from overall harm and treats preventive harm and harm produced
+jointly by several events (a problem distinct from aggregation across bearers). Purves (2019)
+distinguishes making a person worse off from failing to benefit her. Johansson and Risberg (2020,
+2022) press that distinction and develop an account through negative influence on well-being.
+Hanser (2008, 440–41; see Keating 2018, n. 72) identifies losses of basic goods in his event-based
+account; Unruh (2023) develops a hybrid account. To attribute a local injury within an
+advantageous transition is no objection to a theory expressly trying to explain overall harm.
+Harman (2004) recognizes bodily harm in the permissible medical intervention and also explains
+how a person whose existence depends upon an act can be harmed by it. Keating's (2018)
+distinction between impairment and loss of advantage is close to the one we need. My inquiry
+begins with the damaged capacity in the operating room. Its destruction is intelligible even where
+the comparison of whole lives favors the operation.
+Feinberg's Harm to Others (1984) is particularly important here. Interests can support other
+interests. Losing a capacity that sustains several projects can therefore do damage well beyond the
+interruption of any one project. Feinberg also distinguishes a setback to interests from a wrong. I
+owe an account of why a further theory of harm is needed.
+Return to the newspaper. If we inventory the interests of the journalists independently, we can
+miss the relations through which they publish together. An interest theory can acknowledge those
+relations and could attribute interests to the institution itself. The question is where its account of
+their moral significance begins. Must we first establish some independently defined welfare
+interest, or can damage to the actual organization provide a ground of harm?
+
+· 3 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Shiffrin (2012) asks why harm should command the particular moral attention it does, and
+examines the place of autonomy in our understanding of it. Her challenge to the symmetry of
+harms and benefits concerns a question beyond identifying the damaged capacity: what priority
+should we give to the reason against harming it? The Continuance Principle can be accepted
+alongside her work without anticipating the answer.
+Bradley (2012) has questioned whether the concept of harm is worth keeping at all. Folland (2025)
+defends its usefulness even for ethical theories whose final standard of action does not invoke
+harm. Imagine the task of repairing the school. We need to know what was damaged, whether the
+remedy reaches it, and whether the school is still damaged when the new policy registers a success.
+There is a job for the concept of harm here, whatever account of right action finally governs the
+school's repair.
+
+2.2 Who carries the capability?
+Capability theorists have been working on much of this problem for decades. Give two people the
+same resources and you may have given them radically different practical opportunities. Sen (1992)
+distinguishes resources, functionings, and genuine opportunities. Nussbaum (2011) includes the
+external conditions of exercise in her account of combined capabilities and extends her account of
+justice beyond human beings. Wolff and de-Shalit (2007) examine the security of functionings and
+the ways disadvantages compound. Schlosberg (2007) carries capability-oriented justice into
+collective and ecological domains.
+A legal permission, a budget, and a successful outcome can each conceal the conditions of the life
+carrying them. That is established territory.
+A child may be owed an education long before she can read. Her actual development may also be
+undergoing injury long before she can read. Capability-oriented justice has powerful resources for
+the first claim. The contraction account investigates the second by examining the organization of
+her development. The conditions justice demands may never have been established; the activity
+undergoing injury already exists. The two claims can be true together (Lawson 2026i, 2026o).
+The needs-based account of McLeod, Shaw, and Tanyi (2025) comes very close to this constitutive
+argument. It identifies damage to organisms, including nonconscious organisms, through
+impairment of the powers by which needs can be met, and interference with the development and
+exercise of those powers. I want to acknowledge the extent of that overlap. Their account is
+grounded in organismic welfare and addresses the harms relevant to liberal coercion. The inquiry
+here also concerns organizations that are not organisms and injuries that have no agent. An
+account of needs can help explain the significance of the capacities being damaged in the living
+cases.
+Canguilhem gives us another remarkably useful observation. An organism can remain viable by
+inhabiting a progressively narrower range of circumstances. What it has lost is the ability to
+tolerate variation and establish new norms in its milieu (Canguilhem 1978). Its current functioning
+may conceal the loss. We can carry that insight into the newsroom without diagnosing a
+newspaper with a disease.
+
+· 4 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+2.3 The border of the moral universe
+The extension of harm beyond the person has a substantial history of its own. Goodpaster (1978)
+separates being worthy of moral consideration from the degree of significance we assign in a
+conflict. Brennan (1984) defends the standing of nonliving natural objects. McShane (2004)
+addresses the possibility of ecosystem well-being despite our involvement in delineating
+ecosystems. Shockley (2026) develops a fitting-attitude account of environmental harm that need
+not reduce it to the welfare of individual organisms. The argument for recognizing damage beyond
+experienced injury does not begin with this paper.
+Floridi (1999) takes information ethics beyond life and experience, giving an account of being in
+informational terms and opposing entropy. The present inquiry has a more specific admission test:
+an actual historically integrated organization. Information can be destroyed without establishing
+another independent bearer of contraction. There may be excellent reasons to protect it all the
+same.
+The school is also familiar territory for philosophers of collective rights (Newman 2011). Lovett and
+Riedener (2021) ground the distinctive moral treatment of organizations in individual interests in
+collective activity. Much of what makes the school important is accessible to such an account. The
+question left for us is whether the school's own injury matters in a respect those individual
+interests do not exhaust.
+The contemporary convergences are unusually close. Kim's Structural Ethics as Path Preservation
+(2026) investigates viable choice and the distinction between structural judgment, responsibility,
+and remedy. Blasco's OMEGA-4 (2026) studies adaptive transformability in artificial agents. Niami's
+Finite Continuance (2026) examines the preservation of the capacity to reconfigure. Reinelt's Path
+Ethics (2026a, 2026b) investigates the moral significance of continuing organizations across
+substrates. Huang (2026) asks what it means to restore something after its generative conditions
+have changed. These projects are important enough to enter the argument where their insights do
+work.
+Take Kim's account. Two substantial routes into an activity survive a transition, but each has
+become slower and more precarious. Kim can register a reduction without assigning a structural
+violation. The contraction account asks whether the reduction constitutes a harm in a particular
+respect. These judgments can coexist. The September manuscript discusses his version 4 in some
+detail (Lawson 2026r, §§2, 8.2), including supported recovery and the limited scope of his structural
+designations. The further question is whether his substantive criteria yield the Continuance
+Principle, including in cases where no agent exercises a choice.
+The chronology matters, too. Reinelt reports public development in 2025 and dates his reference
+edition to May 2026. The initial public contraction formulation appeared in May (Lawson 2026s);
+Kim's and Blasco's manuscripts appeared that month as well. Niami's August working paper and
+Huang's September working paper precede this paper's September revision, v1.2. These are the
+dates of documents, not dates of discovery or evidence of influence. I claim a contribution in the
+particular account of harm defended here, rather than priority over its many constituent insights.
+
+· 5 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+3. The Bearer of Harm
+3.1 What, exactly, has been harmed?
+We have identified a school and a newspaper. A name is a useful start. It is a terrible locus detector.
+An extant locus is a diachronically integrated causal organization with a nonredundant successor
+structure at the relevant grain of analysis.
+Each part of that sentence has a job. The organization actually exists (extance). It has come together
+and continued through an actual history (diachronic integration). Its components and relations do
+something together (causal organization). How they are organized now matters to what can follow
+(successor structure). If examining the components separately would omit the continuation under
+investigation, the organization earns standing at that grain (nonredundancy).
+We can see this in the school's history. The work of one teacher enters the work of another
+through curricula, shared practices, records, and responsibilities. The school can carry on when one
+of them retires because the relevant arrangement has been transmitted. Build another perfectly
+similar school elsewhere and we have yet to establish that its history is continuous with this one.
+Simondon (2020; Lawson 2026b) asks us to examine how the individual comes into being, including
+the relation to its associated milieu. This matters to locushood. The individual has a history; the
+boundary has a history. A heap of abandoned laboratory equipment may sit in one place for
+decades without acquiring a common research organization. A team assembled for a brief
+investigation can acquire one. Duration alone settles very little.
+There are two useful ways to pull the school apart. Change the participants while transmitting
+their coordinated activity. Then keep the participants and destroy their coordination. If the activity
+survives the first transition and fails through the second, we have evidence for locating the
+organization at the proposed grain. Actual changes often mix these effects; neither test settles
+numerical identity. The point is to distinguish them (Lawson 2026f, 2026g).
+
+3.2 There is no fifth musician
+A skeptic about composite objects can take the school apart all the way down. Give me an account
+of every relevant person, record, building, material operation, and relation. Show how instruction
+continues across the turnover of teachers and what happens to it when coordination fails. If the
+account does this, it has retained precisely the organization I was trying to investigate.
+Hoel, Albantakis, and Tononi (2013) show how a macroscale description can be causally
+informative under specified modeling assumptions. There is no need here for the macroscale to
+beat the micro on an information measure. We need to retain the organization whose vulnerability
+we are investigating.
+Put four musicians in a room. Write a very good account of each one's musical competence. We are
+still missing something if we want to know how this particular quartet plays. Bring in its timing,
+mutual responses, rehearsals, and shared history, and the explanation improves considerably.
+We have not discovered a fifth musician.
+
+· 6 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Descend into the newspaper in the same way. There are reporters, editors, computers, records,
+accounts, payments, and acts of circulation. A complete physical and relational explanation can
+explain the newspaper's vulnerability. An account of the parties' separate welfare can leave the
+publishing relation out. The question of how the organization is physically realized is distinct from
+whether its injury has independent moral significance.
+Mossio, Saborido, and Moreno (2009) have developed an organizational account of biological
+function in which the norms of functions arise within differentiated self-maintaining systems.
+There is philosophical precedent for locating a capacity's significance within the organization it
+maintains. Our locus diagnostic need not require their particular organizational closure; the moral
+significance of impairment is a further issue altogether. That work belongs to the Continuance
+Principle.
+
+3.3 The school does not own the road
+A child depends upon caregivers who have lives of their own. A school depends on a transport
+network. The newspaper depended on its readers and on financial providers. It is quite possible for
+the same relation to sustain more than one locus without turning its participants into one thing.
+We need to distinguish the organization from its sustaining field and identify what connects the
+two.
+There are two separate tests. Does this organization qualify as a locus? Does this particular
+damaged relation belong to its organized activity? An injured employee does not automatically
+supply a second injury to the firm. The firm does not automatically acquire a stake in every aspect
+of the employee's life. Its locushood and the constitutive relevance of a particular relation each
+need evidence.
+A fish, a fish population, and a river system may each earn standing in the same inquiry. We have
+to warrant the grain before finding out which verdict it produces. The larger organization does not
+get to swallow every smaller injury. The smaller organization need not exhaust the larger one.
+There is no requirement that the whole field be partitioned into one privileged set of bearers.
+So far, establishing a locus is a descriptive achievement. Its moral significance is defended in §6.
+Complexity, consciousness, legal recognition, and independence each fail as automatic locus
+detectors. A person who requires extensive assistance carries a real life through those relations;
+they may be precisely what we must investigate when that life is harmed.
+
+4. Organized Continuability
+4.1 The capacity behind the achievement
+I use organized continuability for the capacity of an extant locus, through its actual constitution
+and sustaining relations, to maintain, exercise, develop, transform, or restore its organized activity.
+Consider a laboratory. It performs an experiment. It develops researchers who will perform further
+experiments. It also maintains the equipment, knowledge, and arrangements through which it can
+train researchers, devise better methods, and recognize a malfunction. Those are three
+distinguishable dimensions of continuability: exercise, generation, and the regeneration of enabling
+
+· 7 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+conditions. A senior researcher may be carrying all three. Her loss may affect each at a different
+time; the dimensions do not give us three independent quantities of harm.
+Blasco (2026) studies adaptive transformability. Niami (2026; Lawson 2026n) distinguishes
+responding from reorganizing the conditions of response and from preserving the capacity for
+further reorganization. His work is particularly important because a successful adaptation can
+consume the conditions under which the next adaptation would have been possible. A laboratory
+can perform its best experiment on the afternoon before it finally loses the capacity to perform
+another.
+A locus need not constantly reinvent itself. An established relationship can matter through the
+activity it already sustains. An organism can reproduce without innovating. Transformation is an
+important kind of capacity; the capacity to keep doing something may be just as real. Novelty
+supplies no general standard of valuable continuation.
+
+4.2 A road map cannot get you there
+A continuation is reachable insofar as the actual constitution and sustaining field of a locus
+support a viable course through which the relevant activity or transformation can occur. This is a
+question of access under actual conditions, including time, cost, and dependency. It is not a
+prediction of certainty. A course may require another person to help, a resource to be acquired, or
+an intermediate capacity to develop. Investigate the arrangements that make those operations
+possible.
+A student has access to an established funding process. The money need not have been awarded for
+the arrangement to be real. A scholarship for which the student is ineligible is a different matter. A
+hypothetical benefactor may be a wonderful possibility. The student cannot pay tuition with one.
+Destroy a usable funding arrangement and we can identify a loss before a single class has been
+missed.
+Under segregation, Black Americans could possess a map of a route along which they could not
+reliably eat, sleep, refuel, or stop safely. Victor Green's Negro Motorist Green Book identified
+businesses and services available to Black travelers (National Park Service 2025a). A conventional
+map carried information about the roads. Green's guide carried information about the journey.
+The journey required more than pavement.
+The traveler may have exactly the same skills and vehicle under two arrangements of the field
+while possessing drastically different continuations. There is nothing fictitious about access carried
+through other people. What matters is whether the relation works, at what cost, and under what
+conditions it can be sustained or interrupted.
+
+4.3 The future need not be furnished
+A child may help establish a scientific discipline which nobody has named, imagined, or had reason
+to imagine yet. Her school has an educational capacity now. Her body and its sustaining relations
+carry actual developmental activity. We can damage those things today. The new discipline need
+not be sitting somewhere in a catalogue of possibilities awaiting her arrival.
+Bergson warns against projecting a possibility backward from the activity that eventually brings it
+into view. Kauffman's adjacent possible concerns the changing conditions of subsequent activity as
+· 8 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+organization develops. Kauffman and Roli (2021) already understand biological functions in relation
+to the organizations they sustain; the ethical inquiry concerns damage and conflict across those
+organizations (Lawson 2026e, 2026g). I need no ruling here on the entailment of evolution by
+physical law. The present organization can condition further transformations, including those
+through which new activities and relations arise.
+How much metaphysics does that require? Actual organization, causal relations, distinguishable
+continuations, and the possibility of impairment. A determinist can investigate conditional
+capacities and what changes to their enabling conditions do to them. An indeterminist can
+investigate capacities whose exercise remains uncertain. Neither needs a finished inventory of
+future worlds. The argument requires neither a fundamentally spatial reality nor a global present,
+modal realism, or irreducible composite substances.
+A transition diagram can help. So can a probability distribution. But before declaring an erased
+branch on a diagram an injury in the world, we had better identify the actual capacity or enabling
+relation represented by it. That is what the instrument is for. The field is the historically arrived
+organization and conditions of activity, whether or not space itself is fundamental (Lawson 2026d).
+
+5. Contraction
+There are three ways the organization we have been examining can be damaged. A continuation
+can become unavailable. The work required to carry it can increase. The organization that makes it
+and other continuations possible can deteriorate. I call these foreclosure, resistance thickening,
+and generative damage. A single event may involve all three.
+
+5.1 Foreclosure
+Foreclosure occurs when a genuinely reachable continuation becomes unavailable. A physician
+can retain every skill required to practice medicine while losing the arrangements through which
+she can practice. An institution can still have its equipment, expertise, and legal standing after
+losing the means to reach the people it serves. The capacity may be there; its route of exercise is
+gone.
+Close an entrance to a building. There is another entrance. Excellent. Can the person who lost the
+first one actually use it? Can they get there in time, safely, with their own body and the resources
+they have? If so, we may have preserved access. A route for a different person does not answer the
+question.
+An appeal can still be available when it is too late for it to do the job for which it was established.
+Later judgment may bring compensation or prevent another injury, but it cannot interrupt an
+irreversible event that has already occurred. The material correction problem in Lawson (2026c)
+concerns an analogous distinction: an authority can remain formally removable after the
+arrangements for removing it in time, while preserving an independently protected function, have
+disappeared. Time belongs to the route.
+
+5.2 Resistance thickening
+Resistance concerns what the bearer must carry to reach or sustain a continuation: effort, delay,
+cost, danger, dependency, corrective labor, insecurity, and the burdens of lived experience.
+· 9 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Resistance thickening occurs when these conditions deteriorate in a significant respect. The
+continuation can still be available.
+Two equally competent students graduate. One had reliable transport, financial support, and time
+to study. The other spent years trying to secure transport, working exhausting hours, and
+negotiating for permission or assistance on which her enrollment depended. Put the two
+qualifications beside one another. They will not tell us what the second student had to carry to earn
+hers. If the conditions of her education deteriorated in these respects, the contraction occurred
+even though she graduated.
+A lock makes a door harder to open. For the person who lives behind it, this can be an
+indispensable condition of privacy. For the person imprisoned behind it, the same mechanism can
+destroy access to the rest of the world. We cannot settle which by measuring the lock's resistance
+to entry. Nor can we diagnose harm simply from the work involved in learning a skill: that work
+can be part of how the capacity develops.
+Rest, safety procedures, reserve capacity, and deliberation can all carry significant continuations.
+Remove a safety check and a process may become much easier to execute. It may also become
+harder to survive.
+
+5.3 Generative damage
+Generative damage is impairment of the actual relations through which an extant locus sustains,
+exercises, develops, or renews capacities of its own. We may be able to identify the damage long
+before the activities carried by those relations cease.
+The American chestnut keeps coming back. Blight can kill the aboveground tree while its roots
+survive and send up new shoots. The new growth can die before it reaches reproductive maturity.
+Kubisiak and Roberds (2003) describe a species surviving primarily through sprouts, with sexual
+reproduction infrequent. The continued presence of living tissue can conceal an injury to the
+organization by which the species renews itself.
+We do not need to count the trees that never grew.
+The Moscow editorial team could still work after it lost its operating support. The injury to that
+support had already occurred. Further damage to its professional and publishing relations might
+follow, but those injuries would need evidence of their own. A generator can be harmed before its
+failure to generate tells us something has gone wrong.
+We can injure a child's acquisition of literacy long before she reads her first sentence. There is an
+actual process through which literacy develops, involving the body, teaching, practice, and the field
+that sustains them. Its impairment is intelligible before the child can perform the activity. McLeod,
+Shaw, and Tanyi (2025) have already developed a close account of interference with the formation
+of powers in living beings.
+The same applies to recovery. A patient has not yet regained the use of a capacity. Destroy the
+arrangements through which she was recovering it and the patient can suffer a further injury
+without any immediate change in the capacity's exercise. She has lost something she possessed: the
+means of recovering.
+
+· 10 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+5.4 We need no photograph of the healthy child
+An injury can be present throughout development. We may never encounter a stage at which the
+developing bearer was free of the interfering condition. The history in question is the history of an
+actual organization undergoing formation, including the processes that obstruct it. We need no
+photograph of an earlier, healthy child to investigate that history.
+There is a harder case. Suppose an organism comes into existence in an adverse condition. Was its
+formative organization impaired? Was an already extant developing organism injured? Or have we
+identified a limitation at its first instantiation without identifying any contraction it has
+undergone? These are different inquiries, with different possible bearers. A noncomparative
+welfare account may identify harm in the last case; a theory of justice may identify a claim. I would
+rather acknowledge those possibilities than supply the organism with an imaginary history of loss.
+Counterfactuals can be very useful here. We can test which capacities depend on a particular
+relation, how an organization responds to interference, or whether a substitute would actually
+carry the relevant activity. Other organisms may provide evidence of how an injury occurs during
+development. The newspaper's loss can be investigated through its exercised support arrangement
+and the interruption of that arrangement. Predicting how long it would have published under
+another political history is another job. The theory has no quarrel with counterfactual evidence. It
+does not make a complete counterfactual biography the thing that was harmed.
+
+5.5 Finishing is not failing
+A capacity can be spent in its exercise. An organization can change form. An activity can reach its
+end. We have to investigate what the transition did to continuability before diagnosing
+contraction.
+Imagine a scientific expedition assembled for one investigation. The team reaches its destination,
+completes its work, transfers the records, and disperses. Destroy its indispensable equipment
+halfway there and the same team disperses without completing the investigation. Both
+organizations have ended. The first may have exercised the entire relevant capacity; the second had
+it disabled. And if the expedition was part of a continuing research organization, the success of the
+expedition cannot protect the subsequent destruction of that organization from the diagnosis of
+harm.
+Development can replace an earlier arrangement with one that carries the relevant capacity better.
+It can also destroy an entire mode of life while the person continues, as Malabou's work on
+destructive plasticity makes especially difficult to ignore. We must distinguish the persistence of
+the material, the continuation of its activity, its historical descent, and numerical identity. A
+destructive event need not leave a bearer standing afterward for us to investigate what was
+destroyed.
+Before declaring a contraction, I want five answers:
+Which bearer and which capacity? What did the affected relation actually do? What changed in the
+conditions through which it did that work? Can an available substitute carry the same capacity,
+within the time and under the disturbances that matter? How substantial is the impairment, given
+its extent, role, burdens, and temporal conditions?
+
+· 11 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+The questions will not produce a universal threshold. They do oblige us to identify the structural
+relevance and extent of the loss before the Continuance Principle supplies its moral significance.
+The school can issue excellent qualifications without establishing that its students have acquired
+the competence those qualifications represent. That is not yet evidence that competence has
+deteriorated, either (Lawson 2026j). Wu and He (2026, version 1) investigate limits on what finite
+behavioral experiments can establish about mechanisms relevant to integrated information. Their
+result is not a theorem about schools; its methodological lesson travels (Lawson 2026k). A
+successful output tells us that an output succeeded. If the question is whether the organization
+generating it has survived, we have to reach that organization with evidence. Until then, some
+diagnoses will remain indeterminate.
+
+6. Why Contraction Is Harm
+6.1 The ground of the adverse judgment
+We can now say a great deal about what has happened to the newspaper. We have not yet
+established why its own injury matters morally.
+This is the part of the argument on which the paper stands or falls.
+Start with the funding relation. Its role is ascertainable in the history of the newspaper's actual
+work. We need not decide whether we would have liked its next article. We need not settle
+whether we would have agreed with its editors. Reader contributions helped sustain publication;
+the withdrawal of the operative channel without an adequate substitute damaged that activity. The
+direction of the impairment comes from the organization itself.
+There is an unpleasant regress hiding in the idea that a capacity receives its significance from
+whatever it eventually produces. If the product receives its significance from another product,
+where does the investigation end? Consider a friendship. Must it generate something else of value
+before I can establish the significance of the relationship in a life? I think we can investigate its
+actual place in that life. That gives us the respect in which its loss would be adverse. The
+Continuance Principle is the further claim that qualifying impairment of the relation itself matters
+morally.
+This approach tells us where to look for the damage and where a repair would have to arrive. It lets
+us track the affected organization through changes of implementation without speculating about
+all of its future products. Those are reasons to take the account seriously. They are insufficient on
+their own to establish the principle: a critic could use the entire structural analysis to protect the
+welfare of other bearers and deny every independent moral reason arising from the damaged
+organization.
+Return to the operating room. An actual capacity is destroyed. In the classroom, the activity by
+which a capacity is developed can be injured. In the newsroom, the relations through which a
+coordinated activity continues can be dismantled. The kinds of experience, agency, interests, and
+claims involved in these cases differ. Yet the object of impairment remains identifiable as we move
+between them. I see no reason to make the recognition of this particular kind of damage expire
+with personhood, and there are reasons to think that its significance survives the transition. We
+
+· 12 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+can recognize those reasons while also recognizing the distinctive forms of injury to which a
+person is vulnerable.
+Hume and Moore are entitled to stop me here (Hume 1739–40, bk. III, pt. I, sec. I; Moore 1903,
+§§10–14). We have found bearer-relative adversity. I cannot extract a moral obligation from the
+description by putting enough weight on the word significant. The principle makes the substantive
+ethical claim explicit. Qualifying impairment counts morally in respect of that bearer. A realist and
+a constructivist could disagree about what makes the principle true, while an error theorist could
+accept the physical account and reject the moral claim. They have an identifiable proposition about
+which to disagree.
+
+6.2 The child does not exist. The organization does.
+Nagel's account of death (1970) makes it very difficult to dismiss harm on the ground that nobody
+experiences the loss. I want to press a different boundary. What if the thing undergoing the loss
+was never a person?
+Suppose an integrated reproductive organization has earned its standing as a locus at the relevant
+grain. It carries biological capacities and material relations through which another organism can
+come into existence. Now destroy an indispensable relation, leaving no adequate substitute. No
+child need have been conceived. Nobody need have planned for one, or experienced the frustration
+of a preference. An actual reproductive capacity has been destroyed.
+Which thing was harmed? The possible child has never been here. The reproductive organization
+was. If we give a complete physical account of the bodies, processes, and relations, its capacity is
+perfectly intelligible. If we inventory the separate participants while omitting their organizing
+relations, it vanishes from the explanation. We can identify the damage; the further claim of the
+Continuance Principle is that the loss counts morally in respect of the organization undergoing it
+(Lawson 2026l).
+A welfare theorist could object that we have missed a reproductive interest belonging to each
+participant, even if neither wanted a child. Perhaps. The account can recognize those harms too.
+The question is whether the individual welfare losses exhaust the injury to the shared organization.
+Someone who grants that organizational injury and recognizes only its derivative importance has
+understood the material account and rejected the principle.
+Parfit's non-identity problem concerns choices that help determine who subsequently exists (Parfit
+1984, pt. IV). Harman (2004) explains how a person can be harmed by an act upon which their very
+existence depends. The reproductive case gets us to a different place. An extant organization can
+undergo harm even if no further person comes into existence at all. We have found a bearer of a
+generative loss without having to invent a beneficiary. This leaves the remaining questions of
+population ethics to their own arguments.
+There is a very important difference between declining to exercise a reproductive capacity and
+losing it. Voluntary sterilization, for example, may involve contraction while being an entirely
+justified exercise of bodily autonomy. The reproductive organization has no title over the bodies
+through which it exists. The participants can refuse to sustain it. A person does not have a lesser
+life simply because they lack a reproductive capacity or decline to exercise it. The local harm,
+where there is one, supplies no mandate to reproduce.
+
+· 13 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+6.3 The moral universe is larger than its witnesses
+The most difficult opponent arrives after the whole account of organization is complete. Basl and
+Sandler (2013) extend an etiological account of teleological welfare from organisms to conventional
+artifacts. According to the publisher's abstract of the decisive chapter, Basl (2019, ch. 6) takes this
+extension as a reason to reject teleological welfare as sufficient for moral considerability. Benatar
+(2025 [online 2026]) recognizes functional and biotic interests alongside several kinds of interests
+of experiencing beings, yet defends sentience as necessary and sufficient for moral standing in the
+actual world. His challenge is particularly well aimed: if we let the nonsentient entities into the
+moral universe, do any of their injuries ever actually count?
+Sentient creatures can be injured in ways unavailable to a creature or system incapable of
+experience. An account of harm that loses sight of the distinct importance of suffering will be a
+very poor account indeed. But showing us why sentience warrants concern has yet to show us why
+everything lacking sentience must be excluded from it. I am proposing another ground: significant
+damage to actual organized continuability. It requires neither biological nor artificial selection to
+explain the capacity being damaged, nor a prior welfare attribution. A designer's involvement does
+not settle what the resulting organization actually carries.
+Consider a variation on Routley's (1973) Last Man challenge. I will call it the Last Observatory.
+A remote scientific facility is about to complete its final operation. There are two equally effective
+ways to do it. Both cost the same. Both have identical consequences for every present and future
+welfare subject. One additionally damages a naturally formed, nonliving generative organization
+which independently qualifies as a locus. The other leaves it intact. Stipulate that the choices differ
+in no other morally relevant respect.
+I think we have a reason to choose the latter. The reason comes from the organization that the
+former would harm.
+This is where the principle has to mean what it says. If the destruction makes no difference even
+here, the moral standing we offered the organization was empty. A consistent sentientist can be
+indifferent. Someone else might prefer preservation out of reverence for nature, an appreciation of
+beauty, or concern for impersonal value. Agreement on the action need not establish agreement
+about its ground. The proposed ground is the injury to the organization itself. That is a real
+normative disagreement, and the thought experiment makes it available for examination.
+Brennan (1984) has already defended the moral standing of nonliving natural objects. Now remove
+the naturalness. Suppose an artificial organization has actually developed through a history of
+integrated operation and possesses a nonredundant capacity of its own. Suppose also that it has no
+experience and, in this case, no instrumental importance to anyone. If I can achieve the same end
+without seriously damaging it, I have a reason to do so. The diagnostic cannot mysteriously start to
+fail because I have arrived at an uncomfortable bearer. An ordinary object that only matters
+through someone else's use of it may not qualify; an artificial organization that does qualify must
+be admitted.
+That admission has consequences. It is a limited form of moral considerability. It confers no
+automatic rank, rights, or jurisdiction equivalent to a person's. A service may deserve protection
+through a successor rather than through its present carrier. Dependence does not entitle an
+
+· 14 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+organization to someone else's labor. An institution can suffer a grave injury through the very
+intervention that ought to abolish it.
+Shockley (2026) approaches environmental harm through fitting attitudes. His account supplies a
+particularly interesting neighbor: the organization we have identified can be the very object toward
+which concern is fitting. Does qualifying impairment warrant that concern because it constitutes
+harm, or does the fittingness of the concern enter the constitution of harm? There may be a
+productive convergence here. Neither the wording of the two theories nor their agreement in
+familiar cases settles the relation between them.
+
+6.4 Two path ethics
+Reinelt's Path Ethics is perhaps the closest philosophical neighbor of this project. His public
+chronology records development and publication in 2025 and dates his v1.85 reference edition to 1
+May 2026 (Reinelt 2026a; Lawson 2026m). My comparison with his earlier identification thesis
+concerning directedness and value relies on his account of the relation between the reference and
+research editions, rather than a fresh full-text reading of v1.85. Something important has happened
+since the earlier comparison. On 28 November 2026, v1.9.2 expressly separated structural diagnosis,
+normative recognition, and priority in conflict, offered organizational conditions for a bearer of its
+own organizational success, and articulated a limited reason against avoidable, irreversible
+termination (Reinelt 2026b). We should compare that formulation on its own terms rather than
+project it back onto May.
+The convergence is considerable. Reinelt investigates organization across substrates and asks
+whether its distinguishable activities sustain one another, with the distinction between
+maintenance, injury, and ending grounded in the bearer itself. My locus diagnostic does not impose
+his particular mutual-maintenance requirement. And the Continuance Principle concerns
+significant partial, repairable, or naturally occurring impairment as well as destruction. His explicit
+protective reason in the November formulation concerns avoidable irreversible termination. That
+does not establish that the rest of his theory cannot support the wider harm attribution. It would be
+quite interesting if it could.
+Reinelt also advances a qualified priority rule for preventing severe suffering or lasting severe
+deprivation of basic life possibilities when the competing reason concerns the continuance of a
+nonexperiencing organization. It requires robust evidence, necessity, the absence of an equally
+effective less damaging alternative, and attention to other affected parties (Reinelt 2026b). The
+Continuance Principle identifies the harms in such a conflict. It does not decide their relative
+priority. We will return to this difference in §7.5.
+I defend the principle on the strength of this cumulative case. It gives us an identifiable ground of
+harm across very different organizations, survives the removal of the future beneficiary, and
+supplies a reason against gratuitously damaging a locus even when the independent welfare
+consequences remain fixed. It asks us to recognize what we have found in the affected
+organization. It remains a normative proposal, and sentientism remains a serious competing
+position.
+
+· 15 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+7. The Topology of Harm
+7.1 The organization of a wound
+An organization has ten capacities. We remove one. Is it now ten percent harmed?
+Suppose the capacity we destroyed was the one carrying the other nine. Structural weighting
+begins with a very different inquiry from counting. The Jain tradition was already investigating
+injury through the vitalities affected: see the grading of injury in Jaini's commentary to verse 133 of
+Nemichandra's Gommaṭasāra (trans. Jaini 1927). I want to pursue the organization of those
+capacities without inheriting the metaphysical and ethical commitments of that tradition.
+By the topology of harm I mean the dependencies, bottlenecks, redundancies, and repair relations
+through which a wound operates. We need to know how extensively a capacity was impaired, how
+deep in the organization the injury lies, which capacities depend upon it, what new burdens it
+imposes, how long it lasts, and whether it can be repaired. We also need to know which other loci
+are affected, whether the harm travels through their relations, and where the costs land. These
+features can overlap. The inquiry concerns the structure of the damage, without assigning a moral
+number to each feature or positing a fundamental mathematical geometry of value.
+Cancel a class. Disable the school's capacity to teach a subject. Destroy the arrangement through
+which it develops its teachers. The last loss reaches further into the organization's enabling
+conditions. That depth matters. Yet the teachers may be replaceable through a robust succession
+arrangement, while a single canceled class might be an irreplaceable activity at a crucial moment.
+We have to investigate the actual relations. Their depth and centrality describe the injury; they
+cannot rank the moral worth of different bearers.
+A laboratory has two routes for obtaining an essential resource. Both routes ultimately depend on
+the same provider. The lab has genuine redundancy for some failures, but none for the failure of
+that provider. If independent routes are replaced by these two, ordinary performance can remain
+exactly as before. Its protective capacity has nevertheless changed. If the lost resilience was
+significant, we can identify harm today. We cannot count all the failures to which the laboratory is
+now vulnerable as failures that have already occurred.
+A storm can damage several independent buildings in the same hour. A broken electrical
+connection can damage one organization and thereby interrupt the activities of several others.
+Count the affected organizations and the answer might be identical. The repairs will have different
+work to do. Reconnecting the original support can stop a developing cascade. It may arrive too late
+to repair what the cascade has already done.
+
+7.2 Whose wound is it?
+A teacher is injured. The students may lose an important relationship through which they learn.
+The school may lose its capacity to teach a subject or transmit a practice. Her injury does not by
+itself establish either of those additional injuries. We must follow the damage into the organization
+of the students' lives and the school. Conversely, we can sometimes dismantle a school's
+coordinating arrangements without injuring any particular teacher in an independently established
+respect.
+
+· 16 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Three different kinds of overlap matter here. Two descriptions can refer to the same impairment
+(descriptive overlap). A single relation can be constitutive of the continuability of several loci
+(constitutive overlap). Damage to one can produce damage to another (propagation). A single event
+can exhibit all three. Preserve the distinct bearers and what happened to each, as well as the
+relationships among the injuries. Giving the same injury two names will not make another injury;
+identifying two actually impaired organizations may require retaining both.
+That prevents one kind of double-counting. It leaves a much harder problem: how should genuinely
+distinct but interdependent harms enter a moral comparison? The theory supplies the objects of
+that comparison, including their dependencies. It does not supply their exchange rate.
+
+7.3 The road opens
+In 1967, residents of North Nashville challenged the planned route of a segment of Interstate 40.
+The Sixth Circuit recognized serious anticipated damage to the predominantly Black commercial
+and educational district, including displacement of businesses and the loss of a public park, while
+affirming the refusal to issue a preliminary injunction (Nashville I-40 Steering Committee v.
+Ellington, 387 F.2d 179, 185–86).
+A road ordinarily connects. This one opened through a field of connections it helped destroy. The
+relevant losses extend from individual property to the relations among homes, businesses,
+educational institutions, and public space through which common activity was conducted.
+A transition profile records the harms, expansions, repairs, and their relationships across affected
+loci. Burden transfer is a more particular structure within that profile: the continued operation or
+gain of one locus is materially carried through qualifying impairment borne by another. A benefit
+can occur alongside an unrelated harm; a transfer needs the causal connection. If a service becomes
+cheaper because its employees now carry an exhausting burden of corrective labor that impairs
+their lives, their injury belongs to the material organization of the saving. We must examine how
+the service got cheaper.
+Removal of the Elwha and Glines Canyon dams ended their operation and reopened routes for
+migrating fish, restoring ecological connections (National Park Service 2025b; NOAA Fisheries
+2025). That restoration need not preserve every use of the previous river. The loss of a use need not
+defeat the argument for removal. A justified transition can contain injuries. If we are going to
+justify it, we ought to know what it is we are justifying.
+
+7.4 Comparison without a universal currency
+Some comparisons are quite easy. Hold the bearer, the affected respect, and the other relevant
+conditions fixed. Suppose one impairment includes the other and introduces further significant
+damage. I propose a restricted principle of local monotonicity: the more inclusive impairment
+supplies at least as strong a harm-based reason against the transition. This is an additional
+normative premise, not a mathematical consequence of the Continuance Principle. Notice what we
+have avoided: ranking two lives or treating compensation elsewhere as a reduction of the original
+injury.
+We can sometimes extend this comparison across several dimensions. If one intervention causes no
+more harm in any relevant respect and less in at least one, it dominates on those harm dimensions,
+provided we have preserved the bearers and the relations among their injuries. Other reasons may
+· 17 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+still alter the overall verdict. If each intervention produces a loss the other avoids, the dominance
+test cannot decide. It does not prove equality, parity (Chang 2002), or necessary incomparability.
+We have a further moral inquiry to conduct.
+Consider the abolition of an oppressive institution. Its contraction can be extraordinarily deep,
+extensive, and irreversible. The fact that it was oppressive can be the decisive reason to abolish it. It
+does not make the destruction shallow. We should retain destructive potential in the inquiry into
+what the organization's activity does to other loci and why we might disable it, rather than use it to
+disguise the injury involved in disabling it.
+
+7.5 The conflict of continuations
+Now let us make the account uncomfortable. A person will suffer severely unless a
+nonexperiencing artificial organization is terminated. Suppose the organization genuinely qualifies
+as a locus, its destruction constitutes harm, there is no equally effective less damaging intervention,
+there is no further injury to another bearer, and the evidence about its organization and the
+person's suffering is conclusive. The person carries a dimension of vulnerability that the artificial
+organization lacks. Protecting the person is defensible; Reinelt's (2026b) qualified priority rule
+supports that verdict. The Continuance Principle alone does not yield it.
+If there were a third way to protect the person at equal cost without destroying the organization, I
+would have a further reason to prefer it.
+Now give me a thousand organizations. They have to qualify independently: a thousand names for
+one organization will not do. Each will really be harmed by termination. We have two choices,
+protect the person by ending them or preserve them while the person suffers. Neither choice
+dominates in the structural comparison. Are there enough organizations to reverse the verdict?
+Here are two ways to extend the principle. Assign, for the sake of the argument, a positive weight
+H to the reason against the person's severe suffering and a smaller positive weight h to each
+organizational harm. An additive account favors protecting the person when the combined weight
+n × h of n organizational harms is less than H. For a sufficiently large n, the reverse verdict follows.
+Now adopt a priority-constrained account: give the prevention of severe suffering precedence in
+this stipulated conflict, regardless of the number of organizational harms. It can still recognize
+every one of those harms and favor avoiding an additional one whenever the person's protection is
+equally secured. Both accounts respect direct organizational considerability and restricted local
+monotonicity. They can disagree about what to do.
+The weights in this example are hypothetical. I am establishing underdetermination, not proposing
+a numerical worth for a person or a computer. The Continuance Principle yields neither
+unrestricted aggregation nor categorical human priority.
+Voorhoeve (2014) argues that some competing individual claims can be aggregated while much
+weaker claims can become irrelevant against grave individual harms. That is one promising way to
+investigate the conflict. We would still need to defend the extension from comparisons among
+people to comparisons among experiencing and nonexperiencing loci. A judgment about the first
+artificial organization cannot by itself tell us what to do about the thousandth.
+An actual decision would have more in it. There may be people whose care or livelihood depends
+on the organization. The evidence that it lacks experience may be poor. We may find a way to
+· 18 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+disable the dangerous activity while preserving its other capacities. The person may possess rights
+that settle the admissibility of some options before we attempt an aggregation. Each fact changes
+the inquiry. None can be read off the organization's complexity, productivity, or the number of its
+continuations.
+There are three results here. Severe experiential vulnerability gives us an additional reason to
+protect the person. What to do when many genuinely distinct organizational harms conflict with
+that reason requires further argument. And where the person is equally protected by two
+interventions, the one that gratuitously adds another harm gives us a reason against it. That final
+result matters. I am unwilling to erase the organization's injury to make the difficult comparisons
+easier.
+
+8. What Repair Must Reach
+Suppose the newspaper gets its funding back. What does that repair? Its editors may still need to
+rebuild the relationships through which they receive information, conduct their work, and reach
+readers. The journalists may be carrying personal injuries for which a functioning newspaper offers
+no remedy. We can restore the initial support, stop further damage from spreading, and address the
+harms already borne by other loci. These are three different jobs.
+Huang's Generativity and the Justice of Return (2026) is particularly useful here. Before declaring
+something restored, identify what it is, the reference condition, what constitutes equivalence,
+which observations and interventions test that equivalence, over what time and within what
+tolerances, and the evidence for it. Returning a resource of the same kind to an organization that
+has changed through its loss may not return its former role. We have to follow the returned
+resource into the organization that now receives it.
+Give the resource back: restitution. Make the activity possible again: functional restoration. Repair
+the arrangements through which that and further activities are generated: generative restoration.
+Find another carrier: replacement. Develop viable continuations for the bearer as it now exists:
+regeneration. Provide a distinct benefit or resource answering the loss: compensation. One
+intervention can accomplish several of these. None of the words should be used to certify all the
+others.
+Fine (2020) considers groups with identical members that nevertheless differ, and groups surviving
+a change of members. We need that distinction during repair. A new school may provide the
+educational service of a dissolved school without being numerically identical to it. A successor may
+inherit the history of an organization without restoring it. A seed can preserve a lineage while the
+tree that produced it is lost. Those are real achievements, and each has a different object.
+There is also a way to do further damage through a repair: insist upon the return of an
+organization which no longer exists in that form. Malabou's (2012) work on destructive plasticity is
+especially valuable here. The person who survives a catastrophic transformation may possess new
+capacities, relationships, and ways of living. The new life is an actual life, not a defective
+reproduction of its predecessor. We can recognize the former injury without requiring that the
+subsequent person spend the rest of that life trying to become who they were before it (Lawson
+2026p).
+
+· 19 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+A subsequent achievement can even incorporate the consequences of the injury. That achievement
+belongs to the actual history and can be valuable in its own right. It does not retroactively change
+what the damaging transition did. Williams's (1973) discussion of moral conflict supplies an
+important ancestry to this distinction. What was harmed? What is still impaired? What happened
+in the intervening history? What, if anything, remains owed? Those are four different questions.
+An injury can be repaired, a debt discharged, and the history acknowledged. We ought to be able to
+say when the work is done.
+
+9. Harm Is Not the Whole of Morality
+A storm has no culpability. Two independently sufficient events may destroy the same capacity.
+An institution may distribute the decisions that produce its injuries across people with quite
+different degrees of control. Identifying what happened to the bearer does not settle preemption,
+overdetermination, causal attribution, or responsibility. We still need to investigate the causal
+history, and where responsibility is at issue, knowledge, roles, obligations, consent, and conduct.
+Remove the flood defense and the town's protective capacity can be damaged on a perfectly dry
+day. This is a present contraction of resilience, where the defense was an operative and significant
+part of it. Whether the imposition of pure risk is itself harmful remains disputed (Oberdiek 2012;
+Maheshwari 2021). Where an increased danger cannot be traced to a demonstrated contraction, the
+account has not established a harm on that basis. This supplies no license to impose the danger.
+Suffering occurs in the lived interval. Pain can impair rest, attention, agency, and the conditions
+through which that interval is lived even if nothing is lost afterward. Investigate experience at its
+own grain. Now suppose a severe painful episode with no independently identifiable contraction at
+all. I have no objection to calling it harmful on grounds of welfare. It would be a very odd
+achievement to explain all of suffering by quietly redefining resistance as everything bad about
+experience. I am defending contraction as a sufficient ground of harm. The distinctive significance
+of experience can be recognized without excluding every other bearer from moral concern.
+The conflict in §7.5 also requires further principles. Rights, welfare, priority, aggregation, and
+legitimate authority can each do important work in determining what ought to be done. They need
+arguments of their own.
+A person can be owed an education they have never received, access to medicine that has never
+been available, or a voice in an institution that has never let them speak. The account of justice
+need not wait for a contraction to discover those claims. Sometimes the denial is also an injury to
+an actual developmental or sustaining organization; sometimes that diagnosis has yet to be
+established. The existence of the present arrangement does not justify it (Lawson 2026o).
+I would like this account to be useful to philosophers who disagree with Modal Path Ethics about
+much of the rest of morality. A consequentialist can investigate the injury inside a transition that
+improves the outcome. A deontologist can investigate what is damaged through coercion or a
+violation of rights. A care ethicist can examine the relations carrying a vulnerable life; a capability
+theorist can investigate damage to the organization carrying capabilities. They may disagree about
+the decision and share an account of what has been damaged. They may also disagree with the
+Continuance Principle itself. That is the price of contributing a substantive theory rather than a
+neutral vocabulary.
+· 20 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+10. Before the Subject
+In October 2006, NASA released an image of the star-forming cloud IC 1396. A structure in the
+image, rather like a comet, was interpreted as material being stripped from a young star's potential
+planet-forming disk by winds and radiation from a neighboring massive star. Heated gas and dust
+escape the disk in a process of photoevaporation (NASA 2006). I used that image in an earlier essay,
+the Non-Planet Problem (Lawson 2026a).
+Which thing could be harmed? Investigate the disk: a distribution of material dynamically
+organized around a young star through an actual history. Its retention and accretion processes can
+sustain planet formation. Stripping material from the disk can impair them. The NASA account
+supports the interpretation of an endangered generative organization. It does not tell us the full
+extent of its contraction, guarantee that a planet would otherwise have formed, or prove that all
+planet-forming routes have been closed. The extent of the damage requires astrophysical evidence.
+We may never know what planet could have formed there. I do not need to put a planet in the
+picture to investigate the disk. No one ever had to inhabit that planet, prefer it, or experience its
+loss. The actual material organization carries a generative capacity. If that capacity is significantly
+impaired, there is an object to which the harm belongs.
+There is no culprit here, and the argument establishes no duty to interfere with a star. Yet there is a
+philosophical question. If the disk qualifies as a locus and the impairment is established, does the
+loss count morally in respect of the disk? I think it does. If a philosopher accepts every physical
+fact in this account and still answers no, we have reached our disagreement about harm.
+
+11. Conclusion
+A field need not lose its visible activity before it is harmed. We have found injuries in the exercise
+of a capacity, in its development, in the conditions under which it can be restored, and in the
+organization that generates further capacities. We have found them in lives, relations, institutions,
+and material processes. At each grain the inquiry has to earn its bearer and reach the organization
+actually being impaired.
+The Continuance Principle gives that injury moral standing. Its defense is the case made in this
+paper: the identifiable adversity, the continuity of its structure across bearers, and the reason
+against inflicting gratuitous damage even where all independent welfare consequences are held
+fixed. It leaves genuine moral conflicts, questions of justice, and the possibility of other grounds of
+harm to further work. I hope other philosophical traditions can use it, contest it, and improve it.
+The school can still open in the morning. The newspaper can still issue a statement. The chestnut
+can still send up a shoot. The disk can still hold material that might eventually become a world.
+We can find the harm before the next class, the next issue, the next tree, or the next world. We do
+not need to furnish the future to understand what is being damaged in the present.
+The ground of the harm is already there.
+
+· 21 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Statements and Declarations
+Preprint status. This is version 1.3, a substantially reconstructed preprint. It supersedes the
+theoretical formulation in versions 1.1 and 1.2 where they differ. It has not undergone independent
+peer review.
+Prior dissemination. The core thesis previously appeared in Modal Path Ethics: The Extance
+Strategy Game (Lawson 2026q) and in the author's earlier public essays and preprints. Version 1.2
+was dated 19 September 2026 (Lawson 2026r). This revision integrates subsequent published work
+on locushood, open-ended generativity, institutional and reproductive harm, weighting, repair, and
+the explicit normative defense of the Continuance Principle. The comparisons with Kim, Blasco,
+Niami, Huang, and Reinelt acknowledge distinct research programs and do not assert priority or
+intellectual influence. The accompanying technical research is cited for conceptual distinctions, not
+as empirical evidence for the ethical premise.
+Use of generative AI. OpenAI ChatGPT was used in literature discovery, argument stress-testing,
+manuscript organization, drafting, and editorial revision. The author is responsible for reviewing
+and approving the manuscript, verifying sources, and accepting responsibility for the final
+arguments. AI-assisted analysis is not independent peer review.
+Competing interests and funding. The author declares no relevant financial or non-financial
+competing interests. No funding was received for this work.
+
+· 22 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+References
+Associated Press. 2026. “Russia’s Top Independent Newspaper Closes Its Office After Three Decades, Citing
+Official Pressure.” November 9. https://apnews.com/article/01cca444cb9636ee74a57979b0dcd604.
+Basl, John. 2019. The Death of the Ethic of Life. Oxford University Press.
+https://doi.org/10.1093/oso/9780190923877.001.0001.
+Basl, John, and Ronald Sandler. 2013. “The Good of Non-Sentient Entities: Organisms, Artifacts, and
+Synthetic Biology.” Studies in History and Philosophy of Science Part C: Studies in History and Philosophy
+of Biological and Biomedical Sciences 44(4, pt. B): 697–705. https://doi.org/10.1016/j.shpsc.2013.05.017.
+Benatar, David. 2025 [online 2026]. “Sentience and Why It Matters.” Cambridge Quarterly of Healthcare Ethics
+34(4): 563–571. Published online April 28, 2026. https://doi.org/10.1017/S0963180126100085.
+Blasco, Eduardo. 2026. OMEGA-4: Transformabilidad Adaptativa y Geometría Evolutiva en Agentes Artificiales
+Persistentes. Research manuscript, May 10. https://philarchive.org/rec/BLAOTA-5.
+Bradley, Ben. 2012. “Doing Away with Harm.” Philosophy and Phenomenological Research 85(2): 390–412.
+https://doi.org/10.1111/j.1933-1592.2012.00615.x.
+Brennan, Andrew. 1984. “The Moral Standing of Natural Objects.” Environmental Ethics 6(1): 35–56.
+https://doi.org/10.5840/enviroethics19846118.
+Canguilhem, Georges. 1978. On the Normal and the Pathological. Translated by Carolyn R. Fawcett, in
+collaboration with Robert S. Cohen. D. Reidel. https://doi.org/10.1007/978-94-009-9853-7.
+Chang, Ruth. 2002. “The Possibility of Parity.” Ethics 112(4): 659–688.
+Feinberg, Joel. 1984. Harm to Others. Oxford University Press.
+Feit, Neil. 2023. Bad Things: The Nature and Normative Role of Harm. Oxford University Press.
+https://doi.org/10.1093/oso/9780197660447.001.0001.
+Fine, Kit. 2020. “The Identity of Social Groups.” Metaphysics 3(1): 81–91. https://doi.org/10.5334/met.45.
+Floridi, Luciano. 1999. “Information Ethics: On the Philosophical Foundation of Computer Ethics.” Ethics and
+Information Technology 1(1). https://doi.org/10.1023/A:1010018611096.
+Folland, Anna. 2025. “Doing Away with Skepticism about Harm.” Ethical Theory and Moral Practice 28: 93–
+110. https://doi.org/10.1007/s10677-024-10480-x.
+Goodpaster, Kenneth E. 1978. “On Being Morally Considerable.” Journal of Philosophy 75(6): 308–325.
+https://doi.org/10.2307/2025709.
+Hanser, Matthew. 2008. “The Metaphysics of Harm.” Philosophy and Phenomenological Research 77(2): 421–
+450. https://doi.org/10.1111/j.1933-1592.2008.00197.x.
+Harman, Elizabeth. 2004. “Can We Harm and Benefit in Creating?” Philosophical Perspectives 18: 89–113.
+https://doi.org/10.1111/j.1520-8583.2004.00022.x.
+Hoel, Erik P., Larissa Albantakis, and Giulio Tononi. 2013. “Quantifying Causal Emergence Shows That
+Macro Can Beat Micro.” Proceedings of the National Academy of Sciences 110(49): 19790–19795.
+https://doi.org/10.1073/pnas.1314922110.
+Huang, Wanhong. 2026. Generativity and the Justice of Return: Theory, Practice, and an Atlas of Equivalence.
+Working paper, September 11. https://zenodo.org/records/22707759.
+Hume, David. 1739–40. A Treatise of Human Nature. Book III, Part I, Section I.
+Johansson, Jens, and Olle Risberg. 2020. “Harming and Failing to Benefit: A Reply to Purves.” Philosophical
+Studies 177: 1539–1548. https://doi.org/10.1007/s11098-019-01273-5.
+Johansson, Jens, and Olle Risberg. 2022. “A Simple Analysis of Harm.” Ergo 9: 509–536.
+https://doi.org/10.3998/ergo.2275.
+
+· 23 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Kauffman, Stuart, and Andrea Roli. 2021. “The World Is Not a Theorem.” Entropy 23(11): 1467.
+https://doi.org/10.3390/e23111467.
+Keating, Gregory C. 2018. “Is Cost-Benefit Analysis the Only Game in Town?” Southern California Law
+Review. Online version, January 4. https://southerncalifornialawreview.com/2018/01/04/is-cost-benefitanalysis-the-only-game-in-town-article-by-gregory-c-keating/.
+Kim, Sangmok. 2026. Structural Ethics as Path Preservation. Version 4, May 12. Research manuscript.
+PhilArchive. https://philarchive.org/rec/SEAGVM.
+Kubisiak, Thomas L., and James H. Roberds. 2003. “Genetic Variation in Natural Populations of American
+Chestnut.” Journal of the American Chestnut Foundation 16(2): 42–48.
+https://research.fs.usda.gov/treesearch/5466.
+Lawson, Aidan Edward. 2026a. “Applied Case: The Non-Planet Problem.” Modal Path Ethics, April 24.
+https://modalpathethics.com/applied-case-the-non-planet-problem/.
+Lawson, Aidan Edward. 2026b. “Simondon and the Locus in Formation.” Modal Path Ethics, September 8.
+https://modalpathethics.com/simondon-and-the-locus-in-formation/.
+Lawson, Aidan Edward. 2026c. Material Bounded Finality: A Finite Feasibility Model of Correctable Final
+Authority. Preprint v0.3, September 18. https://doi.org/10.5281/zenodo.22818297.
+Lawson, Aidan Edward. 2026d. “The Problem of Space.” Modal Path Ethics, September 23.
+https://modalpathethics.com/the-problem-of-space/.
+Lawson, Aidan Edward. 2026e. “Henri Bergson and the Vault of Glass.” Modal Path Ethics, September 30.
+https://modalpathethics.com/henri-bergson-and-the-vault-of-glass/.
+Lawson, Aidan Edward. 2026f. “Patañjali and the Grain of Change.” Modal Path Ethics, October 6.
+https://modalpathethics.com/patanjali-and-the-grain-of-change/.
+Lawson, Aidan Edward. 2026g. “Stuart Kauffman and the Grain of the Adjacent Possible.” Modal Path Ethics,
+October 7. https://modalpathethics.com/stuart-kauffman-and-the-grain-of-the-adjacent-possible/.
+Lawson, Aidan Edward. 2026h. “Modal Path Ethics Gets a Paper Route.” Modal Path Ethics, November 8.
+https://modalpathethics.com/modal-path-ethics-gets-a-paper-route/.
+Lawson, Aidan Edward. 2026i. “Amartya Sen, Martha Nussbaum, and Modal Path Ethics.” Modal Path Ethics,
+November 9. https://modalpathethics.com/amartya-sen-martha-nussbaum-and-modal-path-ethics/.
+Lawson, Aidan Edward. 2026j. “An Essay Can Arrive Before Any Education.” Modal Path Ethics, November
+12. https://modalpathethics.com/an-essay-can-arrive-before-any-education/.
+Lawson, Aidan Edward. 2026k. “Convergence Point: Wu & He and the Difference You Cannot See.” Modal
+Path Ethics, November 17. https://modalpathethics.com/convergence-point-wu-he-and-the-differenceyou-cannot-see/.
+Lawson, Aidan Edward. 2026l. “What Is It Like to Be Certain?” Modal Path Ethics, November 23.
+https://modalpathethics.com/what-is-it-like-to-be-certain/.
+Lawson, Aidan Edward. 2026m. “Convergence Point: Path Ethics.” Modal Path Ethics, November 25.
+https://modalpathethics.com/convergence-point-path-ethics/.
+Lawson, Aidan Edward. 2026n. “Convergence Point: Morteza Niami and the Future Nobody Owns.” Modal
+Path Ethics, November 28. https://modalpathethics.com/convergence-point-morteza-niami-and-thefuture-nobody-owns/.
+Lawson, Aidan Edward. 2026o. “The Future Does Not Need a God.” Modal Path Ethics, November 29.
+https://modalpathethics.com/tescreal/.
+Lawson, Aidan Edward. 2026p. “MODAL KOMBAT: Catherine Malabou and the Transition Problem.” Modal
+Path Ethics, October 3. https://modalpathethics.com/multiplayer-catherine-malabou-and-the-transitionproblem/.
+
+· 24 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Lawson, Aidan Edward. 2026q. Modal Path Ethics: The Extance Strategy Game. Modal Path Ethics. ISBN 979-89965763-3-3.
+Lawson, Aidan Edward. 2026r. Harm as Contraction of Reachable Continuation: Reachability, Resistance, and
+the Structure of Moral Damage. Preprint v1.2, September 19. https://doi.org/10.5281/zenodo.22849013.
+Lawson, Aidan Edward. 2026s. “Formal: Contraction Is Harm.” Modal Path Ethics, May 7; subsequently
+amended. https://modalpathethics.com/contraction-is-harm/.
+Lovett, Adam, and Stefan Riedener. 2021. “Group Agents and Moral Status: What Can We Owe to
+Organizations?” Canadian Journal of Philosophy 51(3): 221–238. https://doi.org/10.1017/can.2021.8.
+Maheshwari, Kritika. 2021. “On the Harm of Imposing Risk of Harm.” Ethical Theory and Moral Practice 24(4):
+965–980. https://doi.org/10.1007/s10677-021-10227-y.
+Malabou, Catherine. 2012. Ontology of the Accident: An Essay on Destructive Plasticity. Translated by Carolyn
+Shread. Polity.
+McLeod, Stephen K., Ashley Shaw, and Attila Tanyi. 2025. “Needs, Harms, and Liberalism.” Critical Review of
+International Social and Political Philosophy. Published online July 27.
+https://doi.org/10.1080/13698230.2025.2535868.
+McShane, Katie. 2004. “Ecosystem Health.” Environmental Ethics 26(3): 227–245.
+https://doi.org/10.5840/enviroethics200426314.
+Moore, G. E. 1903. Principia Ethica. Cambridge University Press.
+Mossio, Matteo, Cristian Saborido, and Alvaro Moreno. 2009. “An Organizational Account of Biological
+Functions.” British Journal for the Philosophy of Science 60(4): 813–841.
+https://doi.org/10.1093/bjps/axp036.
+Nagel, Thomas. 1970. “Death.” Noûs 4(1): 73–80.
+NASA (National Aeronautics and Space Administration). 2006. “A Star’s Close Encounter.” NASA Science
+Photojournal, October 3. https://science.nasa.gov/photojournal/a-stars-close-encounter/.
+Nashville I-40 Steering Committee v. Ellington, 387 F.2d 179 (6th Cir., decided December 18, 1967, amended
+December 26, 1967; cert. denied January 29, 1968).
+https://law.justia.com/cases/federal/appellate-courts/F2/387/179/262311/.
+National Park Service. 2025a. “Route 66 and the Historic Negro Motorist Green Book.” Updated January 21.
+https://www.nps.gov/articles/000/route-66-and-the-historic-negro-motorist-green-book.htm.
+National Park Service. 2025b. “Elwha River Restoration.” Olympic National Park.
+https://www.nps.gov/olym/learn/nature/elwha-ecosystem-restoration.htm.
+Nemichandra. 1927. Gommatsara Jiva-Kanda. Translated and annotated by J. L. Jaini. The Sacred Books of the
+Jainas, vol. 5. Verse 133 and commentary. https://jainqq.org/booktext/Gommatasara_Jiva_Kanda/001612.
+Newman, Dwight. 2011. Community and Collective Rights: A Theoretical Framework for Rights Held by Groups.
+Hart Publishing.
+Niami, Morteza. 2026. Finite Continuance: Toward a Topological Ontology of Reconfiguration, Erosion, and the
+Preservation of Meta-Capacity. Working paper dated August 27; posted August 28.
+https://doi.org/10.2139/ssrn.7357739.
+NOAA Fisheries. 2025. “Dam Removals on the Elwha River.” Updated June 20.
+https://www.fisheries.noaa.gov/west-coast/science-data/dam-removals-elwha-river.
+Novaya Gazeta. 2026. “We Have Been Killed.” Editorial statement, October 30.
+https://novayagazeta.ru/articles/2026/10/30/we-have-been-killed. English reproduction in Le Monde,
+October 30: https://www.lemonde.fr/en/international/article/2026/10/30/they-killed-us-the-farewellletter-by-russia-s-free-newspaper-novaya-gazeta-forced-by-authorities-to-close_6767389_4.html.
+
+· 25 ·
+
+◆ MODAL PATH ETHICS
+
+HARM AS CONTRACTION
+
+Nussbaum, Martha C. 2011. Creating Capabilities: The Human Development Approach. Harvard University
+Press.
+Oberdiek, John. 2012. “The Moral Significance of Risking.” Legal Theory 18(3): 339–356.
+https://doi.org/10.1017/S1352325212000018.
+Parfit, Derek. 1984. Reasons and Persons. Clarendon Press.
+Purves, Duncan. 2019. “Harming as Making Worse Off.” Philosophical Studies 176(10): 2629–2656.
+https://doi.org/10.1007/s11098-018-1144-1.
+Reinelt, Nikolaus. 2026a. Path Ethics. Reference edition v1.85, May 1 (date reported in author’s development
+history). https://doi.org/10.5281/zenodo.19950386.
+Reinelt, Nikolaus. 2026b. “Why Paths Matter.” Research version 1.9.2, November 28.
+https://path-ethics.com/justification.
+Routley, Richard. 1973. “Is There a Need for a New, an Environmental, Ethic?” Proceedings of the XV World
+Congress of Philosophy, 205–210.
+Schlosberg, David. 2007. Defining Environmental Justice: Theories, Movements, and Nature. Oxford University
+Press.
+Sen, Amartya. 1992. Inequality Reexamined. Harvard University Press.
+Shiffrin, Seana Valentine. 2012. “Harm and Its Moral Significance.” Legal Theory 18: 357–398.
+https://doi.org/10.1017/S1352325212000080.
+Shockley, Kenneth. 2026. “Environmental Harm: A Fitting Attitude Account.” The Monist 109(2): 141–155.
+https://doi.org/10.1093/monist/onag002.
+Simondon, Gilbert. 2020. Individuation in Light of Notions of Form and Information. Translated by Taylor
+Adkins. University of Minnesota Press.
+Unruh, Charlotte Franziska. 2023. “A Hybrid Account of Harm.” Australasian Journal of Philosophy 101(4):
+890–903. https://doi.org/10.1080/00048402.2022.2048401.
+Voorhoeve, Alex. 2014. “How Should We Aggregate Competing Claims?” Ethics 125(1): 64–87.
+https://doi.org/10.1086/677022.
+Williams, Bernard. 1973. “Ethical Consistency.” In Problems of the Self: Philosophical Papers 1956–1972.
+Cambridge University Press.
+Wolff, Jonathan, and Avner de-Shalit. 2007. Disadvantage. Oxford University Press.
+Wu, Linqian, and Diaoxuan He. 2026. “Same Behavior, Different Mechanism: What Finite Experiments Can
+Certify About Integrated Information.” arXiv:2611.08469, version 1, November 5.
+https://arxiv.org/abs/2611.08469v1.
+
+· 26 ·
+
+

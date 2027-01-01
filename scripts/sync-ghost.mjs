@@ -1,3 +1,4 @@
+import {home as buildHomeHtml} from "./atlas.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -176,13 +177,15 @@ function articleHtml(post, item, generatedAt) {
     hr { border:0; border-top:1px solid var(--line); margin:2rem 0; }
     .meta { color:var(--muted); font-size:.88rem; }
   </style>
+  <link rel="stylesheet" href="/atlas.css">
+  <link rel="icon" href="/tile.svg">
 </head>
-<body>
+<body class="reader">
 <main>
   <div class="mirrorbar">
     <strong>MODAL PATH ETHICS — STATIC MIRROR</strong><br>
     Published corpus fallback. Canonical source: <a href="${xmlEscape(item.canonical_url)}">modalpathethics.com</a><br>
-    <a href="/articles/${item.slug}.md">Markdown</a> · <a href="/">Mirror index</a>
+    <a href="/articles/${item.slug}.md">Markdown</a> · <a href="/">Mirror index</a> · <a href="https://relay.modalpathethics.com/articles/${item.slug}.md">Relay copy</a>
   </div>
   <h1>${title}</h1>
   <p class="meta">Published ${dateOnly(item.published_at)} · Updated ${dateOnly(item.updated_at)} · ${authors}<br>Tags: ${tags}<br>Mirror generated ${xmlEscape(generatedAt)}</p>
@@ -259,163 +262,6 @@ ${urls.map(u => `  <url><loc>${xmlEscape(u)}</loc></url>`).join("\n")}
 `;
 }
 
-function buildHomeHtml(items, generatedAt) {
-  return `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Modal Path Ethics — Static Mirror</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, noarchive">
-  <link rel="canonical" href="${xmlEscape(CANONICAL_SITE_URL)}/">
-  <style>
-    :root { color-scheme: dark; --bg:#090909; --panel:#111; --panel2:#151515; --fg:#eee9df; --muted:#989185; --line:#39342c; --accent:#d0a84c; --ok:#8fae8d; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:linear-gradient(180deg,#090909 0,#0d0c0a 100%); color:var(--fg); font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif; min-height:100vh; }
-    main { max-width:1120px; margin:0 auto; padding:56px 22px 90px; }
-    .eyebrow { font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; color:var(--accent); letter-spacing:.16em; }
-    h1 { font:700 clamp(2rem,5vw,4.4rem)/.98 ui-serif,Georgia,serif; margin:.45rem 0 1rem; max-width:900px; }
-    .lede { max-width:780px; color:#c6c0b5; font-size:1.05rem; }
-    .status { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:28px 0; }
-    .card { background:rgba(18,18,18,.92); border:1px solid var(--line); padding:16px; min-height:86px; }
-    .label { color:var(--muted); font:11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; }
-    .value { margin-top:5px; font-size:1.05rem; overflow-wrap:anywhere; }
-    .ok { color:var(--ok); }
-    a { color:var(--accent); }
-    .tools { display:flex; flex-wrap:wrap; gap:9px; margin:18px 0 34px; }
-    .tools a { text-decoration:none; border:1px solid var(--line); background:var(--panel); padding:9px 11px; }
-    .searchbox { position:sticky; top:0; z-index:3; padding:12px 0; background:linear-gradient(180deg,var(--bg) 72%,transparent); }
-    input { width:100%; font:16px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; color:var(--fg); background:#0d0d0d; border:1px solid #5a5142; padding:14px 15px; outline:none; }
-    input:focus { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent); }
-    .resultmeta { color:var(--muted); font-size:.86rem; margin:10px 0; }
-    #results { display:grid; gap:8px; }
-    .result { background:var(--panel); border:1px solid #28251f; padding:14px 15px; }
-    .result:hover { border-color:#514938; background:var(--panel2); }
-    .title { font:600 1rem/1.3 ui-serif,Georgia,serif; }
-    .excerpt { color:#aaa399; margin-top:5px; font-size:.92rem; }
-    .sub { color:var(--muted); font:12px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace; margin-top:7px; }
-    footer { color:var(--muted); margin-top:44px; border-top:1px solid var(--line); padding-top:18px; font-size:.86rem; }
-    @media (max-width:760px){ .status{grid-template-columns:1fr 1fr;} }
-    @media (max-width:480px){ .status{grid-template-columns:1fr;} main{padding-top:36px;} }
-  </style>
-</head>
-<body>
-<main>
-  <div class="eyebrow">FAILURE-RESISTANT PUBLICATION LAYER</div>
-  <h1>Modal Path Ethics<br>Static Mirror</h1>
-  <p class="lede">A plain, independently generated copy of the <strong>published</strong> Modal Path Ethics corpus. The canonical publication remains <a href="${xmlEscape(CANONICAL_SITE_URL)}">modalpathethics.com</a>. This mirror exists for retrieval, provenance, archival fallback, and machine access.</p>
-
-  <section class="status" aria-label="Mirror status">
-    <div class="card"><div class="label">Status</div><div class="value ok">HEALTHY / SYNCED</div></div>
-    <div class="card"><div class="label">Published documents</div><div class="value">${items.length}</div></div>
-    <div class="card"><div class="label">Last mirror build</div><div class="value">${xmlEscape(generatedAt)}</div></div>
-    <div class="card"><div class="label">Canonical source</div><div class="value">modalpathethics.com</div></div>
-  </section>
-
-  <nav class="tools" aria-label="Machine-readable outputs">
-    <a href="/articles/index.md">Article index · Markdown</a>
-    <a href="/articles/index.json">Article index · JSON</a>
-    <a href="/articles/all-articles.md">Full corpus · Markdown</a>
-    <a href="/manifest.json">Manifest</a>
-    <a href="/llms.txt">llms.txt</a>
-    <a href="/rss.xml">RSS</a>
-    <a href="/sitemap.xml">Sitemap</a>
-    <a href="/meta/provenance.json">Provenance</a>
-  </nav>
-
-  <div class="searchbox">
-    <input id="search" type="search" placeholder="Search published titles, excerpts, tags, authors…" autocomplete="off" aria-label="Search mirror">
-  </div>
-  <div class="resultmeta" id="resultmeta">Loading article index…</div>
-  <section id="results" aria-live="polite"></section>
-
-  <footer>
-    Mirror generator v${GENERATOR_VERSION}. Only posts returned by Ghost's public Content API are mirrored. Draft and preview URLs are not part of this corpus.
-  </footer>
-</main>
-<script>
-(() => {
-  const input = document.getElementById('search');
-  const results = document.getElementById('results');
-  const meta = document.getElementById('resultmeta');
-  let articles = [];
-
-  const norm = value => String(value || '').toLowerCase();
-  const clear = node => { while (node.firstChild) node.removeChild(node.firstChild); };
-
-  function render(list, query) {
-    clear(results);
-    const shown = list.slice(0, 100);
-    meta.textContent = query
-      ? (list.length + ' match' + (list.length === 1 ? '' : 'es') + (list.length > 100 ? ' · showing first 100' : ''))
-      : (articles.length + ' published articles · showing newest ' + Math.min(100, articles.length));
-
-    for (const item of shown) {
-      const card = document.createElement('article');
-      card.className = 'result';
-
-      const title = document.createElement('div');
-      title.className = 'title';
-      const link = document.createElement('a');
-      link.href = item.mirror_html_path;
-      link.textContent = item.title;
-      title.appendChild(link);
-
-      const excerpt = document.createElement('div');
-      excerpt.className = 'excerpt';
-      excerpt.textContent = item.excerpt || '';
-
-      const sub = document.createElement('div');
-      sub.className = 'sub';
-      const tags = (item.tags || []).join(' · ');
-      sub.textContent = String(item.published_at || '').slice(0,10) + (tags ? ' · ' + tags : '');
-
-      const links = document.createElement('div');
-      links.className = 'sub';
-      const md = document.createElement('a');
-      md.href = item.mirror_markdown_path;
-      md.textContent = 'markdown';
-      const canonical = document.createElement('a');
-      canonical.href = item.canonical_url;
-      canonical.textContent = 'canonical';
-      links.append(md, document.createTextNode(' · '), canonical);
-
-      card.append(title, excerpt, sub, links);
-      results.appendChild(card);
-    }
-  }
-
-  function search() {
-    const q = norm(input.value).trim();
-    if (!q) return render(articles, '');
-    const terms = q.split(/\\s+/).filter(Boolean);
-    const matched = articles.filter(item => {
-      const hay = norm([item.title, item.excerpt, ...(item.tags || []), ...(item.authors || [])].join(' '));
-      return terms.every(term => hay.includes(term));
-    });
-    render(matched, q);
-  }
-
-  fetch('/articles/index.json', { cache: 'no-store' })
-    .then(r => {
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return r.json();
-    })
-    .then(data => {
-      articles = data.articles || [];
-      render(articles, '');
-      input.addEventListener('input', search);
-    })
-    .catch(err => {
-      meta.textContent = 'Article index unavailable: ' + err.message;
-    });
-})();
-</script>
-</body>
-</html>
-`;
-}
-
 function build404Html() {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Not found — Modal Path Ethics Mirror</title><style>body{margin:0;background:#0a0a0a;color:#eee8dc;font:18px/1.6 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh}main{max-width:720px;padding:24px}a{color:#d0a84c}code{color:#c7bea9}</style></head><body><main><h1>Mirror path not found.</h1><p>This mirror only retains files generated from currently published Modal Path Ethics posts and its machine-readable indexes.</p><p><a href="/">Return to mirror index</a> · <a href="${xmlEscape(CANONICAL_SITE_URL)}">Open canonical publication</a></p></main></body></html>`;
@@ -425,6 +271,9 @@ function buildLlmsTxt(items, generatedAt) {
   return `# Modal Path Ethics — Static Mirror
 
 Purpose: retrieval and archival fallback for PUBLISHED Modal Path Ethics articles.
+ 
+Recovery copies of public Markdown and selected PDFs:
+https://relay.modalpathethics.com/llms.txt
 
 Canonical publication:
 ${CANONICAL_SITE_URL}/
@@ -465,6 +314,7 @@ Retrieval rules:
 async function main() {
   const generatedAt = new Date().toISOString();
   const posts = await fetchAllPosts();
+  if (!posts.length) throw new Error("Refusing to replace the snapshot with an empty response");
 
   // Rebuild generated article output from scratch so unpublished/deleted posts
   // disappear from the mirror on the next successful sync.

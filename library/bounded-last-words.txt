@@ -1,0 +1,1132 @@
+Bounded Last Words
+Final Authority Without Sovereignty
+Aidan Edward Lawson
+Independent Researcher, Modal Path Ethics
+August 15, 2026
+Main text word count: 10,214
+
+Abstract
+Political order requires decisions that close disputes. It does not follow that political order
+requires an authority with a general and permanent last word over the boundaries of
+authority itself. Classical theories of sovereignty often join these propositions, while
+contemporary accounts of Kompetenz-Kompetenz locate sovereignty in the state's
+authority to determine jurisdictional boundaries. Constitutional pluralists resist the need
+for a comprehensive final arbiter but remain vulnerable to the objection that some
+collisions cannot stay open.
+This article develops a third possibility. It distinguishes operational finality, the authority to
+close a specified decision path, from meta-jurisdiction, the powers governing the scope,
+standing, evidence, review, duration, amendment, succession, and termination of
+jurisdiction. On this account, sovereignty arises when an authority or coordinated
+arrangement durably controls those surrounding conditions against effective external
+correction. A bounded last word is genuinely final for a function, case, scale, and time while
+leaving the closer and the conditions of closure reachable through other constituted paths.
+The argument is developed through the 2023 East Palestine hazardous-materials response,
+constitutional pluralism, competence-competence, departmentalism, emergency
+governance, and the problem of institutional accumulation. It then addresses paralysis,
+strategic hostility, hidden sovereignty, and radical asymmetries of competence. The final
+section argues that artificial intelligence lowers the cost of both centralized integration
+and distributed correction. AI therefore makes sovereignty and post-sovereign
+coordination more feasible at the same time. The constitutional question is not whether a
+last word exists, but rather which path it closes and whether the closer can still lose.
+Keywords: artificial intelligence governance; competence-competence; constitutional
+pluralism; final authority; sovereignty
+
+I. The Last Word Problem.
+Three days after a Norfolk Southern freight train derailed in East Palestine, local
+incident commander Keith Drabick was standing before a proposal to deliberately breach
+and burn five tank cars carrying vinyl chloride to prevent an uncontrolled explosion.
+According to Drabick’s later testimony, the “final yes” was his. He had thirteen minutes to
+decide whether the operation would proceed (NTSB, 2023: 139-140). The cars were
+breached at 4:37 p.m. After that, no appeal could return the material to the tanks or restore
+the town to its prior condition. This decision was final: it closed a path and changed the
+world.
+It was not final in every other sense. The National Transportation Safety Board later
+concluded that the vinyl chloride remained stabilized. The observed temperatures did not
+indicate polymerization. The vent-and-burn procedure had been unnecessary. Norfolk
+Southern and its contractors, according to the Board, had failed to communicate relevant
+expertise and dissenting opinions to incident command, and created unwarranted urgency
+around the decision (NTSB, 2024: xi-xii). The physical act could not be undone, but its
+institutional and evidentiary meaning could change.
+
+This pairing should be ordinary, in theory. Courts enter final judgements, but
+remain subject to legislation, amendment, and later judgement. Legislatures enact binding
+rules without administering every case that ever arises under them. Emergency
+commanders issue orders without acquiring permanent authority to define emergencies.
+Elections select officials while leaving removal and later elections available. Institutions
+regularly close one path while leaving others unfinished.
+The difficulty arises when closure is treated as a single constitutional property. If an
+agency is reviewed by a court, the court appears final. If a legislature can alter the court’s
+decision, the legislature now seems final. If a constitution binds the legislature, then some
+interpreter of the constitution looks final. If an amendment can change the constitution, an
+institution must decide whether that amendment was valid, and now seems final. The
+regress chain appears to only terminate when an authority controls the conditions under
+which authority itself may be challenged and constituted.
+Bodin gives this argument its classical juridical form. Extensive command remains
+delegated when another authority can define, confirm, or revoke the commission;
+sovereignty belongs to the perpetual lawgiving authority above ordinary jurisdiction
+
+(Bodin, 1992). Hobbes supplies the urgency. If losing parties retain a practical right to
+reopen public judgement through private force, law becomes contingent on the willingness
+of each faction to obey. A common power closes the recursion before rival claims return as
+war (Hobbes, 1996). Schmitt places the same pressure at the edge of ordinary law. The
+
+decisive authority appears when someone determines whether the normal legal situation
+still exists and whether an exception has begun (Schmitt, 2005).
+
+Contemporary theory restates the problem through Kompetenz-Kompetenz: the
+competence to determine competence. Laborde describes liberal state sovereignty as
+meta-jurisdictional authority over associational boundaries, while Billingham argues that
+this final boundary-setting role can coexist with substantial social pluralism (Laborde, 2017:
+162; Billingham, 2026). Constitutional pluralists resist the inference to one apex:
+MacCormick argues that sovereignty can be lost without passing intact to another order;
+Walker describes heterarchical constitutional sites; Krisch defends leaving some ultimate
+questions open (MacCormick, 1995, 1999; Walker, 2002; Krisch, 2011).
+The attraction of pluralism is also its exposed flank. Two constitutional authorities
+may issue incompatible commands to an actor who cannot comply with both. Dialogue and
+mutual restraint can manage many conflicts, but cannot guarantee settlement when
+accommodation fails. Bobić’s “auto-correct” account addresses this weakness through
+procedural interaction, opposing legal commitments, and institutional self-restraint, yet
+the final-arbiter objection remains recognizable at the point where those mechanisms no
+longer prevent collision (Bobić, 2017).
+
+This article begins from a proposition shared by sovereignty theory and its
+critics: some paths must close. A chemical release cannot remain half-authorized. A
+court eventually enters judgement. A grid operator sometimes has seconds to choose.
+Delay exercises power through time, scarcity, and whatever institution is already
+positioned to act.
+The error is the next inference. The need for a last word on a path does not
+establish the need for a locus that owns the conditions under which last words may be
+spoken.
+The argument developed here has three parts. First, it distinguishes operational
+finality from meta-jurisdiction. Operational finality is authority to close the present
+contest among actions within a constituted function. Meta-jurisdiction concerns the
+scope, standing, evidence, review, duration, amendment, succession, and termination
+surrounding that authority. Binding decisions do not by themselves establish control
+over those conditions.
+Second, the article argues that decisions about jurisdiction can themselves be
+bounded. A court may conclusively decide whether an agency exceeded its authority in
+a particular case without acquiring general competence over all jurisdictions or
+unilateral control of its own future powers. The need for authoritative settlement of a
+
+boundary dispute therefore does not entail a standing institution with general
+competence-competence.
+Third, the article identifies the reverse movement. Distributed finalities can
+recombine. An office closes an operational path, then gains control of the evidence
+relevant to review, the clock governing its mandate, the infrastructure needed for
+replacement, and the standards by which successors are judged. A formally plural
+arrangement can thereby become a closed correction stack even when no institution
+wears the crown.
+The proposal is neither generalized openness nor weak government. A bounded
+authority may be rapid, hierarchical, secret where justified, and binding. Its limit
+concerns promotion: authority to close a path carries no presumptive authority over
+the conditions by which the closer can be corrected, narrowed, transferred, or
+removed.
+Finality is a property of a path before it is a property of a ruler.
+
+II. Operational Finality and Meta-Jurisdiction.
+Political authority is often discussed as though finality came in one piece. The
+analytical work begins by separating several relations that ordinary language
+compresses.
+Power is capacity to alter another actor's reachable actions or conditions.
+Property, money, data, technical control, law, and physical force all carry power. Power
+need not be recognized as legitimate.
+Authority is power treated within an institutional order as entitled to select,
+direct, prohibit, or enforce a consequential course of action. Expertise may shape what
+an official ought to decide without itself carrying the official's warrant to bind.
+Jurisdiction is the domain within which an authority may bind. It can be defined
+by function, subject, person, territory, event, scale, or some combination of them. A
+physician's clinical authority does not create jurisdiction over insurance law. A court's
+authority in a case does not create command over an agency's daily operations. An
+incident commander may direct the response without acquiring title to chemical truth,
+railroad regulation, or every future emergency.
+Meta-jurisdiction concerns the constitution and continuation of those
+boundaries. It includes the powers by which jurisdiction is created, interpreted,
+widened, narrowed, reviewed, transferred, amended, terminated, and reproduced.
+
+Standing, evidence, review, duration, succession, and removal become metajurisdictional when they determine whether an authority can continue to bind and
+under what conditions.
+These relations support two different forms of finality. Operational finality
+occurs when an authorized decision closes the present contest among available actions
+sufficiently for execution to proceed. A court enters judgement; an operator orders a
+switch; a legislature enacts a rule; an incident commander authorizes an evacuation.
+The act may later be criticized, compensated, reviewed, reversed prospectively, or
+used as the basis for reform. Those possibilities do not make the original decision nonfinal for the path it closed. “Operational finality” is used here in this institutional sense:
+closure of an action path sufficient for execution, not the final-judgment rule or any
+jurisdiction-specific doctrine of appellate finality.
+Meta-jurisdictional finality concerns who may authoritatively determine the
+limits and continuation of that power. A court may settle whether an agency exceeded
+its authority; a legislature may alter the general rule governing future cases; a
+constitutional procedure may determine whether an amendment was valid. These are
+final decisions too. Their existence does not require that every such question originate
+from one standing authority.
+A bounded last word is final authority indexed to a function, case, scale, and time.
+It closes the path entrusted to it while leaving the deciding authority, its evidentiary
+basis, its jurisdictional scope, its duration, and its future reproduction reachable
+through other constituted paths.
+
+Figure 1. Bounded last word and meta-jurisdiction. A function-bound decision may be final for the present move
+while outside evidence, review, duration, succession, and amendment remain capable of correcting the deciding
+office.
+
+The four indices specify rather than weaken finality. Function identifies the work for
+which authority has been constituted. "Maintain frequency within this balancing area" or
+"adjudicate this dispute" is more bounded than "protect the public." Case identifies the
+event, person, transaction, or controversy to which the decision attaches. Scale identifies
+the level at which closure occurs, whether geographic, organizational, material, or
+relational. Time identifies the period in which the warrant operates.
+The resemblance to Lindahl’s account of legal boundaries is important but limited.
+Lindahl argues that legal orders are necessarily bounded in space, time, membership, and
+content; those boundaries help constitute the identity of a legal order itself (Lindahl, 2011).
+The indices used here operate at a different level. They bound a particular warrant within a
+constituted order and are designed to remain readable, contestable, and enforceable
+through other paths. The claim is institutional rather than ontological: it concerns how one
+authority is limited and corrected, not what makes law possible as such.
+
+Each boundary must be capable of changing conduct. "For the duration of the
+emergency" supplies no temporal limit if the commander alone decides when the
+emergency ends. "For public safety" supplies no functional limit if every human activity
+can be placed beneath it. A boundary becomes real when another authorized path can
+identify its edge, preserve evidence of a crossing, and produce a consequence the
+closer cannot cancel.
+
+This account is stronger than ordinary reviewability. Sovereigns can permit
+appeals; authoritarian systems can maintain courts; firms can operate complaint
+procedures. The existence of a second process proves little if the first authority
+controls who may use it, which evidence it can obtain, what remedy it can issue,
+whether the remedy will be executed, or whether the procedure itself continues. The
+relevant question is whether correction can become consequential without the
+permission of the authority being corrected.
+The analysis therefore follows control rather than institutional appearance.
+Several agencies may occupy separate boxes while sharing one appointment system,
+one evidentiary pipeline, one budget, one technical provider, or one enforcement
+apparatus. Conversely, one organization may contain genuinely differentiated powers
+where personnel, evidence, remedies, and succession cannot all be overwritten by the
+same office.
+This produces a narrower account of sovereignty than one based on force, legal
+supremacy, permanence, or symbolic status. An institution may exercise terrifying
+power and remain vulnerable to effective external correction. It may last for centuries
+while remaining subject to law, funding, review, removal, and replacement. It may
+make irreversible decisions without controlling whether those decisions can be
+investigated or whether the office can lose its authority.
+On the account defended here, sovereignty is durable control of metajurisdiction: the capacity to make binding transitions while enclosing scope, standing,
+evidence, review, duration, amendment, succession, and termination against reachable
+external correction capable of rescoping, remedying, removing, or ending the
+authority.
+Sovereignty need not sit in a king, court, legislature, company, or model
+considered alone. Law may define the scope, an agency may control admission, a
+database may join identity to evidence, a contractor may own the execution substrate,
+and a nominally independent body may administer review. If each route depends upon
+the others inside a closed field, the arrangement can be sovereign without one visible
+sovereign actor.
+II.1 External Correction Test.
+This diagnostic operationalizes effective external correction. It asks whether a path
+outside the challenged authority can reach the authority and make correction material
+rather than ceremonial.
+
+1. Standing and evidence entry. Can an affected or otherwise authorized external actor
+trigger correction and enter materially relevant evidence without the challenged
+authority’s permission?
+2. Evidence independence and object access. Can the correcting path obtain, inspect, or
+independently reproduce the disputed evidence or object without relying on the
+incumbent’s permission or curated account?
+3. Review independence. Can the correcting judgment be made by an authority that does
+not depend on the incumbent for its jurisdiction, continued existence, or permission to
+decide?
+4. Remedy reach. Can correction reach the execution substrate—the money, database,
+license, command, property, infrastructure, or other capacity through which the
+challenged decision becomes consequential?
+5. Scope narrowing. Can the authority’s jurisdiction be reduced against the holder’s
+preference through a constituted path?
+6. Duration and renewal. Can the authority expire or fail renewal on the basis of evidence
+or judgment the incumbent does not solely control?
+7. Amendment and rule change. Can the rules governing the authority be revised through a
+constituted path the incumbent does not control?
+8. Succession and replacement. Can the essential function continue under another carrier
+without the incumbent’s continuing permission?
+The test is diagnostic rather than additive. Failure on one condition marks a closure
+point but does not itself establish sovereignty. Sovereignty requires durable closure of
+effective external correction: no other constituted path can bypass or compensate for the
+failed condition and materially change the authority’s decision, scope, continuation, or
+replacement. Section III shows a penetrable high-stakes authority; Section V shows closure
+points accumulating into a closed correction stack; Section VII applies the test where AI
+changes the capacity of both authority and review.
+
+Decompressing competence-competence.
+The same distinctions disaggregate competence-competence. At least three
+powers are often compressed under this term. An authority may decide whether a
+matter falls within its existing jurisdiction. A second authority may settle a collision
+between jurisdictions. A third may constitute or alter the jurisdictional system itself,
+including its own procedures of amendment and succession. These powers can
+coincide, but the necessity of the first two does not establish the necessity of the third.
+Suppose a court holds that an emergency agency exceeded its statutory
+jurisdiction in a particular case. The judgement may bind the parties, invalidate the act,
+and govern lower courts. It need not give the court authority to administer the agency,
+
+write its budget, appoint its officials, enlarge the court's own docket, or prevent
+constitutional amendment. A jurisdictional judgement can close one metajurisdictional path while other paths govern the judge, the office, the rule, and their
+future alteration.
+The apparent regress changes once finality is indexed. Institution A makes an
+operational decision. Institution B conclusively determines whether A acted within its
+jurisdiction in this case. Institution C may alter the general rule prospectively.
+Institution D may determine whether that alteration complied with constitutional
+procedure. A later amendment may change D's jurisdiction. Each act can be final for
+the legal consequence entrusted to it. The possibility of a later controversy does not
+retroactively make the present closure unreal.
+No institution has to possess every last word for last words to exist.
+This is already familiar in constitutional practice. A judgement binds even
+though legislation may alter the rule for future cases. Legislation binds generally even
+though courts may test its constitutional limits. An election conclusively selects an
+officeholder for a term while leaving removal and later elections available. Future
+contestability is not present indecision.
+The positive rule follows: a post-sovereign order permits bounded last words
+while refusing general, perpetual final authority. The rule carries material
+requirements. Jurisdiction must be stated closely enough that expansion becomes
+visible. Affected actors require a route into the record. Evidence must be able to enter
+from outside the deciding hierarchy where the hierarchy has an interest in controlling
+the factual account. Execution must remain traceable. Review must be able to produce
+remedy rather than advice alone. Duration, amendment, and succession cannot belong
+solely to the current office.
+These conditions do not promise frictionless government. They create delay,
+strategic behavior, and institutional conflict of their own. The claim is comparative and
+narrower: concentration required for a function does not, without a further warrant,
+include custody of the conditions by which the carrier can lose.
+
+III. Thirteen Minutes: Operational Finality
+Without Sovereignty.
+On February 3, 2023, Norfolk Southern train 32N derailed thirty-eight railcars in
+East Palestine. Eleven tank cars carried hazardous materials. Five contained stabilized
+vinyl chloride monomer. Fire followed the derailment, and by February 6, railroad
+
+personnel and emergency-response contractors were warning that a dangerous
+polymerization reaction might cause catastrophic tank-car failure (NTSB, 2024: x-xi).
+The proposed response was dramatic: breach all five cars with explosives,
+release the vinyl chloride, and deliberately burn it. The decision moved through a
+Unified Command. Drabick testified that no objection or competing option had been
+presented at the decisive meeting. Asked who made the ultimate decision, he answered
+that the "final yes" was his, based on the command's consensus. He then stated that he
+had been given thirteen minutes to approve the operation that day (NTSB, 2023: 139140).
+The relevant powers were dispersed. Contractors supplied technical expertise
+and execution; Norfolk Southern controlled much of the information and contractor
+relationship; state authorities carried evacuation powers; Oxy Vinyls held specialized
+chemical knowledge. Unified Command assembled these positions, but somebody still
+had to authorize the operation.
+Drabick's authority did not make him the best chemist or engineer. It made his
+answer institutionally consequential. Expertise could change what he ought to decide
+without itself supplying public incident command.
+The final operational word and the strongest available account of the chemistry
+were different institutional objects.
+That separation is defensible. Technical specialists do not acquire public
+command simply by being correct about one causal question. An incident commander
+must integrate technical evidence with evacuation, responder safety, weather,
+equipment, uncertainty, and the consequences of waiting. Conversely, incident
+command cannot make the chemistry true by possessing authority.
+The case resists two simplifications. The commander could not responsibly wait
+for all uncertainty to disappear: hazardous materials, fire exposure, evacuated
+residents, responders, and a potentially dangerous delay made inaction consequential.
+Treating decision under uncertainty as failure simply displaces the decision onto time
+and circumstance.
+Yet the informational field reaching the final decision was defective in exactly
+the way bounded-finality theory treats as constitutional. Oxy Vinyls had communicated
+that it did not believe polymerization was occurring. That dissent reached actors in the
+wider response field but did not reach the incident commander. Drabick testified that
+Norfolk Southern had not informed him of Oxy Vinyls' judgement (NTSB, 2023: 240241).
+
+The failure did not consist in the total absence of intelligence. Knowledge
+existed and the path between knowledge and authority failed.
+The NTSB's final report concluded that the vinyl chloride remained in a
+stabilized environment until the cars were deliberately breached, that temperature
+trends did not indicate polymerization, and that post-accident examination confirmed
+its absence. It found that the vent and burn was unnecessary to prevent a
+polymerization-induced explosion and that Norfolk Southern and its contractors had
+compromised the decision by withholding relevant expertise and presenting the
+danger inaccurately (NTSB, 2024: xi-xii).
+Nothing in that finding reopened the operational path. Those cars had been
+breached. The material had burned. Residents and responders had occupied the
+conditions produced by the decision. If finality means irreversible effect, incident
+command had possessed it completely.
+The decision was nonetheless constitutionally unfinished. The NTSB could
+reconstruct the evidence independently of Unified Command, preserve testimony and
+records, issue findings that contradicted the account presented during the emergency,
+and recommend changes to future practice. The Board could not restore the pre-burn
+world, but it could keep the operation from becoming its own proof.
+Correction does not require pretending every act can be reversed. Later
+institutions can change liability, procedure, training, jurisdiction, personnel, and the
+rules governing the next case. Irreversibility raises the burden of evidence and
+preparation; it does not give the original actor control over the constitutional order
+that judges the act afterward.
+Nor is the answer to transfer the entire decision to the actor with the best
+technical knowledge. Giving Oxy Vinyls the final word would solve one epistemic
+asymmetry and create others: chemical expertise supplies no general jurisdiction over
+evacuation, responder exposure, or public risk. Concentrating interpretation inside
+Norfolk Southern would similarly join evidence and execution around an interested
+participant.
+The answer is relational: incident command needs a real operational last word,
+while material dissent needs a route to it; measurements and provenance need
+preservation; and later investigators need access and independence the operational
+closer cannot cancel.
+This architecture does not guarantee correctness. False claims can prevail,
+outside experts can err, and review can arrive too late. Its gain is narrower: error in
+
+one path does not automatically acquire custody of the paths by which that error can
+later be identified and acted upon.
+The counterfactual clarifies the threshold. If incident command also controlled
+expert access, preservation of measurements, initiation of investigation, duration,
+removal, and succession, the explosives and operational decision would be unchanged
+while the constitutional relation would not. The office would control the danger's
+description, the evidence capable of contradicting it, the duration of authority, and the
+routes through which the decision could be judged.
+East Palestine did not exhibit that condition. It shows that a coercive, urgent,
+irreversible last word can remain penetrable by later authority. Incident command
+closed the operation; the NTSB later closed questions within its safety-investigation
+function; legislators, regulators, courts, and organizations could still address other
+legal and institutional consequences.
+Several last words existed because they closed different paths at different times.
+Drabick’s last word was real. It did not have to be the last word about itself.
+
+IV. Who Has the Last Word About the Last Word?
+East Palestine may appear to establish too little. Incident command remained
+bounded because it operated inside a larger legal order. The NTSB could investigate
+because federal law constituted an office distinct from the response. Courts,
+legislatures, regulators, and elections remained available because a state stood behind
+the differentiated institutions. Once inquiry moves upward toward the authority that
+creates and alters those jurisdictions, the sovereign seems to return.
+This is the final-arbiter objection in its strongest form. A constitution may divide
+ordinary powers, but the division itself requires interpretation. Two jurisdictions can
+collide. If a court resolves the collision, someone must determine the court's
+jurisdiction. If legislation changes the rule, someone must test the legislation. If
+amendment changes the constitution, someone must validate the amendment. Even an
+appeal to "the people" requires a procedure that identifies who acted, by what rule, and
+with what effect.
+Bodin's answer places sovereignty above delegated jurisdiction. Hobbes adds
+that divided judgement can reopen public order as force. Schmitt's theory of the
+exception exposes a related pressure: normal rules cannot conclusively determine
+whether normality has ended, so sovereignty becomes visible in the decision that
+suspends or restores them (Bodin, 1992; Hobbes, 1996; Schmitt, 2005).
+
+These arguments identify a real failure. Two institutions can issue incompatible
+commands. A right can remain useless when no office can enforce it. Review can arrive
+after an irreversible act. Consultation can continue until time settles the dispute
+through injury. Bounded-finality theory cannot answer by praising dialogue or plurality
+in the abstract.
+Alexander and Schauer give this pressure a particularly strong analytic form
+through the settlement function of law: law matters partly because it authoritatively
+settles what is to be done even where disagreement persists, and constitutional
+settlement may therefore require an interpreter whose decisions bind actors who think
+the interpreter wrong (Alexander and Schauer, 1997). This article accepts the
+settlement premise. Its disagreement concerns the inference from settlement to
+institutional supremacy. Settlement is a property of the disposition of a particular
+dispute; the fact that something must settle does not by itself show that one institution
+must settle everything.
+The objection joins three propositions: (i) some live paths require authoritative
+closure; (ii) some jurisdictional conflicts require authoritative settlement; (iii) therefore
+one standing institution must possess general authority to determine all jurisdictional
+boundaries, including the conditions of its own authority.
+The first two propositions do not entail the third.
+Who indexes the indices.
+The indices do not apply themselves. Someone must decide what function is
+actually at issue, whether this is the same case or a new one, which scale governs the
+conflict, and whether the relevant time condition has expired. A Schmittian objection can
+therefore be restated inside the proposed solution: whoever authoritatively indexes
+function, case, scale, and time appears to possess the higher power the indices were meant
+to avoid.
+That objection is correct about interpretation and mistaken about what
+interpretation entails. Bounded finality requires an interpreter; it does not require a selfentrenching interpreter. The authority whose scope or duration is being indexed may
+interpret its mandate in the first instance, as institutions routinely do. What it may not
+possess is sole, final control of the condition that defines its own boundary when that
+control would disable effective external correction.
+The reading of an index is therefore another bounded decision path. A court may
+decide whether an emergency order falls outside its statutory function. A legislature may
+redefine the scale at which a regulatory power operates. A tribunal may determine whether
+a recurring dispute is the same case for preclusion purposes. Each reading can close the
+
+present jurisdictional question while the reader’s own jurisdiction, appointment,
+procedure, and future amendment remain governed elsewhere. The requirement is not
+identity between no authority and the index. It is non-self-entrenchment: the indexed
+authority cannot be the only effective reader of the condition by which its own authority
+expands or continues.
+The failure signature is the inverse. If an office can define the function, select the
+evidence establishing the function, determine whether the triggering case continues, read
+its own clock, and decide whether outside correction may reach any of those judgments,
+the indices have stopped bounding authority. They have become the language through
+which the office promotes itself. Section V treats that recombination as accumulation
+rather than as a new kind of decision.
+
+Competence-competence divided.
+MacCormick already disrupts a simple movement from competence to
+sovereignty. In his analysis of European integration, the highest court within each legal
+system could retain interpretative competence-competence without either the
+member states or the European Union possessing comprehensive sovereignty. His later
+post-sovereign account argues that sovereignty can be lost by one order without
+passing intact to another (MacCormick, 1995, 1999).
+Bounded last words carry that division farther. Even interpretative competence
+contains separable powers. One institution may decide whether a claim falls within an
+agency's jurisdiction. Another may determine who has standing. A separate evidentiary
+process may preserve records and admit material the agency did not possess. A
+reviewing court may issue a remedy without controlling the agency's budget or
+appointments. A legislature may change the rule prospectively. A constitutional
+process may alter the court's jurisdiction.
+The relevant unit is therefore smaller than "the institution with competencecompetence." It is the particular path being closed and the consequences assigned to
+that closure.
+Laborde and Billingham present the closest direct challenge. Laborde describes
+the liberal state as possessing meta-jurisdictional authority to decide the areas of
+competence of associations. Billingham argues that this final boundary-setting role is
+compatible with subsidiarity and sphere sovereignty because non-state groups can
+possess genuine authority within their domains while the state remains the ultimate
+legal arbiter of conflicts among them (Laborde, 2017; Billingham, 2026). This dispute
+also sits within a wider associational-pluralist literature that treats non-state authority
+as more than delegated state permission, while emphasizing the public-accountability
+
+problem created when corporate or associational jurisdiction becomes insulated from
+individual claims and democratic control (Muñiz-Fraticelli, 2014; Cohen, 2017).
+The argument has substantial force. A religious association may claim authority
+over doctrine and membership while a former member alleges civil injury. The
+association can classify the dispute as internal doctrine; the claimant invokes public
+law. Allowing each party to determine the boundary independently supplies no
+settlement. A public institution must decide which legal consequence follows.
+Bounded-finality theory agrees. A court may have the last word on whether the
+civil claim proceeds, whether damages are available, or whether the association's
+autonomy defeats the requested remedy. The judgement can bind unwilling parties and
+can remain binding even if later observers consider it wrong. Legal order sometimes
+requires authoritative error.
+The disagreement concerns what that settlement proves. The court's judgement
+may govern the civil consequence before it while leaving doctrine, worship,
+membership, and other relations outside the holding. Appellate review, legislation,
+constitutional rights, later cases, and institutional reform remain capable of changing
+the rule or its application. The association cannot turn doctrine into universal
+immunity from public law; the state cannot turn one civil judgement into general title
+over the association's life.
+The state therefore possesses a bounded last word over a public-law boundary
+dispute. It does not follow that the state owns jurisdictional boundaries as a class.
+The distinction becomes decisive when the state is itself party to the dispute. A
+security agency may claim that secrecy defines the limit of review, a ministry may
+classify technical necessity as outside ordinary contest, or a legislature may define an
+emergency broadly enough to preserve powers it granted itself. If state metajurisdiction includes final control over standing, evidence, review, duration, and
+amendment whenever state action is challenged, competence-competence has
+become insulation from correction.
+A state can close the case without owning the conditions under which cases
+against the state remain possible.
+Pluralism with a collision path.
+Constitutional pluralism supplies the nearest established alternative to one
+comprehensive arbiter. Walker describes multiple constitutional sites configured
+heterarchically. Krisch argues that leaving some ultimate questions open can preserve
+resistance and prevent an overarching frame from intensifying conflict. These
+
+accounts show that daily legal order can persist despite unresolved claims of ultimate
+supremacy (Walker, 2002; Krisch, 2011).
+Their strongest objection arrives when accommodation fails. Two courts may
+issue incompatible judgements to an actor who cannot obey both. One result will
+become materially effective through police, money, licensing, borders, records, or
+infrastructure. A celebration of dialogue can then become an evasion of the decision
+already being imposed.
+Bobić's auto-correct account moves pluralism toward an institutional response
+by emphasizing procedural avenues, opposing legal commitments, and mutual restraint
+among constitutional courts (Bobić, 2017). Bounded last words extend the answer
+beyond reciprocal accommodation. They require a constituted collision path.
+A collision path might assign priority to one court for a defined class of cases,
+create a joint tribunal, provide a preliminary-reference procedure, delay enforcement
+under specified conditions, or authorize one order to close the immediate act while
+preserving another order’s claim for later adjudication. The mechanism is adequate
+only if four conditions hold. First, specificity: its jurisdiction is defined by the class of
+collision or function, not by whichever party happens to prevail. Second, noninheritance: winning this collision creates no presumptive priority in the next or in
+unrelated disputes. Third, independent warrant: the closer’s authority to decide the
+collision is not unilaterally controlled by either party to it. Fourth, rule revisability: the
+assignment rule can itself be altered through a constituted path that neither side
+controls alone. A further review path may test whether the closer stayed within this
+collision jurisdiction even when its disposition of the underlying dispute is final. If
+victory automatically enlarges the closer’s jurisdiction or gives it control over the rule
+assigning future collisions, the mechanism has ceased to be a bounded collision path
+and become a disguised hierarchy.
+This differs from radical openness because some conflicts are conclusively
+settled, and from hierarchy because settling this conflict establishes no permanently
+superior order. The collision path exists for the moment when accommodation fails.
+Departmentalism supplies a narrower analogue. Walsh distinguishes the binding
+force produced through judgements, remedies, and precedent from the broader claim
+that judicial interpretation determines constitutional meaning for every institution
+(Walsh, 2017). Whittington’s account of judicial supremacy likewise shows that the
+Court’s authoritative position is historically and politically constructed rather than a
+simple consequence of adjudication itself (Whittington, 2007). This insight can be
+generalized. A judgement can be final for a case; an executive command can be final for
+
+an operation; a legislative enactment can be final for the present general rule; a
+constitutional procedure can be final for the validity of an amendment.
+Departmentalism still faces collision. If executive, legislature, and judiciary
+interpret independently, their conclusions can conflict in one concrete case. Boundedfinality theory therefore adds a requirement: the constitutional order must identify the
+path through which that collision closes. That path may favor a judicial judgement,
+legislative override, executive determination, election, amendment, or another
+constituted mechanism. Its existence does not confer universal supremacy on the
+chosen closer.
+A court that wins this collision is still a court.
+Why the regress does not prove a sovereign.
+The final-arbiter objection now returns: who authorizes the collision-resolver,
+who polices its jurisdiction, and who validates the procedure that can alter it?
+These questions can always be asked. Their recurrence does not establish that
+one contemporaneous institution must already possess every answer. The objection
+often joins two different regresses. One concerns ultimate moral or legal validity: why
+this constitution or institution has authority at all. The other concerns practical
+settlement: who may issue a binding decision now. Sovereignty can stop the second
+regress through enforcement, but it does not solve the first simply by declaring an
+authority final.
+Bounded-finality theory addresses the institutional problem of settlement. It
+asks which path can close the present dispute and which independent paths remain
+capable of correcting the closer. Institution A makes an operational decision.
+Institution B determines whether A acted within jurisdiction in this case. Institution C
+alters the rule for future cases. Institution D tests whether the alteration complied with
+constitutional procedure. Each act can be final for its assigned consequence. A possible
+future challenge does not make the present judgement provisional.
+A statute can bind while repeal remains possible. A constitutional interpretation
+can settle a controversy while amendment remains possible. An election can
+conclusively select an officeholder while impeachment and a later election remain
+possible. Investigation can reconstruct the meaning of an irreversible act without
+reversing it. The demand for one ultimate locus converts every possible future
+controversy into evidence that no present controversy was settled.
+
+Actual constitutional practice does not operate that way. Decisions acquire
+effect under existing rules. Later institutions address later disputes. Finality is
+coordinated across functions and time rather than pronounced all at once.
+A post-sovereign constitution can still break. Courts can be defied, collision
+procedures rejected, and force used to settle what institutions failed to settle. The
+possibility of breakdown does not prove that a sovereign was secretly present before
+the breakdown. Sovereign states also fracture into rival authorities. There is no
+architecture immune to seizure, bad faith, or war.
+The comparative question is where failure is concentrated. General
+competence-competence prevents some collisions by disabling independent
+challengers in advance. It also makes correction depend on the institution whose error
+or domination may be at issue. Bounded finality preserves decisive settlement while
+retaining more than one route through which constitutional failure can become
+consequential.
+No institution needs the last word about last words as a class. Every live conflict
+needs a constituted path capable of closing it. The closer may bind, coerce, and err. Its
+necessity still confers no general title over evidence, review, duration, amendment,
+succession, and future jurisdiction.
+
+V. The Accumulation of Last Words.
+A bounded last word can fail without being openly violated. The common danger is
+accumulation.
+An office is created for a real function. Competent performance earns reliance.
+Reliance creates dependence. Dependence makes interruption costly. The cost of
+interruption becomes a reason to widen access, budget, discretion, or jurisdiction. Each
+addition can be defensible in isolation. Together they can move the powers surrounding
+correction toward the authority being corrected.
+Several established literatures describe parts of this movement. Bermeo's account
+of executive aggrandizement shows how democratic constraints can be weakened through
+incremental and formally ordinary acts rather than one abrupt seizure (Bermeo, 2016).
+Pierson's increasing-returns account explains how learning effects, coordination effects,
+sunk investments, and adaptive expectations make institutional paths progressively harder
+to reverse (Pierson, 2000). Regulatory-capture theory shows how a regulator can become
+dependent on regulated actors for information, expertise, or the conceptual framework
+through which the field is understood (Carpenter and Moss, 2014). Emergency-power
+
+theory traces the risk that exceptional authority reshapes the ordinary order it was meant
+to restore (Ferejohn and Pasquino, 2004).
+The present account tracks a more general constitutional unit: which powers over
+the conditions of correction have migrated toward the authority being corrected?
+The first migration concerns scope. A public-health office receives mobility data
+because movement affects transmission. Mobility requires identity. Identity requires datasharing. Economic support requires employment and banking records. Each relation is
+connected to the original task. Connection does not establish that the original jurisdiction
+should govern it. A bounded office can expand, but expansion requires a new warrant fitted
+to the people, evidence, risks, and refusals entering the new function.
+The second concerns evidence. A larger function requires more information, so the
+office builds reporting systems, metrics, technical models, and specialized expertise. These
+can make the institution dramatically more competent, and also make correction
+dependent on the office's account of the field. Publication does not solve the problem if the
+institution still controls what counts as relevant evidence, which categories structure the
+question, and which technical environment can reproduce the result.
+The third concerns review. An appeal office exists but relies on the original office
+for the record; an inspector can publish findings but cannot produce remedy; a court has
+jurisdiction but lacks access to classified evidence; a regulator can demand information but
+can reproduce the disputed result only inside the provider's environment. Formal
+separation remains while the practical route closes.
+The fourth concerns material dependence. Local authorities can retain formal
+jurisdiction while every usable record, identity layer, interface, and security approval
+depends on one central infrastructure. Alternatives remain lawful and become incapable of
+carrying the function. The authority has not prohibited replacement; it has made
+replacement unable to act.
+The fifth concerns duration. A mandate can last "until the emergency ends," "until
+ordinary capacity returns," or "until a secure alternative exists." These words impose no
+limit when the incumbent supplies the only accepted evidence for the terminating
+condition. A temporary warrant becomes indefinite when its holder becomes the clock's
+authorized reader.
+The final migration concerns succession. Incumbent knowledge can be
+indispensable to a safe transition; influence over succession is therefore often warranted.
+Control of succession is different. The promotion occurs when the incumbent defines
+every alternative as incapable by standards it alone interprets, denies successors the
+resources needed to demonstrate competence, or makes replacement depend on
+continuing authorization from the office supposedly being replaced.
+
+These migrations can converge without one actor intending sovereignty. Imagine an
+office that repeatedly prevents real harm. Other institutions reorganize around it because
+doing so saves time and lives. Shared records reduce errors. Common standards improve
+coordination. Legislatures fund what works. Courts defer to a strong technical record.
+Redundant capacities are allowed to decay because they appear wasteful.
+Then, a challenger arrives. But removing the office would break services. Reviewers
+cannot reproduce its evidence. Competitors lack the data and infrastructure required to
+prove they can take over. Past success has become present leverage without requiring
+conspiracy.
+Path dependence explains why the arrangement is costly to leave. The
+constitutional threshold is reached when the path also controls whether leaving counts as
+institutionally possible.
+At that point, formal plurality can conceal constitutional unity. Law defines the
+scope. An agency controls admission. A database supplies evidence. A contractor owns
+execution. Another office administers appeal. Budgets and appointments reproduce the
+arrangement. No participant individually appears supreme.
+Together they may form a closed correction stack: an interlocking arrangement
+whose components jointly terminate effective external correction.
+A closed correction stack is not established by complexity, opacity, monopoly, or
+longevity alone. The stronger condition is closure around correction. Can an affected actor
+introduce contrary evidence? Can review obtain the disputed object? Can a remedy reach
+the execution substrate? Can jurisdiction be narrowed? Can the office expire? Can the
+function survive under a successor the incumbent did not choose?
+The Post Office Horizon litigation supplies a real case in which several of these
+relations converged for years without one actor holding anything like general political
+sovereignty. Branch accounting, contractual liability, investigation, prosecution, and later
+review were formally distinct processes. Yet each depended heavily on the same technical
+substrate and on evidence controlled asymmetrically by Post Office and Fujitsu. In the
+Horizon Issues judgment, the High Court found that Fujitsu could insert or alter branch
+transactions remotely without the affected subpostmaster’s knowledge or permission and
+without the intervention necessarily being identifiable as remote (Bates and Others v Post
+Office Ltd, 2019: [534]-[550]).
+That technical asymmetry was important because branch discrepancies did not
+remain software questions. They could become alleged debts, disciplinary events, or
+evidence in criminal proceedings. A subpostmaster contesting the account therefore
+confronted more than an adverse number: the disputed object sat inside an environment
+whose deeper audit and intervention capacities were not symmetrically available to the
+
+person bearing the consequence. The formal existence of contracts, courts, and appeals
+did not automatically create independent access to the object on which those processes
+depended.
+The contrast with East Palestine is exact. After the vent-and-burn, the NTSB could
+reconstruct an evidentiary field outside incident command and issue findings that
+contradicted the account that had driven the operation. In the Horizon cases, authoritative
+outside correction took years of litigation and criminal-case review. In 2021 the Court of
+Appeal quashed 39 convictions, describing failures of investigation and disclosure in the
+Horizon prosecutions as sufficiently grave to make the prosecutions an abuse of process
+(Hamilton and Others v Post Office Ltd, 2021). Parliament later enacted the Post Office
+(Horizon System) Offences Act 2024 to quash specified convictions by statute.
+The point is not that Horizon was permanently beyond correction; eventually it was
+not. The case shows why the test in § II.1 is dynamic rather than binary. A correction path
+can remain formally available while one closure point—here, independent access to and
+contest of the technical object—makes correction practically ineffective for a long period
+and allows consequences to propagate across other institutions. The eventual breach of
+the stack came from litigation, appellate review, public inquiry, and legislation outside the
+ordinary paths that had repeatedly accepted or depended upon the original evidentiary
+structure. A closed correction stack can therefore be durable without being metaphysically
+permanent. Its constitutional signature is that formal plurality ceases, for the relevant
+period, to supply a materially effective outside route capable of changing what the system
+does.
+Success and failure can both push authority in the same direction. Success supports
+expansion because the instrument worked. Failure supports expansion because the
+instrument must have lacked data, scope, resources, or compliance. Both arguments may
+be valid. A correctable institution nevertheless needs outcomes under which evidence can
+reduce its authority. Otherwise, every possible result becomes a warrant for enlargement.
+No office owns the function it successfully carries.
+Successful performance is evidence of capacity. That can justify reliance, resources,
+secrecy, priority, and continuity. It does not establish that the function should disappear if
+the office loses authority, or that every successor must obtain the incumbent's permission
+before becoming capable of carrying it. The more indispensable the function, the stronger
+the duty to preserve capacity through transition. Indispensability strengthens transition
+design; it does not create perpetual title.
+The crown can arrive through a decree. It can also arrive through procurement
+renewals, data integration, budget allocations, professional standards, and technically
+
+reasonable dependencies. The constitutional problem is the same: a last word has stopped
+closing one path and begun closing the paths by which the last word itself could lose.
+
+VI. The Hard Cases for Bounded Finality.
+This argument can still fail where political order is under greatest pressure. Dividing
+finality may create veto mazes. Correction routes can be weaponized. Formal plurality can
+hide one material center. Emergency concentration may appear to be the only
+arrangement fast enough to survive.
+If bounded finality cannot survive these cases, sovereignty returns where authority
+most needs to work.
+
+Operational and corrective friction.
+The veto-maze objection begins from a real cost. If one institution controls
+operation, another evidence, another review, another duration, and another amendment,
+action may pass through so many gates that no one can act in time. Polycentric systems
+are not functional by virtue of having many centers. They require communication,
+monitoring, conflict-resolution procedures, and institutional fit (Ostrom, 2010).
+Bounded last words do not give every institution a contemporaneous veto over the
+operational decision. They separate the path that must close now from the paths that
+constitute and correct the closer.
+Some correction must be capable of interrupting before execution because the
+action would otherwise be catastrophic or unlawful. Other correction operates after the
+act by preserving evidence, providing remedy, changing future rules, or removing the
+office. Still other controls operate before the emergency through mandate design, training,
+trigger conditions, and successor preparation.
+The useful distinction is between operational friction and corrective friction.
+Operational friction sits inside the decision path and can produce paralysis. Corrective
+friction surrounds the path and makes concealment, repetition, expansion, and indefinite
+continuation harder after the closer acts. A workable design often minimizes the first while
+preserving the second.
+Incident Command Systems show that fast closure and distributed authority can
+coexist. They introduce temporary hierarchy into networks of legally distinct responders,
+concentrating operational coordination while authority remains shared, contested, and
+dependent on trust across organizations (Moynihan, 2009). The model is imperfect and
+context-dependent. Its conceptual importance is enough: unity of action does not require
+unity of constitutional title.
+
+Hostility, secrecy, and emergency.
+Correction can be exploited. A regulated firm can bury an agency in procedure; a
+violent actor can use disclosure to locate vulnerabilities; a litigant can forum-shop; an
+adversary can exploit a slower authorization structure and move first. A constitution that
+survives only good-faith challengers does not survive politics.
+External correction is not equivalent to unlimited openness. Evidence can remain
+protected. A reviewer can sit outside the operational chain and hold security clearance.
+Emergency action can precede notice where delay would defeat the function. A command
+can remain secret during an operation while its legal basis, duration, record, and later
+review stay outside the commander. Standing can be limited and strategic abuse can be
+sanctioned.
+The hostile-actor objection changes the design and timing of correction. It does not
+abolish correction. Review may be delayed, protected, specialized, expensive, and held to a
+high evidentiary standard. What cannot occur without recreating the sovereignty problem
+is making the challenged authority the sole judge of whether every condition protecting it
+must continue.
+Emergency governance may require extensive inequality of authority. One office
+may receive command across functions. Ordinary consultation may stop. Movement may
+be restricted and scarce resources requisitioned. Refusing such power because it
+resembles sovereignty can sacrifice the field in which constitutional order would continue.
+The distinction is not between “strong and weak government”. It is between broad
+operational integration and custody of the conditions by which integration ends. Ferejohn
+and Pasquino identify the liberal dilemma: ordinary checks can hinder decisive response to
+threats against the constitutional order itself (Ferejohn and Pasquino, 2004). Yet empirical
+work on the pandemic shows that courts, legislatures, and subnational governments can
+remain consequential during emergency rather than disappearing entirely (Ginsburg and
+Versteeg, 2021).
+A declaration can therefore be operationally final and constitutionally bounded. The
+emergency office may act before ordinary review; it does not follow that the office should
+control the evidence available to review, the powers activated, the procedure for renewal,
+the institution that determines expiry, and the office that succeeds it. The authority
+carrying the emergency cannot own the only test of whether the emergency still requires
+it.
+That demand carries risk. A court may misunderstand the field. A legislature may
+terminate too soon. A later investigator may judge a decision whose urgency it did not
+bear. The alternative is to make survival contingent on the permanent correctness of
+
+whoever first received the emergency mandate. That move concentrates a different
+catastrophic risk.
+
+Hidden sovereignty and independent capacity.
+The hidden-sovereignty objection is that separation can be cosmetic. Courts
+depend on enforcement, regulators on data, local governments on funding, and evaluators
+may test only through tools supplied by the developer.
+This objection is often correct. Formal plurality is not evidence of distributed
+finality. The analysis must follow the correction relation.
+The test from § II.1 supplies the answer: can outsiders enter evidence, inspect the
+disputed object, obtain independent review, reach execution with a remedy, narrow or end
+the authority, revise its rules, and carry the function through a successor?
+Ten reviewers can still share one review path; many providers can share one
+compute dependency; public and private actors can all rely on one classification system.
+The relevant plurality is causal: independent institutions need enough separate capacity for
+disagreement to alter what happens.
+This makes bounded finality a dynamic condition. An arrangement can begin with
+real external correction and lose it as dependencies accumulate. Legal authority may
+remain distributed while technical capacity centralizes. The constitution must therefore be
+able to detect when separated last words have later recombined.
+
+The comparative claim.
+Boundaries cost capacity through delay, duplication, attack surfaces, and the
+possibility that an inferior institution obstructs a superior one. Sovereignty mitigates some
+of those costs by reducing the number of institutions capable of saying no, thereby
+accelerating coordination and aligning evidence with execution.
+Those advantages are purchased by concentrating the failure mode.
+When one arrangement controls the function, evidence, review, duration,
+infrastructure, and succession, error becomes harder to correct precisely as the institution
+becomes more capable of carrying it farther.
+Bounded-finality theory accepts some coordination cost to preserve independent
+routes of error. The appropriate cost varies by the function; a battlefield, hospital,
+constitutional court, and licensing office should not use one universal decision procedure.
+The theory supplies no universal number of vetoes or reviewers. It supplies a prohibition
+on promotion: the warrant required to close a path does not, without a further warrant,
+include authority over the conditions by which the closer can be corrected, narrowed,
+transferred, or removed.
+
+A bounded authority may be extremely powerful. The constitutional question is
+whether something outside it can still matter.
+
+VII. Artificial Intelligence Changes the Price of
+Finality
+Artificial intelligence does not create the problem of final authority, but it changes
+the conditions under which the problem must be solved.
+Artificial intelligence can reduce the cost of searching records, preserving
+institutional memory, translating specialized vocabularies, comparing claims, simulating
+consequences, routing decisions, and coordinating across organizations. That can
+strengthen previously fragmented institutions or let one center integrate functions that
+separation once made too expensive to coordinate.
+The constitutional effect therefore runs in two directions at once. Artificial
+intelligence can make sovereignty cheaper. It can also make post-sovereign coordination
+cheaper.
+Kleiner's account of reflexive polycentric control connects governance of AI with
+governance by AI through coupled feedback loops, emphasizing distributed authority,
+requisite variety, and reflexive checkpoints (Kleiner, 2026). Once AI becomes part of the
+machinery through which oversight occurs, the system being governed and the system
+participating in governance can no longer be analyzed independently.
+Bounded-finality theory asks one additional question: who can change the loop?
+A system may contain excellent feedback, incident reporting, audit, and policy
+updating. None of that establishes whether the same arrangement controls which evidence
+enters, which institution may interrupt, how long the authority lasts, and whether an
+alternative can replace it. A sovereign arrangement can learn; the constitutional question is
+whether the learning can produce a judgement that reduces the authority of the learner.
+
+Which final authority sits where.
+Recent AI-governance work uses the language of final authority directly. Wang
+contrasts frontier-provider sovereignty with action-centered deployer governance:
+providers have distinctive knowledge of model capabilities, while deployers embed systems
+in concrete workflows and bear the consequences of action. He therefore favors layered
+authority rather than universal provider control (Wang, 2026).
+The division does not require either party to be sovereign. A provider may close a
+release decision, a deployer an organizational action, a professional a clinical or
+
+engineering judgment, a regulator a deployment class, a court a remedy, and an affected
+person a protected refusal. Different paths can carry different finalities.
+However, the relevant question is not simply where final authority sits. It is which
+final authority sits where.
+Relocating sovereignty from provider to deployer leaves the constitutional structure
+unchanged if the new holder also controls the model interface, internal evidence, incident
+classification, appeal process, and practical possibility of replacement. The unit of analysis
+remains the path and the powers surrounding correction.
+
+Radical competence and epistemic jurisdiction.
+The strongest pressure toward concentration appears when the reviewed
+institution understands the field better than its reviewers. A radically superior system may
+reconstruct contrary evidence more accurately, detect manipulation, model override
+consequences, and repeatedly outperform outside intervention. Insisting that the less
+capable overseer remain substantively supreme does not solve the problem.
+Bounded finality allows epistemic inequality to matter. Superior competence can
+justify deference, wider access, a higher burden for interruption, and operational command
+over a bounded task. The limit concerns what competence proves: reasons for reliance
+within a function, not jurisdiction over the political and constitutional terms on which that
+function acts.
+The danger enters one step later: because the system knows more about the
+function, it begins to determine what counts as evidence about the function. Because its
+predictions are better, departures from them require special justification. Because its
+ontology successfully integrates incompatible institutions, those institutions redesign their
+records around it. Because it coordinates effectively, operations become increasingly
+dependent on its availability.
+Epistemic weight becomes operational authority; authority becomes dependence;
+dependence becomes jurisdiction. No autonomous machine needs to claim power. People
+can make every promotion in the chain.
+Rost's analysis of bounded superintelligent authority shows why ordinary
+accountability becomes unstable under radical cognitive asymmetry (Rost, 2026). Yet
+superior intelligence still does not create jurisdiction from inside the answer. A system can
+predict consequences with exceptional accuracy without determining which burdens may
+be imposed on whom, which public purpose should govern, or which protected refusal
+loses force. Those are all constituted political relations, not residues of insufficient
+prediction. A constitution does not preserve plurality by forcing the worse argument to
+win; it preserves independent routes through which a losing argument can later become
+right. Explanation is therefore insufficient where every explanation returns to the same
+
+system and no challenger retains evidence, resources, authority, or an alternative carrier
+capable of making disagreement consequential.
+This same issue appears in technical constitutional architecture. Perez and Wimer
+propose an operative layer constrained by a protected meta-layer and supplemented by
+deliberative correction (Perez and Wimer, 2023). The architecture correctly recognizes
+that routine optimization should not rewrite every principle governing operation. The
+constitutional question then moves upward: who governs the meta-layer?
+A protected layer can restrain ordinary code and become sovereign if it controls its
+own interpretation, amendment, evidence, and continuation. Moving the rule above the
+action does not solve meta-jurisdiction unless that higher layer also has a bounded
+jurisdiction.
+
+Cheaper sovereignty, cheaper correction.
+Many barriers to centralized control are informational: a center cannot perceive
+every local condition, translate every professional language, supervise every official, or
+continuously update every rule. Hierarchies therefore rely on delegated discretion,
+professions, markets, local government, and other institutions that preserve knowledge the
+center cannot absorb.
+AI can weaken those barriers. A common system can compare records across
+agencies, normalize classifications, rank cases, predict objections, monitor compliance, and
+apply a common policy with a granularity that manual administration could not sustain.
+These capacities can improve public service, reduce repeated paperwork, and expose
+failures hidden by fragmentation. They can also make a single cognition layer the route
+through which several formally independent offices must perceive the field.
+A constitution that relied on central incapacity to preserve plurality has confused a
+technological limit with a political principle.
+Independent correction is expensive too. Municipalities may lack staff to inspect
+vendor evidence; workers may lack resources to test an employer's account; regulators
+may take months to reconstruct a decision produced in minutes. AI can reduce those costs,
+allowing separate institutions to search records, compare models, trace decisions, and
+coordinate without sending every judgment upward.
+The same technology weakens two old arguments: concentration is no longer the
+only plausible carrier of complex coordination, and plurality can no longer rely on the
+center remaining too cognitively weak to integrate the field.
+Both futures become more feasible.
+
+Formal oversight without independent capacity.
+This dual movement makes the familiar "human in the loop" safeguard entirely
+inadequate. A human may remain legally responsible while losing the practical capacity to
+disagree: the official cannot reproduce the model's analysis, lacks an independent tool,
+faces professional penalties for departure, and must justify any disagreement using
+evidence produced through the same system. Formal authority remains with the human;
+actionable reality has moved elsewhere.
+The same problem occurs institutionally when a regulator has legal authority but
+lacks compute, model access, tools, staff, or data to reproduce a provider's claim; a court
+has jurisdiction but receives technical facts through vendor-dependent experts; or a public
+body can legally replace a system but has no replacement capable of carrying its functions.
+Correction requires capacity as well as title. For any consequential AI-mediated
+function, bounded-finality analysis applies the eight conditions (§ II.1).
+Different fields will answer these differently. The point is to distribute finality
+according to constituted function while preserving the routes through which competence
+can lose authority, not make the human or AI final in general.
+Artificial intelligence expands the feasible set of constitutional arrangements. Both
+highly integrated sovereignty and capable plurality become less fantastical. Technology
+does not choose between them; ownership, law, procurement, access, standards, public
+capacity, and institutional design do.
+AI cannot answer the final-authority problem through superior intelligence because
+the problem includes the jurisdiction of intelligence itself.
+
+VIII. Conclusion: Finality Without a Final
+Authority.
+Political order cannot avoid last words. Courts enter judgment, commanders decide
+before evidence is complete, laws take effect, and jurisdictional conflicts reach points at
+which incompatible claims cannot both govern the same act. Delay itself distributes
+consequences through time, force, and scarcity.
+The classical argument for sovereignty starts there: if decisions require closure,
+disputes about the authority of the closer require closure too, and order appears to
+demand an ultimate locus. Kompetenz-Kompetenz gives the same intuition jurisdictional
+form.
+This argument has accepted the problem and rejected the inference.
+
+The necessity of a final decision does not establish the necessity of a generally final
+authority.
+Operational finality closes a defined path. Meta-jurisdiction governs the scope,
+standing, evidence, review, duration, amendment, succession, and termination surrounding
+the closer. Sovereignty arises when those powers are durably enclosed against effective
+correction; binding action alone is insufficient.
+A bounded last word is genuinely final. What does not follow is that the closer
+acquires title over the evidence by which the decision may be challenged, the boundaries
+of its own jurisdiction, the duration of its authority, or the institutions capable of replacing
+it.
+The distinction is sharpest in the meta-jurisdictional case. Political order does
+require decisions about competence, but those decisions can themselves have a
+jurisdiction. Authority to settle this boundary does not establish authority over boundaries
+as a class.
+Constitutional pluralism, departmentalism, polycentric governance, and emergency
+theory already show that multiple constitutional sites can coexist, adjudication can bind
+without universal judicial supremacy, multiple centers can coordinate, and temporary
+hierarchy can operate within wider networks. The contribution here is to specify how
+plural authority closes collisions without either leaving them indefinitely open or
+promoting the closer into sovereignty.
+East Palestine supplies the concrete test: incident command authorized an
+irreversible operation, while later investigation reconstructed the failed evidence path and
+altered the conditions confronting future decisions. Several last words existed because
+they closed different paths at different times.
+The deeper danger is accumulation: scope expands, evidence becomes internal,
+review becomes dependent, infrastructure makes exit nominal, and the incumbent owns
+the clock and succession standards. Formal plurality can then become a closed correction
+stack.
+Bounded finality does not abolish the case for concentration. Some functions
+require hierarchy, secrecy, speed, and deep expertise, and AI may make competence
+radically unequal. The constitutional limit begins where capacity inside a function becomes
+custody of the conditions under which that capacity remains authoritative.
+AI makes the distinction urgent by lowering coordination costs in both directions:
+one center can integrate records, decisions, and enforcement at unprecedented scale,
+while independent institutions can also audit, translate, compare, and coordinate more
+cheaply. Sovereignty and post-sovereign coordination become more feasible at the same
+time.
+
+Bounded last words are a principle of institutional design, not a complete
+constitution. They specify no universal number of centers or procedure for every conflict.
+The claim is exact:
+The authority required to close a path carries no presumptive authority over the
+conditions by which the closer can be corrected, narrowed, transferred, or removed.
+Any further concentration requires a further warrant.
+The alternative leaves real risks: institutions can collide, review can fail, hostile
+actors can exploit restraint, and distributed authority can become paralysis. Sovereignty
+chooses a different concentration of failure: when final authority is wrong, the routes
+capable of making its error consequential have already been reduced.
+Every live path may have a last word.
+The last word need not have the last word about itself.
+
+References.
+Alexander L and Schauer F (1997) On extrajudicial constitutional interpretation. Harvard
+Law Review 110(7): 1359–1387.
+Bates and Others v Post Office Ltd [2019] EWHC 3408 (QB).
+Bermeo N (2016) On democratic backsliding. Journal of Democracy 27(1): 5-19.
+https://doi.org/10.1353/jod.2016.0012.
+Billingham P (2026) Subsidiarity, sphere sovereignty, and state sovereignty. European
+Journal of Political Theory 25(1): 115-136.
+https://doi.org/10.1177/14748851241269585.
+Bobić A (2017) Constitutional pluralism is not dead: An analysis of interactions between
+constitutional courts of member states and the European Court of Justice. German
+Law Journal 18(6): 1395-1428. https://doi.org/10.1017/S2071832200022380.
+Bodin J (1992) On Sovereignty: Four Chapters from The Six Books of the Commonwealth.
+Franklin JH (ed and trans). Cambridge: Cambridge University Press.
+Carpenter D and Moss DA (eds) (2014) Preventing Regulatory Capture: Special Interest
+Influence and How to Limit It. Cambridge: Cambridge University Press.
+Cohen JL (2017) Sovereignty, the corporate religious, and jurisdictional/political pluralism.
+Theoretical Inquiries in Law 18(2): 547–575. https://doi.org/10.1515/til-2017-0024.
+Ferejohn J and Pasquino P (2004) The law of the exception: A typology of emergency
+powers. International Journal of Constitutional Law 2(2): 210-239.
+https://doi.org/10.1093/icon/2.2.210.
+Ginsburg T and Versteeg M (2021) The bound executive: Emergency powers during the
+pandemic. International Journal of Constitutional Law 19(5): 1498-1535.
+https://doi.org/10.1093/icon/moab059.
+Hamilton and Others v Post Office Ltd [2021] EWCA Crim 577.
+Hobbes T (1996) Leviathan. Tuck R (ed). Cambridge: Cambridge University Press.
+Kleiner J (2026) Governance of AI and by AI: Feedback loops, regime variation and reflexive
+polycentric control. Global Policy 17(3): 500–505. https://doi.org/10.1111/17585899.70177.
+Krisch N (2011) Who is afraid of radical pluralism? Legal order and political stability in the
+postnational space. Ratio Juris 24(4): 386-412. https://doi.org/10.1111/j.14679337.2011.00492.x.
+Laborde C (2017) Liberalism's Religion. Cambridge, MA: Harvard University Press.
+Lindahl H (2011) Boundaries and the concept of legal order. Jurisprudence 2(1): 73–97.
+https://doi.org/10.5235/204033211796290218.
+MacCormick N (1995) The Maastricht-Urteil: Sovereignty now. European Law Journal 1(3):
+259-266. https://doi.org/10.1111/j.1468-0386.1995.tb00031.x.
+MacCormick N (1999) Questioning Sovereignty: Law, State, and Nation in the European
+Commonwealth. Oxford: Oxford University Press.
+https://doi.org/10.1093/acprof:oso/9780198268765.001.0001.
+
+Moynihan DP (2009) The network governance of crisis response: Case studies of Incident
+Command Systems. Journal of Public Administration Research and Theory 19(4):
+895-915. https://doi.org/10.1093/jopart/mun033.
+Muñiz-Fraticelli VM (2014) The Structure of Pluralism. Oxford: Oxford University Press.
+https://doi.org/10.1093/acprof:oso/9780199673889.001.0001.
+National Transportation Safety Board (NTSB) (2023) Investigative Hearing: Norfolk
+Southern Train Derailment in East Palestine, Ohio, June 22, 2023, Day 1 Transcript.
+Accident No. DCA23HR001. Washington, DC: NTSB.
+National Transportation Safety Board (NTSB) (2024) Norfolk Southern Railway Derailment
+and Hazardous Materials Release, East Palestine, Ohio, February 3, 2023. Railroad
+Investigation Report RIR-24-05, corrected edition. Washington, DC: NTSB.
+Ostrom E (2010) Beyond markets and states: Polycentric governance of complex economic
+systems. American Economic Review 100(3): 641-672.
+https://doi.org/10.1257/aer.100.3.641.
+Perez O and Wimer N (2023) Algorithmic constitutionalism. Indiana Journal of Global Legal
+Studies 30(2): 81–113.
+Post Office (Horizon System) Offences Act 2024, c. 14.
+Pierson P (2000) Increasing returns, path dependence, and the study of politics. American
+Political Science Review 94(2): 251-267. https://doi.org/10.2307/2586011.
+Rost T (2026) Evaluating bounded superintelligent authority in multi-level governance: A
+framework for governance under radical capability asymmetry. arXiv preprint
+arXiv:2604.02720.
+Schmitt C (2005) Political Theology: Four Chapters on the Concept of Sovereignty. Schwab
+G (trans). Chicago, IL: University of Chicago Press.
+Walker N (2002) The idea of constitutional pluralism. The Modern Law Review 65(3): 317359. https://doi.org/10.1111/1468-2230.00383.
+Walsh KC (2017) Judicial departmentalism: An introduction. William & Mary Law Review
+58(5): 1713-1753.
+Whittington KE (2007) Political Foundations of Judicial Supremacy: The Presidency, the
+Supreme Court, and Constitutional Leadership in U.S. History. Princeton, NJ:
+Princeton University Press.
+Wang Z (2026) Final authority in AI governance: Frontier-provider sovereignty and actioncentered deployer governance. arXiv preprint arXiv:2607.13040.
+
+Acknowledgments.
+The author used OpenAI ChatGPT (GPT-5.6 Sol, accessed through the ChatGPT web
+application) during August 2026 for literature discovery, argument stress-testing, outlining,
+drafting, and revision. The author also used Anthropic Claude (model/version not
+recorded, accessed through the Claude web application) during August 2026 for
+manuscript review and editorial recommendations. The underlying theory and research
+program predate this article. The author reviewed and approved the final manuscript and
+accepts full responsibility for its argument, factual claims, citations, and compliance with
+publication-ethics requirements.
+
+Declaration of Conflicting Interests.
+The author declared no potential conflicts of interest with respect to the research,
+authorship, and/or publication of this article.
+
+Funding.
+The author received no financial support for the research, authorship, and/or publication
+of this article.
+
+Data Availability.
+No datasets were generated or analyzed for this conceptual article.
+
+

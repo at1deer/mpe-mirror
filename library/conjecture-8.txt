@@ -1,0 +1,444 @@
+Conjecture 8: A Self-Contained Candidate Proof and Explanation
+Aidan Edward Lawson · September 2026
+Status: Computer-assisted candidate proof. The complete argument is given below; independent
+verification remains open.
+
+1. The question
+An automaton is a finite machine with states and rules for moving between them. This one has two
+inputs, a and b. Each input sends every current state to exactly one next state. A sequence of inputs
+is called a word.
+Apply the same word from two different starting states. If their paths meet, they remain together
+under every later shared input. A reset word brings all starting states to one final state. A machine
+that has a reset word is synchronizing.
+The Dżyga–Szykuła family has 𝑛 = 3𝑘 + 6 states, for integers 𝑘 ≥ 1. Conjecture 8 asks whether
+these machines synchronize and whether the history starting at state 0 first becomes mergeable with
+another starting history after exactly
+
+𝜏 (0) = 4𝑘 + 8 =
+
+4𝑛
+3
+
+inputs. The minimum is over every possible companion of 0 and every possible word. It is not the
+time needed to reset the whole machine.
+We will use the twelve-state example, 𝑘 = 2. Its complete transition table is:
+State
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+a
+b
+
+0
+1
+
+2
+0
+
+1
+3
+
+4
+2
+
+3
+5
+
+6
+4
+
+5
+7
+
+8
+6
+
+9
+2
+
+3
+10
+
+11
+9
+
+10
+11
+
+For example, b moves 0 to 1; a then moves 1 to 2. Words are read left to right.
+
+2. A route and a lower bound
+The word
+babababaabababab
+
+merges the histories starting at 0 and 2. It consists of four repetitions of ba, followed by four repetitions of ab.
+Inputs used
+
+History from 0
+
+History from 2
+
+0
+8
+15
+16
+
+0
+8
+3
+2
+
+2
+1
+8
+2
+
+The last b causes the collision. Five possible images of the whole machine still remain.
+This gives an upper bound: sixteen inputs suffice. A lower bound must exclude every shorter word,
+including words using a different companion of 0.
+
+1
+
+To do that, treat each pair of current states as one point in a new graph. A letter moves the pair
+according to the transition table. Pairs with equal entries, such as (2, 2), are the collision targets.
+The question becomes a shortest-path problem from the initial pairs (0, 𝑝) to those targets.
+A Bellman potential on the pair graph gives the original lower-bound form: it takes value sixteen
+on every permitted initial pair, reaches zero at a collision, and cannot decrease by more than one
+per input. A collision therefore needs at least sixteen inputs. The uniform certificate used below
+expresses the same obstruction with one formula valid for every 𝑘 ≥ 1.
+A compact progress certificate, 𝐹 , is valid for every 𝑘 ≥ 1. It starts at zero, takes value sixteen on
+collision targets in this example, and obeys
+
+𝐹 (next pair) ≤ 𝐹 (current pair) + 1.
+After fifteen inputs, its value is at most fifteen. It cannot yet be at a collision target. The complete
+formula, including all boundary cases, is in Mathematical reference B below.
+The successful word and the certificate meet at sixteen. In general, write 𝑚 = 𝑘 + 2, so 𝑛 = 3𝑚. The
+word
+
+𝑊 = (𝑏𝑎)𝑚 (𝑎𝑏)𝑚
+has 4𝑚 letters and merges 0 with 2. The certificate excludes every shorter collision involving 0.
+Together they give 𝜏 (0) = 4𝑚 = 4𝑛/3.
+
+3. Resetting the whole machine
+The sixteen-letter word leaves five possible states in the twelve-state machine. Applying it again
+leaves the same five. Its transformation is idempotent: 𝑊 has no further effect once it has acted.
+The reset mechanism becomes visible when we group inputs. The operation ab rotates these six
+states:
+
+0 → 1 → 3 → 5 → 7 → 2 → 0.
+Each displayed arrow costs two inputs. On this cycle, 𝑊 fixes every state except 0, which it sends to
+2. Thus ab supplies a rotation and 𝑊 supplies a fold.
+After the first 𝑊 , the possible states are {1, 3, 5, 7, 2}. Apply ab, then 𝑊 . The rotation brings another
+surviving position into 0; the fold merges it into 2. Four possible states remain. Repeating that block
+reduces the count to three, two, and one.
+For every member of the family, one explicit reset word is
+𝑚
+
+ℛ = 𝑊 ((𝑎𝑏)𝑊 ) ,
+of length 4𝑚2 +6𝑚. In the twelve-state example, its length is 88. This is an explicit reset construction,
+not a claim that 88 is the shortest possible reset word.
+The synchronization argument distinguishes rotation from merging: repeating ba alone preserves a
+cycle and cannot synchronize the machine. An explicit reset word is given in Mathematical reference D.
+
+2
+
+4. What changes when two arrows move?
+A useful explanation should also expose its limits.
+In the twelve-state machine, change b(7) from 6 to 5. The shortest collision involving the history
+from 0 still takes sixteen inputs.
+Restore that arrow and change b(10) from 9 to 4. Again, sixteen.
+Make both changes together. The shortest collision now takes fifteen inputs:
+babababaabababb
+
+Machine
+
+Shortest collision involving 0
+
+Original
+Only b(7) changed
+Only b(10) changed
+Both changed
+
+16
+16
+16
+15
+
+These changes preserve the complete transformations produced by (𝑏𝑎)4 and (𝑎𝑏)4 . Each long block
+sends every starting state to the same final state as before. The old word 𝑊 therefore still works
+exactly as before. It is simply no longer shortest when both arrows change; see Mathematical
+reference E.
+This separates two kinds of understanding. The long-block description explains the common witness
+and reset mechanism. It cannot, on its own, distinguish the original sixteen-input threshold from the
+modified fifteen-input threshold. That difference lives in the intermediate transitions.
+There is a further distinction. A one-arrow change can invalidate the original progress certificate
+even while the threshold remains sixteen. A failed certificate does not automatically make the claimed
+bound false. The fifteen-letter word in the two-arrow case actually does refute the old bound for that
+modified machine.
+
+Mathematical reference
+A. Family and statement
+Let 𝑚 = 𝑘 + 2 ≥ 3, 𝑄 = {0, … , 3𝑚 − 1}, and 𝑒 = 3𝑚 − 1. Write 𝛿(𝑞, 𝑤) for the state reached from 𝑞
+after applying word 𝑤 from left to right. The transitions are:
+State 𝑞
+
+𝑎(𝑞)
+0
+0
+1 ≤ 𝑞 < 2𝑚, odd
+𝑞+1
+1 ≤ 𝑞 < 2𝑚, even
+𝑞−1
+2𝑚
+2𝑚 + 1
+2𝑚 + 1
+3
+2𝑚 + 2 ≤ 𝑞 < 𝑒, even 𝑞 + 1
+2𝑚 + 2 ≤ 𝑞 < 𝑒, odd 𝑞 − 1
+𝑒, even
+𝑒
+𝑒, odd
+𝑒−1
+
+𝑏(𝑞)
+1
+𝑞−1
+𝑞+1
+2
+2𝑚 + 2
+𝑞−1
+𝑞+1
+𝑒−1
+𝑒
+
+Define
+
+𝜏 (0) = min{ |𝑤| ∶ ∃𝑝 ≠ 0, 𝛿(0, 𝑤) = 𝛿(𝑝, 𝑤) }.
+The result is that this family is strongly connected and synchronizing, with 𝜏 (0) = 4𝑚. The matching
+word is 𝑊 = (𝑏𝑎)𝑚 (𝑎𝑏)𝑚 . It merges 0 with 2 and ends at 2.
+3
+
+Strong connectivity follows directly: every state except the endpoint has an edge to its successor, so 0
+reaches every state. Every positive state has an edge to a smaller index, including the jumps 2𝑚 → 2
+and 2𝑚 + 1 → 3. Hence every state reaches 0.
+B. Lower bound: the compact certificate
+Use unordered pairs, sorted as 0 ≤ 𝑖 ≤ 𝑗 < 3𝑚. Put 𝑠 = 𝑖 + 𝑗 and 𝑑 = 𝑗 − 𝑖. Apply the following
+cases in order.
+First,
+
+𝐹 (𝑖, 𝑖) = 4𝑚,
+
+𝐹 (0, 𝑗) = 0 (𝑗 > 0).
+
+For distinct positive pairs with even 𝑠,
+
+𝑖,
+𝑠 < 4𝑚,
+⎧
+{
+𝐹 (𝑖, 𝑗) = 2𝑚 + 𝑖 − 1, 𝑠 = 4𝑚,
+⎨
+{
+𝑠 > 4𝑚.
+⎩4𝑚,
+For distinct positive pairs with odd 𝑠, use the first applicable row:
+
+𝐹 (𝑖, 𝑗)
+𝑠 < 2𝑚 + 1 or 𝑑 > 2𝑚 − 1 𝑖
+𝑠 = 2𝑚 + 1
+2𝑚 − 2 + |𝑖 − 3|
+𝑑 = 2𝑚 − 1
+2𝑚 + 𝑖 − 1
+(𝑖, 𝑗) = (3, 2𝑚)
+4𝑚 − 1
+Otherwise
+4𝑚
+Condition
+
+Local inequality. Substituting the transition rules into these cases gives, for either letter 𝑐 and every
+pair,
+
+𝐹 ( sort(𝑐(𝑖), 𝑐(𝑗))) ≤ 𝐹 (𝑖, 𝑗) + 1.
+The piecewise integer inequalities are the computer-assisted part of this certificate. Their checks
+range over arbitrary integers 𝑚 ≥ 3, rather than a bounded list of machine sizes.
+For example, 𝐹 (1, 2𝑚) = 2𝑚. The letter a sends this pair to (2, 2𝑚 + 1), whose difference is 2𝑚 − 1
+and whose value is 2𝑚 + 1. At the final merge gate, 𝐹 (3, 2𝑚) = 4𝑚 − 1, while 𝑏(3) = 𝑏(2𝑚) = 2 and
+𝐹 (2, 2) = 4𝑚.
+Lower-bound proof. Every initial pair (0, 𝑝) has value zero. Induction using the local inequality
+gives 𝐹 (𝑃𝑡 ) ≤ 𝑡 after 𝑡 letters. If the first collision occurs after ℓ letters, its value is 4𝑚, so 4𝑚 ≤ ℓ.
+This covers every partner and every word.
+This compact certificate is uniform for 𝑚 ≥ 3 and proves the same lower bound.
+C. Upper bound and the two cycles
+Put 𝑈 = 𝑏𝑎 and 𝑉 = 𝑎𝑏. Their cycles are
+
+𝐶𝑈 = (0, 2, 4, … , 2𝑚, 1),
+𝐶𝑉 = (0, 1, 3, 5, … , 2𝑚 − 1, 2).
+
+4
+
+Each has 𝑚 + 2 states, and its corresponding macro advances one position. The following phase and
+depth coordinates specify the powers 𝑈 𝑚 and 𝑉 𝑚 completely. Cycle indices are read modulo 𝑚 + 2.
+A row applies only when the indicated state belongs to 𝑄; unspecified 𝑟 ranges over nonnegative
+integers.
+State
+
+Phase under 𝑈
+
+Depth under 𝑈
+
+0
+1
+2𝑟, 1 ≤ 𝑟 ≤ 𝑚
+2𝑟 + 1, 1 ≤ 𝑟 ≤ 𝑚 − 1
+2𝑚 + 1 + 2𝑟
+2𝑚 + 2 + 2𝑟
+
+0
+𝑚+1
+𝑟
+𝑚+1−𝑟
+𝑟+1
+𝑚−1−𝑟
+
+0
+0
+0
+𝑟
+𝑚−𝑟
+𝑟+2
+
+State
+
+Phase under 𝑉
+
+Depth under 𝑉
+
+0
+2
+2𝑟 − 1, 1 ≤ 𝑟 ≤ 𝑚
+2𝑟, 2 ≤ 𝑟 ≤ 𝑚 − 1
+2𝑚 + 2𝑟
+2𝑚 + 1 + 2𝑟
+
+0
+𝑚+1
+𝑟
+𝑚+2−𝑟
+𝑟+1
+𝑚−𝑟
+
+0
+0
+0
+𝑟−1
+𝑚−𝑟
+𝑟+1
+
+Substitution into the transition rules gives three properties: each macro-step advances phase by one
+modulo 𝑚 + 2; positive depth decreases by at least one; and zero depth identifies the cycle state with
+that phase. Every depth lies between 0 and 𝑚. Therefore, after 𝑚 macro-steps, every state is on the
+relevant cycle, at its initial phase plus 𝑚.
+In particular,
+
+{0, 2}𝑈 𝑚 = {2𝑚, 1},
+
+{2𝑚, 1}𝑉 𝑚 = {2, 2}.
+
+The second identity follows because both 1 and 2𝑚 have 𝑉 -phase 1; their depths are 0 and 𝑚. After
+𝑚 steps, both reach 𝐶𝑉 [𝑚 + 1] = 2.
+Thus 𝑊 = 𝑈 𝑚 𝑉 𝑚 merges 0 with 2 in 4𝑚 letters. Combining this with B gives
+
+𝜏 (0) = 4𝑚 = 4𝑘 + 8 = 4𝑛/3.
+D. Synchronization and an explicit reset word
+The original synchronization proof uses 𝐶𝑈 , of length 𝑀 = 𝑚 + 2, and the macro 𝑆 = 𝑎𝑈 𝑚 . On cycle
+phases 𝑖 = 0, … , 𝑀 − 1,
+
+𝑆(𝑖) = {
+
+𝑀 − 2 − 𝑖, 0 ≤ 𝑖 ≤ 𝑀 − 3,
+𝑀 − 1,
+𝑖 = 𝑀 − 2 or 𝑀 − 1.
+
+Every state reaches 𝐶𝑈 after at most 𝑚 applications of 𝑈 . For any distinct pair on this cycle, orient
+its directed gap as 𝑑 ∈ {1, … , 𝑀 − 1} and rotate the first endpoint to 𝑀 − 2. If 𝑑 = 1, 𝑆 merges the
+pair. If 𝑑 ≥ 2, the second endpoint is at 𝑑 − 2; applying 𝑆 gives 𝑀 − 1 and 𝑀 − 𝑑, with gap 𝑑 − 1
+after choosing the latter as the first endpoint. Repeating reduces the gap to one and merges the pair.
+Since every pair can merge, the whole machine synchronizes: choose two distinct states in the current
+image, apply a word merging them, and repeat. A deterministic map cannot separate already equal
+images, so the number of distinct images decreases until one remains.
+5
+
+A single reset word can be written explicitly. Composing the powers in C gives the complete action
+𝐽 (𝑞) = 𝛿(𝑞, 𝑊 ):
+
+⎧2,
+{𝑞,
+{
+𝐽 (𝑞) = 2𝑚 + 3 − 𝑞,
+⎨
+{𝑞 − 2𝑚 + 3,
+{
+⎩4𝑚 + 2 − 𝑞,
+
+𝑞 ∈ {0, 2, 2𝑚 + 1},
+1 ≤ 𝑞 < 2𝑚, 𝑞 odd,
+4 ≤ 𝑞 ≤ 2𝑚, 𝑞 even,
+𝑞 ≥ 2𝑚 + 2, 𝑞 even,
+𝑞 ≥ 2𝑚 + 3, 𝑞 odd.
+
+Its image is 𝐶𝑉 ∖ {0}, and every point of that image is fixed. Write 𝐶𝑉 = (𝑐0 , … , 𝑐𝑚+1 ), with 𝑐0 = 0
+and 𝑐𝑚+1 = 2.
+After 𝑊 , the missing cycle point is 𝑐0 . Suppose that after 𝑗 additional 𝑉 𝑊 blocks the missing points
+are 𝑐0 , … , 𝑐𝑗 . The next rotation moves the missing block to 𝑐1 , … , 𝑐𝑗+1 . For 𝑗 < 𝑚, both 𝑐0 and 𝑐𝑚+1
+are now present; 𝑊 merges them and fixes the others. The missing block becomes 𝑐0 , … , 𝑐𝑗+1 .
+After 𝑚 blocks only 𝑐𝑚+1 = 2 remains. Hence
+
+ℛ = 𝑊 (𝑉 𝑊 )𝑚 ,
+
+|ℛ| = 4𝑚2 + 6𝑚.
+
+E. The two-arrow comparison
+For the twelve-state example, let 𝐿 denote changing 𝑏(7) to 5 and 𝑅 changing 𝑏(10) to 4. The complete
+maps below are the same in all four combinations. Entries are ordered by starting state 0, 1, … , 11.
+(ba)^4: [8,6,1,4,0,2,2,0,4,1,2,0]
+(ab)^4: [7,2,5,0,3,1,1,3,2,3,0,1]
+
+The exact shortest distances from 0, minimized over companions, are respectively 16, 16, 16, and 15.
+The last case has the word babababaabababb, merging 0 with 2. These are finite graph computations.
+No claim about arbitrary arrow changes follows from this example.
+
+References and scope
+1. Marek Szykuła, Synchronizing Automata: Open Problems, EPTCS 451 (2026), 33-47, Section 2.3
+and Figure 3. The survey credits the family to Michalina Dżyga's 2018 master's thesis.
+2. Machina Mathematica / Korea Superintelligence Labs, The compress-with-another threshold of
+the series 𝐴𝑘 , version 1. This earlier work supplies the all-parameter upper bound and corrected
+witness; its version-one record leaves the general lower bound and all-parameter synchronization
+open.
+The result concerns the specified Dżyga-Szykuła family, not the general Černý conjecture or Conjecture 6. Finite examples illustrate the result; the all-parameter lower bound uses the explicit certificate
+and its universal arithmetic inequalities.
+
+6
+
+
