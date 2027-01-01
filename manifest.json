@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2027-01-01T07:32:01.011Z",
+  "generated_at": "2027-01-01T10:50:26.073Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -184,7 +184,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "0a7c7ec0c2303f1af022ebb42a9627fb0e3dc23785bbe8c0260110de813040b5"
+      "sha256_plaintext": "58099a8f3fcce50d12ee06ba7f1bc45afc42a8585ff6042efed65443f1f9ddd7"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -333,7 +333,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "65d175a2eb41a434dcc47994d1da71bc8f068182866579fb4df54b54b4bc497f"
+      "sha256_plaintext": "626f6b4766853a7c2c05bad8de0c41f17c97e384511232e15c4dfff1f4d55351"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -467,7 +467,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "4286f6c867859c7cf52da2a1b21e0f533d8ad1b2e6f5b0bddae333d20fa2b2f6"
+      "sha256_plaintext": "c4c311fad80ae913d4b4ce82bbf356bf4914cd9662645f03026002bc6259b593"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",

@@ -1,6 +1,9 @@
 # Modal Path Ethics — Static Mirror
 
 Purpose: retrieval and archival fallback for PUBLISHED Modal Path Ethics articles.
+ 
+Recovery copies of public Markdown and selected PDFs:
+https://relay.modalpathethics.com/llms.txt
 
 Canonical publication:
 https://modalpathethics.com/
@@ -9,7 +12,7 @@ Mirror base:
 https://mirror.modalpathethics.com/
 
 Mirror generated:
-2027-01-01T07:32:01.011Z
+2027-01-01T10:50:26.073Z
 
 Published article count:
 526
