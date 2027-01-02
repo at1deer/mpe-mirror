@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generator_version": "2.0.0",
-  "generated_at": "2027-01-01T20:23:13.055Z",
+  "generated_at": "2027-01-02T06:59:07.233Z",
   "source_api": "https://modal-path-ethics.ghost.io",
   "canonical_site": "https://modalpathethics.com",
   "mirror_base_url": "https://mirror.modalpathethics.com",
@@ -88,7 +88,8 @@
         "Good Boys",
         "Applied Case",
         "Epistemic Instruments",
-        "Modal Systems"
+        "Modal Systems",
+        "Inner Apocalypse"
       ],
       "authors": [
         "Aidan Lawson"
@@ -207,7 +208,7 @@
       "mirror_html_path": "/articles/rushr-umbra.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-umbra.html",
-      "sha256_plaintext": "10feaf1169760d7cad14d7fc6b6a8b29c61897bd676ca5221301d7e92b659f6c"
+      "sha256_plaintext": "7127a2cc6caed0f84a08c0434d96b756812c29afe4e6f067239b652b9969c6b6"
     },
     {
       "title": "Applied Case: The Guardian Has Done It Again",
@@ -356,7 +357,7 @@
       "mirror_html_path": "/articles/rushr-dallouston.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-dallouston.html",
-      "sha256_plaintext": "870a46e5955388637ab4016b098df0b371b6311ee648b5745305496bb4069603"
+      "sha256_plaintext": "43edf03248231bb65cefe9ecaaeeb0206062cfca2cfb665b6fc29b2076e44388"
     },
     {
       "title": "Applied Case: The Unicompany",
@@ -490,7 +491,7 @@
       "mirror_html_path": "/articles/rushr-vista.html",
       "mirror_markdown_url": "https://mirror.modalpathethics.com/articles/rushr-vista.md",
       "mirror_html_url": "https://mirror.modalpathethics.com/articles/rushr-vista.html",
-      "sha256_plaintext": "a82490c51958dcf813ec855d8c693857231585cfbc31ee755fac7397047983c1"
+      "sha256_plaintext": "626bfb695e8225ca6952efe9272b0857dbb5b58999fe665abeded9298fa26572"
     },
     {
       "title": "Transition Action: INSECTRON Is Learning",
